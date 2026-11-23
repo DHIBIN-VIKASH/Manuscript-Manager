@@ -186,6 +186,7 @@ async function main() {
   let totalClassified = 0;
   let rateLimitedThisRun = 0;
   let totalTruncated = 0;
+  let deferralReasonLogged = false;
   const activeAccounts =
     accounts.filter((a) => credentialsFor(a).missing.length === 0).length || 1;
 
@@ -342,6 +343,27 @@ async function main() {
           if (err.rateLimited) {
             rateLimitedThisRun++;
             consecutiveRateLimits++;
+          }
+          /*
+           * Say WHY, once.
+           *
+           * This branch used to print only "Providers unavailable", throwing
+           * away err.message -- which is the chain's own account of what each
+           * provider said ("all providers failed -- groq: HTTP 429 ... |
+           * gemini: HTTP 401 ..."). That is the one fact needed to tell a
+           * quota that will clear by morning from a key that has been
+           * revoked, and it was discarded at exactly the moment it mattered.
+           *
+           * Note that a 401 counts as deferrable, deliberately: a dead key
+           * says nothing about the email, so it must not spend the message's
+           * three-strike budget. The cost is that a dead key defers for ever
+           * and looks like a quiet inbox, so the reason has to reach the log.
+           * Printed once per run rather than per message, because twenty
+           * copies of the same paragraph is how a log stops being read.
+           */
+          if (!deferralReasonLogged) {
+            console.error(`Deferring: ${err.message}`);
+            deferralReasonLogged = true;
           }
           console.error(
             `Providers unavailable for message ${msg.id}; deferring without penalty.`
