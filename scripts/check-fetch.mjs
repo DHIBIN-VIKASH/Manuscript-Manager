@@ -26,6 +26,7 @@
  *   node scripts/check-fetch.mjs
  */
 import { fetchNewMessages, retryableGmailError } from "./lib/gmail.mjs";
+import { nextWatermark, clampWatermark } from "./lib/watermark.mjs";
 
 let failures = 0;
 const fail = (msg) => { failures++; console.log(`FAIL  ${msg}`); };
@@ -232,6 +233,68 @@ console.log("\n=== the time budget ===\n");
   const { waits } = await run(gmail, { pacingMs: 120 });
   ok(waits.length === 3 && waits.every((w) => w === 120),
     `reads are paced: ${waits.length} gaps of ${waits[0]}ms between 4 messages`);
+}
+
+console.log("\n=== where the window lands ===\n");
+
+/*
+ * The incident these encode. Recovering from the October outage, a run
+ * fetched the newest 20 of several hundred backlogged messages and deferred
+ * two of them. The watermark moved from 30 October to 23 November, and three
+ * weeks of mail that had never been fetched stopped being listed.
+ */
+const land = (args) => {
+  const d = nextWatermark(args);
+  return clampWatermark(d.at, { current: args.current, oldestUnprocessed: args.oldestUnprocessed });
+};
+
+const OCT30 = "2026-10-30T23:36:25.000Z";
+const NOV23 = "2026-11-23T09:50:02.000Z";
+const NOW = "2026-11-23T13:30:00.000Z";
+
+{
+  // The exact shape of the incident: cap reached AND something deferred.
+  const at = land({ current: OCT30, hitFetchCap: true, oldestUnprocessed: NOV23, now: NOW });
+  ok(at === OCT30,
+    `a capped fetch never advances the window past unfetched mail (stayed at ${at.slice(0, 10)})`);
+}
+
+{
+  const d = nextWatermark({ current: OCT30, hitFetchCap: true, oldestUnprocessed: NOV23, now: NOW });
+  ok(d.holding === true, "and it records that the window is held");
+}
+
+{
+  // Cap reached, nothing deferred: still more behind, still must not move.
+  const at = land({ current: OCT30, hitFetchCap: true, oldestUnprocessed: null, now: NOW });
+  ok(at === OCT30, "a capped fetch with everything decided still holds the window");
+}
+
+{
+  // Everything fetched, something deferred: rewind to it. This is the case
+  // the old ordering got right, and it must keep working.
+  const at = land({ current: OCT30, hitFetchCap: false, oldestUnprocessed: NOV23, now: NOW });
+  ok(at === NOV23, "an uncapped fetch rewinds to the oldest undecided message");
+}
+
+{
+  // Everything fetched, everything decided: caught up.
+  const at = land({ current: OCT30, hitFetchCap: false, oldestUnprocessed: null, now: NOW });
+  ok(at === NOW, "a clean run moves the window to now");
+}
+
+{
+  // The clamp is a second line of defence: even if a future edit proposed
+  // "now", an undecided message must pull it back.
+  const at = clampWatermark(NOW, { current: OCT30, oldestUnprocessed: NOV23 });
+  ok(at === NOV23, "the clamp refuses to step past an undecided message");
+}
+
+{
+  // A window that walks backwards re-reads the same mail for ever -- the bug
+  // the overlap logic was written to stop. Guard it from the other side too.
+  const at = clampWatermark("2026-10-01T00:00:00.000Z", { current: OCT30, oldestUnprocessed: null });
+  ok(at === OCT30, "with nothing undecided, the window does not walk backwards");
 }
 
 console.log(

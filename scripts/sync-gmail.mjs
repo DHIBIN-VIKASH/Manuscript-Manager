@@ -2,6 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { buildClient, fetchNewMessages, credentialsFor, providerOf } from "./lib/mailbox.mjs";
+import { nextWatermark, clampWatermark } from "./lib/watermark.mjs";
 import { classifyEmail } from "./lib/classify.mjs";
 import { applyEvent } from "./lib/registry.mjs";
 import { PREFILTER } from "./lib/prefilter.mjs";
@@ -516,25 +517,36 @@ async function main() {
       console.log(
         `[${account.label}] sweep complete; sync window left at ${acctState.lastSyncedAt}.`
       );
-    } else if (oldestUnprocessed) {
-      // Rewind to just before the oldest email still awaiting a decision, and
-      // record that the window is held so the next run does not subtract the
-      // overlap from it as well.
-      acctState.lastSyncedAt = oldestUnprocessed;
-      acctState.holding = true;
-      console.log(
-        `[${account.label}] holding sync window at ${oldestUnprocessed} — work remains.`
-      );
-    } else if (hitFetchCap) {
-      acctState.holding = true;
-      console.log(
-        fetchTruncated
-          ? `[${account.label}] fetch cut short (${truncationReason}); sync window left in place for the next run.`
-          : `[${account.label}] fetch cap reached; leaving sync window in place for the next run.`
-      );
     } else {
-      acctState.lastSyncedAt = new Date().toISOString();
-      acctState.holding = false;
+      /*
+       * Where the window lands, and why the order of the questions matters.
+       *
+       * This used to ask "is anything undecided?" before "was there more than
+       * I fetched?", and rewound to the oldest DEFERRED message. Gmail lists
+       * newest first, so on a backlog the messages fetched are the NEWEST
+       * ones and the oldest deferred one is recent -- which moved the
+       * watermark FORWARD, past hundreds of older messages never fetched.
+       * Recovering from the October outage, one 20-message run advanced this
+       * mailbox from 30 October to 23 November and silently dropped three
+       * weeks of mail. See scripts/lib/watermark.mjs.
+       */
+      const decided = nextWatermark({
+        current: acctState.lastSyncedAt,
+        hitFetchCap,
+        oldestUnprocessed,
+        now: new Date().toISOString(),
+      });
+      acctState.lastSyncedAt = clampWatermark(decided.at, {
+        current: acctState.lastSyncedAt,
+        oldestUnprocessed,
+      });
+      acctState.holding = decided.holding;
+      if (decided.holding) {
+        console.log(
+          `[${account.label}] holding sync window at ${acctState.lastSyncedAt} — ` +
+          (fetchTruncated ? `fetch cut short (${truncationReason}).` : `${decided.reason}.`)
+        );
+      }
     }
 
     acctState.seenIds = Array.from(seenIds).slice(-MAX_SEEN_IDS_PER_ACCOUNT);
