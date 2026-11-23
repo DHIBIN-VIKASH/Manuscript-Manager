@@ -185,6 +185,7 @@ async function main() {
   let totalDeferred = 0;
   let totalClassified = 0;
   let rateLimitedThisRun = 0;
+  let totalTruncated = 0;
   const activeAccounts =
     accounts.filter((a) => credentialsFor(a).missing.length === 0).length || 1;
 
@@ -238,18 +239,28 @@ async function main() {
       (SWEEP.until ? ` until ${SWEEP.until.toISOString()}` : "") +
       (SWEEP.rescan ? " (reconsidering mail already decided on)" : "") + " ..."
     );
-    const messages = await fetchNewMessages(mailbox, {
-      since,
-      until: SWEEP.until || undefined,
-      seenIds: SWEEP.rescan ? new Set() : seenIds,
-      maxResults: MAX_MESSAGES_PER_RUN,
-    });
+    const { messages, truncated: fetchTruncated, reason: truncationReason } =
+      await fetchNewMessages(mailbox, {
+        since,
+        until: SWEEP.until || undefined,
+        seenIds: SWEEP.rescan ? new Set() : seenIds,
+        maxResults: MAX_MESSAGES_PER_RUN,
+        log: (line) => console.log(`[${account.label}]${line}`),
+      });
     console.log(`[${account.label}] ${messages.length} new message(s) to inspect.`);
     totalFetched += messages.length;
+    if (fetchTruncated) totalTruncated++;
 
-    // More candidates may exist beyond the fetch cap; if so we must not let the
-    // sync window move past them.
-    const hitFetchCap = messages.length >= MAX_MESSAGES_PER_RUN;
+    /*
+     * Reasons the mailbox may hold more than this run took.
+     *
+     * The cap is the ordinary one: more candidates than MAX_MESSAGES_PER_RUN.
+     * Truncation is the rate-limited one, and it matters more than it looks:
+     * a rate-limited fetch returns FEWER messages than the cap, so judging by
+     * length alone would read as "a quiet hour, all caught up" and march the
+     * window past mail nobody ever read. Either way the window must hold.
+     */
+    const hitFetchCap = messages.length >= MAX_MESSAGES_PER_RUN || fetchTruncated;
 
     // Timestamp of the oldest message we did NOT reach a decision on this run.
     // The window is held back to it so the next run sees it again.
@@ -495,7 +506,9 @@ async function main() {
     } else if (hitFetchCap) {
       acctState.holding = true;
       console.log(
-        `[${account.label}] fetch cap reached; leaving sync window in place for the next run.`
+        fetchTruncated
+          ? `[${account.label}] fetch cut short (${truncationReason}); sync window left in place for the next run.`
+          : `[${account.label}] fetch cap reached; leaving sync window in place for the next run.`
       );
     } else {
       acctState.lastSyncedAt = new Date().toISOString();
@@ -542,6 +555,15 @@ async function main() {
       (rateLimitedThisRun ? ` (${rateLimitedThisRun} of them rate limited).` : ".")
   );
 
+  // A mailbox whose fetch was cut short is the loudest thing in this summary:
+  // it is the difference between "a quiet hour" and "mail nobody has read".
+  if (totalTruncated) {
+    console.log(
+      `${totalTruncated} mailbox fetch(es) were cut short by Gmail's rate limit. ` +
+      `Their sync windows are held, so the next run continues where this one stopped.`
+    );
+  }
+
   /*
    * A caller that cannot come back for the deferred mail needs to know there
    * is any.
@@ -569,6 +591,7 @@ async function main() {
       suppressed: totalSuppressed,
       deferred: totalDeferred,
       rateLimited: rateLimitedThisRun,
+      truncatedFetches: totalTruncated,
     });
   }
 }

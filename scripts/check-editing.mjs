@@ -33,6 +33,23 @@ try {
 
 // --- the data the page will see --------------------------------------------
 
+/*
+ * Fixture freshness is measured from today, never written as a date.
+ *
+ * These three were pinned to August 2026, which read as "recently updated"
+ * for as long as anyone looked at them and then quietly stopped. On 23
+ * November 2026 the oldest crossed the ninety-day silence threshold, every
+ * card in the fixture sprouted a Silent chip, and the test that exists to
+ * prove the chip is not wallpaper failed -- on main, with nobody having
+ * touched the code. A test whose result depends on the day it is run is a
+ * test that will be wrong eventually and right until then, which is the worst
+ * way to be wrong.
+ *
+ * The offsets keep the three in their original order and all of them well
+ * inside the tightest threshold (needs_action, 45 days).
+ */
+const daysAgo = (n) => new Date(Date.now() - n * 86400000).toISOString();
+
 let registry = {
   generatedAt: new Date().toISOString(),
   manuscripts: [
@@ -46,7 +63,7 @@ let registry = {
       currentManuscriptNumber: "JEO-1234",
       authorAccounts: ["sathish@example.org"],
       createdAt: "2026-03-01T10:00:00.000Z",
-      updatedAt: "2026-08-20T10:00:00.000Z",
+      updatedAt: daysAgo(10),
       submissions: [
         { journal: "Journal of Experimental Orthopaedics", submittedDate: "2026-03-01T10:00:00.000Z", manuscriptNumber: "JEO-1234", outcome: "active" },
       ],
@@ -68,7 +85,7 @@ let registry = {
       deadlineSource: "assumed",
       authorAccounts: ["sathish@example.org"],
       createdAt: "2026-08-01T10:00:00.000Z",
-      updatedAt: "2026-08-24T10:00:00.000Z",
+      updatedAt: daysAgo(5),
       submissions: [],
       timeline: [{
         eventType: "sent_back", timestamp: "2026-08-24T10:00:00.000Z",
@@ -90,7 +107,7 @@ let registry = {
       currentStatus: "Under review",
       authorAccounts: ["sathish@example.org"],
       createdAt: "2026-04-01T10:00:00.000Z",
-      updatedAt: "2026-08-01T10:00:00.000Z",
+      updatedAt: daysAgo(20),
       submissions: [],
       // A plain notification, with a source of its own. It must NOT offer the
       // email: there is nothing to act on, and a link on every event would

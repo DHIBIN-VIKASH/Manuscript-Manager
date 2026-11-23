@@ -122,5 +122,10 @@ export async function fetchNewMessages(client, { since, until, seenIds, maxResul
     }
     url = page["@odata.nextLink"] || null;
   }
-  return messages;
+  // Same shape as the Gmail reader so the caller needs no special case.
+  // Graph throttling is not waited out here the way Gmail's is: this reader
+  // still throws on a 429, which is the behaviour both had before. Saying
+  // `truncated: false` is therefore honest -- a return means everything asked
+  // for was fetched.
+  return { messages, truncated: false, reason: null };
 }

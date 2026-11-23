@@ -65,7 +65,13 @@ export function buildClient(account, env = process.env) {
     : { provider: "gmail", client: buildGmailClient(creds) };
 }
 
-export function fetchNewMessages({ provider, client }, { since, until, seenIds, maxResults }) {
+/**
+ * Returns `{ messages, truncated, reason }`. `truncated` means the provider
+ * had more to give than this run could take -- a rate limit waited out
+ * unsuccessfully, or a time budget spent -- and the caller must hold the sync
+ * window rather than treat the mailbox as caught up.
+ */
+export function fetchNewMessages({ provider, client }, { since, until, seenIds, maxResults, log }) {
   if (provider === "outlook") {
     return fetchOutlook(client, { since, until, seenIds, maxResults });
   }
@@ -74,5 +80,6 @@ export function fetchNewMessages({ provider, client }, { since, until, seenIds, 
     query: `-in:chats -in:drafts -in:spam -in:trash ${gmailDateQuery(since)}${before}`,
     seenIds,
     maxResults,
+    ...(log ? { log } : {}),
   });
 }

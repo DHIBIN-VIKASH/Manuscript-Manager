@@ -33,6 +33,9 @@ jobs:
       - name: Message timestamps
         run: npm run check-timestamps
 
+      - name: Fetching mail when Gmail refuses
+        run: npm run check-fetch
+
       - name: The sync proxy
         run: npm run check-worker
 

@@ -64,13 +64,29 @@ console.log(
     (until ? ` to ${until.toISOString().slice(0, 10)}` : " to now") +
     " ..."
 );
-const messages = await fetchNewMessages(mailbox, {
+const { messages, truncated } = await fetchNewMessages(mailbox, {
   since,
   until,
   seenIds: new Set(),
   // A 30-day window fits in a few hundred; a six-month backfill does not.
   maxResults: Number(process.env.DUMP_MAX_RESULTS || 3000),
 });
+
+/*
+ * A dump is a whole window or it is misleading.
+ *
+ * The sync can afford a short fetch because it holds its watermark and
+ * catches the rest next hour. This writes a file somebody imports once,
+ * believing it covers the dates in its name — so a rate-limited run must say
+ * so loudly rather than hand over a quietly incomplete window.
+ */
+if (truncated) {
+  console.error(
+    `\nWARNING: the fetch stopped early, so this window is INCOMPLETE ` +
+    `(${messages.length} message(s) read).\n` +
+    `Raise GMAIL_FETCH_BUDGET_MS, or dump a narrower date range, and run it again.\n`
+  );
+}
 
 // Every id that was looked at, not just the ones worth classifying. The
 // prefilter rejects most of an inbox, and those decisions are just as final --
