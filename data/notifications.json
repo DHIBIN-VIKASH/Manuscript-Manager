@@ -275,6 +275,445 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "industry-funding-and-outcome-reporting-in-single-level-cervical-disc-a|2026-10-06T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "industry-funding-and-outcome-reporting-in-single-level-cervical-disc-a",
+      "title": "Industry funding and outcome reporting in single-level cervical disc arthroplasty versus anterior cervical discectomy and fusion: a systematic review and meta-analysis of randomized controlled trials with funding- and device-stratified analyses",
+      "due": "2026-10-06T18:29:59.999Z",
+      "at": "2026-09-22T19:03:23.284Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a|2026-09-25T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "at": "2026-09-23T17:11:59.337Z"
+    },
+    {
+      "key": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a|2026-09-25T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "title": "The burden of knee osteoarthritis in older adults in India and South Asia, 1990-2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "due": "2026-09-25T18:29:59.999Z",
+      "at": "2026-09-23T17:11:59.337Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie|2026-09-25T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie",
+      "at": "2026-09-23T20:29:07.693Z"
+    },
+    {
+      "key": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie|2026-09-25T18:29:59.999Z|t-1",
+      "kind": "superseded",
+      "manuscriptId": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie",
+      "at": "2026-09-23T20:29:07.693Z"
+    },
+    {
+      "key": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie|2026-09-25T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie",
+      "title": "Should C7 Be Preserved During Cervical Laminoplasty? A Systematic Review and Meta-analysis",
+      "due": "2026-09-25T18:29:59.999Z",
+      "at": "2026-09-23T20:29:07.693Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a|2026-09-25T18:29:59.999Z|t-1",
+      "kind": "t-1",
+      "manuscriptId": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "title": "The burden of knee osteoarthritis in older adults in India and South Asia, 1990-2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "due": "2026-09-25T18:29:59.999Z",
+      "at": "2026-09-23T20:29:10.855Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie|2026-09-25T18:29:59.999Z|overdue",
+      "kind": "overdue",
+      "manuscriptId": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie",
+      "title": "Should C7 Be Preserved During Cervical Laminoplasty? A Systematic Review and Meta-analysis",
+      "due": "2026-09-25T18:29:59.999Z",
+      "at": "2026-09-25T18:43:45.392Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a|2026-09-25T18:29:59.999Z|overdue",
+      "kind": "overdue",
+      "manuscriptId": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "title": "The burden of knee osteoarthritis in older adults in India and South Asia, 1990-2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "due": "2026-09-25T18:29:59.999Z",
+      "at": "2026-09-25T18:43:48.407Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea|2026-10-06T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea",
+      "title": "When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates outperform naïve baselines? An out-of-sample evaluation across four conditions, 31 Indian states and three forecast origins",
+      "due": "2026-10-06T18:29:59.999Z",
+      "at": "2026-09-29T16:03:11.109Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a|2026-10-02T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "at": "2026-09-30T19:29:27.332Z"
+    },
+    {
+      "key": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a|2026-10-02T18:29:59.999Z|t-1",
+      "kind": "superseded",
+      "manuscriptId": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "at": "2026-09-30T19:29:27.332Z"
+    },
+    {
+      "key": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a|2026-10-02T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "title": "The burden of knee osteoarthritis in older adults in India and South Asia, 1990-2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "due": "2026-10-02T18:29:59.999Z",
+      "at": "2026-09-30T19:29:27.332Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea|2026-10-06T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea",
+      "at": "2026-10-12T20:00:23.104Z"
+    },
+    {
+      "key": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea|2026-10-06T18:29:59.999Z|t-1",
+      "kind": "superseded",
+      "manuscriptId": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea",
+      "at": "2026-10-12T20:00:23.104Z"
+    },
+    {
+      "key": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea|2026-10-06T18:29:59.999Z|overdue",
+      "kind": "overdue",
+      "manuscriptId": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea",
+      "title": "When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates outperform naïve baselines? An out-of-sample evaluation across four conditions, 31 Indian states and three forecast origins",
+      "due": "2026-10-06T18:29:59.999Z",
+      "at": "2026-10-12T20:00:23.104Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the|2026-10-25T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the",
+      "title": "AO Spine Clinical Practice Recommendations for Interbody Fusion at the Lumbo-Sacral Junction",
+      "due": "2026-10-25T18:29:59.999Z",
+      "at": "2026-10-12T20:00:25.648Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste|2026-10-26T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste",
+      "title": "Is Morbid Obesity a Risk Factor or Simply a Surgical Challenge? A Systematic Review and Meta-Analysis of Spine Surgery Outcomes",
+      "due": "2026-10-26T18:29:59.999Z",
+      "at": "2026-10-12T20:00:28.122Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "identification-of-therapeutic-targets-and-gene-expression-profiling-to|2026-10-27T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "identification-of-therapeutic-targets-and-gene-expression-profiling-to",
+      "title": "Identification of Therapeutic Targets and Gene Expression Profiling to Unravel the Underlying Mechanisms and their Comprehensive Role in Intervertebral Disc Degeneration",
+      "due": "2026-10-27T18:29:59.999Z",
+      "at": "2026-10-17T09:29:30.240Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the|2026-10-25T18:29:59.999Z|t-3",
+      "kind": "t-3",
+      "manuscriptId": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the",
+      "title": "AO Spine Clinical Practice Recommendations for Interbody Fusion at the Lumbo-Sacral Junction",
+      "due": "2026-10-25T18:29:59.999Z",
+      "at": "2026-10-21T18:43:51.300Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste|2026-10-26T18:29:59.999Z|t-3",
+      "kind": "t-3",
+      "manuscriptId": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste",
+      "title": "Is Morbid Obesity a Risk Factor or Simply a Surgical Challenge? A Systematic Review and Meta-Analysis of Spine Surgery Outcomes",
+      "due": "2026-10-26T18:29:59.999Z",
+      "at": "2026-10-22T18:38:58.779Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the|2026-10-25T18:29:59.999Z|t-1",
+      "kind": "t-1",
+      "manuscriptId": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the",
+      "title": "AO Spine Clinical Practice Recommendations for Interbody Fusion at the Lumbo-Sacral Junction",
+      "due": "2026-10-25T18:29:59.999Z",
+      "at": "2026-10-23T18:34:26.579Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "identification-of-therapeutic-targets-and-gene-expression-profiling-to|2026-10-27T18:29:59.999Z|t-3",
+      "kind": "t-3",
+      "manuscriptId": "identification-of-therapeutic-targets-and-gene-expression-profiling-to",
+      "title": "Identification of Therapeutic Targets and Gene Expression Profiling to Unravel the Underlying Mechanisms and their Comprehensive Role in Intervertebral Disc Degeneration",
+      "due": "2026-10-27T18:29:59.999Z",
+      "at": "2026-10-23T18:34:29.948Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the|2026-10-25T18:29:59.999Z|overdue",
+      "kind": "overdue",
+      "manuscriptId": "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the",
+      "title": "AO Spine Clinical Practice Recommendations for Interbody Fusion at the Lumbo-Sacral Junction",
+      "due": "2026-10-25T18:29:59.999Z",
+      "at": "2026-10-25T21:52:30.099Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "identification-of-therapeutic-targets-and-gene-expression-profiling-to|2026-10-27T18:29:59.999Z|t-1",
+      "kind": "t-1",
+      "manuscriptId": "identification-of-therapeutic-targets-and-gene-expression-profiling-to",
+      "title": "Identification of Therapeutic Targets and Gene Expression Profiling to Unravel the Underlying Mechanisms and their Comprehensive Role in Intervertebral Disc Degeneration",
+      "due": "2026-10-27T18:29:59.999Z",
+      "at": "2026-10-25T21:52:33.236Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "identification-of-therapeutic-targets-and-gene-expression-profiling-to|2026-11-03T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "identification-of-therapeutic-targets-and-gene-expression-profiling-to",
+      "title": "Identification of Therapeutic Targets and Gene Expression Profiling to Unravel the Underlying Mechanisms and their Comprehensive Role in Intervertebral Disc Degeneration",
+      "due": "2026-11-03T18:29:59.999Z",
+      "at": "2026-10-27T13:32:36.562Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa|2026-10-31T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa",
+      "at": "2026-10-29T10:13:12.473Z"
+    },
+    {
+      "key": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa|2026-10-31T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa",
+      "title": "Journal self-citation and the two-year Impact Factor window in orthopaedic and spine journals: a cross-sectional analysis of 790,827 references in 36 journals",
+      "due": "2026-10-31T18:29:59.999Z",
+      "at": "2026-10-29T10:13:12.473Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "identification-of-therapeutic-targets-and-gene-expression-profiling-to|2026-11-05T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "identification-of-therapeutic-targets-and-gene-expression-profiling-to",
+      "title": "Identification of Therapeutic Targets and Gene Expression Profiling to Unravel the Underlying Mechanisms and their Comprehensive Role in Intervertebral Disc Degeneration",
+      "due": "2026-11-05T18:29:59.999Z",
+      "at": "2026-10-29T17:07:48.046Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa|2026-10-31T18:29:59.999Z|t-1",
+      "kind": "t-1",
+      "manuscriptId": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa",
+      "title": "Journal self-citation and the two-year Impact Factor window in orthopaedic and spine journals: a cross-sectional analysis of 790,827 references in 36 journals",
+      "due": "2026-10-31T18:29:59.999Z",
+      "at": "2026-10-29T21:54:39.166Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
+    },
+    {
+      "key": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste|2026-11-13T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste",
+      "title": "Is Morbid Obesity a Risk Factor or Simply a Surgical Challenge? A Systematic Review and Meta-Analysis of Spine Surgery Outcomes",
+      "due": "2026-11-13T18:29:59.999Z",
+      "at": "2026-10-30T16:13:02.630Z",
+      "to": [
+        "Dr Sathish"
+      ],
+      "failed": [
+        {
+          "name": "Dhibin",
+          "error": "Meta returned 400: {\"error\":{\"message\":\"(#131030) Recipient phone number not in allowed list\",\"code\":131030,\"type\":\"OAuthException\",\"error_data\":{\"messaging_product\":\"whatsapp\",\"details\":\"Recipient phone number not in a — Dhibin's number is not on the test number's recipient list. Add and verify it under WhatsApp -> API Setup -> To."
+        }
+      ]
     }
   ],
   "issues": {
@@ -286,8 +725,9 @@
     },
     "national-and-subnational-burden-of-low-back-pain-in-india-1990-2023-a-": {
       "number": 10,
-      "title": "Amendment 29 days overdue — National and subnational burden of low back pain in India, 1990–2023:…",
-      "due": "2026-08-19T18:29:59.999Z"
+      "title": "Amendment 30 days overdue — National and subnational burden of low back pain in India, 1990–2023:…",
+      "due": "2026-08-19T18:29:59.999Z",
+      "closed": true
     },
     "is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-a-s": {
       "number": 11,
@@ -297,8 +737,9 @@
     },
     "broad-spectrum-in-vitro-antimicrobial-activity-of-homologous-platelet-": {
       "number": 12,
-      "title": "Amendment 16 days overdue — Broad-Spectrum In-Vitro Antimicrobial Activity of Homologous Platelet…",
-      "due": "2026-09-01T18:29:59.999Z"
+      "title": "Amendment 30 days overdue — Broad-Spectrum In-Vitro Antimicrobial Activity of Homologous Platelet…",
+      "due": "2026-09-01T18:29:59.999Z",
+      "closed": true
     },
     "does-anatomy-outweigh-biology-in-cervical-spine-giant-cell-tumours-a-s": {
       "number": 13,
@@ -314,8 +755,8 @@
     },
     "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste": {
       "number": 15,
-      "title": "Amendment 9 days left — Is Morbid Obesity a Risk Factor or Simply a Surgical Challenge? A Sys…",
-      "due": "2026-09-24T18:29:59.999Z",
+      "title": "Amendment 13 days left — Is Morbid Obesity a Risk Factor or Simply a Surgical Challenge? A Sys…",
+      "due": "2026-11-13T18:29:59.999Z",
       "closed": true
     },
     "naive-baselines-outperform-bayesian-age-period-cohort-forecasts-of-glo": {
@@ -350,8 +791,56 @@
     },
     "evaluation-of-allelic-variants-of-the-single-nucleotide-polymorphism-p": {
       "number": 22,
-      "title": "Amendment 4 days overdue — Evaluation of allelic variants of the single-nucleotide polymorphism…",
-      "due": "2026-09-13T18:29:59.999Z"
+      "title": "Amendment 8 days overdue — Evaluation of allelic variants of the single-nucleotide polymorphism…",
+      "due": "2026-09-13T18:29:59.999Z",
+      "closed": true
+    },
+    "industry-funding-and-outcome-reporting-in-single-level-cervical-disc-a": {
+      "number": 23,
+      "title": "Amendment 10 days left — Industry funding and outcome reporting in single-level cervical disc…",
+      "due": "2026-10-06T18:29:59.999Z",
+      "closed": true
+    },
+    "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a": {
+      "number": 24,
+      "title": "Amendment due today — The burden of knee osteoarthritis in older adults in India and South…",
+      "due": "2026-10-02T18:29:59.999Z",
+      "closed": true
+    },
+    "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie": {
+      "number": 25,
+      "title": "Amendment 1 day overdue — Should C7 Be Preserved During Cervical Laminoplasty? A Systematic Rev…",
+      "due": "2026-09-25T18:29:59.999Z",
+      "closed": true
+    },
+    "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea": {
+      "number": 26,
+      "title": "Amendment 25 days overdue — When do Bayesian age–period–cohort forecasts of Global Burden of Dise…",
+      "due": "2026-10-06T18:29:59.999Z"
+    },
+    "ao-spine-clinical-practice-recommendations-for-interbody-fusion-at-the": {
+      "number": 27,
+      "title": "Amendment 6 days overdue — AO Spine Clinical Practice Recommendations for Interbody Fusion at th…",
+      "due": "2026-10-25T18:29:59.999Z",
+      "closed": true
+    },
+    "editorial-proximity-and-speed-of-acceptance-in-orthopaedic-and-spine-j": {
+      "number": 28,
+      "title": "Amendment 2 days left — Editorial proximity and speed of acceptance in orthopaedic and spine…",
+      "due": "2026-10-10T18:29:59.999Z",
+      "closed": true
+    },
+    "identification-of-therapeutic-targets-and-gene-expression-profiling-to": {
+      "number": 29,
+      "title": "Amendment 5 days left — Identification of Therapeutic Targets and Gene Expression Profiling t…",
+      "due": "2026-11-05T18:29:59.999Z",
+      "closed": true
+    },
+    "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa": {
+      "number": 30,
+      "title": "Amendment due tomorrow — Journal self-citation and the two-year Impact Factor window in orthop…",
+      "due": "2026-10-31T18:29:59.999Z",
+      "closed": true
     }
   }
 }
