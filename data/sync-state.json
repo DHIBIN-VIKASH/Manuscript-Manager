@@ -1,7 +1,7 @@
 {
   "accounts": {
     "dhibinvikash1@gmail.com": {
-      "lastSyncedAt": "2026-11-27T18:22:16.000Z",
+      "lastSyncedAt": "2026-11-28T11:56:44.000Z",
       "seenIds": [
         "1a0103eff244d8fe",
         "1a01f47bc9dacb9b",
@@ -3879,7 +3879,13 @@
         "1a21c0fbdd29c8ab",
         "1a21ff86bddc4404",
         "1a21fe59bfdef5ec",
-        "1a21c4504430abfc"
+        "1a21c4504430abfc",
+        "1a222259eb69bf34",
+        "1a2220c54774134c",
+        "1a2219467cc814f0",
+        "1a221064c2bdebdd",
+        "1a2205147ee3f573",
+        "1a21e3e756fbf791"
       ],
       "importedAt": "2026-08-23T12:49:10.227Z",
       "failedAttempts": {
@@ -3888,15 +3894,8 @@
       "holding": true
     },
     "drsathishmuthu@gmail.com": {
-      "lastSyncedAt": "2026-11-28T03:57:01.893Z",
+      "lastSyncedAt": "2026-11-28T06:51:48.000Z",
       "seenIds": [
-        "19f40e39588bf8d3",
-        "19f40631869c172c",
-        "19f406270593dc56",
-        "19f4060fa79301cc",
-        "19f40568295efe0d",
-        "19f40522558a1deb",
-        "19f4026bf5a3b909",
         "19f4013e82222498",
         "19f3ffcd702fbca2",
         "19f3fe7f71b6e1b7",
@@ -11889,7 +11888,14 @@
         "1a21c614e73d8ea5",
         "1a21ba132e40d835",
         "1a21fe59ce6dcdc4",
-        "1a21f7fe40c2e143"
+        "1a21f7fe40c2e143",
+        "1a221f3e5153fb9d",
+        "1a221a468a88d26c",
+        "1a22187c0f64951b",
+        "1a2214287b67bff2",
+        "1a2211d8612240f2",
+        "1a220686fe93bf89",
+        "1a2205143bf28080"
       ],
       "importedAt": "2026-08-23T12:50:23.421Z",
       "failedAttempts": {
@@ -11902,7 +11908,7 @@
         "19c5d94258ac2e1d": 1,
         "19c5d62bcf8377b7": 1
       },
-      "holding": false
+      "holding": true
     }
   }
 }

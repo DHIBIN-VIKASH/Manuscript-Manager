@@ -1,6 +1,41 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-27T18:22:16.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "🌌 AI takes on Einstein's gravity problem",
+      "from": "GenAI Works via LinkedIn <newsletters-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T07:45:12.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Follow-up: Invitation to Review for Science Progress",
+      "from": "Science Progress <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T08:25:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Full text needed - reg",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T09:41:14.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Can you help edit this manuscript?",
+      "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T11:39:21.000Z",
+      "reason": "unrelated",
+      "subject": "Transfer Not Completed",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-11-28T02:24:59.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - HSBC restructures India GCC operations amid AI-driven overhaul",
@@ -2063,41 +2098,6 @@
       "reason": "predatory_solicitation",
       "subject": "Number ID: 05395420 | Invitation to Submit a Clinical Neurology Manuscript to the World Journal of Clinical Cases",
       "from": "\"BPG Invitation (Fan JR)\" <invitation.fanjr@service.wjgnet.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T20:52:09.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Number ID 05395420 | Invitation to Submit a Manuscript on Orthopedics to World Journal of Clinical Cases",
-      "from": "\"BPG Invitation (Fan JR)\" <invitation.fanjr@service.wjgnet.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T21:01:12.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Spinal Column | SRS Newsletter 10.28.26",
-      "from": "SRS <info@srs.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T06:31:42.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Invitation: Build your scholarly communication skills in our upcoming UTTHAN session. Register now!",
-      "from": "\"Taylor & Francis\" <taylorandfrancis@email.taylorandfrancis.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T08:30:09.000Z",
-      "reason": "unrelated",
-      "subject": "[CIMB] Manuscript ID: cimb-4664892 - One Click to Post Your Paper as a Preprint",
-      "from": "CIMB Editorial Office <cimb@mdpi.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T13:03:46.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Urgent Attention-cimb-4664892-Please modify in the attachment（please reply as soon as possible）",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
