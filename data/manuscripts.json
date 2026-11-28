@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:10:36.351Z",
+  "generatedAt": "2026-11-28T21:20:12.095Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -879,6 +879,74 @@
       ],
       "createdAt": "2026-11-27T14:49:30.000Z",
       "updatedAt": "2026-11-27T14:49:32.000Z"
+    },
+    {
+      "id": "adopter-or-innovator-india-s-and-the-who-south-east-asia-region-s-cont",
+      "title": "Adopter or innovator? India’s and the WHO South-East Asia Region’s contribution to publications, registered trials and patents in spine surgical technologies, 1990–2026: a registry-linked bibliometric analysis",
+      "titleNormalized": "adopter or innovator india s and the who south east asia region s contribution to publications registered trials and patents in spine surgical technologies 1990 2026 a registry linked bibliometric analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The Lancet Regional Health – Southeast Asia",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "The Lancet Regional Health – Southeast Asia",
+          "manuscriptNumber": "TLRHSOUTHEASTASIA-D-26-01553",
+          "submittedDate": "2026-11-28T15:43:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T15:43:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the submitted manuscript and noted it will be assigned to an editor.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a222d37da92d745",
+                "messageId": "1a222d37da92d745",
+                "subject": "The Lancet Regional Health – Southeast Asia: Submission Confirmation",
+                "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-28T15:43:34.000Z",
+          "journal": "The Lancet Regional Health – Southeast Asia",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the submitted manuscript and noted it will be assigned to an editor.",
+          "source": {
+            "threadId": "1a222d37da92d745",
+            "messageId": "1a222d37da92d745",
+            "subject": "The Lancet Regional Health – Southeast Asia: Submission Confirmation",
+            "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-28T15:43:34.000Z",
+      "updatedAt": "2026-11-28T15:43:34.000Z"
     },
     {
       "id": "adoption-of-mibo-guidelines-in-orthobiologics-practice-a-framework-for",
@@ -3824,15 +3892,15 @@
       "id": "cell-cycle-re-entry-and-senescence-in-degenerating-knee-and-interverte",
       "title": "Cell-Cycle Re-entry and Senescence in Degenerating Knee and Intervertebral Disc Tissues: An Integrative Bulk and Single-Cell Transcriptomic Analysis of the Contributions of Tissue Damage and Ageing",
       "titleNormalized": "cell cycle re entry and senescence in degenerating knee and intervertebral disc tissues an integrative bulk and single cell transcriptomic analysis of the contributions of tissue damage and ageing",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Therapeutic Advances in Neurological Disorders",
-      "currentManuscriptNumber": "TAN-26-OR-0455",
-      "currentStatus": "Rejected",
+      "currentJournal": "Cartilage",
+      "currentManuscriptNumber": "CART-26-0251",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -3864,6 +3932,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Cartilage",
+          "manuscriptNumber": "CART-26-0251",
+          "submittedDate": "2026-11-28T16:01:10.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T16:01:10.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "CART-26-0251",
+              "source": {
+                "threadId": "1a222e39882032f0",
+                "messageId": "1a222e39882032f0",
+                "subject": "Cartilage  CART-26-0251",
+                "from": "Cartilage <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -3883,10 +3975,27 @@
             "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-28T16:01:10.000Z",
+          "journal": "Cartilage",
+          "eventType": "new_submission",
+          "manuscriptNumber": "CART-26-0251",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a222e39882032f0",
+            "messageId": "1a222e39882032f0",
+            "subject": "Cartilage  CART-26-0251",
+            "from": "Cartilage <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-23T12:17:27.000Z",
-      "updatedAt": "2026-11-23T12:17:27.000Z"
+      "updatedAt": "2026-11-28T16:01:10.000Z"
     },
     {
       "id": "chondral-or-osteochondral-defect-depth-animal-maturity-and-comparators",
@@ -7683,6 +7792,74 @@
       ],
       "createdAt": "2026-09-21T12:45:20.000Z",
       "updatedAt": "2026-09-21T12:45:20.000Z"
+    },
+    {
+      "id": "do-bibliometric-forecasts-of-medical-technologies-beat-a-naive-benchma",
+      "title": "Do bibliometric forecasts of medical technologies beat a naive benchmark? Rolling-origin backtesting of 22 spine-technology series and proposed minimum reporting items",
+      "titleNormalized": "do bibliometric forecasts of medical technologies beat a naive benchmark rolling origin backtesting of 22 spine technology series and proposed minimum reporting items",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Clinical Epidemiology",
+      "currentManuscriptNumber": "JCEPI-D-26-02301",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Clinical Epidemiology",
+          "manuscriptNumber": "JCEPI-D-26-02301",
+          "submittedDate": "2026-11-28T17:10:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T17:10:29.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a handling editor was assigned.",
+              "manuscriptNumber": "JCEPI-D-26-02301",
+              "source": {
+                "threadId": "1a22323112802bb7",
+                "messageId": "1a22323112802bb7",
+                "subject": "Confirming handling editor for submission to Journal of Clinical Epidemiology",
+                "from": "Journal of Clinical Epidemiology <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-28T17:10:29.000Z",
+          "journal": "Journal of Clinical Epidemiology",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JCEPI-D-26-02301",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a handling editor was assigned.",
+          "source": {
+            "threadId": "1a22323112802bb7",
+            "messageId": "1a22323112802bb7",
+            "subject": "Confirming handling editor for submission to Journal of Clinical Epidemiology",
+            "from": "Journal of Clinical Epidemiology <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-28T17:10:29.000Z",
+      "updatedAt": "2026-11-28T17:10:29.000Z"
     },
     {
       "id": "does-anatomy-outweigh-biology-in-cervical-spine-giant-cell-tumours-a-s",
@@ -12364,15 +12541,15 @@
       "id": "generative-ai-and-large-language-models-in-orthopaedic-clinical-decisi",
       "title": "Generative AI and Large Language Models in Orthopaedic Clinical Decision Support and Patient Triage",
       "titleNormalized": "generative ai and large language models in orthopaedic clinical decision support and patient triage",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Journal of Orthopaedic Surgery and Research",
-      "currentManuscriptNumber": "c3adde61-08e7-4e45-be73-91567cf1cb92",
-      "currentStatus": "Rejected",
+      "currentJournal": "Indian Journal of Orthopaedics",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -12404,6 +12581,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-28T20:28:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T20:28:29.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledges that the manuscript has been submitted and lists the recipient as a co-author.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a223d857259d223",
+                "messageId": "1a223d857259d223",
+                "subject": "Indian Journal of Orthopaedics - Submission Confirmation Generative AI and Large Language Models in Orthopaedic Clinical Decision Support and Patient Triage for co-author - [EMID:37d9394bdfa66698]",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -12423,10 +12624,27 @@
             "from": "Journal of Orthopaedic Surgery and Research <jonlauren.rendon@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-28T20:28:29.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledges that the manuscript has been submitted and lists the recipient as a co-author.",
+          "source": {
+            "threadId": "1a223d857259d223",
+            "messageId": "1a223d857259d223",
+            "subject": "Indian Journal of Orthopaedics - Submission Confirmation Generative AI and Large Language Models in Orthopaedic Clinical Decision Support and Patient Triage for co-author - [EMID:37d9394bdfa66698]",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-25T05:20:55.000Z",
-      "updatedAt": "2026-11-25T05:20:55.000Z"
+      "updatedAt": "2026-11-28T20:28:29.000Z"
     },
     {
       "id": "genipin-crosslinked-gelatin-pva-hydrogels-loaded-with-hydroxytyrosol-f",
@@ -16276,6 +16494,74 @@
       ],
       "createdAt": "2026-02-27T04:16:41.000Z",
       "updatedAt": "2026-02-27T04:16:41.000Z"
+    },
+    {
+      "id": "instrumented-gait-analysis-in-degenerative-cervical-myelopathy-a-syste",
+      "title": "Instrumented Gait Analysis in Degenerative Cervical Myelopathy: A Systematic Review and Meta-Analysis of Discrimination From Healthy Controls, Association With Severity, and Change After Decompression",
+      "titleNormalized": "instrumented gait analysis in degenerative cervical myelopathy a systematic review and meta analysis of discrimination from healthy controls association with severity and change after decompression",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Therapeutic Advances in Neurological Disorders",
+      "currentManuscriptNumber": "TAN-26-MA-0034",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Therapeutic Advances in Neurological Disorders",
+          "manuscriptNumber": "TAN-26-MA-0034",
+          "submittedDate": "2026-11-28T17:10:02.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T17:10:02.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and submitted online, and the author is asked to contact within 7 days for any contribution queries.",
+              "manuscriptNumber": "TAN-26-MA-0034",
+              "source": {
+                "threadId": "1a22322a67b81aef",
+                "messageId": "1a22322a67b81aef",
+                "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+                "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-28T17:10:02.000Z",
+          "journal": "Therapeutic Advances in Neurological Disorders",
+          "eventType": "new_submission",
+          "manuscriptNumber": "TAN-26-MA-0034",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and submitted online, and the author is asked to contact within 7 days for any contribution queries.",
+          "source": {
+            "threadId": "1a22322a67b81aef",
+            "messageId": "1a22322a67b81aef",
+            "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+            "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-28T17:10:02.000Z",
+      "updatedAt": "2026-11-28T17:10:02.000Z"
     },
     {
       "id": "interleukin-6-and-tumour-necrosis-factor-alpha-in-osteoimmunology-agin",
@@ -20516,6 +20802,115 @@
       "updatedAt": "2026-03-12T18:21:41.000Z"
     },
     {
+      "id": "market-entry-before-randomised-evidence-time-from-us-regulatory-cleara",
+      "title": "Market entry before randomised evidence: time from US regulatory clearance to randomised controlled trials for spine surgical technologies, 1987–2025. A registry-linked longitudinal study",
+      "titleNormalized": "market entry before randomised evidence time from us regulatory clearance to randomised controlled trials for spine surgical technologies 1987 2025 a registry linked longitudinal study",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Health Research Policy and Systems",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-28T18:11:39.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T18:11:39.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a22327d760fddc4",
+                "messageId": "1a2235b11596342c",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Health Research Policy and Systems",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-28T18:25:03.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T18:25:03.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and is under consideration, with a dashboard to track its progress.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a22367526300ccd",
+                "messageId": "1a22367526300ccd",
+                "subject": "Track the status of your submission to Health Research Policy and Systems",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-28T18:11:39.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+          "source": {
+            "threadId": "1a22327d760fddc4",
+            "messageId": "1a2235b11596342c",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-28T18:25:03.000Z",
+          "journal": "Health Research Policy and Systems",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and is under consideration, with a dashboard to track its progress.",
+          "source": {
+            "threadId": "1a22367526300ccd",
+            "messageId": "1a22367526300ccd",
+            "subject": "Track the status of your submission to Health Research Policy and Systems",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-28T18:25:03.000Z",
+      "updatedAt": "2026-11-28T18:25:03.000Z"
+    },
+    {
       "id": "methodological-advances-in-synovial-fluid-sequencing-standardization-v",
       "title": "Methodological Advances in Synovial Fluid Sequencing: Standardization, Validation, and Clinical Translation",
       "titleNormalized": "methodological advances in synovial fluid sequencing standardization validation and clinical translation",
@@ -23954,6 +24349,115 @@
       "updatedAt": "2026-10-04T07:27:10.000Z"
     },
     {
+      "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su",
+      "title": "Optimizing the intraoperative neuromonitoring alert burden in spine surgery: an umbrella review",
+      "titleNormalized": "optimizing the intraoperative neuromonitoring alert burden in spine surgery an umbrella review",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Patient Safety in Surgery",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-28T17:15:42.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T17:15:42.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and the submission is now being tracked.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a22327d760fddc4",
+                "messageId": "1a22327d760fddc4",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Patient Safety in Surgery",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-28T17:25:38.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T17:25:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a confirmation that their manuscript was submitted and can be tracked via Research Square.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a22330ee6cd76e2",
+                "messageId": "1a22330ee6cd76e2",
+                "subject": "Track the status of your submission to Patient Safety in Surgery",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-28T17:15:42.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and the submission is now being tracked.",
+          "source": {
+            "threadId": "1a22327d760fddc4",
+            "messageId": "1a22327d760fddc4",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-28T17:25:38.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a confirmation that their manuscript was submitted and can be tracked via Research Square.",
+          "source": {
+            "threadId": "1a22330ee6cd76e2",
+            "messageId": "1a22330ee6cd76e2",
+            "subject": "Track the status of your submission to Patient Safety in Surgery",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-28T17:25:38.000Z",
+      "updatedAt": "2026-11-28T17:25:38.000Z"
+    },
+    {
       "id": "orthobiologics-in-regenerative-orthopedics-a-scoping-review-of-current",
       "title": "SICOT Orthobiologics Taskforce – Orthobiologics in Regenerative Orthopedics: A Scoping Review of Current Trends, Challenges, and Future Directions",
       "titleNormalized": "sicot orthobiologics taskforce orthobiologics in regenerative orthopedics a scoping review of current trends challenges and future directions",
@@ -25504,10 +26008,10 @@
       "actionFlag": true,
       "actionLabel": "Amendments requested",
       "currentJournal": "Stem Cell Research & Therapy",
-      "currentManuscriptNumber": "3774167a-3728-4bde-8b81-81d626f94bd1",
+      "currentManuscriptNumber": "e0898247-43cb-48f2-96fa-d44de06ddb68",
       "currentStatus": "Sent back for edits",
-      "deadline": "2026-11-27T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "deadline": "2026-12-03T18:29:59.999Z",
+      "deadlineSource": "assumed",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -25553,7 +26057,7 @@
         },
         {
           "journal": "Stem Cell Research & Therapy",
-          "manuscriptNumber": "3774167a-3728-4bde-8b81-81d626f94bd1",
+          "manuscriptNumber": "e0898247-43cb-48f2-96fa-d44de06ddb68",
           "submittedDate": "2026-11-24T08:11:17.000Z",
           "outcome": "active",
           "status": "sent_back",
@@ -25596,6 +26100,19 @@
                 "threadId": "1a20c9bfda8bdb12",
                 "messageId": "1a2128dffa44410c",
                 "subject": "Re: Stem Cell Research & Therapy-Amendment required",
+                "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-28T15:20:37.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author for required amendments before final submission.",
+              "manuscriptNumber": "e0898247-43cb-48f2-96fa-d44de06ddb68",
+              "source": {
+                "threadId": "1a222be7fd20d2d5",
+                "messageId": "1a222be7fd20d2d5",
+                "subject": "Re: Reminder to provide amendments on: \"Predicting mesenchymal stromal cell potency needs more donors before it guides release criteria: matters arising from South et al.\"",
                 "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
               }
             }
@@ -25695,10 +26212,31 @@
             "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-28T15:20:37.000Z",
+          "journal": "Stem Cell Research & Therapy",
+          "eventType": "sent_back",
+          "manuscriptNumber": "e0898247-43cb-48f2-96fa-d44de06ddb68",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-03T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "5 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned to the author for required amendments before final submission.",
+          "source": {
+            "threadId": "1a222be7fd20d2d5",
+            "messageId": "1a222be7fd20d2d5",
+            "subject": "Re: Reminder to provide amendments on: \"Predicting mesenchymal stromal cell potency needs more donors before it guides release criteria: matters arising from South et al.\"",
+            "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-23T14:14:07.000Z",
-      "updatedAt": "2026-11-25T11:53:43.000Z"
+      "updatedAt": "2026-11-28T15:20:37.000Z"
     },
     {
       "id": "preparation-of-bone-marrow-aspirate-concentrate-bmac-a-standardized-cl",
@@ -29369,6 +29907,74 @@
       "deadlineSource": null
     },
     {
+      "id": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
+      "title": "Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis",
+      "titleNormalized": "supplemental rods clinical consequences and salvage of rod fracture after adult spinal deformity surgery a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Orthopaedic Translation",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedic Translation",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-28T17:36:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T17:36:29.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2233adeefbb7c2",
+                "messageId": "1a2233adeefbb7c2",
+                "subject": "Confirming submission to Journal of Orthopaedic Translation",
+                "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-28T17:36:29.000Z",
+          "journal": "Journal of Orthopaedic Translation",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the submitted manuscript.",
+          "source": {
+            "threadId": "1a2233adeefbb7c2",
+            "messageId": "1a2233adeefbb7c2",
+            "subject": "Confirming submission to Journal of Orthopaedic Translation",
+            "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-28T17:36:29.000Z",
+      "updatedAt": "2026-11-28T17:36:29.000Z"
+    },
+    {
       "id": "systematic-review-and-meta-analysis-on-vitamin-c-in-musculoskeletal-di",
       "title": "Systematic review and meta-analysis on vitamin C in musculoskeletal disorders",
       "titleNormalized": "systematic review and meta analysis on vitamin c in musculoskeletal disorders",
@@ -32313,6 +32919,74 @@
       ],
       "createdAt": "2026-09-26T08:21:14.000Z",
       "updatedAt": "2026-09-29T07:43:05.000Z"
+    },
+    {
+      "id": "where-are-spine-surgery-technologies-headed-a-registered-multi-signal-",
+      "title": "Where Are Spine Surgery Technologies Headed? A Registered Multi-Signal Life-Cycle Analysis of Publications, Patents, Trials and Regulatory Clearances, 1990–2026",
+      "titleNormalized": "where are spine surgery technologies headed a registered multi signal life cycle analysis of publications patents trials and regulatory clearances 1990 2026",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-26-2536",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-2536",
+          "submittedDate": "2026-11-28T18:04:48.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T18:04:48.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-26-2536",
+              "source": {
+                "threadId": "1a22354e1a6336bf",
+                "messageId": "1a22354e1a6336bf",
+                "subject": "Global Spine Journal  GSJ-26-2536",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-28T18:04:48.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-2536",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a22354e1a6336bf",
+            "messageId": "1a22354e1a6336bf",
+            "subject": "Global Spine Journal  GSJ-26-2536",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-28T18:04:48.000Z",
+      "updatedAt": "2026-11-28T18:04:48.000Z"
     },
     {
       "id": "who-writes-and-who-decides-geographic-representation-of-authors-and-ed",

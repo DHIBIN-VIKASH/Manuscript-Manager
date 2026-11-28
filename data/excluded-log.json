@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-28T15:43:34.000Z",
+      "reason": "unrelated",
+      "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
+      "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T06:51:48.000Z",
+      "reason": "unrelated",
+      "subject": "Funds/Securities Balance",
+      "from": "nse_alerts <nse_alerts@nse.co.in>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T15:28:36.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Full text needed - reg",
+      "from": "\"Hinojosa, Peyton N\" <pnhinojo@uab.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T17:42:09.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "ijc Manuscript for review: ijc_625_26 Your comments are awaited",
+      "from": "Indian Journal of Cancer <editor@indianjcancer.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-11-27T18:22:16.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "🌌 AI takes on Einstein's gravity problem",
@@ -2070,34 +2098,6 @@
       "reason": "unrelated",
       "subject": "6097-GBD2023: Smoking Burden paper - authorship due November 4",
       "from": "GBD Secretariat <gbdsec@healthdata.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T21:20:18.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "💊 Claude cut a cancer therapy by 70%",
-      "from": "GenAI Works via LinkedIn <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T09:30:41.000Z",
-      "reason": "unrelated",
-      "subject": "Limited seats available: Global Spine Diploma Program 2027",
-      "from": "AO Spine <aospine@info.aofoundation.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T19:01:03.000Z",
-      "reason": "unrelated",
-      "subject": "Take Our Survey to Share Insights on Research Funding",
-      "from": "JBJS <info@jbjs.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T19:47:42.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Number ID: 05395420 | Invitation to Submit a Clinical Neurology Manuscript to the World Journal of Clinical Cases",
-      "from": "\"BPG Invitation (Fan JR)\" <invitation.fanjr@service.wjgnet.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
