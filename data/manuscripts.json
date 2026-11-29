@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:12:51.383Z",
+  "generatedAt": "2026-11-29T10:38:35.660Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -5978,14 +5978,14 @@
       "id": "complications-of-orthobiologics-a-cross-sectional-study-of-practice-pa",
       "title": "Complications of Orthobiologics: A Cross-Sectional Study of Practice Patterns, Adverse Events, and Governance Gaps Among Orthopaedic Surgeons",
       "titleNormalized": "complications of orthobiologics a cross sectional study of practice patterns adverse events and governance gaps among orthopaedic surgeons",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": true,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
       "currentJournal": "Frontiers in Surgery",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Under review",
+      "currentManuscriptNumber": "1970329",
+      "currentStatus": "Revision requested",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -5997,7 +5997,7 @@
           "manuscriptNumber": "1970329",
           "submittedDate": "2026-08-17T11:36:13.000Z",
           "outcome": "active",
-          "status": "under_review",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -6027,6 +6027,19 @@
                 "subject": "Your manuscript has moved forward",
                 "from": "Frontiers <noreply@frontiersin.org>",
                 "via": "offline-import"
+              }
+            },
+            {
+              "timestamp": "2026-11-29T07:33:11.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The journal extended the deadline for the author to respond to reviewer comments on their manuscript.",
+              "manuscriptNumber": "1970329",
+              "source": {
+                "threadId": "1a22638e03f12732",
+                "messageId": "1a22638e03f12732",
+                "subject": "Review response deadline extended (ID 1970329) ",
+                "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
               }
             }
           ]
@@ -6105,12 +6118,33 @@
             "from": "Frontiers <noreply@frontiersin.org>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-29T07:33:11.000Z",
+          "journal": "Frontiers in Surgery",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "1970329",
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-06T18:29:59.999Z",
+            "source": "stated",
+            "basis": "06 December 2026"
+          },
+          "note": "The journal extended the deadline for the author to respond to reviewer comments on their manuscript.",
+          "source": {
+            "threadId": "1a22638e03f12732",
+            "messageId": "1a22638e03f12732",
+            "subject": "Review response deadline extended (ID 1970329) ",
+            "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T11:36:13.000Z",
-      "updatedAt": "2026-09-23T17:01:15.000Z",
-      "deadline": null,
-      "deadlineSource": null,
+      "updatedAt": "2026-11-29T07:33:11.000Z",
+      "deadline": "2026-12-06T18:29:59.999Z",
+      "deadlineSource": "stated",
       "reviewReason": "\"Frontiers\" is a publisher, not a journal — set the journal this paper is actually with."
     },
     {
@@ -12166,8 +12200,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "MUSCULOSKELETAL SURGERY",
-      "currentManuscriptNumber": "68019ed9-7603-4bfc-b933-d92384da30cd",
+      "currentJournal": "Bratislava Medical Journal",
+      "currentManuscriptNumber": "455f7339-b0a3-4b1b-a9f4-b33e8312ad45",
       "currentStatus": "Rejected",
       "doi": null,
       "publicationLink": null,
@@ -12286,6 +12320,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Bratislava Medical Journal",
+          "manuscriptNumber": "455f7339-b0a3-4b1b-a9f4-b33e8312ad45",
+          "submittedDate": "2026-11-29T05:42:24.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-29T05:42:24.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected without peer review.",
+              "manuscriptNumber": "455f7339-b0a3-4b1b-a9f4-b33e8312ad45",
+              "source": {
+                "threadId": "1a225d37b92dffdd",
+                "messageId": "1a225d37b92dffdd",
+                "subject": "Decision on your submission to Bratislava Medical Journal",
+                "from": "Bratislava Medical Journal <yashwanth.vk@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -12369,10 +12427,27 @@
             "from": "MUSCULOSKELETAL SURGERY <sandhya.venkatesan@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-29T05:42:24.000Z",
+          "journal": "Bratislava Medical Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "455f7339-b0a3-4b1b-a9f4-b33e8312ad45",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected without peer review.",
+          "source": {
+            "threadId": "1a225d37b92dffdd",
+            "messageId": "1a225d37b92dffdd",
+            "subject": "Decision on your submission to Bratislava Medical Journal",
+            "from": "Bratislava Medical Journal <yashwanth.vk@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T12:23:01.000Z",
-      "updatedAt": "2026-09-27T10:18:33.000Z",
+      "updatedAt": "2026-11-29T05:42:24.000Z",
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal. This paper has been at: Frontiers in Public Health, Indian Journal of Orthopaedics — set the right one.",
       "deadline": null,
       "deadlineSource": null
@@ -20911,6 +20986,74 @@
       "updatedAt": "2026-11-28T18:25:03.000Z"
     },
     {
+      "id": "market-entry-before-randomised-evidence-time-from-us-regulatory-cleara-2",
+      "title": "Market entry before randomised evidence: time from US regulatory clearance...",
+      "titleNormalized": "market entry before randomised evidence time from us regulatory clearance",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Health Research Policy and Systems",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Health Research Policy and Systems",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-29T08:11:25.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-29T08:11:25.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a submission acknowledgement confirming the manuscript was submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2265bda0441ec8",
+                "messageId": "1a2265bf3f70ace9",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-29T08:11:25.000Z",
+          "journal": "Health Research Policy and Systems",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a submission acknowledgement confirming the manuscript was submitted.",
+          "source": {
+            "threadId": "1a2265bda0441ec8",
+            "messageId": "1a2265bf3f70ace9",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-29T08:11:25.000Z",
+      "updatedAt": "2026-11-29T08:11:25.000Z"
+    },
+    {
       "id": "methodological-advances-in-synovial-fluid-sequencing-standardization-v",
       "title": "Methodological Advances in Synovial Fluid Sequencing: Standardization, Validation, and Clinical Translation",
       "titleNormalized": "methodological advances in synovial fluid sequencing standardization validation and clinical translation",
@@ -24456,6 +24599,74 @@
       ],
       "createdAt": "2026-11-28T17:25:38.000Z",
       "updatedAt": "2026-11-28T17:25:38.000Z"
+    },
+    {
+      "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su-2",
+      "title": "Optimizing the intraoperative neuromonitoring alert burden in spine surgery...",
+      "titleNormalized": "optimizing the intraoperative neuromonitoring alert burden in spine surgery",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Optimizing the intraoperative neuromonitoring alert burden in spine surgery: an umbrella review\" (0.87). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Patient Safety in Surgery",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Patient Safety in Surgery",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-29T08:11:14.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-29T08:11:14.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author receives a confirmation that their manuscript has been successfully submitted to the journal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2265bda0441ec8",
+                "messageId": "1a2265bda0441ec8",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-29T08:11:14.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author receives a confirmation that their manuscript has been successfully submitted to the journal.",
+          "source": {
+            "threadId": "1a2265bda0441ec8",
+            "messageId": "1a2265bda0441ec8",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-29T08:11:14.000Z",
+      "updatedAt": "2026-11-29T08:11:14.000Z"
     },
     {
       "id": "orthobiologics-in-regenerative-orthopedics-a-scoping-review-of-current",
