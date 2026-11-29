@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-28T11:56:44.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - How AI is disrupting UK courts with fake judgements and police statements",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T18:27:45.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Document shared with you: \"Central_Cord_Syndrome_Study_Design.docx\"",
+      "from": "Harsh Desai <hhd@udel.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-28T23:27:06.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Document shared with you: \"Central_Cord_Syndrome_Study_Design.docx\"",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-11-28T15:43:34.000Z",
       "reason": "unrelated",
       "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
@@ -2077,27 +2098,6 @@
       "reason": "unrelated",
       "subject": "Your Web of Science author record corrections have been submitted",
       "from": "authorrecordfeedback@clarivate.com",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T00:41:31.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Decision on Manuscript ID RE-26-0328 - Research Ethics",
-      "from": "Harsh Desai <hhd@udel.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T01:49:12.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Invitation to Review for Orthopaedic Surgery: 6547121",
-      "from": "Orthopaedic Surgery <os.office@wiley.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T01:53:08.000Z",
-      "reason": "unrelated",
-      "subject": "6097-GBD2023: Smoking Burden paper - authorship due November 4",
-      "from": "GBD Secretariat <gbdsec@healthdata.org>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
