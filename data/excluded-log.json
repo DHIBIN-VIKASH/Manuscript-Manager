@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-29T11:54:08.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - OpenAI cuts AI usage in GPT-6.2 models over 'billing mistake', users push back",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-29T03:28:15.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Phased Submission of Chapters – Textbook of Regenerative Orthopaedics (2‑Volume Set)",
+      "from": "Jeyaraman Madhan <madhanjeyaraman@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-29T11:12:54.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: SCOPE Study – Data validation and clarifications for Middle East Private Hospital (revised data sheet v2)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-29T18:45:59.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Invitation to Review for The American Journal of Sports Medicine",
+      "from": "The American Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-11-29T09:20:03.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Promote your research with just a few clicks",
@@ -2070,34 +2098,6 @@
       "reason": "unrelated",
       "subject": "Thank you for submitting authorship for the IHME ID: 6097-GBD 2023 Smoking Burden paper",
       "from": "GBD Secretariat <gbdsec@healthdata.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T06:04:17.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Expression of Interest: Chapter 1 – Frontiers in Extracellular Vesicle Imaging (Elsevier)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T06:11:01.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: European Journal of Orthopaedic Surgery & Traumatology-Amendment required",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T06:50:22.000Z",
-      "reason": "unrelated",
-      "subject": "Gangadaran_Frontiers in Extracellular Vesicle Imaging: Introducing Elsa.",
-      "from": "Elsa <elsa@notification.elsevier.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T07:02:45.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "[Biomedicines, Citescore 7.8] Invitation to Publish a Paper in Biomedicines",
-      "from": "biomedicines <biomedicines@mdpi.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]

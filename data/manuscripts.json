@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:38:35.660Z",
+  "generatedAt": "2026-11-29T19:25:15.986Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -30128,7 +30128,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Orthopaedic Translation",
-      "currentManuscriptNumber": null,
+      "currentManuscriptNumber": "JOTr-D-26-02263",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -30140,7 +30140,7 @@
       "submissions": [
         {
           "journal": "Journal of Orthopaedic Translation",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "JOTr-D-26-02263",
           "submittedDate": "2026-11-28T17:36:29.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -30157,6 +30157,19 @@
                 "threadId": "1a2233adeefbb7c2",
                 "messageId": "1a2233adeefbb7c2",
                 "subject": "Confirming submission to Journal of Orthopaedic Translation",
+                "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-29T13:22:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received, assigned a number, and is now with the handling editor for initial assessment.",
+              "manuscriptNumber": "JOTr-D-26-02263",
+              "source": {
+                "threadId": "1a22778bcefb79d3",
+                "messageId": "1a22778bcefb79d3",
+                "subject": "Submission to Journal of Orthopaedic Translation - manuscript number",
                 "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
               }
             }
@@ -30180,10 +30193,27 @@
             "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-29T13:22:33.000Z",
+          "journal": "Journal of Orthopaedic Translation",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOTr-D-26-02263",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received, assigned a number, and is now with the handling editor for initial assessment.",
+          "source": {
+            "threadId": "1a22778bcefb79d3",
+            "messageId": "1a22778bcefb79d3",
+            "subject": "Submission to Journal of Orthopaedic Translation - manuscript number",
+            "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:36:29.000Z",
-      "updatedAt": "2026-11-28T17:36:29.000Z"
+      "updatedAt": "2026-11-29T13:22:33.000Z"
     },
     {
       "id": "systematic-review-and-meta-analysis-on-vitamin-c-in-musculoskeletal-di",
