@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:25:15.986Z",
+  "generatedAt": "2026-11-30T02:05:23.929Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -8468,8 +8468,8 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Clinical Spine Surgery",
-      "currentManuscriptNumber": "CSS-26-378R1",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentManuscriptNumber": "CSS-26-378R2",
+      "currentStatus": "Submitted",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -8546,7 +8546,7 @@
           "manuscriptNumber": "CSS-26-378R2",
           "submittedDate": "2026-06-21T16:30:33.000Z",
           "outcome": "active",
-          "status": "accepted",
+          "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -8667,6 +8667,19 @@
                 "threadId": "1a204159d621f57f",
                 "messageId": "1a204159d621f57f",
                 "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:96b0c2e89513abac]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-29T22:01:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requests the author to confirm authorship and complete the copyright agreement for their submitted manuscript.",
+              "manuscriptNumber": "CSS-26-378R2",
+              "source": {
+                "threadId": "1a22953da2904a02",
+                "messageId": "1a22953da2904a02",
+                "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:60cd114a02f02ecd]",
                 "from": "Clinical Spine Surgery <em@editorialmanager.com>"
               }
             }
@@ -8875,10 +8888,27 @@
             "from": "Clinical Spine Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-29T22:01:30.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": "CSS-26-378R2",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requests the author to confirm authorship and complete the copyright agreement for their submitted manuscript.",
+          "source": {
+            "threadId": "1a22953da2904a02",
+            "messageId": "1a22953da2904a02",
+            "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:60cd114a02f02ecd]",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-21T16:30:33.000Z",
-      "updatedAt": "2026-11-22T16:27:34.000Z",
+      "updatedAt": "2026-11-29T22:01:30.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -13319,6 +13349,74 @@
       ],
       "createdAt": "2026-10-06T13:54:23.000Z",
       "updatedAt": "2026-10-27T13:10:51.000Z"
+    },
+    {
+      "id": "higher-risk-com",
+      "title": "Higher Risk, Com",
+      "titleNormalized": "higher risk com",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Wolters Kluwer\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": "CSS-26-300",
+      "currentStatus": "Under review",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Wolters Kluwer",
+          "manuscriptNumber": "CSS-26-300",
+          "submittedDate": "2026-11-30T00:42:43.000Z",
+          "outcome": "active",
+          "status": "under_review",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-30T00:42:43.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The editorial coordinator informs the author that the manuscript is still awaiting reviewer assignment and the review process is delayed",
+              "manuscriptNumber": "CSS-26-300",
+              "source": {
+                "threadId": "1a02e642cf593be3",
+                "messageId": "1a229e79f3c33b68",
+                "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
+                "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-30T00:42:43.000Z",
+          "journal": "Wolters Kluwer",
+          "eventType": "under_review",
+          "manuscriptNumber": "CSS-26-300",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The editorial coordinator informs the author that the manuscript is still awaiting reviewer assignment and the review process is delayed",
+          "source": {
+            "threadId": "1a02e642cf593be3",
+            "messageId": "1a229e79f3c33b68",
+            "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
+            "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-30T00:42:43.000Z",
+      "updatedAt": "2026-11-30T00:42:43.000Z"
     },
     {
       "id": "higher-risk-comparable-recovery-the-impact-of-obesity-on-outcomes-afte",
@@ -30214,6 +30312,74 @@
       ],
       "createdAt": "2026-11-28T17:36:29.000Z",
       "updatedAt": "2026-11-29T13:22:33.000Z"
+    },
+    {
+      "id": "surgical-decision-making-in-ankylosed-and-ossified-spinal-disorders-a-",
+      "title": "Surgical Decision-Making in Ankylosed and Ossified Spinal Disorders: A Narrative Review",
+      "titleNormalized": "surgical decision making in ankylosed and ossified spinal disorders a narrative review",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Spine Surgery and Related Research",
+      "currentManuscriptNumber": "SSRR-2026-0628-RA",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Spine Surgery and Related Research",
+          "manuscriptNumber": "SSRR-2026-0628-RA",
+          "submittedDate": "2026-11-29T22:51:17.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-29T22:51:17.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "SSRR-2026-0628-RA",
+              "source": {
+                "threadId": "1a229816c8eb522b",
+                "messageId": "1a229816c8eb522b",
+                "subject": "Spine Surgery and Related Research - Manuscript ID SSRR-2026-0628-RA",
+                "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-29T22:51:17.000Z",
+          "journal": "Spine Surgery and Related Research",
+          "eventType": "new_submission",
+          "manuscriptNumber": "SSRR-2026-0628-RA",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a229816c8eb522b",
+            "messageId": "1a229816c8eb522b",
+            "subject": "Spine Surgery and Related Research - Manuscript ID SSRR-2026-0628-RA",
+            "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-29T22:51:17.000Z",
+      "updatedAt": "2026-11-29T22:51:17.000Z"
     },
     {
       "id": "systematic-review-and-meta-analysis-on-vitamin-c-in-musculoskeletal-di",

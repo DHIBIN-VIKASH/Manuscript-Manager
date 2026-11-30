@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-29T19:33:14.000Z",
+      "reason": "unrelated",
+      "subject": "PRP Delphi Study – Revised Manuscript for Final Review (Deadline: December 6)",
+      "from": "\"Rhim, Hye Chang,MD, MPH\" <HRHIM@mgh.harvard.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-29T20:34:36.000Z",
+      "reason": "predatory_solicitation",
+      "subject": "Invitation to submit to Wiley's Advanced Medicine",
+      "from": "\"Tee, Sui Seng\" <stee@wiley.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T00:03:39.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: SCOPE Study – Data validation and clarifications for Irkutsk State Medical University (revised data sheet v2)",
+      "from": "Vadim Byvaltsev <vadim75byvaltsev@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T01:20:08.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "[JCM] Manuscript ID: jcm-4762444 - Invitation to Review for JCM",
+      "from": "JCM Editorial Office <jcm@mdpi.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-11-29T11:54:08.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - OpenAI cuts AI usage in GPT-6.2 models over 'billing mistake', users push back",
@@ -2070,34 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Functional Outcomes After Anterior Cruciate Ligament Reconstruction: Lysholm Score Analysis",
       "from": "ISAKOS Digital Digest <ISAKOS@newsletter.multibriefs.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T14:06:31.000Z",
-      "reason": "unrelated",
-      "subject": "Your Web of Science author record corrections have been accepted",
-      "from": "authorrecordfeedback@clarivate.com",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T14:53:35.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Get Published in Lippincott Nursing Journals – Submit Now!",
-      "from": "Lippincott Nursing Journals <lww@sci.scientific-direct.net>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T03:53:24.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "[Cells, IF 6.0, CiteScore 11.4 (Q1)] Invitation to Publish a Feature Paper in Cells",
-      "from": "Pearl Feng <pearl.feng@mdpi.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T04:33:24.000Z",
-      "reason": "unrelated",
-      "subject": "Thank you for submitting authorship for the IHME ID: 6097-GBD 2023 Smoking Burden paper",
-      "from": "GBD Secretariat <gbdsec@healthdata.org>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
