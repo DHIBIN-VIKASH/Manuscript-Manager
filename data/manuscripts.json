@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:05:23.929Z",
+  "generatedAt": "2026-11-30T11:58:30.856Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -884,15 +884,15 @@
       "id": "adopter-or-innovator-india-s-and-the-who-south-east-asia-region-s-cont",
       "title": "Adopter or innovator? India’s and the WHO South-East Asia Region’s contribution to publications, registered trials and patents in spine surgical technologies, 1990–2026: a registry-linked bibliometric analysis",
       "titleNormalized": "adopter or innovator india s and the who south east asia region s contribution to publications registered trials and patents in spine surgical technologies 1990 2026 a registry linked bibliometric analysis",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "The Lancet Regional Health – Southeast Asia",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "TLRHSOUTHEASTASIA-D-26-01553",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -905,8 +905,8 @@
           "journal": "The Lancet Regional Health – Southeast Asia",
           "manuscriptNumber": "TLRHSOUTHEASTASIA-D-26-01553",
           "submittedDate": "2026-11-28T15:43:34.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -921,6 +921,19 @@
                 "messageId": "1a222d37da92d745",
                 "subject": "The Lancet Regional Health – Southeast Asia: Submission Confirmation",
                 "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T05:32:48.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected because it falls outside the journal's scope.",
+              "manuscriptNumber": "TLRHSOUTHEASTASIA-D-26-01553",
+              "source": {
+                "threadId": "1a22af107a11e723",
+                "messageId": "1a22af107a11e723",
+                "subject": "Your Submission TLRHSOUTHEASTASIA-D-26-01553",
+                "from": "Shalini Garg <em@editorialmanager.com>"
               }
             }
           ]
@@ -943,10 +956,27 @@
             "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T05:32:48.000Z",
+          "journal": "The Lancet Regional Health – Southeast Asia",
+          "eventType": "rejected",
+          "manuscriptNumber": "TLRHSOUTHEASTASIA-D-26-01553",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected because it falls outside the journal's scope.",
+          "source": {
+            "threadId": "1a22af107a11e723",
+            "messageId": "1a22af107a11e723",
+            "subject": "Your Submission TLRHSOUTHEASTASIA-D-26-01553",
+            "from": "Shalini Garg <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T15:43:34.000Z",
-      "updatedAt": "2026-11-28T15:43:34.000Z"
+      "updatedAt": "2026-11-30T05:32:48.000Z"
     },
     {
       "id": "adoption-of-mibo-guidelines-in-orthobiologics-practice-a-framework-for",
@@ -19182,7 +19212,7 @@
       "actionLabel": null,
       "currentJournal": "Biochemia Medica",
       "currentManuscriptNumber": "BM-2026-11-87",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -19357,8 +19387,8 @@
           "journal": "Biochemia Medica",
           "manuscriptNumber": "BM-2026-11-87",
           "submittedDate": "2026-11-23T12:24:32.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -19372,6 +19402,19 @@
                 "threadId": "1a2085d88bef15c8",
                 "messageId": "1a2085d88bef15c8",
                 "subject": "BM-2026-11-87 Co-author manuscript submission confirmation",
+                "from": "Biochemia Medica <bm@manuscriptmanager.net>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T08:22:22.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was desk-rejected and will not proceed to peer review.",
+              "manuscriptNumber": "BM-2026-11-87",
+              "source": {
+                "threadId": "1a22b8c4415ca266",
+                "messageId": "1a22b8c4415ca266",
+                "subject": "BM-2026-11-87 Reject manuscript",
                 "from": "Biochemia Medica <bm@manuscriptmanager.net>"
               }
             }
@@ -19556,10 +19599,27 @@
             "from": "Biochemia Medica <bm@manuscriptmanager.net>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T08:22:22.000Z",
+          "journal": "Biochemia Medica",
+          "eventType": "rejected",
+          "manuscriptNumber": "BM-2026-11-87",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was desk-rejected and will not proceed to peer review.",
+          "source": {
+            "threadId": "1a22b8c4415ca266",
+            "messageId": "1a22b8c4415ca266",
+            "subject": "BM-2026-11-87 Reject manuscript",
+            "from": "Biochemia Medica <bm@manuscriptmanager.net>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-10-07T04:46:41.000Z",
-      "updatedAt": "2026-11-23T12:24:32.000Z"
+      "updatedAt": "2026-11-30T08:22:22.000Z"
     },
     {
       "id": "laminoplasty-versus-fusion-for-cervical-ossification-of-the-posterior-",
@@ -19795,17 +19855,17 @@
       "id": "large-language-models-for-parents-of-children-with-flexible-flatfoot-w",
       "title": "Large language models for parents of children with flexible flatfoot: when raters cannot agree, accuracy is unmeasured rather than equal",
       "titleNormalized": "large language models for parents of children with flexible flatfoot when raters cannot agree accuracy is unmeasured rather than equal",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "Journal of Children's Orthopaedics",
       "currentManuscriptNumber": "JCO-2026-0285",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-07T18:29:59.999Z",
+      "deadlineSource": "assumed",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -19817,7 +19877,7 @@
           "manuscriptNumber": "JCO-2026-0285",
           "submittedDate": "2026-11-24T17:59:24.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -19831,6 +19891,19 @@
                 "threadId": "1a20eb667b8dd0dd",
                 "messageId": "1a20eb667b8dd0dd",
                 "subject": "Journal of Children's Orthopaedics - Manuscript ID JCO-2026-0285 has been successfully submitted",
+                "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T06:47:19.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned (unsubmitted) to the author for missing co‑author information and other issues before it can be resubmitted.",
+              "manuscriptNumber": "JCO-2026-0285",
+              "source": {
+                "threadId": "1a22b353ff8faea4",
+                "messageId": "1a22b353ff8faea4",
+                "subject": "Journal of Children's Orthopaedics - JCO-2026-0285 has been unsubmitted from Journal of Children's Orthopaedics",
                 "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -19854,10 +19927,31 @@
             "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T06:47:19.000Z",
+          "journal": "Journal of Children's Orthopaedics",
+          "eventType": "sent_back",
+          "manuscriptNumber": "JCO-2026-0285",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-07T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned (unsubmitted) to the author for missing co‑author information and other issues before it can be resubmitted.",
+          "source": {
+            "threadId": "1a22b353ff8faea4",
+            "messageId": "1a22b353ff8faea4",
+            "subject": "Journal of Children's Orthopaedics - JCO-2026-0285 has been unsubmitted from Journal of Children's Orthopaedics",
+            "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-24T17:59:24.000Z",
-      "updatedAt": "2026-11-24T17:59:24.000Z"
+      "updatedAt": "2026-11-30T06:47:19.000Z"
     },
     {
       "id": "letter-to-the-editor-intradiscal-platelet-rich-plasma-for-discogenic-l",
@@ -20383,16 +20477,16 @@
       "id": "low-dose-olanzapine-for-postoperative-nausea-a-comparator-below-guidel-2",
       "title": "Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al",
       "titleNormalized": "low dose olanzapine for postoperative nausea a comparator below guideline prophylaxis and an endpoint altered by rescue treatment comment on prueksaritanond et al",
-      "bucket": "revisions_pending",
+      "bucket": "needs_action",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al.\" (0.94). Confirm these are different papers.",
-      "needsActionReason": null,
+      "needsActionReason": "pre_review_edits",
       "actionFlag": true,
-      "actionLabel": "Revision 1 requested",
+      "actionLabel": "Amendments requested",
       "currentJournal": "Patient Safety in Surgery",
       "currentManuscriptNumber": "93974000-27cd-4d3d-89fa-e200d1564000",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-12-10T18:29:59.999Z",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-02T18:29:59.999Z",
       "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
@@ -20405,7 +20499,7 @@
           "manuscriptNumber": "93974000-27cd-4d3d-89fa-e200d1564000",
           "submittedDate": "2026-11-25T11:26:32.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -20433,6 +20527,19 @@
                 "messageId": "1a2185ff26787e00",
                 "subject": "Patient Safety in Surgery: Decision on your manuscript",
                 "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T10:13:58.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned after technical check, requesting a funding declaration and revisions within 2 days.",
+              "manuscriptNumber": "93974000-27cd-4d3d-89fa-e200d1564000",
+              "source": {
+                "threadId": "1a22bf2720a6e278",
+                "messageId": "1a22bf2720a6e278",
+                "subject": "Re: Patient Safety in Surgery-Amendment required",
+                "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -20480,10 +20587,31 @@
             "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T10:13:58.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": "93974000-27cd-4d3d-89fa-e200d1564000",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-02T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned after technical check, requesting a funding declaration and revisions within 2 days.",
+          "source": {
+            "threadId": "1a22bf2720a6e278",
+            "messageId": "1a22bf2720a6e278",
+            "subject": "Re: Patient Safety in Surgery-Amendment required",
+            "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-25T11:26:32.000Z",
-      "updatedAt": "2026-11-26T15:01:10.000Z"
+      "updatedAt": "2026-11-30T10:13:58.000Z"
     },
     {
       "id": "management-and-prevention-of-iatrogenic-ipsilateral-femoral-neck-fract",
@@ -24593,17 +24721,17 @@
       "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su",
       "title": "Optimizing the intraoperative neuromonitoring alert burden in spine surgery: an umbrella review",
       "titleNormalized": "optimizing the intraoperative neuromonitoring alert burden in spine surgery an umbrella review",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-02T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -24636,10 +24764,10 @@
         },
         {
           "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
           "submittedDate": "2026-11-28T17:25:38.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -24654,6 +24782,19 @@
                 "messageId": "1a22330ee6cd76e2",
                 "subject": "Track the status of your submission to Patient Safety in Surgery",
                 "from": "info@researchsquare.com"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T10:19:08.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author after technical check, requesting corrections within 2 days.",
+              "manuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
+              "source": {
+                "threadId": "1a22bf72e14214fc",
+                "messageId": "1a22bf72e14214fc",
+                "subject": "Re: Patient Safety in Surgery-Amendment required",
+                "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -24693,10 +24834,31 @@
             "from": "info@researchsquare.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T10:19:08.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-02T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned to the author after technical check, requesting corrections within 2 days.",
+          "source": {
+            "threadId": "1a22bf72e14214fc",
+            "messageId": "1a22bf72e14214fc",
+            "subject": "Re: Patient Safety in Surgery-Amendment required",
+            "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:25:38.000Z",
-      "updatedAt": "2026-11-28T17:25:38.000Z"
+      "updatedAt": "2026-11-30T10:19:08.000Z"
     },
     {
       "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su-2",
@@ -28293,7 +28455,7 @@
           "manuscriptNumber": "SSRR-2026-0618-RA",
           "submittedDate": "2026-11-24T03:05:12.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -28320,6 +28482,32 @@
                 "threadId": "1a21b44413ef9b06",
                 "messageId": "1a21b44413ef9b06",
                 "subject": "Spine Surgery and Related Research - Manuscript ID SSRR-2026-0618-RA",
+                "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T04:19:28.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The author is asked to complete a conflict of interest form before the peer review can proceed.",
+              "manuscriptNumber": "SSRR-2026-0618-RA",
+              "source": {
+                "threadId": "1a22aade2e4f9d49",
+                "messageId": "1a22aade2e4f9d49",
+                "subject": "Spine Surgery and Related Research: Request for e-form Submission - SSRR-2026-0618-RA",
+                "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T04:20:13.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and the journal confirmed receipt.",
+              "manuscriptNumber": "SSRR-2026-0618-RA",
+              "source": {
+                "threadId": "1a22aae95750c820",
+                "messageId": "1a22aae95750c820",
+                "subject": "Spine Surgery and Related Research: Thank you for submitting e-form - SSRR-2026-0618-RA",
                 "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -28381,10 +28569,48 @@
             "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T04:19:28.000Z",
+          "journal": "Spine Surgery and Related Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "SSRR-2026-0618-RA",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-07T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The author is asked to complete a conflict of interest form before the peer review can proceed.",
+          "source": {
+            "threadId": "1a22aade2e4f9d49",
+            "messageId": "1a22aade2e4f9d49",
+            "subject": "Spine Surgery and Related Research: Request for e-form Submission - SSRR-2026-0618-RA",
+            "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T04:20:13.000Z",
+          "journal": "Spine Surgery and Related Research",
+          "eventType": "new_submission",
+          "manuscriptNumber": "SSRR-2026-0618-RA",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and the journal confirmed receipt.",
+          "source": {
+            "threadId": "1a22aae95750c820",
+            "messageId": "1a22aae95750c820",
+            "subject": "Spine Surgery and Related Research: Thank you for submitting e-form - SSRR-2026-0618-RA",
+            "from": "Spine Surgery and Related Research <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-09-23T02:58:32.000Z",
-      "updatedAt": "2026-11-27T04:29:47.000Z"
+      "updatedAt": "2026-11-30T04:20:13.000Z"
     },
     {
       "id": "severe-heterotopic-ossification-abolishes-segmental-motion-after-cervi",
