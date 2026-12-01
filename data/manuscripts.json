@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:58:30.856Z",
+  "generatedAt": "2026-12-01T02:35:08.457Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -9341,7 +9341,7 @@
       "actionLabel": null,
       "currentJournal": "Journal of Children's Orthopaedics",
       "currentManuscriptNumber": "JCO-2026-0284",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -9553,8 +9553,8 @@
           "journal": "Journal of Children's Orthopaedics",
           "manuscriptNumber": "JCO-2026-0284",
           "submittedDate": "2026-11-23T12:18:35.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -9569,6 +9569,19 @@
                 "messageId": "1a208583c7a70a81",
                 "subject": "Journal of Children's Orthopaedics - Account Created in ScholarOne Manuscripts",
                 "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T15:37:14.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected and returned to the author.",
+              "manuscriptNumber": "JCO-2026-0284",
+              "source": {
+                "threadId": "1a22d1a66ebca841",
+                "messageId": "1a22d1a66ebca841",
+                "subject": "Journal of Children's Orthopaedics - Decision on Manuscript ID JCO-2026-0284",
+                "from": "Shlomo Wientroub <onbehalfof@manuscriptcentral.com>"
               }
             }
           ]
@@ -9786,10 +9799,27 @@
             "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T15:37:14.000Z",
+          "journal": "Journal of Children's Orthopaedics",
+          "eventType": "rejected",
+          "manuscriptNumber": "JCO-2026-0284",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected and returned to the author.",
+          "source": {
+            "threadId": "1a22d1a66ebca841",
+            "messageId": "1a22d1a66ebca841",
+            "subject": "Journal of Children's Orthopaedics - Decision on Manuscript ID JCO-2026-0284",
+            "from": "Shlomo Wientroub <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-09-30T07:31:42.000Z",
-      "updatedAt": "2026-11-23T12:18:35.000Z"
+      "updatedAt": "2026-11-30T15:37:14.000Z"
     },
     {
       "id": "engineered-exosomes-and-small-extracellular-vesicles-sevs-for-knee-ost",
@@ -10937,6 +10967,74 @@
       "deadlineSource": null
     },
     {
+      "id": "evidence-generation-for-spine-surgical-technologies-in-india-and-the-w",
+      "title": "Evidence generation for spine surgical technologies in India and the WHO South-East Asia Region: a cross-sectional bibliometric analysis of publications, trial registries and patents, 1990–2026",
+      "titleNormalized": "evidence generation for spine surgical technologies in india and the who south east asia region a cross sectional bibliometric analysis of publications trial registries and patents 1990 2026",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Adopter or innovator? India’s and the WHO South-East Asia Region’s contribution to publications, registered trials and patents in spine surgical technologies, 1990–2026: a registry-linked bibliometric analysis\" (0.84). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BMJ Global Health",
+      "currentManuscriptNumber": "bmjgh-2026-027600",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "BMJ Global Health",
+          "manuscriptNumber": "bmjgh-2026-027600",
+          "submittedDate": "2026-11-30T18:38:23.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-30T18:38:23.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "bmjgh-2026-027600",
+              "source": {
+                "threadId": "1a22dc04071aa544",
+                "messageId": "1a22dc04071aa544",
+                "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027600",
+                "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-30T18:38:23.000Z",
+          "journal": "BMJ Global Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "bmjgh-2026-027600",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a22dc04071aa544",
+            "messageId": "1a22dc04071aa544",
+            "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027600",
+            "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-30T18:38:23.000Z",
+      "updatedAt": "2026-11-30T18:38:23.000Z"
+    },
+    {
       "id": "exosomal-biomarkers-paving-the-way-for-precision-diagnosis-in-orthoped",
       "title": "Exosomal Biomarkers: Paving the Way for Precision Diagnosis in Orthopedics",
       "titleNormalized": "exosomal biomarkers paving the way for precision diagnosis in orthopedics",
@@ -11866,6 +11964,19 @@
                 "subject": "Your PDF has been built and requires approval",
                 "from": "Foot and Ankle Surgery <em@editorialmanager.com>"
               }
+            },
+            {
+              "timestamp": "2026-11-30T16:29:39.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author is requested to approve the built PDF before the submission can be finalized.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a22d405fb42d005",
+                "messageId": "1a22d4a636268dd9",
+                "subject": "Your PDF has been built and requires approval",
+                "from": "Foot and Ankle Surgery <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -11946,10 +12057,27 @@
             "from": "Foot and Ankle Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T16:29:39.000Z",
+          "journal": "Foot and Ankle Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is requested to approve the built PDF before the submission can be finalized.",
+          "source": {
+            "threadId": "1a22d405fb42d005",
+            "messageId": "1a22d4a636268dd9",
+            "subject": "Your PDF has been built and requires approval",
+            "from": "Foot and Ankle Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-23T15:22:34.000Z",
-      "updatedAt": "2026-11-27T12:18:35.000Z"
+      "updatedAt": "2026-11-30T16:29:39.000Z"
     },
     {
       "id": "filgotinib-jyseleca-in-orthopaedic-rheumatological-conditions-a-narrat",
@@ -20194,6 +20322,74 @@
       ],
       "createdAt": "2026-11-25T18:05:52.000Z",
       "updatedAt": "2026-11-27T11:57:28.000Z"
+    },
+    {
+      "id": "letter-to-the-editor-regarding-is-the-use-of-porous-threaded-titanium-",
+      "title": "Letter to the Editor Regarding \"Is the Use of Porous Threaded Titanium Implants Associated with Lower Rates of Implant Migration in Elderly Pelvic Ring Injuries?\"",
+      "titleNormalized": "letter to the editor regarding is the use of porous threaded titanium implants associated with lower rates of implant migration in elderly pelvic ring injuries",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Orthopaedic Trauma",
+      "currentManuscriptNumber": "JOT-26-1058",
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedic Trauma",
+          "manuscriptNumber": "JOT-26-1058",
+          "submittedDate": "2026-11-30T21:00:32.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-30T21:00:32.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The editor provisionally accepts the submitted Letter to the Editor, pending a reply from the original article's authors",
+              "manuscriptNumber": "JOT-26-1058",
+              "source": {
+                "threadId": "1a22e4264546dd2d",
+                "messageId": "1a22e42645fe3976",
+                "subject": "Accept - Letter to Editor",
+                "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-30T21:00:32.000Z",
+          "journal": "Journal of Orthopaedic Trauma",
+          "eventType": "accepted",
+          "manuscriptNumber": "JOT-26-1058",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The editor provisionally accepts the submitted Letter to the Editor, pending a reply from the original article's authors",
+          "source": {
+            "threadId": "1a22e4264546dd2d",
+            "messageId": "1a22e42645fe3976",
+            "subject": "Accept - Letter to Editor",
+            "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-30T21:00:32.000Z",
+      "updatedAt": "2026-11-30T21:00:32.000Z"
     },
     {
       "id": "leukocyte-poor-versus-leukocyte-rich-platelet-rich-plasma-for-discogen",
@@ -32470,6 +32666,19 @@
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>",
                 "via": "offline-import"
               }
+            },
+            {
+              "timestamp": "2026-11-30T15:52:43.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-26-1432",
+              "source": {
+                "threadId": "1a22d2892b947745",
+                "messageId": "1a22d2892b947745",
+                "subject": "Global Spine Journal  GSJ-26-1432",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
             }
           ]
         }
@@ -32490,10 +32699,29 @@
             "via": "offline-import"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T15:52:43.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-1432",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a22d2892b947745",
+            "messageId": "1a22d2892b947745",
+            "subject": "Global Spine Journal  GSJ-26-1432",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-07-13T21:36:25.000Z",
-      "updatedAt": "2026-07-13T21:36:25.000Z"
+      "updatedAt": "2026-11-30T15:52:43.000Z",
+      "deadline": null,
+      "deadlineSource": null
     },
     {
       "id": "thoracolumbar-pedicle-screws-misplacement-using-2d-computer-assisted-n",
