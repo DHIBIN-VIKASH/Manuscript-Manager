@@ -1,6 +1,118 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-30T12:58:06.000Z",
+      "reason": "unrelated",
+      "subject": "It's time to establish your role in the field of digital healthcare",
+      "from": "DIGITAL HEALTH <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T01:08:13.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Review Questions Cancer Society’s Early PSA Guidance",
+      "from": "Medscape Family Medicine <Medscape_Family_Medicine@mail.medscape.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T02:25:55.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Anthropic, Karnataka govt discuss AI training for students & women, government use cases",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T14:06:27.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "A boost for next-generation batteries",
+      "from": "Stanford Report <noreply@stanford.edu>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T14:56:39.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Explore 1,614 FDA-Authorized AI Medical Devices In Our Interactive Dashboard",
+      "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T15:03:36.000Z",
+      "reason": "unrelated",
+      "subject": "Missed my recent manuscript writing workshop? It's now available on demand!",
+      "from": "Writing in the Sciences <no-reply@t.send.coursera.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T01:27:21.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: AO Spine KF Degenerative Fall meeting minutes and ppt",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T04:27:49.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: AO Spine KF Degenerative Fall meeting minutes and ppt",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:45.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01199 - [EMID:cdad938b9b3d4285]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:46.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01199 - [EMID:658b367dfcffab80]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:45.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01575 - [EMID:9525ed9381f16e21]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T06:30:05.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Exploration of Musculoskeletal Diseases - The deadline for replying the review invitation of EMD-2026-00049 - 1 day remain",
+      "from": "ARES System <review@aressystem.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T07:19:54.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-56816] - [EMID:7689565dd9cdb794]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T09:42:56.000Z",
+      "reason": "unrelated",
+      "subject": "Sathish, someone just recommended your data",
+      "from": "ResearchGate <no-reply@researchgatemail.net>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T13:17:39.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Invitation to handle Clinical Trial Study Protocol [PONE-D-26-58465] - [EMID:24ac335a3cbf09c0]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T15:00:07.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Therapeutic Advances in Neurological Disorders - TAN-26-MA-0034 has been unsubmitted from Therapeutic Advances in Neurological Disorders",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-11-30T18:18:41.000Z",
       "reason": "predatory_solicitation",
       "subject": "Submit your paper | Make an impact in your field",
@@ -1986,118 +2098,6 @@
       "reason": "unrelated",
       "subject": "Journal of Children's Orthopaedics - Account Created in ScholarOne Manuscripts",
       "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T14:34:20.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Number ID: 05395420 Sincerely invite Editorial Board Member/Peer Reviewer to write an Editorial article/Correspondence/Opinion Review on the in-press articles",
-      "from": "\"BPG Invitation (Wang JL)\" <invitation.wangjl@service.wjgnet.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T04:40:35.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "PLOS One: Request to handle manuscript PONE-D-26-48894 - [EMID:b71ac6e05f0a06d2]",
-      "from": "PLOS ONE <em@editorialmanager.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T08:03:40.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-57813] - [EMID:d6e33ae14ab05f6b]",
-      "from": "PLOS ONE <em@editorialmanager.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T08:14:46.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T09:00:18.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Expert Review of Vaccines - Manuscript ID IPMT-2026-ST-0553",
-      "from": "Pain Management <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T09:46:45.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Final Reminder for Article Submission: Journal of Digital Health Records, Medical AI and Informatics Systems.",
-      "from": "George Matthews <george@premiersciencenetwork.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T10:22:29.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: Thank you for placing your order.",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T10:23:07.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: Your RightsLink® Invoice for Wolters Kluwer Health, LLC APC600894688",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T14:01:51.000Z",
-      "reason": "unrelated",
-      "subject": "Stanford is bowl bound after Big Game win",
-      "from": "Stanford Report <noreply@stanford.edu>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T15:23:05.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "What’s Trending in Neurology – November 2026",
-      "from": "Sage Neurology <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T15:23:22.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "What’s Trending in Neurology – November 2026",
-      "from": "Sage Neurology <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T19:53:20.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "40 Health Trends for 2027, Apple's New AI Study, and the Rise of Healthcare Agents",
-      "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T23:51:54.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "👑 Jensen Huang is back as NVIDIA CEO",
-      "from": "GenAI Works via LinkedIn <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T00:35:47.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Next step for your lumbar avatar: three cases",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T06:57:07.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T06:57:47.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "SCOPE Study – Data validation and clarifications for Reva Spine Centre (revised data sheet v2)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]

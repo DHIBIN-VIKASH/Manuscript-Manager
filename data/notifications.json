@@ -1346,7 +1346,8 @@
     "surgical-decision-making-in-ankylosed-and-ossified-spinal-disorders-a-": {
       "number": 44,
       "title": "Amendment 6 days left — Surgical Decision-Making in Ankylosed and Ossified Spinal Disorders:…",
-      "due": "2026-12-08T18:29:59.999Z"
+      "due": "2026-12-08T18:29:59.999Z",
+      "closed": true
     }
   }
 }
