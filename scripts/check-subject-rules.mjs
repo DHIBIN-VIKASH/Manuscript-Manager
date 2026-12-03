@@ -94,7 +94,36 @@ for (const e of corpus) {
 // The outcome of a decision lives in the body. Any rule that starts answering
 // them is reaching past what a subject line can know, however pure it looks.
 
-const decisions = corpus.filter((e) => /\bdecision\b/i.test(bareSubject(e.subject)));
+/*
+ * "Decision" has to mean the journal's verb, not a word in the paper's name.
+ *
+ * Journals paste the manuscript title into the subject line, so a paper
+ * called "... Orthopaedic Clinical DECISION Support and Patient Triage"
+ * makes every routine acknowledgement about it look like a decision letter.
+ * One such submission confirmation failed this guard while being filed
+ * perfectly correctly, which is the kind of false alarm that gets a check
+ * switched off.
+ *
+ * So the title is removed from the subject before looking. What remains is
+ * the journal's own words. Subjects usually carry only part of a long title,
+ * hence the shrinking prefix. Checked against the whole corpus: this exempts
+ * exactly that one acknowledgement and still guards all 109 real decision
+ * subjects -- including "Decision on your submission to ..." for that very
+ * same paper, which is the case that proves it has not been blunted.
+ */
+function withoutTitle(subject, title) {
+  const t = (title || "").trim();
+  for (let n = t.length; n > 24; n -= 5) {
+    const frag = t.slice(0, n).toLowerCase();
+    const i = subject.toLowerCase().indexOf(frag);
+    if (i >= 0) return subject.slice(0, i) + " " + subject.slice(i + frag.length);
+  }
+  return subject;
+}
+
+const decisions = corpus.filter((e) =>
+  /\bdecision\b/i.test(withoutTitle(bareSubject(e.subject), e.title))
+);
 const decided_decisions = decisions.filter((e) => classifyBySubject(e.subject));
 if (decided_decisions.length) {
   fail(
