@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:42:17.343Z",
+  "generatedAt": "2026-12-03T13:49:44.854Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -804,6 +804,30 @@
       ],
       "submissions": [
         {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-2463",
+          "submittedDate": "2026-11-22T21:40:55.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-22T21:40:55.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was desk‑rejected and will not be sent for peer review.",
+              "manuscriptNumber": "GSJ-26-2463",
+              "source": {
+                "threadId": "1a205347f82d5038",
+                "messageId": "1a205347f82d5038",
+                "subject": "Decision on Manuscript ID GSJ-26-2463 - Global Spine Journal",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "JBJS Open Access",
           "manuscriptNumber": "JBJSOA-D-26-00435",
           "submittedDate": "2026-11-27T14:49:30.000Z",
@@ -842,6 +866,23 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-11-22T21:40:55.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "GSJ-26-2463",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was desk‑rejected and will not be sent for peer review.",
+          "source": {
+            "threadId": "1a205347f82d5038",
+            "messageId": "1a205347f82d5038",
+            "subject": "Decision on Manuscript ID GSJ-26-2463 - Global Spine Journal",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-11-27T14:49:30.000Z",
           "journal": "JBJS Open Access",
@@ -20702,6 +20743,74 @@
       "updatedAt": "2026-11-30T21:00:32.000Z"
     },
     {
+      "id": "letter-to-the-editor-regarding-rod-geometry-and-material-characteristi",
+      "title": "Letter to the Editor Regarding \"Rod Geometry and Material Characteristics as Risk Factors for Rod Breakage After Adult Spinal Deformity Surgery: A Multicenter Cohort Study with Five-Year Follow-up\"",
+      "titleNormalized": "letter to the editor regarding rod geometry and material characteristics as risk factors for rod breakage after adult spinal deformity surgery a multicenter cohort study with five year follow up",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The Spine Journal",
+      "currentManuscriptNumber": "SPINEE-D-26-01472",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "The Spine Journal",
+          "manuscriptNumber": "SPINEE-D-26-01472",
+          "submittedDate": "2026-11-22T13:28:36.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-22T13:28:36.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was desk-rejected and will not be considered further.",
+              "manuscriptNumber": "SPINEE-D-26-01472",
+              "source": {
+                "threadId": "1a20371c4b8a1865",
+                "messageId": "1a20371c4b8a1865",
+                "subject": "Decision on your Manuscript #SPINEE-D-26-01472",
+                "from": "\"Christopher M. Bono, MD, Editor-in-Chief, TSJ\" <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-22T13:28:36.000Z",
+          "journal": "The Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "SPINEE-D-26-01472",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was desk-rejected and will not be considered further.",
+          "source": {
+            "threadId": "1a20371c4b8a1865",
+            "messageId": "1a20371c4b8a1865",
+            "subject": "Decision on your Manuscript #SPINEE-D-26-01472",
+            "from": "\"Christopher M. Bono, MD, Editor-in-Chief, TSJ\" <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-22T13:28:36.000Z",
+      "updatedAt": "2026-11-22T13:28:36.000Z"
+    },
+    {
       "id": "leukocyte-poor-versus-leukocyte-rich-platelet-rich-plasma-for-discogen",
       "title": "Leukocyte-Poor versus Leukocyte-Rich Platelet-Rich Plasma for Discogenic Lumbar Disc Disease: A unicentric, double-blinded, randomized controlled trial",
       "titleNormalized": "leukocyte poor versus leukocyte rich platelet rich plasma for discogenic lumbar disc disease a unicentric double blinded randomized controlled trial",
@@ -21637,6 +21746,104 @@
       ],
       "createdAt": "2026-03-12T18:21:41.000Z",
       "updatedAt": "2026-03-12T18:21:41.000Z"
+    },
+    {
+      "id": "market-access-before-randomized-evidence-a-registered-life-cycle-analy",
+      "title": "Market Access Before Randomized Evidence: A Registered Life-Cycle Analysis of Orthobiologics for Knee Osteoarthritis",
+      "titleNormalized": "market access before randomized evidence a registered life cycle analysis of orthobiologics for knee osteoarthritis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "JBJS Open Access",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-22T13:24:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-22T13:20:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal built a PDF of the author's submission and requests the author to review and approve it before the submission is received.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2036a62c1aea49",
+                "messageId": "1a2036a62c1aea49",
+                "subject": "Your JBJS Open Access PDF Has Been Built",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-22T13:24:29.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The author approved the editor's changes to their manuscript, confirming acceptance pending publication.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2036dfe2938f0e",
+                "messageId": "1a2036dfe2938f0e",
+                "subject": "Thank you - [EMID:c6f10976b8437b92]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-22T13:20:33.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal built a PDF of the author's submission and requests the author to review and approve it before the submission is received.",
+          "source": {
+            "threadId": "1a2036a62c1aea49",
+            "messageId": "1a2036a62c1aea49",
+            "subject": "Your JBJS Open Access PDF Has Been Built",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-22T13:24:29.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author approved the editor's changes to their manuscript, confirming acceptance pending publication.",
+          "source": {
+            "threadId": "1a2036dfe2938f0e",
+            "messageId": "1a2036dfe2938f0e",
+            "subject": "Thank you - [EMID:c6f10976b8437b92]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-22T13:24:29.000Z",
+      "updatedAt": "2026-11-22T13:24:29.000Z"
     },
     {
       "id": "market-entry-before-randomised-evidence-time-from-us-regulatory-cleara",
@@ -28764,6 +28971,74 @@
       "updatedAt": "2026-11-24T08:13:00.000Z"
     },
     {
+      "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid-2",
+      "title": "Reoperation and severity-graded complications after three-level hybrid cervical surgery versus three-level anterior fusion at short- to long-term follow-up: an overlap-corrected systematic review and meta-analysis",
+      "titleNormalized": "reoperation and severity graded complications after three level hybrid cervical surgery versus three level anterior fusion at short to long term follow up an overlap corrected systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-21T13:56:08.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-21T13:56:08.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and the submission was acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1fdf4e055c705a",
+                "messageId": "1a1fe649f0db721c",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-21T13:56:08.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and the submission was acknowledged.",
+          "source": {
+            "threadId": "1a1fdf4e055c705a",
+            "messageId": "1a1fe649f0db721c",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-21T13:56:08.000Z",
+      "updatedAt": "2026-11-21T13:56:08.000Z"
+    },
+    {
       "id": "response-to-the-letter-to-the-editor-on-role-of-prophylactic-negative-",
       "title": "Response to the Letter to the Editor on “Role of Prophylactic Negative Pressure Wound Therapy in Reducing Surgical-Site Infections in Spine Surgery – A Systematic Review and Meta-Analysis”",
       "titleNormalized": "response to the letter to the editor on role of prophylactic negative pressure wound therapy in reducing surgical site infections in spine surgery a systematic review and meta analysis",
@@ -33233,14 +33508,14 @@
       "id": "thoracolumbar-pedicle-screws-misplacement-using-2d-computer-assisted-n",
       "title": "Thoracolumbar Pedicle Screws Misplacement using 2D Computer-assisted navigation. A Systematic Review and Meta-Analysis with Reported Avoidance Techniques.",
       "titleNormalized": "thoracolumbar pedicle screws misplacement using 2d computer assisted navigation a systematic review and meta analysis with reported avoidance techniques",
-      "bucket": "published",
+      "bucket": "in_review",
       "needsReview": false,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-26-0116.R3",
-      "currentStatus": "Published",
+      "currentStatus": "Accepted (awaiting publication)",
       "doi": "10.1177/21925682261503576",
       "publicationLink": null,
       "authorAccounts": [
@@ -33332,6 +33607,19 @@
                 "subject": "Complete the Open Access process for your article 10.1177/21925682261503576 now",
                 "from": "licensing-payment@sagepub.com"
               }
+            },
+            {
+              "timestamp": "2026-11-22T18:41:59.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Authors are asked to sign an authorship correction form so the article can proceed to production.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20490ae1c70572",
+                "messageId": "1a20490ae1c70572",
+                "subject": "Completed: TO SIGN: AO Spine KF Degen EET focus issue, authorship correction form",
+                "from": "AO DocuSign <ao@docusign.aofoundation.org>"
+              }
             }
           ]
         }
@@ -33420,10 +33708,27 @@
             "from": "licensing-payment@sagepub.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-22T18:41:59.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Authors are asked to sign an authorship correction form so the article can proceed to production.",
+          "source": {
+            "threadId": "1a20490ae1c70572",
+            "messageId": "1a20490ae1c70572",
+            "subject": "Completed: TO SIGN: AO Spine KF Degen EET focus issue, authorship correction form",
+            "from": "AO DocuSign <ao@docusign.aofoundation.org>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-04-24T17:54:27.000Z",
-      "updatedAt": "2026-10-21T03:03:02.000Z",
+      "updatedAt": "2026-11-22T18:41:59.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -33914,6 +34219,74 @@
       ],
       "createdAt": "2026-09-02T14:45:34.000Z",
       "updatedAt": "2026-10-30T05:45:39.000Z"
+    },
+    {
+      "id": "when-cervical-arthroplasty-ossifies-does-severe-heterotopic-ossificati",
+      "title": "When Cervical Arthroplasty Ossifies: Does Severe Heterotopic Ossification Compromise Clinical Outcomes? A Systematic Review and Meta-analysis",
+      "titleNormalized": "when cervical arthroplasty ossifies does severe heterotopic ossification compromise clinical outcomes a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Indian Spine Journal",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Spine Journal",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-21T15:12:04.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-21T15:12:04.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient is added as a co‑author on a submitted manuscript and is asked to approve the copyright agreement.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1feaa22de7ed15",
+                "messageId": "1a1feaa22de7ed15",
+                "subject": "Copyright agreement",
+                "from": "Indian Spine Journal <editor@isjonline.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-11-21T15:12:04.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient is added as a co‑author on a submitted manuscript and is asked to approve the copyright agreement.",
+          "source": {
+            "threadId": "1a1feaa22de7ed15",
+            "messageId": "1a1feaa22de7ed15",
+            "subject": "Copyright agreement",
+            "from": "Indian Spine Journal <editor@isjonline.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-11-21T15:12:04.000Z",
+      "updatedAt": "2026-11-21T15:12:04.000Z"
     },
     {
       "id": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea",

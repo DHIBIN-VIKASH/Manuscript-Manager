@@ -1,6 +1,69 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-20T15:32:22.000Z",
+      "reason": "unrelated",
+      "subject": "Your RightsLink® Invoice for Wolters Kluwer Health, LLC APC600894688",
+      "from": "no-reply@email.copyright.com",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-21T09:19:33.000Z",
+      "reason": "unrelated",
+      "subject": "Co-authorship confirmation request (JBJSOA-D-26-00425) - [EMID:994c28757ba69299]",
+      "from": "Sathish Muthu <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-21T11:55:32.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Nations at UN talks on AI killer robots agree to more talks but no firm commitment to rein them in",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-21T12:16:25.000Z",
+      "reason": "unrelated",
+      "subject": "Action Recommended:  Connect your ORCID iD to your submission to Journal of Obesity",
+      "from": "Journal of Obesity <no-reply@researchexchange.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-21T15:24:42.000Z",
+      "reason": "unrelated",
+      "subject": "Important updates in Gemini Apps",
+      "from": "Google Gemini <google-gemini-noreply@google.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-22T13:11:08.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Strengthening the Annals of Maxillofacial Surgery – Call for Continued Support and Research Contributions",
+      "from": "Annals of Maxillofacial Surgery <editor@amsjournal.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-22T17:40:01.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Inland Fellowship 2025-2026",
+      "from": "\"Dr. Samarth Mittal\" <samarthmittal@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-22T17:43:03.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "ijc Manuscript for review: ijc_625_26 Your comments are awaited",
+      "from": "Indian Journal of Cancer <editor@indianjcancer.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-22T23:33:06.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Reminder: BMJ Open",
+      "from": "BMJ Open <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-11-30T12:58:06.000Z",
       "reason": "unrelated",
       "subject": "It's time to establish your role in the field of digital healthcare",
@@ -2035,69 +2098,6 @@
       "reason": "unrelated",
       "subject": "You have a new registration draft.",
       "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T18:06:07.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "jajs Manuscript for review: jajs_89_26 Your comments are awaited",
-      "from": "Journal of Arthroscopy and Joint Surgery <Donotreply_uniprr@wolterskluwer.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T20:01:43.000Z",
-      "reason": "unrelated",
-      "subject": "RE: DTA Mount Sinai//KGMCH - SCOPE Study [AGR-38219]",
-      "from": "\"Isleem, Ula\" <Ula.Isleem@mountsinai.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T20:55:12.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "SICOT Virtual Training Course on Pelvic & Acetabular Fractures",
-      "from": "SICOT <hq@sicot.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T21:00:52.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "David Gendelberg created the discussion How much of a metastatic spine decision is actually a radiation decision? Join us at GSJ journal club on December 4th in Global Spine Journal Club Group",
-      "from": "\"myAO 2.0\" <no-reply@myao.aofoundation.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T06:34:04.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Microgravity Contents: 24 Nov 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T10:22:29.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: Thank you for placing your order.",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T10:23:07.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: Your RightsLink® Invoice for Wolters Kluwer Health, LLC APC600894688",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T09:50:02.000Z",
-      "reason": "unrelated",
-      "subject": "Re: [JFB] Manuscript ID: jfb-4634669; Check Published Version & Provide Summary for Promotion",
-      "from": "Sharun Khan <sharunk@hst.aau.dk>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T11:07:58.000Z",
-      "reason": "unrelated",
-      "subject": "Journal of Children's Orthopaedics - Account Created in ScholarOne Manuscripts",
-      "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
