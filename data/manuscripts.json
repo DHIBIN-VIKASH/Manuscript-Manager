@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:49:44.854Z",
+  "generatedAt": "2026-12-03T19:56:06.478Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -780,6 +780,116 @@
       ],
       "createdAt": "2026-06-12T02:16:39.000Z",
       "updatedAt": "2026-06-12T02:16:39.000Z"
+    },
+    {
+      "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
+      "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
+      "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Patient Safety in Surgery",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T11:52:22.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:52:22.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and the author is notified of its submission status.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23bbf9c6c69d38",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Patient Safety in Surgery",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T12:08:37.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T12:08:37.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author’s manuscript has been received and is now under consideration, with a dashboard provided for tracking.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23bce7ad617d7c",
+                "messageId": "1a23bce7ad617d7c",
+                "subject": "Track the status of your submission to Patient Safety in Surgery",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T11:52:22.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and the author is notified of its submission status.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23bbf9c6c69d38",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T12:08:37.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author’s manuscript has been received and is now under consideration, with a dashboard provided for tracking.",
+          "source": {
+            "threadId": "1a23bce7ad617d7c",
+            "messageId": "1a23bce7ad617d7c",
+            "subject": "Track the status of your submission to Patient Safety in Surgery",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T11:52:22.000Z",
+      "updatedAt": "2026-12-03T12:08:37.000Z"
     },
     {
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb",
@@ -8001,8 +8111,8 @@
       "title": "Does a longer wait for total knee arthroplasty worsen postoperative outcomes? A systematic review with exploratory meta-analysis",
       "titleNormalized": "does a longer wait for total knee arthroplasty worsen postoperative outcomes a systematic review with exploratory meta analysis",
       "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -8039,15 +8149,28 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-03T11:26:04.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and the submission was acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23ba789569278e",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
             }
           ]
         },
         {
           "journal": "Knee Surgery & Related Research",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "9a8b83a6-4e5e-4fe7-9ec7-23066c905f08",
           "submittedDate": "2026-12-02T12:27:34.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -8062,6 +8185,19 @@
                 "messageId": "1a236b978ebc9e9f",
                 "subject": "Track the status of your submission to Knee Surgery & Related Research",
                 "from": "info@researchsquare.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T09:10:56.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned after a technical check and the author must make the requested amendments within 2 days.",
+              "manuscriptNumber": "9a8b83a6-4e5e-4fe7-9ec7-23066c905f08",
+              "source": {
+                "threadId": "1a23b2bd4a3975d8",
+                "messageId": "1a23b2bd4a3975d8",
+                "subject": "Re: Knee Surgery & Related Research-Amendment required",
+                "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
               }
             }
           ]
@@ -8101,10 +8237,48 @@
             "from": "info@researchsquare.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T09:10:56.000Z",
+          "journal": "Knee Surgery & Related Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "9a8b83a6-4e5e-4fe7-9ec7-23066c905f08",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-05T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned after a technical check and the author must make the requested amendments within 2 days.",
+          "source": {
+            "threadId": "1a23b2bd4a3975d8",
+            "messageId": "1a23b2bd4a3975d8",
+            "subject": "Re: Knee Surgery & Related Research-Amendment required",
+            "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T11:26:04.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and the submission was acknowledged.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23ba789569278e",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-02T12:27:34.000Z",
-      "updatedAt": "2026-12-02T12:27:34.000Z"
+      "updatedAt": "2026-12-03T11:26:04.000Z"
     },
     {
       "id": "does-anatomy-outweigh-biology-in-cervical-spine-giant-cell-tumours-a-s",
@@ -8680,7 +8854,7 @@
       "actionLabel": null,
       "currentJournal": "Clinical Spine Surgery",
       "currentManuscriptNumber": "CSS-26-378R2",
-      "currentStatus": "Submitted",
+      "currentStatus": "Accepted (awaiting publication)",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -8757,7 +8931,7 @@
           "manuscriptNumber": "CSS-26-378R2",
           "submittedDate": "2026-06-21T16:30:33.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -8891,6 +9065,19 @@
                 "threadId": "1a22953da2904a02",
                 "messageId": "1a22953da2904a02",
                 "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:60cd114a02f02ecd]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T17:43:32.000Z",
+              "eventType": "accepted",
+              "revisionRound": 2,
+              "note": "The manuscript has been accepted for publication in Clinical Spine Surgery.",
+              "manuscriptNumber": "CSS-26-378R2",
+              "source": {
+                "threadId": "1a23d011d633c731",
+                "messageId": "1a23d011d633c731",
+                "subject": "Clinical Spine Surgery Decision CSS-26-378R2",
                 "from": "Clinical Spine Surgery <em@editorialmanager.com>"
               }
             }
@@ -9116,10 +9303,27 @@
             "from": "Clinical Spine Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T17:43:32.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "CSS-26-378R2",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": 2,
+          "deadline": null,
+          "note": "The manuscript has been accepted for publication in Clinical Spine Surgery.",
+          "source": {
+            "threadId": "1a23d011d633c731",
+            "messageId": "1a23d011d633c731",
+            "subject": "Clinical Spine Surgery Decision CSS-26-378R2",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-21T16:30:33.000Z",
-      "updatedAt": "2026-11-29T22:01:30.000Z",
+      "updatedAt": "2026-12-03T17:43:32.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -20101,6 +20305,116 @@
       "updatedAt": "2026-11-30T08:22:22.000Z"
     },
     {
+      "id": "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va",
+      "title": "Kinematic versus mechanical alignment in an Asian cohort: reported P values that cannot be reproduced and limb alignment that did not differ. Matters arising from Neo et al.",
+      "titleNormalized": "kinematic versus mechanical alignment in an asian cohort reported p values that cannot be reproduced and limb alignment that did not differ matters arising from neo et al",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Knee Surgery & Related Research",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T11:50:36.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:50:36.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23bbdfe6635fd5",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Knee Surgery & Related Research",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T11:55:20.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:55:20.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a confirmation that their manuscript was submitted and can be tracked via Research Square.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23bc2557f97ce9",
+                "messageId": "1a23bc2557f97ce9",
+                "subject": "Track the status of your submission to Knee Surgery & Related Research",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T11:50:36.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23bbdfe6635fd5",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T11:55:20.000Z",
+          "journal": "Knee Surgery & Related Research",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a confirmation that their manuscript was submitted and can be tracked via Research Square.",
+          "source": {
+            "threadId": "1a23bc2557f97ce9",
+            "messageId": "1a23bc2557f97ce9",
+            "subject": "Track the status of your submission to Knee Surgery & Related Research",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T11:50:36.000Z",
+      "updatedAt": "2026-12-03T11:55:20.000Z"
+    },
+    {
       "id": "laminoplasty-versus-fusion-for-cervical-ossification-of-the-posterior-",
       "title": "Laminoplasty Versus Fusion for Cervical Ossification of the Posterior Longitudinal Ligament: A Systematic Review and Meta-Analysis With Fusion-Type Subgroups",
       "titleNormalized": "laminoplasty versus fusion for cervical ossification of the posterior longitudinal ligament a systematic review and meta analysis with fusion type subgroups",
@@ -20433,6 +20747,74 @@
       "updatedAt": "2026-11-30T06:47:19.000Z"
     },
     {
+      "id": "late-statin-initiation-ldl-c-target-attainment-and-joint-replacement-r",
+      "title": "Late statin initiation, LDL-C target attainment and joint replacement revision: analyses that did not hold. Comment on Li et al.",
+      "titleNormalized": "late statin initiation ldl c target attainment and joint replacement revision analyses that did not hold comment on li et al",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Orthopaedic Translation",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedic Translation",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T13:24:38.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T13:24:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23c1413754c63b",
+                "messageId": "1a23c1413754c63b",
+                "subject": "Confirming submission to Journal of Orthopaedic Translation",
+                "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T13:24:38.000Z",
+          "journal": "Journal of Orthopaedic Translation",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the submitted manuscript.",
+          "source": {
+            "threadId": "1a23c1413754c63b",
+            "messageId": "1a23c1413754c63b",
+            "subject": "Confirming submission to Journal of Orthopaedic Translation",
+            "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T13:24:38.000Z",
+      "updatedAt": "2026-12-03T13:24:38.000Z"
+    },
+    {
       "id": "letter-to-the-editor-intradiscal-platelet-rich-plasma-for-discogenic-l",
       "title": "Letter to the Editor: Intradiscal platelet-rich plasma for discogenic low back pain - promise or premature adoption?",
       "titleNormalized": "letter to the editor intradiscal platelet rich plasma for discogenic low back pain promise or premature adoption",
@@ -20496,6 +20878,116 @@
       ],
       "createdAt": "2026-07-14T05:50:33.000Z",
       "updatedAt": "2026-07-14T05:50:33.000Z"
+    },
+    {
+      "id": "letter-to-the-editor-not-superior-is-not-the-same-as-no-difference-int",
+      "title": "Letter to the Editor – \"Not superior is not the same as no difference: interpreting the radiofrequency microtenotomy versus heavy-slow resistance trial in refractory plantar fasciopathy\"",
+      "titleNormalized": "letter to the editor not superior is not the same as no difference interpreting the radiofrequency microtenotomy versus heavy slow resistance trial in refractory plantar fasciopathy",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Sports Medicine-Open",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Sports Medicine - Open",
+          "manuscriptNumber": "SMOA-D-26-01470",
+          "submittedDate": "2026-12-03T11:07:48.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:07:48.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and the authors were notified.",
+              "manuscriptNumber": "SMOA-D-26-01470",
+              "source": {
+                "threadId": "1a23b96cf7de70e1",
+                "messageId": "1a23b96cf7de70e1",
+                "subject": "Notification to co-authors of submission to Sports Medicine - Open SMOA-D-26-01470 - [EMID:51b580ddf74489b3]",
+                "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Sports Medicine-Open",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T11:08:26.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:08:26.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a confirmation that their manuscript was submitted to Sports Medicine-Open and can be tracked via Research Square.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23b976e57a62a5",
+                "messageId": "1a23b976e57a62a5",
+                "subject": "Track the status of your submission to Sports Medicine-Open",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T11:07:48.000Z",
+          "journal": "Sports Medicine - Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": "SMOA-D-26-01470",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and the authors were notified.",
+          "source": {
+            "threadId": "1a23b96cf7de70e1",
+            "messageId": "1a23b96cf7de70e1",
+            "subject": "Notification to co-authors of submission to Sports Medicine - Open SMOA-D-26-01470 - [EMID:51b580ddf74489b3]",
+            "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T11:08:26.000Z",
+          "journal": "Sports Medicine-Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a confirmation that their manuscript was submitted to Sports Medicine-Open and can be tracked via Research Square.",
+          "source": {
+            "threadId": "1a23b976e57a62a5",
+            "messageId": "1a23b976e57a62a5",
+            "subject": "Track the status of your submission to Sports Medicine-Open",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T11:07:48.000Z",
+      "updatedAt": "2026-12-03T11:08:26.000Z"
     },
     {
       "id": "letter-to-the-editor-regarding-early-spine-surgery-is-associated-with-",
@@ -27286,17 +27778,17 @@
       "id": "predicting-mesenchymal-stromal-cell-potency-needs-more-donors-before-i",
       "title": "Predicting mesenchymal stromal cell potency needs more donors before it guides release criteria: matters arising from South et al.",
       "titleNormalized": "predicting mesenchymal stromal cell potency needs more donors before it guides release criteria matters arising from south et al",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Stem Cell Research & Therapy",
       "currentManuscriptNumber": "e0898247-43cb-48f2-96fa-d44de06ddb68",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-03T18:29:59.999Z",
-      "deadlineSource": "assumed",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -27344,8 +27836,8 @@
           "journal": "Stem Cell Research & Therapy",
           "manuscriptNumber": "e0898247-43cb-48f2-96fa-d44de06ddb68",
           "submittedDate": "2026-11-24T08:11:17.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -27398,6 +27890,19 @@
                 "threadId": "1a222be7fd20d2d5",
                 "messageId": "1a222be7fd20d2d5",
                 "subject": "Re: Reminder to provide amendments on: \"Predicting mesenchymal stromal cell potency needs more donors before it guides release criteria: matters arising from South et al.\"",
+                "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T11:13:45.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The submitted manuscript was rejected and withdrawn by the journal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23b9c4542a27ed",
+                "messageId": "1a23b9c4542a27ed",
+                "subject": "Re: Predicting mesenchymal stromal cell potency needs more donors before it guides release criteria: matters arising from South et al has been removed from our system",
                 "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
               }
             }
@@ -27518,10 +28023,95 @@
             "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T11:13:45.000Z",
+          "journal": "Stem Cell Research & Therapy",
+          "eventType": "rejected",
+          "manuscriptNumber": null,
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The submitted manuscript was rejected and withdrawn by the journal.",
+          "source": {
+            "threadId": "1a23b9c4542a27ed",
+            "messageId": "1a23b9c4542a27ed",
+            "subject": "Re: Predicting mesenchymal stromal cell potency needs more donors before it guides release criteria: matters arising from South et al has been removed from our system",
+            "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-23T14:14:07.000Z",
-      "updatedAt": "2026-11-28T15:20:37.000Z"
+      "updatedAt": "2026-12-03T11:13:45.000Z"
+    },
+    {
+      "id": "prehabilitation-before-elective-spine-surgery-and-postoperative-compli",
+      "title": "Prehabilitation before elective spine surgery and postoperative complications and length of hospital stay: a systematic review and meta-analysis of randomised and non-randomised studie",
+      "titleNormalized": "prehabilitation before elective spine surgery and postoperative complications and length of hospital stay a systematic review and meta analysis of randomised and non randomised studie",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T11:22:03.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:22:03.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23ba3d8e8d372a",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T11:22:03.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23ba3d8e8d372a",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T11:22:03.000Z",
+      "updatedAt": "2026-12-03T11:22:03.000Z"
     },
     {
       "id": "preparation-of-bone-marrow-aspirate-concentrate-bmac-a-standardized-cl",
@@ -29134,6 +29724,125 @@
       "updatedAt": "2026-03-11T19:08:41.000Z"
     },
     {
+      "id": "retracted-orthopaedic-clinical-studies-in-systematic-reviews-meta-anal",
+      "title": "Retracted Orthopaedic Clinical Studies in Systematic Reviews, Meta-Analyses, and Guidelines: A Meta-Epidemiological Cohort Study",
+      "titleNormalized": "retracted orthopaedic clinical studies in systematic reviews meta analyses and guidelines a meta epidemiological cohort study",
+      "bucket": "submissions",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": null,
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": "JBJSOA-D-26-00444",
+          "submittedDate": "2026-12-03T14:26:35.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T14:13:30.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author for corrections before peer review.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23c40d2038cf75",
+                "messageId": "1a23c40d2038cf75",
+                "subject": "New JBJS Open Access Submission Return to Author - [EMID:f319435637dfa663]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T14:26:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal built a PDF of the author's submission and requests approval before the submission is received.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23b0a7a72f0b90",
+                "messageId": "1a23c4ccfb3b232c",
+                "subject": "Your JBJS Open Access PDF Has Been Built",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T14:13:30.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "sent_back",
+          "manuscriptNumber": null,
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-17T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "14 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned to the author for corrections before peer review.",
+          "source": {
+            "threadId": "1a23c40d2038cf75",
+            "messageId": "1a23c40d2038cf75",
+            "subject": "New JBJS Open Access Submission Return to Author - [EMID:f319435637dfa663]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T14:26:35.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal built a PDF of the author's submission and requests approval before the submission is received.",
+          "source": {
+            "threadId": "1a23b0a7a72f0b90",
+            "messageId": "1a23c4ccfb3b232c",
+            "subject": "Your JBJS Open Access PDF Has Been Built",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T14:34:36.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author approved changes made by the editor to their submitted manuscript.",
+          "source": {
+            "threadId": "1a23c5424f0af30e",
+            "messageId": "1a23c5424f0af30e",
+            "subject": "Thank you - [EMID:dfe2e12c94ca367e]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T14:34:36.000Z",
+      "updatedAt": "2026-12-03T14:34:36.000Z"
+    },
+    {
       "id": "role-of-extracellular-matrix-remodeling-in-diabetic-wound-healing",
       "title": "Role of extracellular matrix remodeling in diabetic wound healing",
       "titleNormalized": "role of extracellular matrix remodeling in diabetic wound healing",
@@ -30740,6 +31449,116 @@
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with."
     },
     {
+      "id": "single-tumours-a-unit-discrepancy-in-dose-scaling-and-a-threshold-that",
+      "title": "Single tumours, a unit discrepancy in dose scaling and a threshold that the data cannot define: matters arising from Liu et al",
+      "titleNormalized": "single tumours a unit discrepancy in dose scaling and a threshold that the data cannot define matters arising from liu et al",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Stem Cell Research & Therapy",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T13:04:08.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T13:04:08.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and a tracking link was provided.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23c0157cf667a4",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Stem Cell Research & Therapy",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T13:15:28.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T13:15:28.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author's manuscript has been received and a tracking dashboard is provided for the peer‑review process.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23c0bb3171f2bf",
+                "messageId": "1a23c0bb3171f2bf",
+                "subject": "Track the status of your submission to Stem Cell Research & Therapy",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T13:04:08.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and a tracking link was provided.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23c0157cf667a4",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T13:15:28.000Z",
+          "journal": "Stem Cell Research & Therapy",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript has been received and a tracking dashboard is provided for the peer‑review process.",
+          "source": {
+            "threadId": "1a23c0bb3171f2bf",
+            "messageId": "1a23c0bb3171f2bf",
+            "subject": "Track the status of your submission to Stem Cell Research & Therapy",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T13:04:08.000Z",
+      "updatedAt": "2026-12-03T13:15:28.000Z"
+    },
+    {
       "id": "spatial-multiomics-advances-in-osteoarthritis-from-molecular-landscape",
       "title": "Spatial Multiomics Advances in Osteoarthritis From Molecular Landscapes to Precision Medicine",
       "titleNormalized": "spatial multiomics advances in osteoarthritis from molecular landscapes to precision medicine",
@@ -31420,6 +32239,74 @@
       ],
       "createdAt": "2026-11-28T17:36:29.000Z",
       "updatedAt": "2026-11-29T13:22:33.000Z"
+    },
+    {
+      "id": "surgery-versus-botulinum-toxin-for-poststroke-spasticity-a-selected-po",
+      "title": "Surgery versus botulinum toxin for poststroke spasticity: a selected population, a ceiling-exceeding score and outcomes that respond mechanically to surgery. Comment on Hurtado-Olmo et al",
+      "titleNormalized": "surgery versus botulinum toxin for poststroke spasticity a selected population a ceiling exceeding score and outcomes that respond mechanically to surgery comment on hurtado olmo et al",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T09:25:31.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T09:25:31.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and submitted to the journal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23b392bf833b56",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T09:25:31.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and submitted to the journal.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23b392bf833b56",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T09:25:31.000Z",
+      "updatedAt": "2026-12-03T09:25:31.000Z"
     },
     {
       "id": "surgical-decision-making-in-ankylosed-and-ossified-spinal-disorders-a-",
@@ -33733,6 +34620,142 @@
       "deadlineSource": null
     },
     {
+      "id": "three-biological-replicates-hundreds-of-cells-the-unit-of-analysis-in-",
+      "title": "Three biological replicates, hundreds of cells: the unit of analysis in pro- regenerative tenocyte phenotyping",
+      "titleNormalized": "three biological replicates hundreds of cells the unit of analysis in pro regenerative tenocyte phenotyping",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T13:08:20.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T13:08:20.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23c05290809e85",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T13:08:20.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23c05290809e85",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T13:08:20.000Z",
+      "updatedAt": "2026-12-03T13:08:20.000Z"
+    },
+    {
+      "id": "timing-versus-volume-of-journal-self-citation-a-peer-benchmarked-test-",
+      "title": "Timing versus volume of journal self-citation: a peer-benchmarked test of Impact Factor window targeting in 36 orthopaedic and spine journals",
+      "titleNormalized": "timing versus volume of journal self citation a peer benchmarked test of impact factor window targeting in 36 orthopaedic and spine journals",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T11:14:05.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:14:05.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23b9c914b6281e",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T11:14:05.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23b9c914b6281e",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T11:14:05.000Z",
+      "updatedAt": "2026-12-03T11:14:05.000Z"
+    },
+    {
       "id": "translational-advances-in-musculoskeletal-gene-therapy-perspectives-fr",
       "title": "Translational Advances in Musculoskeletal Gene Therapy: Perspectives from Recent Approvals",
       "titleNormalized": "translational advances in musculoskeletal gene therapy perspectives from recent approvals",
@@ -34727,6 +35750,116 @@
       ],
       "createdAt": "2026-11-28T18:04:48.000Z",
       "updatedAt": "2026-11-28T18:04:48.000Z"
+    },
+    {
+      "id": "where-does-the-excess-osteoarthritis-come-from-unspecified-codes-a-non",
+      "title": "Where does the excess osteoarthritis come from? Unspecified codes, a non- immune exposure and an untested surveillance explanation in the UK Biobank immune-mediated disease analysis",
+      "titleNormalized": "where does the excess osteoarthritis come from unspecified codes a non immune exposure and an untested surveillance explanation in the uk biobank immune mediated disease analysis",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Arthritis Research & Therapy",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T13:04:19.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T13:04:19.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and submitted; a tracking link is provided.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a619e366e1b8",
+                "messageId": "1a23c0181195d673",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Arthritis Research & Therapy",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T13:12:00.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T13:12:00.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a confirmation that their manuscript was submitted to Arthritis Research & Therapy and can be tracked via Research Square.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23c088547e2221",
+                "messageId": "1a23c088547e2221",
+                "subject": "Track the status of your submission to Arthritis Research & Therapy",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T13:04:19.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and submitted; a tracking link is provided.",
+          "source": {
+            "threadId": "1a23a619e366e1b8",
+            "messageId": "1a23c0181195d673",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T13:12:00.000Z",
+          "journal": "Arthritis Research & Therapy",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a confirmation that their manuscript was submitted to Arthritis Research & Therapy and can be tracked via Research Square.",
+          "source": {
+            "threadId": "1a23c088547e2221",
+            "messageId": "1a23c088547e2221",
+            "subject": "Track the status of your submission to Arthritis Research & Therapy",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T13:04:19.000Z",
+      "updatedAt": "2026-12-03T13:12:00.000Z"
     },
     {
       "id": "who-writes-and-who-decides-geographic-representation-of-authors-and-ed",
