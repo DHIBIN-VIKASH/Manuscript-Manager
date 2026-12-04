@@ -186,7 +186,6 @@ In the repo: **Settings → Secrets and variables → Actions → New repository
 | --- | --- |
 | `GMAIL_CLIENT_ID` | OAuth client ID from step 1 |
 | `GMAIL_CLIENT_SECRET` | OAuth client secret from step 1 |
-| `GMAIL_REFRESH_TOKEN_SATHISH` | refresh token for drsathishmuthu@gmail.com |
 | `GMAIL_REFRESH_TOKEN_DHIBIN` | refresh token for dhibinvikash1@gmail.com |
 | **at least one** classifier key below | see [The classifier](#the-classifier) |
 
