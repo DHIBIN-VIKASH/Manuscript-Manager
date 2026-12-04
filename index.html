@@ -3,12 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ORG Karur COMMS · Orthopaedic Research Group, Karur</title>
-<meta name="description" content="Orthopaedic Research Group, Karur — Collaborative Manuscript Management System." />
+<title>My Manuscript Manager · Dr. Dhibin Vikash K P</title>
+<meta name="description" content="My Manuscript Manager — every submission, decision and revision deadline of Dr. Dhibin Vikash K P, tracked from submission to DOI." />
+<meta name="theme-color" content="#09172b" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309172b'/%3E%3Ctext x='8' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23fff'%3EDV%3C/text%3E%3Ccircle cx='53' cy='41' r='4' fill='%2318c9bc'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/style.css?v=5419c65e" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css?v=bef2cf66" />
 </head>
 <body class="locked">
 
@@ -16,9 +18,10 @@
      valid session never sees it flash. -->
 <div id="lock-screen" class="lock-screen" hidden>
   <form id="lock-form" class="lock-card" autocomplete="on">
-    <span class="brand-mark lock-mark">ORG</span>
-    <h1 class="lock-title">ORG&nbsp;Karur&nbsp;COMMS</h1>
-    <p class="lock-sub">Orthopaedic Research Group, Karur — manuscript tracker</p>
+    <span class="brand-mark lock-mark">DV<i>.</i></span>
+    <div class="eyebrow">Private workspace</div>
+    <h1 class="lock-title">My <span class="grad">Manuscript</span> Manager</h1>
+    <p class="lock-sub">Dr. Dhibin Vikash K P — every paper, from submission to DOI</p>
     <label class="lock-label" for="lock-password">Password</label>
     <input id="lock-password" type="password" name="password"
            autocomplete="current-password" required placeholder="Enter password" />
@@ -28,7 +31,7 @@
     </label>
     <button type="submit" class="lock-btn">Open tracker</button>
     <p class="lock-credit">
-      Created by <b>Dr&nbsp;Dhibin&nbsp;Vikash&nbsp;Kolarpatti&nbsp;Ponnusamy</b> BS MBBS
+      Built by <b>Dr&nbsp;Dhibin&nbsp;Vikash&nbsp;Kolarpatti&nbsp;Ponnusamy</b> MBBS, BS
     </p>
   </form>
 </div>
@@ -36,9 +39,9 @@
 <header class="topbar">
   <div class="wrap topbar-inner">
     <div class="brand">
-      <span class="brand-mark">ORG</span>
+      <a class="brand-mark" href="https://dhibin-vikash.github.io/" title="Dr. Dhibin Vikash K P" style="text-decoration:none">DV<i>.</i></a>
       <div>
-        <div class="brand-title">ORG&nbsp;Karur&nbsp;COMMS</div>
+        <div class="brand-title">My Manuscript Manager</div>
         <div class="sync-status" id="generated-at" title="Checking when the tracker last synced">
           <span class="sync-dot" aria-hidden="true"></span><span class="sync-text">Loading…</span>
         </div>
@@ -62,14 +65,19 @@
 
 <section class="hero">
   <div class="wrap hero-inner">
-    <div class="hero-eyebrow">Orthopaedic Research Group · Karur</div>
-    <h1 class="hero-title">
-      <span class="hero-acronym">ORG&nbsp;Karur&nbsp;COMMS</span>
-    </h1>
-    <p class="hero-expand">
-      <b>O</b>rthopaedic <b>R</b>esearch <b>G</b>roup, Karur ·
-      <b>Co</b>llaborative <b>M</b>anuscript <b>M</b>anagement <b>S</b>ystem
-    </p>
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Physician · Scientist · Manuscripts</div>
+      <h1 class="hero-title">My <span class="grad">Manuscript</span><br />Manager</h1>
+      <p class="hero-owner">Dr<span class="dot">.</span> Dhibin Vikash K P
+        <small>MBBS · BS (Data Science &amp; Applications), IIT Madras</small></p>
+      <p class="hero-expand">Every submission, decision and revision deadline from my inbox,
+        followed from first submission to DOI — so no paper is ever lost in the flood of email.</p>
+    </div>
+    <div class="hero-stats" aria-label="At a glance">
+      <div class="hero-stat"><b data-count="all">0</b><span>Manuscripts</span></div>
+      <div class="hero-stat"><b data-count="journals">0</b><span>Journals</span></div>
+      <div class="hero-stat"><b data-count="published">0</b><span>Published</span></div>
+    </div>
   </div>
 </section>
 
@@ -129,7 +137,7 @@
         <span class="journal-switch-icon" aria-hidden="true">◫</span>
         <span class="journal-switch-text">
           <span class="journal-switch-name">By journal</span>
-          <span class="journal-switch-sub">Every journal this group has submitted to, and where each paper stands with it</span>
+          <span class="journal-switch-sub">Every journal I have submitted to, and where each paper stands with it</span>
         </span>
         <span class="journal-switch-meter">
           <span class="journal-switch-count" data-count="journals">0</span>
@@ -161,9 +169,11 @@
 
 <footer class="foot">
   <div class="wrap">
-    <div class="foot-line">Orthopaedic Research Group, Karur · Collaborative Manuscript Management System</div>
+    <a class="brand-mark" href="https://dhibin-vikash.github.io/" style="text-decoration:none">DV<i>.</i></a>
+    <div class="foot-line">My Manuscript Manager</div>
     <div class="foot-credit">
-      Created by <b>Dr&nbsp;Dhibin&nbsp;Vikash&nbsp;Kolarpatti&nbsp;Ponnusamy</b> BS MBBS
+      Built and run by <b>Dr&nbsp;Dhibin&nbsp;Vikash&nbsp;Kolarpatti&nbsp;Ponnusamy</b> MBBS, BS ·
+      <a href="https://dhibin-vikash.github.io/">dhibin-vikash.github.io</a>
     </div>
   </div>
 </footer>
@@ -222,6 +232,6 @@
   </form>
 </div>
 
-<script type="module" src="assets/app.js?v=911706d2"></script>
+<script type="module" src="assets/app.js?v=618146f4"></script>
 </body>
 </html>

@@ -1,17 +1,17 @@
 :root {
-  --bg: #f6f8fb;
-  --bg-2: #eef2f8;
+  --bg: #f6f8fc;
+  --bg-2: #eef2f9;
   --surface: #ffffff;
-  --surface-2: #f9fafc;
-  --ink: #0e1a2b;
-  --ink-soft: #3a4a61;
-  --muted: #5d6f88;          /* 5.2:1 on --surface; #6b7c94 measured 4.3:1 and
+  --surface-2: #f9fbfe;
+  --ink: #0c1525;
+  --ink-soft: #4a5878;
+  --muted: #5f6c8a;          /* 5.2:1 on --surface; #6b7c94 measured 4.3:1 and
                                  carries every timestamp and helper line */
-  --line: #e3e9f1;
-  --line-strong: #d3dbe7;
-  --brand: #1667c4;
-  --brand-deep: #0f4a94;
-  --brand-wash: #e7f0fb;
+  --line: #e4e8f2;
+  --line-strong: #d5dbea;
+  --brand: #1b6af5;
+  --brand-deep: #1554c9;
+  --brand-wash: #e8f0fe;
 
   --submissions: #2b73d0;
   --submissions-wash: #e6eefb;
@@ -43,7 +43,10 @@
   --shadow-sm: 0 1px 2px rgba(13, 27, 46, .05), 0 3px 10px rgba(13, 27, 46, .05);
   --shadow: 0 6px 26px rgba(13, 27, 46, .1);
   --shadow-lg: 0 20px 55px rgba(13, 27, 46, .22);
-  --radius: 16px;
+  --radius: 14px;
+  --teal: #18c9bc;
+  --navy: #09172b;
+  --navy-mid: #0f2040;
   --maxw: 1120px;
 }
 /* --- Dark theme ---------------------------------------------------------
@@ -64,20 +67,20 @@
    #...30 hex-alpha values that were there, which flattened every pill into
    the card. */
 html[data-theme="dark"] {
-  --bg: #0a1120;
-  --bg-2: #0e1728;
-  --surface: #121e33;
-  --surface-2: #17243c;
-  --ink: #eef4fd;            /* 15.9:1 on --surface */
-  --ink-soft: #c3d2e7;       /* 10.9:1 */
-  --muted: #94a7c2;          /* 7.0:1  -- was 5.2:1, and it carries every
+  --bg: #09172b;
+  --bg-2: #0c1d36;
+  --surface: #0f2040;
+  --surface-2: #13294f;
+  --ink: #eef3fc;            /* 15.9:1 on --surface */
+  --ink-soft: #c3cee4;       /* 10.9:1 */
+  --muted: #97a6c4;          /* 7.0:1  -- was 5.2:1, and it carries every
                                  timestamp, hint and helper line on the page */
-  --line: #24334e;
-  --line-strong: #33466a;    /* was #2b3d5c: the input and card borders were
+  --line: #1d3257;
+  --line-strong: #2b4673;    /* was #2b3d5c: the input and card borders were
                                  all but invisible against the surface */
-  --brand: #63a9f2;          /* 6.6:1 */
-  --brand-deep: #8cc0f7;
-  --brand-wash: rgba(99, 169, 242, .16);
+  --brand: #5b9bff;          /* 6.6:1 */
+  --brand-deep: #8db9ff;
+  --brand-wash: rgba(91, 155, 255, .16);
   --on-brand: #08172b;
 
   --submissions: #6aa9ee;    /* 6.6:1 -- was 3.6:1, the worst on the board */
@@ -117,7 +120,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 22px; }
-.mono { font-family: 'IBM Plex Mono', monospace; }
+.mono { font-family: 'JetBrains Mono', monospace; }
 /* color: inherit is the important one. A button does not inherit colour --
    it falls back to the system ButtonText, which is black. That was invisible
    in the light theme, where black on a white tile is what we wanted anyway,
@@ -127,22 +130,38 @@ body {
 button { font-family: inherit; color: inherit; cursor: pointer; }
 a { color: var(--brand); }
 
+/* --- The navy shell -----------------------------------------------------
+   The top bar, hero, lock screen and footer are drawn in the navy of
+   dhibin-vikash.github.io in BOTH themes, so the tracker reads as part of the
+   same site. Rather than restyle every control inside them, each one re-points
+   the colour tokens locally: a search box or icon button placed inside picks
+   up the dark values without a rule of its own. */
+.topbar, .hero, .lock-screen, .foot {
+  --bg: #09172b; --surface: rgba(255, 255, 255, .05); --surface-2: rgba(255, 255, 255, .07);
+  --ink: #ffffff; --ink-soft: #c3cee4; --muted: #8a96b2;
+  --line: rgba(255, 255, 255, .08); --line-strong: rgba(255, 255, 255, .14);
+  --brand: #3d87ff; --brand-deep: #8db9ff; --brand-wash: rgba(61, 135, 255, .18);
+  --on-brand: #ffffff;
+  color: var(--ink);
+}
+
 /* topbar */
 .topbar {
   position: sticky; top: 0; z-index: 40;
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: saturate(150%) blur(12px);
+  background: rgba(9, 23, 43, .97);
+  backdrop-filter: saturate(150%) blur(14px);
   border-bottom: 1px solid var(--line);
 }
-.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 22px; }
-.brand { display: flex; align-items: center; gap: 12px; }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 22px; min-height: 68px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+/* The site's "DV." wordmark: type, not a badge, with the teal full stop. */
 .brand-mark {
-  height: 40px; padding: 0 12px; border-radius: 11px; flex: none;
-  background: linear-gradient(135deg, var(--brand), var(--brand-deep));
-  color: var(--on-brand); display: grid; place-items: center;
-  font-weight: 700; font-size: .82rem; letter-spacing: .06em;
+  font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem;
+  letter-spacing: -.02em; color: var(--ink); flex: none; line-height: 1;
+  padding-right: 14px; border-right: 1px solid var(--line-strong);
 }
-.brand-title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.16rem; letter-spacing: .01em; }
+.brand-mark i { font-style: normal; color: var(--teal); }
+.brand-title { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.05rem; letter-spacing: -.01em; }
 .brand-sub { font-size: .74rem; color: var(--muted); }
 
 /* --- Sync status --------------------------------------------------------
@@ -191,39 +210,78 @@ a { color: var(--brand); }
 }
 .icon-btn:hover { border-color: var(--brand); }
 
-/* hero */
+/* hero -- the website's opening block: navy, a faint blueprint grid, a soft
+   blue glow, a mono eyebrow in teal and a blue-to-teal gradient on the key word. */
 .hero {
+  position: relative; overflow: hidden;
   background:
-    radial-gradient(120% 140% at 12% -20%, var(--brand-wash), transparent 55%),
-    linear-gradient(180deg, var(--surface), var(--bg));
+    radial-gradient(60% 90% at 85% 10%, rgba(27, 106, 245, .22), transparent 60%),
+    radial-gradient(40% 70% at 5% 100%, rgba(24, 201, 188, .10), transparent 60%),
+    var(--navy);
   border-bottom: 1px solid var(--line);
 }
-html[data-theme="dark"] .hero {
-  background:
-    radial-gradient(120% 140% at 12% -20%, rgba(99,169,242,.13), transparent 55%),
-    linear-gradient(180deg, var(--surface-2), var(--bg));
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(61, 135, 255, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(61, 135, 255, .06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(180deg, #000 30%, transparent);
 }
-.hero-inner { padding: 34px 0 30px; text-align: center; }
-.hero-eyebrow {
-  font-family: 'IBM Plex Mono', monospace; font-size: .74rem; letter-spacing: .18em;
-  text-transform: uppercase; color: var(--brand); margin-bottom: 12px;
+.hero-inner {
+  position: relative; padding-top: 56px; padding-bottom: 52px;
+  display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap;
 }
-.hero-title { margin: 0; line-height: 1; }
-.hero-acronym {
-  font-family: 'Fraunces', serif; font-weight: 700;
-  font-size: clamp(2.3rem, 6vw, 3.6rem); letter-spacing: .01em;
-  background: linear-gradient(120deg, var(--brand-deep), var(--brand));
+.hero-copy { flex: 1 1 460px; min-width: 0; }
+.eyebrow, .hero-eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  font-family: 'JetBrains Mono', monospace; font-size: .72rem; font-weight: 500;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--teal); margin-bottom: 18px;
+}
+.eyebrow::before, .hero-eyebrow::before { content: ""; width: 26px; height: 1px; background: currentColor; opacity: .7; }
+.hero-title {
+  margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+  font-size: clamp(2.4rem, 6.2vw, 4rem); line-height: 1.02; letter-spacing: -.035em;
+  color: var(--ink);
+}
+.grad {
+  background: linear-gradient(90deg, #3d87ff, var(--teal));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-html[data-theme="dark"] .hero-acronym {
-  background: linear-gradient(120deg, #9ac6f8, #63a9f2);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
+.hero-owner {
+  margin-top: 18px; font-family: 'Space Grotesk', sans-serif; font-weight: 600;
+  font-size: 1.12rem; color: var(--ink); letter-spacing: -.01em;
 }
-.hero-expand {
-  margin-top: 12px; font-size: .96rem; color: var(--ink-soft);
-  max-width: 40rem; margin-inline: auto;
+.hero-owner .dot { color: var(--teal); }
+.hero-owner small {
+  display: block; margin-top: 4px; font-family: 'Inter', sans-serif; font-weight: 400;
+  font-size: .86rem; color: var(--muted); letter-spacing: 0;
 }
-.hero-expand b { color: var(--brand); font-weight: 700; }
+.hero-expand { margin-top: 16px; font-size: .98rem; color: var(--ink-soft); max-width: 36rem; line-height: 1.65; }
+
+/* The glass stat chips from the website's hero, counting this board. */
+.hero-stats { display: grid; grid-template-columns: repeat(3, minmax(108px, 1fr)); gap: 12px; flex: 0 1 auto; }
+.hero-stat {
+  padding: 14px 18px; border-radius: 12px;
+  background: rgba(255, 255, 255, .045); border: 1px solid var(--line-strong);
+  backdrop-filter: blur(8px);
+}
+.hero-stat b {
+  display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+  font-size: 1.75rem; line-height: 1.05; color: var(--ink); letter-spacing: -.02em;
+}
+.hero-stat:nth-child(2) b { color: #3d87ff; }
+.hero-stat:nth-child(3) b { color: var(--teal); }
+.hero-stat span {
+  display: block; margin-top: 6px; font-family: 'JetBrains Mono', monospace;
+  font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+}
+@media (max-width: 720px) {
+  .hero-inner { padding-top: 40px; padding-bottom: 36px; gap: 28px; }
+  .hero-stats { width: 100%; grid-template-columns: repeat(3, 1fr); }
+  .hero-stat { padding: 12px 12px; }
+  .hero-stat b { font-size: 1.4rem; }
+}
 
 /* --- the nav rail -------------------------------------------------------
    Two groups, deliberately different shapes. The status tiles are a set of
@@ -232,12 +290,12 @@ html[data-theme="dark"] .hero-acronym {
    read as another status -- somewhere a paper could be -- and people looked
    for their paper in it. A wide rail under its own heading cannot be misread
    that way. */
-.board-nav { margin: 26px 0 18px; display: flex; flex-direction: column; gap: 20px; }
+.board-nav { margin: 36px 0 18px; display: flex; flex-direction: column; gap: 20px; }
 .nav-group-label {
   display: flex; align-items: center; gap: 12px;
-  margin: 0 0 10px; font-family: 'Inter', sans-serif;
-  font-size: .68rem; font-weight: 700; text-transform: uppercase;
-  letter-spacing: .14em; color: var(--muted);
+  margin: 0 0 12px; font-family: 'JetBrains Mono', monospace;
+  font-size: .68rem; font-weight: 500; text-transform: uppercase;
+  letter-spacing: .2em; color: var(--brand);
 }
 .nav-group-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
@@ -274,7 +332,7 @@ html[data-theme="dark"] .hero-acronym {
    shortening "All manuscripts", which had been fine. A section name is
    worth two lines. */
 .bucket-name { font-weight: 600; font-size: .92rem; line-height: 1.25; }
-.bucket-count { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.5rem; line-height: 1; }
+.bucket-count { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.55rem; line-height: 1.05; letter-spacing: -.02em; }
 .bucket-btn.attn .bucket-count { color: var(--needs); }
 
 /* How much of the board this section holds. The count says how many; this
@@ -319,7 +377,7 @@ html[data-theme="dark"] .hero-acronym {
   padding-left: 16px; border-left: 1px solid var(--line);
 }
 .journal-switch-count {
-  font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.5rem;
+  font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.5rem;
   line-height: 1; color: var(--brand);
 }
 .journal-switch-unit {
@@ -342,7 +400,7 @@ html[data-theme="dark"] .hero-acronym {
   display: flex; flex-direction: column; gap: 11px; position: relative;
   border-left: 4px solid var(--line-strong);
 }
-.card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--brand) 40%, var(--line)); }
 .card.b-submissions { border-left-color: var(--submissions); }
 .card.b-needs_action { border-left-color: var(--needs); }
 .card.b-revisions_pending { border-left-color: var(--revision); }
@@ -378,7 +436,7 @@ html[data-theme="dark"] .hero-acronym {
 @media (prefers-reduced-motion: reduce){ .action-flag { animation: none; } }
 
 .card-title {
-  font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.04rem;
+  font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.04rem;
   line-height: 1.3; color: var(--ink); letter-spacing: -.01em;
 }
 .card-meta { display: flex; flex-direction: column; gap: 5px; font-size: .84rem; color: var(--ink-soft); }
@@ -395,7 +453,7 @@ html[data-theme="dark"] .hero-acronym {
 
 /* empty state */
 .empty { text-align: center; padding: 80px 20px; color: var(--muted); }
-.empty h3 { font-family: 'Fraunces', serif; color: var(--ink); margin-bottom: 8px; font-size: 1.3rem; }
+.empty h3 { font-family: 'Space Grotesk', sans-serif; color: var(--ink); margin-bottom: 8px; font-size: 1.3rem; }
 
 /* drawer */
 [hidden] { display: none !important; }
@@ -558,7 +616,7 @@ html[data-theme="dark"] .hero-acronym {
 .edit-danger-solid[disabled] { opacity: .6; cursor: progress; }
 #edit-error { margin-top: 4px; }
 .drawer-body { padding: 4px 26px 40px; overflow-y: auto; }
-.d-title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.5rem; line-height: 1.22; letter-spacing: -.01em; margin-bottom: 14px; }
+.d-title { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.5rem; line-height: 1.22; letter-spacing: -.01em; margin-bottom: 14px; }
 .d-status-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
 .d-section-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; margin: 22px 0 12px; }
 .d-facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; font-size: .9rem; }
@@ -638,9 +696,19 @@ html[data-theme="dark"] .hero-acronym {
 @media (max-width: 560px) {
   .buckets { grid-template-columns: 1fr 1fr; }
   .brand-sub { display: none; }
+  /* The DV. mark carries the name on a phone; the sync line must stay. */
+  .brand-title { display: none; }
+  .brand { gap: 10px; }
   /* Never hidden: on a phone this is the only sign the sync is still alive. */
   .sync-status { font-size: .7rem; gap: 5px; }
-  .search-box input { width: 110px; }
+  /* Two rows on a phone: the mark and sync line, then search across the
+     full width with the two buttons beside it. One row cut the theme button off. */
+  .topbar-inner { flex-wrap: wrap; padding: 10px 14px; gap: 8px; min-height: 0; }
+  .topbar-actions { width: 100%; gap: 8px; }
+  .search-box { flex: 1 1 auto; min-width: 0; padding: 8px 12px; }
+  .search-box input { width: 100%; min-width: 0; }
+  .sync-status { white-space: nowrap; }
+  .hero-eyebrow { letter-spacing: .14em; font-size: .66rem; }
   .cards { grid-template-columns: 1fr; }
 }
 
@@ -671,17 +739,29 @@ body.locked .foot { filter: blur(7px); pointer-events: none; user-select: none; 
 .lock-screen {
   position: fixed; inset: 0; z-index: 100;
   display: grid; place-items: center; padding: 24px;
-  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  background:
+    radial-gradient(50% 60% at 80% 15%, rgba(27, 106, 245, .25), transparent 60%),
+    radial-gradient(40% 50% at 10% 90%, rgba(24, 201, 188, .12), transparent 60%),
+    rgba(9, 23, 43, .96);
   backdrop-filter: blur(10px);
 }
+.lock-screen::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(61, 135, 255, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(61, 135, 255, .06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
 .lock-card {
-  width: min(380px, 100%); background: var(--surface);
+  position: relative;
+  width: min(400px, 100%); background: rgba(15, 32, 64, .82);
   border: 1px solid var(--line-strong); border-radius: var(--radius);
   box-shadow: var(--shadow-lg); padding: 30px 28px 26px;
   display: flex; flex-direction: column; gap: 10px; text-align: center;
 }
-.lock-mark { align-self: center; margin-bottom: 4px; }
-.lock-title { font-family: Fraunces, Georgia, serif; font-size: 1.35rem; margin: 0; color: var(--ink); }
+.lock-mark { align-self: center; margin-bottom: 8px; padding: 0; border: 0; font-size: 1.6rem; }
+.lock-card .eyebrow { justify-content: center; margin: 0 0 4px; }
+.lock-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.6rem; letter-spacing: -.02em; margin: 0; color: var(--ink); }
 .lock-sub { font-size: .78rem; color: var(--muted); margin: 0 0 12px; }
 .lock-label {
   font-size: .72rem; font-weight: 600; color: var(--muted);
@@ -704,10 +784,11 @@ body.locked .foot { filter: blur(7px); pointer-events: none; user-select: none; 
 }
 .lock-btn {
   margin-top: 6px; padding: 11px 16px; font-size: .92rem; font-weight: 600;
-  color: var(--on-brand); background: var(--brand); border: 0; border-radius: 10px;
-  cursor: pointer; transition: background .18s, transform .1s;
+  color: #fff; background: #1b6af5; border: 0; border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(27, 106, 245, .35);
+  cursor: pointer; transition: background .18s, transform .1s, box-shadow .18s;
 }
-.lock-btn:hover { background: var(--brand-deep); }
+.lock-btn:hover { background: #3d87ff; box-shadow: 0 8px 26px rgba(27, 106, 245, .45); }
 .lock-btn:active { transform: translateY(1px); }
 /* A wrong password should be felt, not just read. */
 .shake { animation: shake .32s ease; }
@@ -761,10 +842,10 @@ body.locked .foot { filter: blur(7px); pointer-events: none; user-select: none; 
 }
 .sync-remaining { font-size: 1.5rem; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
 .sync-remaining-label { font-size: .68rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-.sync-phase { font-family: Fraunces, Georgia, serif; font-size: 1.2rem; margin: 12px 0 6px; color: var(--ink); }
+.sync-phase { font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; margin: 12px 0 6px; color: var(--ink); }
 .sync-detail { font-size: .82rem; color: var(--muted); margin: 0 0 4px; line-height: 1.5; }
 .sync-detail-quiet { font-size: .76rem; opacity: .85; }
-.sync-detail code { font-family: "IBM Plex Mono", monospace; font-size: .74rem; }
+.sync-detail code { font-family: 'JetBrains Mono', monospace; font-size: .74rem; }
 .sync-run-link { display: inline-block; margin-top: 8px; font-size: .8rem; color: var(--brand); }
 .sync-close {
   margin-top: 14px; padding: 9px 18px; font-size: .85rem; font-weight: 600;
@@ -786,7 +867,7 @@ body.locked .foot { filter: blur(7px); pointer-events: none; user-select: none; 
 .token-panel .sync-phase { text-align: center; }
 .token-panel input {
   width: 100%; margin-top: 10px; padding: 11px 13px; font-size: .88rem;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: 'JetBrains Mono', monospace;
   color: var(--ink); background: var(--surface-2);
   border: 1px solid var(--line-strong); border-radius: 10px;
 }
@@ -836,7 +917,7 @@ body.locked .foot { filter: blur(7px); pointer-events: none; user-select: none; 
 .journal-card { cursor: pointer; }
 .journal-total {
   font-size: .72rem; font-weight: 600; color: var(--muted);
-  font-family: "IBM Plex Mono", monospace;
+  font-family: 'JetBrains Mono', monospace;
 }
 .journal-stages { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .journal-stage {
@@ -856,9 +937,10 @@ body.locked .foot { filter: blur(7px); pointer-events: none; user-select: none; 
    black-on-dark at the bottom of every page. */
 .foot {
   border-top: 1px solid var(--line);
-  margin-top: 8px; padding: 24px 0 30px;
-  text-align: center;
+  margin-top: 24px; padding: 34px 0 38px;
+  text-align: center; background: var(--navy);
 }
+.foot .brand-mark { display: inline-block; border: 0; padding: 0; margin-bottom: 10px; font-size: 1.3rem; }
 .foot-line { font-size: .82rem; color: var(--muted); }
 .foot-credit { margin-top: 6px; font-size: .78rem; color: var(--ink-soft); line-height: 1.6; }
 .foot-credit b { font-weight: 600; color: var(--ink); }
