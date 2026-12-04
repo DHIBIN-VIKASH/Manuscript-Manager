@@ -177,6 +177,13 @@ GMAIL_CLIENT_ID=xxx GMAIL_CLIENT_SECRET=yyy npm run get-refresh-token
 A browser window opens; **sign in with the specific Gmail account** you're minting
 the token for and approve read-only access. The script prints a `refresh_token`.
 
+To store it as the GitHub secret without it ever being printed, add `--save`
+with the repository and secret name (needs the GitHub CLI, signed in):
+
+```bash
+GMAIL_CLIENT_ID=xxx GMAIL_CLIENT_SECRET=yyy npm run get-refresh-token -- --save owner/repo GMAIL_REFRESH_TOKEN_DHIBIN
+```
+
 ### 3. Add GitHub Actions secrets
 
 In the repo: **Settings → Secrets and variables → Actions → New repository secret.**
@@ -637,7 +644,7 @@ Create it at **GitHub → Settings → Developer settings → Personal access to
 
 | Setting | Value |
 | --- | --- |
-| Repository access | Only `ORG-Karur-DataCenter/Manuscript-Manager` |
+| Repository access | Only `DHIBIN-VIKASH/Manuscript-Manager` |
 | Permissions | **Actions: Read and write** — nothing else |
 
 A token scoped like that can start and watch workflow runs and do nothing
