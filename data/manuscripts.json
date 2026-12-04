@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:52:06.357Z",
+  "generatedAt": "2026-12-04T20:01:43.997Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -2113,10 +2113,10 @@
       "actionFlag": true,
       "actionLabel": "Amendments requested",
       "currentJournal": "JBJS Open Access",
-      "currentManuscriptNumber": "JBJSOA-D-26-00231R1",
+      "currentManuscriptNumber": "JBJSOA-D-26-00231R3",
       "currentStatus": "Sent back for edits",
-      "deadline": "2026-09-07T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "deadline": "2026-11-13T18:29:59.999Z",
+      "deadlineSource": "assumed",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -2125,7 +2125,7 @@
       "submissions": [
         {
           "journal": "JBJS Open Access",
-          "manuscriptNumber": "JBJSOA-D-26-00231R1",
+          "manuscriptNumber": "JBJSOA-D-26-00231R3",
           "submittedDate": "2026-08-31T14:48:39.000Z",
           "outcome": "active",
           "status": "sent_back",
@@ -2142,6 +2142,19 @@
                 "threadId": "1a0584b57070607c",
                 "messageId": "1a0584b57070607c",
                 "subject": "Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00231R1) - [EMID:bcf78cd657118d4a]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-10-30T15:04:38.000Z",
+              "eventType": "sent_back",
+              "revisionRound": 3,
+              "note": "The manuscript was sent back to the author for minor corrections and clarifications regarding table numbers and forest plots before further processing.",
+              "manuscriptNumber": "JBJSOA-D-26-00231R3",
+              "source": {
+                "threadId": "1a18d57906045010",
+                "messageId": "1a18d57906045010",
+                "subject": "Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00231R3) - [EMID:0f202a4bffbd6bbf]",
                 "from": "JBJS Open Access <em@editorialmanager.com>"
               }
             }
@@ -2169,10 +2182,31 @@
             "from": "JBJS Open Access <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-30T15:04:38.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "sent_back",
+          "manuscriptNumber": "JBJSOA-D-26-00231R3",
+          "label": "Sent back for edits",
+          "revisionRound": 3,
+          "deadline": {
+            "due": "2026-11-13T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "14 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was sent back to the author for minor corrections and clarifications regarding table numbers and forest plots before further processing.",
+          "source": {
+            "threadId": "1a18d57906045010",
+            "messageId": "1a18d57906045010",
+            "subject": "Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00231R3) - [EMID:0f202a4bffbd6bbf]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-31T14:48:39.000Z",
-      "updatedAt": "2026-08-31T14:48:39.000Z"
+      "updatedAt": "2026-10-30T15:04:38.000Z"
     },
     {
       "id": "is-motion-preservation-with-three-level-hybrid-cervical-surgery-achiev",
@@ -2271,6 +2305,74 @@
       ],
       "createdAt": "2025-12-31T05:44:49.000Z",
       "updatedAt": "2026-02-18T14:20:35.000Z"
+    },
+    {
+      "id": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa",
+      "title": "Journal self-citation and the two-year Impact Factor window in orthopaedic and spine journals: a cross-sectional analysis of 790,827 references in 36 journals",
+      "titleNormalized": "journal self citation and the two year impact factor window in orthopaedic and spine journals a cross sectional analysis of 790 827 references in 36 journals",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-10-30T00:17:07.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-10-30T00:17:07.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and the submission was acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a18a2aefd31c3b3",
+                "messageId": "1a18a2aefd31c3b3",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-10-30T00:17:07.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and the submission was acknowledged.",
+          "source": {
+            "threadId": "1a18a2aefd31c3b3",
+            "messageId": "1a18a2aefd31c3b3",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-10-30T00:17:07.000Z",
+      "updatedAt": "2026-10-30T00:17:07.000Z"
     },
     {
       "id": "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va",
