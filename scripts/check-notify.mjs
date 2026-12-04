@@ -347,7 +347,7 @@ await check("a reminder that reached nobody is retried, not written off", () => 
   // notify.mjs records only when reachedSomeone; nothing is written here, so:
   assert(dueReminders(registry, ledger, { now: NOW }).length === 1, "the message would have been lost");
 
-  const partial = [{ name: "Dhibin", ok: true }, { name: "Dr Sathish", ok: false, error: "bad key" }];
+  const partial = [{ name: "Dhibin", ok: true }, { name: "Dr Colleague", ok: false, error: "bad key" }];
   assert(reachedSomeone(partial), "a partial delivery was treated as failure");
   recordSent(ledger, reminder, partial);
   assert(ledger.sent[0].failed.length === 1, "the failure was not written down beside it");
@@ -644,7 +644,7 @@ await check("Meta sends a template, because a reminder is always outside the 24-
   const [reminder] = dueReminders(registry, { sent: [] }, { now: NOW });
 
   let sent = null;
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], composeFor(reminder, { now: NOW }), {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], composeFor(reminder, { now: NOW }), {
     transport: "meta",
     env: { META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1", META_WHATSAPP_TEMPLATE: "amendment_due" },
     fetchImpl: async (url, opts) => { sent = JSON.parse(opts.body); return new Response("{}", { status: 200 }); },
@@ -669,7 +669,7 @@ await check("no template parameter carries a newline, which Meta rejects", () =>
   const [reminder] = dueReminders(registry, { sent: [] }, { now: NOW });
 
   let sent = null;
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], composeFor(reminder, { now: NOW }), {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], composeFor(reminder, { now: NOW }), {
     transport: "meta",
     env: { META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1", META_WHATSAPP_TEMPLATE: "amendment_due" },
     fetchImpl: async (url, opts) => { sent = JSON.parse(opts.body); return new Response("{}", { status: 200 }); },
@@ -685,7 +685,7 @@ await check("a number missing from the test list is named", () => {
   // The first thing that goes wrong with Meta's free test number: it only
   // messages numbers you have added and verified, and the refusal is a bare
   // code that reads like a bug in the request.
-  return sendToAll([{ name: "Dr Sathish", phone: "919600856806" }], { text: "x", params: ["a","b","c","d","e"] }, {
+  return sendToAll([{ name: "Dr Colleague", phone: "919000000001" }], { text: "x", params: ["a","b","c","d","e"] }, {
     transport: "meta",
     env: { META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1", META_WHATSAPP_TEMPLATE: "amendment_due" },
     fetchImpl: async () => new Response(
@@ -693,13 +693,13 @@ await check("a number missing from the test list is named", () => {
     ),
   }).then((results) => {
     assert(!results[0].ok, "a refusal was reported as a send");
-    assert(/Dr Sathish/.test(results[0].error), `does not say whose number: ${results[0].error}`);
+    assert(/Dr Colleague/.test(results[0].error), `does not say whose number: ${results[0].error}`);
     assert(/API Setup/.test(results[0].error), "does not say where to add it");
   });
 });
 
 await check("a retired Graph API version says so rather than reading as a bad request", () => {
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], { text: "x", params: [] }, {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], { text: "x", params: [] }, {
     transport: "meta",
     env: { META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1", META_API_VERSION: "v9.0" },
     fetchImpl: async () => new Response(
@@ -716,7 +716,7 @@ await check("a template still in review is not read as a typo", () => {
   // the API reports it as simply absent. Without this the obvious reading is
   // that the name is wrong, and someone goes hunting for a spelling mistake
   // in a name that is perfectly correct.
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], { text: "x", params: ["a","b","c","d","e"] }, {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], { text: "x", params: ["a","b","c","d","e"] }, {
     transport: "meta",
     env: {
       META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1",
@@ -734,7 +734,7 @@ await check("a template still in review is not read as a typo", () => {
 });
 
 await check("a parameter-count mismatch names the count each template wants", () => {
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], { text: "x", params: [] }, {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], { text: "x", params: [] }, {
     transport: "meta",
     env: {
       META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1",
@@ -757,7 +757,7 @@ await check("a test sends the real template, so passing it means reminders work"
   // never at fault. A test that can fail while the thing it tests works is
   // worse than no test, because it is trusted.
   let sent = null;
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], {
     text: "wired up",
     params: ["Test message", "no action needed", "wiring test", "not a real submission", "Tue 16 Sep"],
   }, {
@@ -787,7 +787,7 @@ await check("but hello_world is still the fallback with no template configured",
   // The case it was written for: a brand-new account whose only approved
   // template is Meta's own. There is nothing else that could be sent.
   let sent = null;
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], { text: "wired up", params: [] }, {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], { text: "wired up", params: [] }, {
     transport: "meta",
     env: { META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1", META_WHATSAPP_TEST: "true" },
     fetchImpl: async (_url, init) => {
@@ -803,7 +803,7 @@ await check("but hello_world is still the fallback with no template configured",
 });
 
 await check("Meta's 24-hour refusal explains itself", () => {
-  return sendToAll([{ name: "Dhibin", phone: "918778138148" }], { text: "hello", params: [] }, {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002" }], { text: "hello", params: [] }, {
     transport: "meta",
     env: { META_WHATSAPP_TOKEN: "t", META_WHATSAPP_PHONE_ID: "1" },
     fetchImpl: async () => new Response(
@@ -830,15 +830,15 @@ await check("the template fields say the same thing as the text", () => {
 // --- recipients and sending -------------------------------------------------
 
 await check("an Indian mobile is given its country code", () => {
-  assert(normalizePhone("9600856806") === "919600856806", normalizePhone("9600856806"));
-  assert(normalizePhone("+91 8778138148") === "918778138148", normalizePhone("+91 8778138148"));
-  assert(normalizePhone("918778138148") === "918778138148", "an already-prefixed number was mangled");
+  assert(normalizePhone("9000000001") === "919000000001", normalizePhone("9000000001"));
+  assert(normalizePhone("+91 9000000002") === "919000000002", normalizePhone("+91 9000000002"));
+  assert(normalizePhone("919000000002") === "919000000002", "an already-prefixed number was mangled");
   assert(normalizePhone("") === null, "an empty number became something");
 });
 
 await check("a malformed recipients secret is reported, not silently ignored", () => {
   let threw = false;
-  try { readRecipients({ WHATSAPP_RECIPIENTS: "9600856806, 8778138148" }); }
+  try { readRecipients({ WHATSAPP_RECIPIENTS: "9000000001, 9000000002" }); }
   catch (err) { threw = /valid JSON/.test(err.message); }
   assert(threw, "a plain list of numbers was accepted, and nobody would ever be messaged");
 });
@@ -846,19 +846,19 @@ await check("a malformed recipients secret is reported, not silently ignored", (
 await check("recipients are read from the environment", () => {
   const list = readRecipients({
     WHATSAPP_RECIPIENTS: JSON.stringify([
-      { name: "Dr Sathish", phone: "9600856806", apiKey: "111" },
-      { name: "Dhibin", phone: "+91 8778138148", apiKey: "222" },
+      { name: "Dr Colleague", phone: "9000000001", apiKey: "111" },
+      { name: "Dhibin", phone: "+91 9000000002", apiKey: "222" },
       { name: "no number", phone: "" },
     ]),
   });
   assert(list.length === 2, `expected 2 usable recipients, got ${list.length}`);
-  assert(list[0].phone === "919600856806", list[0].phone);
+  assert(list[0].phone === "919000000001", list[0].phone);
 });
 
 await check("one bad key does not stop the other person being told", () => {
   const recipients = [
-    { name: "Dr Sathish", phone: "919600856806", apiKey: "" },
-    { name: "Dhibin", phone: "918778138148", apiKey: "222" },
+    { name: "Dr Colleague", phone: "919000000001", apiKey: "" },
+    { name: "Dhibin", phone: "919000000002", apiKey: "222" },
   ];
   return sendToAll(recipients, "test", {
     transport: "callmebot",
@@ -871,7 +871,7 @@ await check("one bad key does not stop the other person being told", () => {
 });
 
 await check("CallMeBot's errors are caught even though it returns 200", () => {
-  return sendToAll([{ name: "Dhibin", phone: "918778138148", apiKey: "222" }], "test", {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002", apiKey: "222" }], "test", {
     transport: "callmebot",
     fetchImpl: async () => new Response("<p>APIKey is invalid</p>", { status: 200 }),
   }).then((results) => {
@@ -883,7 +883,7 @@ await check("a network failure is not blamed on the recipient's phone", () => {
   // The tempting mistake: pattern-match the word "allow" anywhere in a failure
   // and tell someone their number is not authorised, sending them off to fix a
   // phone when the host was simply unreachable.
-  return sendToAll([{ name: "Dhibin", phone: "918778138148", apiKey: "222" }], "test", {
+  return sendToAll([{ name: "Dhibin", phone: "919000000002", apiKey: "222" }], "test", {
     transport: "callmebot",
     fetchImpl: async () => { throw new Error("getaddrinfo ENOTFOUND api.callmebot.com"); },
   }).then((results) => {
@@ -898,8 +898,8 @@ await check("a network failure is not blamed on the recipient's phone", () => {
 
 await check("a missing key names the person it belongs to", () => {
   return sendToAll([
-    { name: "Dr Sathish", phone: "919600856806", apiKey: "111" },
-    { name: "Dhibin", phone: "918778138148", apiKey: "" },
+    { name: "Dr Colleague", phone: "919000000001", apiKey: "111" },
+    { name: "Dhibin", phone: "919000000002", apiKey: "" },
   ], "test", {
     transport: "callmebot",
     fetchImpl: async () => new Response("Message queued", { status: 200 }),
@@ -914,7 +914,7 @@ await check("no phone number is ever written into the ledger", () => {
   const ledger = { sent: [] };
   const registry = registryOf(amendment({ due: ahead(3) }));
   const [reminder] = dueReminders(registry, ledger, { now: NOW });
-  recordSent(ledger, reminder, [{ name: "Dhibin", phone: "918778138148", ok: true }]);
+  recordSent(ledger, reminder, [{ name: "Dhibin", phone: "919000000002", ok: true }]);
   const text = JSON.stringify(ledger);
   assert(!/9\d{11}/.test(text), `a phone number reached the ledger: ${text}`);
 });

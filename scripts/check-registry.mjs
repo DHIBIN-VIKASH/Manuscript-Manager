@@ -635,7 +635,7 @@ const sinceFor = (state) =>
     [{ email: "drsathishmuthu@gmail.com" }, { email: "dhibinvikash1@gmail.com" }],
     ["dhibinvikash@outlook.com"]
   );
-  check("one of us forwarding is ours", isFromOurselves("Dr Sathish Muthu <drsathishmuthu@gmail.com>", ours));
+  check("one of us forwarding is ours", isFromOurselves("Dr Colleague Muthu <drsathishmuthu@gmail.com>", ours));
   check("however the address is capitalised", isFromOurselves("<DHIbinvikash@outlook.com>", ours));
 
   // Narrow on purpose: journals and editors write from personal addresses too,
@@ -644,7 +644,7 @@ const sinceFor = (state) =>
   check("and an editor writing personally still files", !isFromOurselves("louie.philip@gmail.com", ours));
   check("and a journal's own system files", !isFromOurselves("Global Spine Journal <onbehalfof@manuscriptcentral.com>", ours));
   check("a From with no address is not ours", !isFromOurselves("Editorial Office", ours));
-  check("an address is read out of a display name", addressOf("Dr Sathish Muthu <drsathishmuthu@gmail.com>") === "drsathishmuthu@gmail.com");
+  check("an address is read out of a display name", addressOf("Dr Colleague Muthu <drsathishmuthu@gmail.com>") === "drsathishmuthu@gmail.com");
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

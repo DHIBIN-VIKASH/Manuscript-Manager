@@ -176,7 +176,6 @@ GMAIL_CLIENT_ID=xxx GMAIL_CLIENT_SECRET=yyy npm run get-refresh-token
 
 A browser window opens; **sign in with the specific Gmail account** you're minting
 the token for and approve read-only access. The script prints a `refresh_token`.
-Repeat for the second account, signing in with that account.
 
 ### 3. Add GitHub Actions secrets
 
@@ -429,8 +428,8 @@ Then add one repository secret, under **Settings → Secrets and variables →
 Actions**, named `WHATSAPP_RECIPIENTS`:
 
 ```json
-[{"name":"Dr Sathish","phone":"9600856806","apiKey":"123456"},
- {"name":"Dhibin","phone":"8778138148","apiKey":"654321"}]
+[{"name":"Dr Colleague","phone":"9000000001","apiKey":"123456"},
+ {"name":"Dhibin","phone":"9000000002","apiKey":"654321"}]
 ```
 
 Phone numbers live in the secret and never in this repository. That is not
