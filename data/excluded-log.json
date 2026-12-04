@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-09-30T12:42:52.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fw: Global Spine Journal  GSJ-25-1465",
+      "from": "DHIBIN VIKASH K P <dhibinvikash@outlook.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-07-24T06:34:02.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Nature Energy Contents: Volume 10 Number 7",
