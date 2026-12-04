@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:19:22.818Z",
+  "generatedAt": "2026-12-04T14:06:23.952Z",
   "manuscripts": [
     {
       "id": "a-patho-mechanical-classification-of-proximal-radius-fractures-predict",
@@ -153,6 +153,74 @@
       ],
       "createdAt": "2026-12-04T05:27:49.000Z",
       "updatedAt": "2026-12-04T05:27:49.000Z"
+    },
+    {
+      "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject",
+      "title": "Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory with Cortical Bone Trajectory, and Modified Cortical Bone Trajectories - analysis of 3500 lumbar vertebrae trajectories",
+      "titleNormalized": "comparative ct based bone density of traditional pedicle screw trajectory with cortical bone trajectory and modified cortical bone trajectories analysis of 3500 lumbar vertebrae trajectories",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-1465",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1465",
+          "submittedDate": "2025-09-29T13:38:01.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-09-29T13:38:01.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Your manuscript has been successfully submitted and is under consideration at Global Spine Journal.",
+              "manuscriptNumber": "GSJ-25-1465",
+              "source": {
+                "threadId": "1999aa5a8640b834",
+                "messageId": "19995b1caa0ec57d",
+                "subject": "Global Spine Journal  GSJ-25-1465",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-09-29T13:38:01.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1465",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Your manuscript has been successfully submitted and is under consideration at Global Spine Journal.",
+          "source": {
+            "threadId": "1999aa5a8640b834",
+            "messageId": "19995b1caa0ec57d",
+            "subject": "Global Spine Journal  GSJ-25-1465",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-09-29T13:38:01.000Z",
+      "updatedAt": "2025-09-29T13:38:01.000Z"
     },
     {
       "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
