@@ -20,7 +20,7 @@
  * inspector, which is where a shoulder-surfer would actually find it.
  */
 
-const PASSWORD_HASH = "dc0b78480c00611eaa15a513c3d8b4539db80e3123f6629acef92b74a90a3ec3";
+const PASSWORD_HASH = "8fbab5c3ef7bc24a0f27ebb51250e5cca78a9a74304ee451268ea4bc75e2aed5";
 const SESSION_KEY = "orgkarur.session";
 const REMEMBER_DAYS = 30;
 
