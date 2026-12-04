@@ -1,6 +1,74 @@
 {
-  "generatedAt": "2026-12-04T09:20:04.934Z",
+  "generatedAt": "2026-12-04T09:23:53.283Z",
   "manuscripts": [
+    {
+      "id": "a-patho-mechanical-classification-of-proximal-radius-fractures-predict",
+      "title": "A Patho-mechanical Classification of Proximal Radius Fractures Predicting Associated Injuries and Functional Outcomes​",
+      "titleNormalized": "a patho mechanical classification of proximal radius fractures predicting associated injuries and functional outcomes",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Indian Journal of Orthopaedics",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-08-31T19:45:31.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-08-31T19:45:31.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and submitted to Indian Journal of Orthopaedics.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a0595b11d7c7ced",
+                "messageId": "1a0595b11d7c7ced",
+                "subject": "Indian Journal of Orthopaedics - Submission Confirmation A Patho-mechanical Classification of Proximal Radius Fractures Predicting Associated Injuries and Functional Outcomes​ for co-author - [EMID:360e5860f62a52a4]",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-08-31T19:45:31.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and submitted to Indian Journal of Orthopaedics.",
+          "source": {
+            "threadId": "1a0595b11d7c7ced",
+            "messageId": "1a0595b11d7c7ced",
+            "subject": "Indian Journal of Orthopaedics - Submission Confirmation A Patho-mechanical Classification of Proximal Radius Fractures Predicting Associated Injuries and Functional Outcomes​ for co-author - [EMID:360e5860f62a52a4]",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-08-31T19:45:31.000Z",
+      "updatedAt": "2026-08-31T19:45:31.000Z"
+    },
     {
       "id": "can-bibliometric-growth-curves-forecast-the-uptake-of-medical-technolo",
       "title": "Can bibliometric growth curves forecast the uptake of medical technologies? Rolling-origin backtesting of 22 spine-technology series against a naive benchmark",
