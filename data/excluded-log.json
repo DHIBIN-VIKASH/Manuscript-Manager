@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-07-24T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Energy Contents: Volume 10 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-24T10:57:54.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Supporters eNews July 2025",
+      "from": "Cochrane Membership <no-reply@cochrane.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-27T06:25:31.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Studying AI, technology alone cannot foster humanity in students; need literature, arts: SC Judge",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-06-28T06:34:02.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Cell Research Contents: Volume 35 Number 7",
