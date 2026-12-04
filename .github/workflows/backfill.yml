@@ -33,6 +33,10 @@ on:
         description: "Messages to fetch per mailbox per month"
         required: false
         default: "1200"
+      next_ranges:
+        description: "Ranges to sweep after this one, each FROM..TO, space-separated. Each run starts the next itself."
+        required: false
+        default: ""
 
 # Deliberately the same group as the sync: the two must never write the data
 # file at once. Queuing behind each other is correct; running together is not.
@@ -43,6 +47,8 @@ concurrency:
 permissions:
   contents: write
   issues: write
+  # To start the next range in next_ranges when this one ends.
+  actions: write
 
 jobs:
   backfill:
@@ -192,6 +198,27 @@ jobs:
               sleep $((attempt * 3))
             done
           fi
+
+      # A long backfill is a chain of runs, each under the six-hour job limit.
+      # The next link is started here, on GitHub, rather than by whoever
+      # dispatched the first one -- so the chain survives nobody watching it.
+      # always(): a month that failed is reported below, but must not strand
+      # the ranges after it.
+      - name: Start the next range
+        if: always() && inputs.next_ranges != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEXT_RANGES: ${{ inputs.next_ranges }}
+        run: |
+          set -u
+          read -r first rest <<< "$NEXT_RANGES"
+          from="${first%%..*}"; to="${first##*..}"
+          echo "Starting $from to $to; then: ${rest:-nothing}"
+          gh workflow run backfill.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" \
+            -f from="$from" -f to="$to" \
+            -f classifications_per_month="${{ inputs.classifications_per_month }}" \
+            -f messages_per_month="${{ inputs.messages_per_month }}" \
+            -f next_ranges="${rest:-}"
 
       - name: Fail the run if a month was lost
         if: env.FAILED != '0'
