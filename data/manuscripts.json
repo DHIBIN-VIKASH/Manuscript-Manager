@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:41:49.303Z",
+  "generatedAt": "2026-12-04T08:52:34.921Z",
   "manuscripts": [
     {
       "id": "can-bibliometric-growth-curves-forecast-the-uptake-of-medical-technolo",
@@ -153,6 +153,74 @@
       ],
       "createdAt": "2026-12-04T02:50:31.000Z",
       "updatedAt": "2026-12-04T02:50:31.000Z"
+    },
+    {
+      "id": "is-motion-preservation-with-three-level-hybrid-cervical-surgery-achiev",
+      "title": "Is motion preservation with three-level hybrid cervical surgery achieved without compromising clinical outcomes? A systematic review and meta-analysis",
+      "titleNormalized": "is motion preservation with three level hybrid cervical surgery achieved without compromising clinical outcomes a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-2098",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-2098",
+          "submittedDate": "2025-12-31T05:44:49.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-12-31T05:44:49.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-25-2098",
+              "source": {
+                "threadId": "19b72effcb0ebea4",
+                "messageId": "19b72effcb0ebea4",
+                "subject": "Global Spine Journal  GSJ-25-2098",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-12-31T05:44:49.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-2098",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "19b72effcb0ebea4",
+            "messageId": "19b72effcb0ebea4",
+            "subject": "Global Spine Journal  GSJ-25-2098",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-12-31T05:44:49.000Z",
+      "updatedAt": "2025-12-31T05:44:49.000Z"
     },
     {
       "id": "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va",
