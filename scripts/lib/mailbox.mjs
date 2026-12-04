@@ -65,13 +65,31 @@ export function buildClient(account, env = process.env) {
     : { provider: "gmail", client: buildGmailClient(creds) };
 }
 
+/**
+ * Gmail-side filter: only mail that could be journal correspondence is ever
+ * listed, so a sync no longer downloads every newsletter and receipt in the
+ * window just to throw it away in the keyword prefilter. Reading each message
+ * costs Gmail quota and time; on a typical inbox most of a month is not
+ * journal mail at all. The terms track scripts/lib/prefilter.mjs, minus the
+ * bare words ("journal", "published", "doi") that newsletters use constantly;
+ * phrases stand in for those. Set GMAIL_QUERY_ALL=1 to list everything again.
+ */
+export const GMAIL_JOURNAL_TERMS =
+  '{manuscript manuscripts submission submissions submitted "editorial manager" scholarone ' +
+  '"peer review" reviewer reviewers revise revised revision revisions "under review" galley proofs ' +
+  'copyedit copyediting "corresponding author" "editor in chief" "decision on" accepted acceptance ' +
+  'rejected rejection "desk reject" "published online" "has been published" "your article" ' +
+  '"article is ready" "transferred to" "transfer to"}';
+
 export function fetchNewMessages({ provider, client }, { since, until, seenIds, maxResults }) {
   if (provider === "outlook") {
     return fetchOutlook(client, { since, until, seenIds, maxResults });
   }
   const before = until ? ` ${gmailDateQuery(until, "before")}` : "";
   return fetchGmail(client, {
-    query: `-in:chats -in:drafts -in:spam -in:trash ${gmailDateQuery(since)}${before}`,
+    query: `-in:chats -in:drafts -in:spam -in:trash ${gmailDateQuery(since)}${before}${
+      process.env.GMAIL_QUERY_ALL === "1" ? "" : ` ${GMAIL_JOURNAL_TERMS}`
+    }`,
     seenIds,
     maxResults,
   });
