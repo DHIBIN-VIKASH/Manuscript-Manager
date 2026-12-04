@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:06:23.952Z",
+  "generatedAt": "2026-12-04T14:56:31.589Z",
   "manuscripts": [
     {
       "id": "a-patho-mechanical-classification-of-proximal-radius-fractures-predict",
@@ -68,6 +68,74 @@
       ],
       "createdAt": "2026-08-31T19:45:31.000Z",
       "updatedAt": "2026-08-31T19:45:31.000Z"
+    },
+    {
+      "id": "bridging-recovery-and-reintegration-predictors-of-return-to-work-follo",
+      "title": "Bridging Recovery and Reintegration: Predictors of Return to Work following Spinal Cord Injury - A Systematic Review with Meta-analysis",
+      "titleNormalized": "bridging recovery and reintegration predictors of return to work following spinal cord injury a systematic review with meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-1601",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1601",
+          "submittedDate": "2025-10-19T20:09:27.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-10-19T20:09:27.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-25-1601",
+              "source": {
+                "threadId": "199fe17580a98f7e",
+                "messageId": "199fe17580a98f7e",
+                "subject": "Global Spine Journal  GSJ-25-1601",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-10-19T20:09:27.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1601",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "199fe17580a98f7e",
+            "messageId": "199fe17580a98f7e",
+            "subject": "Global Spine Journal  GSJ-25-1601",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-10-19T20:09:27.000Z",
+      "updatedAt": "2025-10-19T20:09:27.000Z"
     },
     {
       "id": "can-bibliometric-growth-curves-forecast-the-uptake-of-medical-technolo",
@@ -155,8 +223,76 @@
       "updatedAt": "2026-12-04T05:27:49.000Z"
     },
     {
+      "id": "can-the-signal-void-speak-air-normalised-vertebral-bone-quality-c-vbqa",
+      "title": "Can the Signal Void Speak? Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment",
+      "titleNormalized": "can the signal void speak air normalised vertebral bone quality c vbqair score a reproducible magnetic resonance imaging mri based biomarker for cervical bone quality assessment",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-1585",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1585",
+          "submittedDate": "2025-10-16T15:10:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-10-16T15:10:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged receipt of the newly submitted manuscript.",
+              "manuscriptNumber": "GSJ-25-1585",
+              "source": {
+                "threadId": "199ed92a2fd92a52",
+                "messageId": "199ed92a2fd92a52",
+                "subject": "Global Spine Journal  GSJ-25-1585",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-10-16T15:10:34.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1585",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt of the newly submitted manuscript.",
+          "source": {
+            "threadId": "199ed92a2fd92a52",
+            "messageId": "199ed92a2fd92a52",
+            "subject": "Global Spine Journal  GSJ-25-1585",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-10-16T15:10:34.000Z",
+      "updatedAt": "2025-10-16T15:10:34.000Z"
+    },
+    {
       "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject",
-      "title": "Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory with Cortical Bone Trajectory, and Modified Cortical Bone Trajectories - analysis of 3500 lumbar vertebrae trajectories",
+      "title": "Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory with Cortical Bone Trajectory, and Modified Cortical Bone Trajectories -  analysis of 3500 lumbar vertebrae trajectories",
       "titleNormalized": "comparative ct based bone density of traditional pedicle screw trajectory with cortical bone trajectory and modified cortical bone trajectories analysis of 3500 lumbar vertebrae trajectories",
       "bucket": "in_review",
       "needsReview": false,
@@ -196,6 +332,19 @@
                 "subject": "Global Spine Journal  GSJ-25-1465",
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
               }
+            },
+            {
+              "timestamp": "2025-10-10T18:49:17.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is currently being considered for publication.",
+              "manuscriptNumber": "GSJ-25-1465",
+              "source": {
+                "threadId": "199cf74b774199b4",
+                "messageId": "199cf74b774199b4",
+                "subject": "Global Spine Journal  GSJ-25-1465",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
             }
           ]
         }
@@ -217,10 +366,27 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2025-10-10T18:49:17.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1465",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is currently being considered for publication.",
+          "source": {
+            "threadId": "199cf74b774199b4",
+            "messageId": "199cf74b774199b4",
+            "subject": "Global Spine Journal  GSJ-25-1465",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-09-29T13:38:01.000Z",
-      "updatedAt": "2025-09-29T13:38:01.000Z"
+      "updatedAt": "2025-10-10T18:49:17.000Z"
     },
     {
       "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
@@ -289,6 +455,74 @@
       ],
       "createdAt": "2026-12-04T02:50:31.000Z",
       "updatedAt": "2026-12-04T02:50:31.000Z"
+    },
+    {
+      "id": "infrared-thermography-as-an-adjunctive-imaging-tool-in-spine-surgery-c",
+      "title": "Infrared thermography as an adjunctive imaging tool in spine surgery: Can thermal asymmetry predict symptomatic level and postoperative recovery?",
+      "titleNormalized": "infrared thermography as an adjunctive imaging tool in spine surgery can thermal asymmetry predict symptomatic level and postoperative recovery",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-1680",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1680",
+          "submittedDate": "2025-10-31T04:42:07.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-10-31T04:42:07.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-25-1680",
+              "source": {
+                "threadId": "19a3892a8269ab27",
+                "messageId": "19a3892a8269ab27",
+                "subject": "Global Spine Journal  GSJ-25-1680",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-10-31T04:42:07.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1680",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "19a3892a8269ab27",
+            "messageId": "19a3892a8269ab27",
+            "subject": "Global Spine Journal  GSJ-25-1680",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-10-31T04:42:07.000Z",
+      "updatedAt": "2025-10-31T04:42:07.000Z"
     },
     {
       "id": "is-motion-preservation-with-three-level-hybrid-cervical-surgery-achiev",
@@ -538,6 +772,74 @@
       ],
       "createdAt": "2026-12-04T01:54:29.000Z",
       "updatedAt": "2026-12-04T01:54:29.000Z"
+    },
+    {
+      "id": "the-enigma-of-culture-negative-spondylodiscitis-comparable-outcomes-de",
+      "title": "The Enigma of Culture-Negative Spondylodiscitis: Comparable Outcomes Despite Diagnostic Uncertainty – A Systematic Review and Meta-analysis",
+      "titleNormalized": "the enigma of culture negative spondylodiscitis comparable outcomes despite diagnostic uncertainty a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-1583",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1583",
+          "submittedDate": "2025-10-16T07:10:17.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-10-16T07:10:17.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration for publication.",
+              "manuscriptNumber": "GSJ-25-1583",
+              "source": {
+                "threadId": "199ebdaeb1c6d001",
+                "messageId": "199ebdaeb1c6d001",
+                "subject": "Global Spine Journal  GSJ-25-1583",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-10-16T07:10:17.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1583",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration for publication.",
+          "source": {
+            "threadId": "199ebdaeb1c6d001",
+            "messageId": "199ebdaeb1c6d001",
+            "subject": "Global Spine Journal  GSJ-25-1583",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-10-16T07:10:17.000Z",
+      "updatedAt": "2025-10-16T07:10:17.000Z"
     }
   ]
 }
