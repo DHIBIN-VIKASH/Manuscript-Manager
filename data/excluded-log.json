@@ -1,6 +1,370 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-12-01T02:28:57.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: India’s GCCs turn key testing ground for agentic AI ideas",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-01T12:07:47.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Meet the presenters for our webcast covering the new guidance on T Cells nomenclature",
+      "from": "Nature <nature@comms.nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-01T15:31:19.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Last Chance: Quantum Simulation of Strongly Correlated Fermions",
+      "from": "Physics Today Webinars <physicstoday@aipcomm.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-02T06:34:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Death & Differentiation Contents: Volume 32 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-03T06:32:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Physics Contents: Volume 7 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-03T06:34:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Photonics Contents: Volume 19 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-03T12:03:11.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Join this webcast on the 2025 Nobel Prize in Physics",
+      "from": "Nature <nature@comms.nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-03T16:04:21.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "New Microsoft Research Forum episode coming next week",
+      "from": "Microsoft Research <MSRInfo@email.microsoft.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-04T06:36:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Neuroscience Contents: Volume 28 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-04T14:30:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 04th December 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-05T06:36:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Heredity Contents: Volume 134 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-07T17:12:52.000Z",
+      "reason": "unrelated",
+      "subject": "Dysphagia Paper",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-08T14:05:45.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "New perspectives on technology-enhanced recovery",
+      "from": "Advances in Rehabilitation Science and Practice <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-08T20:03:53.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "This Week in Physics - Deciphering the Origin of Quark and Lepton Mass",
+      "from": "Physics Magazine <physics@aps.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-10T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Research Contents: Volume 35 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-10T08:04:58.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Meet the speakers for the Nobel Prize in Physics 2025 roundtable",
+      "from": "Nature <nature@comms.nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-10T17:03:21.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "NEW Research Forum video + Fellowship call for proposals extended",
+      "from": "Microsoft Research <MSRInfo@email.microsoft.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-11T15:58:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 11th December 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-12T06:38:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Microbiology Contents: Volume 24 Number 1",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-13T08:05:53.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Last chance to register for the Nobel Prize in Physics 2025 roundtable",
+      "from": "Nature <nature@comms.nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-13T16:09:45.000Z",
+      "reason": "unrelated",
+      "subject": "3-level ACDF Vs 3-level Hybrid: Methods & Results",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-13T16:16:25.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Helicobacter pylori-related gastroenterology | Contribute to the scholarly conversation",
+      "from": "Therapeutic Advances in Gastroenterology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-14T09:42:59.000Z",
+      "reason": "unrelated",
+      "subject": "Re: IRB Approval Status Update – SCOPE Study (Endoscopic Spine Surgery)",
+      "from": "Professor Jason Cheung <cheungjp@hku.hk>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-14T16:14:56.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Welcoming submissions on Helicobacter pylori-related gastroenterology",
+      "from": "Therapeutic Advances in Gastroenterology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-15T07:36:49.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Initiation of Data Collection – SCOPE Study (IEC Approved)",
+      "from": "Guna K <guna.hytech@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-15T16:01:09.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "The week in physics: AI tools from professional societies; Advising energy regulators",
+      "from": "Physics Today <PhysicsToday@aipcomm.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-15T22:04:52.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "This Week in Physics - Highlights of the Year",
+      "from": "Physics Magazine <physics@aps.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-16T02:51:00.000Z",
+      "reason": "unrelated",
+      "subject": "Re: IRB Approval Status Update – SCOPE Study (Endoscopic Spine Surgery)",
+      "from": "szesoph@gmail.com",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-16T06:32:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Nephrology Contents: Volume 22 Number 1",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-17T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Biomedical Engineering Contents: Volume 9 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-17T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Astronomy Contents: Volume 9 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-17T09:14:15.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Sathish Muthu published an article",
+      "from": "ResearchGate <no-reply@researchgatemail.net>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-17T16:06:08.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "2025 Highlights in Alzheimer's research",
+      "from": "\"Journal of Alzheimer’s Disease (JAD)\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-18T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Clinical Oncology Contents: Volume 23 Number 1",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-18T14:02:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 18th December 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-18T14:03:55.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "2025 Must-Reads: Agents, Python, LLMs, and More",
+      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-18T14:13:36.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Supporters' eNews December 2025",
+      "from": "Cochrane <no-reply@cochrane.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-19T13:09:05.000Z",
+      "reason": "predatory_solicitation",
+      "subject": "Infectious disease epidemiology and immunology | Ready to publish?",
+      "from": "\"Umair Shafique, MSc, Executive Editor\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-24T02:19:49.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Trump's AI hiring campaign draws interest from 25,000 hopefuls",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-24T07:16:06.000Z",
+      "reason": "unrelated",
+      "subject": "View Dr. Nixon Goyal’s post and your next steps",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-24T11:16:22.000Z",
+      "reason": "unrelated",
+      "subject": "View Dr. Nixon Goyal’s post and your next steps",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-25T06:34:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Systems Biology and Applications Contents: 25 Dec 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-26T11:57:18.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "PM jobs are dying",
+      "from": "Suhas Motwani <prodfolks@substack.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-27T16:40:45.000Z",
+      "reason": "unrelated",
+      "subject": "Asian Spine Journal - Account Modified in ScholarOne Manuscripts",
+      "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-27T16:41:00.000Z",
+      "reason": "unrelated",
+      "subject": "Asian Spine Journal - Account Modified in ScholarOne Manuscripts",
+      "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-27T17:48:59.000Z",
+      "reason": "unrelated",
+      "subject": "SCOPE study onepager",
+      "from": "\"Stipe Ćorluka\" <stipe@corluka.hr>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-29T05:12:35.000Z",
+      "reason": "unrelated",
+      "subject": "International Orthopaedics - Receipt of Manuscript 'Comparative Evaluation of...'",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-29T11:34:26.000Z",
+      "reason": "unrelated",
+      "subject": "Your copy of ‘World of Revision’ Notes PDF | Available for Download",
+      "from": "Team Marrow <noreply@marrowmed.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-30T06:32:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Microgravity Contents: 30 Dec 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-30T11:16:16.000Z",
+      "reason": "unrelated",
+      "subject": "Dhibin Vikash, start a conversation with your new connection, Madhan",
+      "from": "Madhan Jeyaraman via LinkedIn <invitations@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-31T05:04:48.000Z",
+      "reason": "unrelated",
+      "subject": "Academic Research Form Submitted - Metropolis MedEngage",
+      "from": "MedEngage Portal <no-reply@metropolisindia.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-31T06:32:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "International Journal of Oral Science Contents: 31 Dec 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-11-03T12:07:35.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Global Immunization insights_October2025",
@@ -1734,55 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "npj Quantum Materials Contents: 28 Nov 2025",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-30T12:42:52.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fw: Global Spine Journal  GSJ-25-1465",
-      "from": "DHIBIN VIKASH K P <dhibinvikash@outlook.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-07-24T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Energy Contents: Volume 10 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-07-24T10:57:54.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Supporters eNews July 2025",
-      "from": "Cochrane Membership <no-reply@cochrane.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-07-27T06:25:31.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI: Studying AI, technology alone cannot foster humanity in students; need literature, arts: SC Judge",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-06-28T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Research Contents: Volume 35 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-04T01:55:44.000Z",
-      "reason": "unrelated",
-      "subject": "Folder shared with you: ‘10_Manuscript_3’",
-      "from": "\"Dr Sathish Muthu (via Google Drive)\" <drive-shares-dm-noreply@google.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-04T02:24:42.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - Over a dozen Indian entities now have access to Mythos: Anthropic chief global affairs officer",
-      "from": "ET AI <newsletter@economictimesnews.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
