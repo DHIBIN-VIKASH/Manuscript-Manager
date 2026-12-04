@@ -1,4 +1,339 @@
 {
-  "generatedAt": "2026-12-04T07:01:31.879Z",
-  "manuscripts": []
+  "generatedAt": "2026-12-04T07:16:40.175Z",
+  "manuscripts": [
+    {
+      "id": "can-bibliometric-growth-curves-forecast-the-uptake-of-medical-technolo",
+      "title": "Can bibliometric growth curves forecast the uptake of medical technologies? Rolling-origin backtesting of 22 spine-technology series against a naive benchmark",
+      "titleNormalized": "can bibliometric growth curves forecast the uptake of medical technologies rolling origin backtesting of 22 spine technology series against a naive benchmark",
+      "bucket": "submissions",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": null,
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Healthcare Analytics",
+          "manuscriptNumber": "HEALTH-D-26-00805",
+          "submittedDate": "2026-12-04T05:27:38.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T05:27:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and assigned a manuscript number, confirming its submission.",
+              "manuscriptNumber": "HEALTH-D-26-00805",
+              "source": {
+                "threadId": "1a23f85ba4a765db",
+                "messageId": "1a23f85ba4a765db",
+                "subject": "Submission to Healthcare Analytics - manuscript number",
+                "from": "Healthcare Analytics <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-04T05:27:38.000Z",
+          "journal": "Healthcare Analytics",
+          "eventType": "new_submission",
+          "manuscriptNumber": "HEALTH-D-26-00805",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and assigned a manuscript number, confirming its submission.",
+          "source": {
+            "threadId": "1a23f85ba4a765db",
+            "messageId": "1a23f85ba4a765db",
+            "subject": "Submission to Healthcare Analytics - manuscript number",
+            "from": "Healthcare Analytics <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T05:27:49.000Z",
+          "journal": "Healthcare Analytics",
+          "eventType": "other",
+          "manuscriptNumber": "HEALTH-D-26-00805",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Co-author verification request for a submitted manuscript",
+          "source": {
+            "threadId": "1a23f85e8202ad7f",
+            "messageId": "1a23f85e8202ad7f",
+            "subject": "Confirm co-authorship of submission to Healthcare Analytics",
+            "from": "Healthcare Analytics <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-04T05:27:49.000Z",
+      "updatedAt": "2026-12-04T05:27:49.000Z"
+    },
+    {
+      "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
+      "title": "Does a longer wait for total knee arthroplasty worsen postoperative outcomes? A systematic review with exploratory meta-analysis",
+      "titleNormalized": "does a longer wait for total knee arthroplasty worsen postoperative outcomes a systematic review with exploratory meta analysis",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-04T02:50:31.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T02:50:31.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and the submission was acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23ef5e536c43e3",
+                "messageId": "1a23ef5e536c43e3",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-04T02:50:31.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and the submission was acknowledged.",
+          "source": {
+            "threadId": "1a23ef5e536c43e3",
+            "messageId": "1a23ef5e536c43e3",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-04T02:50:31.000Z",
+      "updatedAt": "2026-12-04T02:50:31.000Z"
+    },
+    {
+      "id": "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va",
+      "title": "Kinematic versus mechanical alignment in an Asian cohort: reported P values that cannot be reproduced and limb alignment that did not differ. Matters arising from Neo et al.",
+      "titleNormalized": "kinematic versus mechanical alignment in an asian cohort reported p values that cannot be reproduced and limb alignment that did not differ matters arising from neo et al",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Knee Surgery & Related Research",
+          "manuscriptNumber": "490079c4-d422-4dfd-9449-cbf95f6fdc02",
+          "submittedDate": "2026-12-04T02:50:41.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T02:50:41.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author during technical check to remove ethics and funding declarations within 2 days.",
+              "manuscriptNumber": "490079c4-d422-4dfd-9449-cbf95f6fdc02",
+              "source": {
+                "threadId": "1a23ef63355809e4",
+                "messageId": "1a23ef63355809e4",
+                "subject": "Re: Knee Surgery & Related Research-Amendment required",
+                "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-04T03:26:24.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T03:26:24.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23ef5e536c43e3",
+                "messageId": "1a23f16c078843e8",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-04T02:50:41.000Z",
+          "journal": "Knee Surgery & Related Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "490079c4-d422-4dfd-9449-cbf95f6fdc02",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-06T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned to the author during technical check to remove ethics and funding declarations within 2 days.",
+          "source": {
+            "threadId": "1a23ef63355809e4",
+            "messageId": "1a23ef63355809e4",
+            "subject": "Re: Knee Surgery & Related Research-Amendment required",
+            "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T03:26:24.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+          "source": {
+            "threadId": "1a23ef5e536c43e3",
+            "messageId": "1a23f16c078843e8",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-04T03:26:24.000Z",
+      "updatedAt": "2026-12-04T03:26:24.000Z"
+    },
+    {
+      "id": "late-statin-initiation-ldl-c-target-attainment-and-joint-replacement-r",
+      "title": "Late statin initiation, LDL-C target attainment and joint replacement revision: analyses that did not hold. Comment on Li et al.",
+      "titleNormalized": "late statin initiation ldl c target attainment and joint replacement revision analyses that did not hold comment on li et al",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Orthopaedic Translation",
+      "currentManuscriptNumber": "JOTr-D-26-02315",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedic Translation",
+          "manuscriptNumber": "JOTr-D-26-02315",
+          "submittedDate": "2026-12-04T01:54:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T01:54:29.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and assigned to a handling editor for initial assessment.",
+              "manuscriptNumber": "JOTr-D-26-02315",
+              "source": {
+                "threadId": "1a23ec29926b64c6",
+                "messageId": "1a23ec29926b64c6",
+                "subject": "Submission to Journal of Orthopaedic Translation - manuscript number",
+                "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-04T01:54:29.000Z",
+          "journal": "Journal of Orthopaedic Translation",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOTr-D-26-02315",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and assigned to a handling editor for initial assessment.",
+          "source": {
+            "threadId": "1a23ec29926b64c6",
+            "messageId": "1a23ec29926b64c6",
+            "subject": "Submission to Journal of Orthopaedic Translation - manuscript number",
+            "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-04T01:54:29.000Z",
+      "updatedAt": "2026-12-04T01:54:29.000Z"
+    }
+  ]
 }
