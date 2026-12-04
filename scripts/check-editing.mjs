@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url";
 import worker from "../worker/src/index.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const PASSWORD = "orgkarur2026";
+const PASSWORD = "dv2027";
 
 let chromium;
 try {
