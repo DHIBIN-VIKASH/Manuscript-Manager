@@ -644,7 +644,7 @@ Create it at **GitHub → Settings → Developer settings → Personal access to
 
 | Setting | Value |
 | --- | --- |
-| Repository access | Only `ORG-Karur-DataCenter/Manuscript-Manager` |
+| Repository access | Only `DHIBIN-VIKASH/Manuscript-Manager` |
 | Permissions | **Actions: Read and write** — nothing else |
 
 A token scoped like that can start and watch workflow runs and do nothing

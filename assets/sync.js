@@ -26,10 +26,10 @@
  */
 import { syncProxyUrl } from "./config.js";
 
-const OWNER = "ORG-Karur-DataCenter";
+const OWNER = "DHIBIN-VIKASH";
 const REPO = "Manuscript-Manager";
 const WORKFLOW = "sync-manuscripts.yml";
-const BRANCH = "main";
+const BRANCH = "claude/manuscript-tracking-app-jhj4p7";
 const TOKEN_KEY = "orgkarur.ghtoken";
 const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
 

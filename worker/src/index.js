@@ -25,7 +25,7 @@
  *   ALLOWED_ORIGIN where the dashboard is served from
  */
 
-const OWNER = "ORG-Karur-DataCenter";
+const OWNER = "DHIBIN-VIKASH";
 const REPO = "Manuscript-Manager";
 const WORKFLOW = "sync-manuscripts.yml";
 

@@ -12,5 +12,5 @@
   "remindAt": [null, 3, 1],
   "remindWhenOverdue": true,
   "ignoreOlderThanDays": 30,
-  "dashboardUrl": "https://org-karur-datacenter.github.io/Manuscript-Manager/#needs_action"
+  "dashboardUrl": "https://dhibin-vikash.github.io/Manuscript-Manager/#needs_action"
 }
