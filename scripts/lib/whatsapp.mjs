@@ -40,7 +40,7 @@ export function normalizePhone(raw, defaultCountry = "91") {
 
 /**
  * Recipients come from WHATSAPP_RECIPIENTS as JSON:
- *   [{"name":"Dr Sathish","phone":"9600856806","apiKey":"123456"}]
+ *   [{"name":"Dr Colleague","phone":"9000000001","apiKey":"123456"}]
  *
  * apiKey is per-person and only CallMeBot needs it.
  */
@@ -55,7 +55,7 @@ export function readRecipients(env = process.env) {
   } catch {
     throw new Error(
       "WHATSAPP_RECIPIENTS is not valid JSON. It should look like " +
-      '[{"name":"Dr Sathish","phone":"9600856806","apiKey":"123456"}]'
+      '[{"name":"Dr Colleague","phone":"9000000001","apiKey":"123456"}]'
     );
   }
 
