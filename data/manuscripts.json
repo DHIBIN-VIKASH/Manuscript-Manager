@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:56:31.589Z",
+  "generatedAt": "2026-12-04T15:44:16.918Z",
   "manuscripts": [
     {
       "id": "a-patho-mechanical-classification-of-proximal-radius-fractures-predict",
@@ -68,6 +68,74 @@
       ],
       "createdAt": "2026-08-31T19:45:31.000Z",
       "updatedAt": "2026-08-31T19:45:31.000Z"
+    },
+    {
+      "id": "air-normalised-vertebral-bone-quality-c-vbqair-score-a-reproducible-ma",
+      "title": "Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment",
+      "titleNormalized": "air normalised vertebral bone quality c vbqair score a reproducible magnetic resonance imaging mri based biomarker for cervical bone quality assessment",
+      "bucket": "needs_action",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Can the Signal Void Speak? Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment\" (0.93). Confirm these are different papers.",
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "European Spine Journal",
+      "currentManuscriptNumber": "a9f559eb-868c-448e-bfc2-6b5d0b67307f",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": "a9f559eb-868c-448e-bfc2-6b5d0b67307f",
+          "submittedDate": "2025-11-19T10:13:33.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-11-19T10:13:33.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the European Spine Journal following peer review.",
+              "manuscriptNumber": "a9f559eb-868c-448e-bfc2-6b5d0b67307f",
+              "source": {
+                "threadId": "19a9b9aec24c578b",
+                "messageId": "19a9b9aec24c578b",
+                "subject": "Decision on your submission to European Spine Journal",
+                "from": "European Spine Journal <robinsonarokiaraj.stanley@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-11-19T10:13:33.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "a9f559eb-868c-448e-bfc2-6b5d0b67307f",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the European Spine Journal following peer review.",
+          "source": {
+            "threadId": "19a9b9aec24c578b",
+            "messageId": "19a9b9aec24c578b",
+            "subject": "Decision on your submission to European Spine Journal",
+            "from": "European Spine Journal <robinsonarokiaraj.stanley@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-11-19T10:13:33.000Z",
+      "updatedAt": "2025-11-19T10:13:33.000Z"
     },
     {
       "id": "bridging-recovery-and-reintegration-predictors-of-return-to-work-follo",
@@ -772,6 +840,74 @@
       ],
       "createdAt": "2026-12-04T01:54:29.000Z",
       "updatedAt": "2026-12-04T01:54:29.000Z"
+    },
+    {
+      "id": "role-of-prophylactic-negative-pressure-wound-therapy-in-reducing-surgi",
+      "title": "Role of Prophylactic Negative Pressure Wound Therapy in reducing Surgical-Site Infections in Spine Surgery – A Systematic Review and Meta-analysis",
+      "titleNormalized": "role of prophylactic negative pressure wound therapy in reducing surgical site infections in spine surgery a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-1821",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1821",
+          "submittedDate": "2025-11-23T07:43:12.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-11-23T07:43:12.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is currently being considered for publication.",
+              "manuscriptNumber": "GSJ-25-1821",
+              "source": {
+                "threadId": "19aafaab6b335ee1",
+                "messageId": "19aafaab6b335ee1",
+                "subject": "Global Spine Journal  GSJ-25-1821",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-11-23T07:43:12.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1821",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is currently being considered for publication.",
+          "source": {
+            "threadId": "19aafaab6b335ee1",
+            "messageId": "19aafaab6b335ee1",
+            "subject": "Global Spine Journal  GSJ-25-1821",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-11-23T07:43:12.000Z",
+      "updatedAt": "2025-11-23T07:43:12.000Z"
     },
     {
       "id": "the-enigma-of-culture-negative-spondylodiscitis-comparable-outcomes-de",
