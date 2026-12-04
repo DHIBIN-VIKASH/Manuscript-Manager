@@ -16,12 +16,27 @@
  *
  * Prints a refresh_token — store it as the matching GitHub Actions secret
  * named in config/accounts.json (refreshTokenEnv), e.g. GMAIL_REFRESH_TOKEN_DHIBIN.
+ *
+ * To store it without ever printing it, pass the repository and secret name;
+ * the token goes to the GitHub CLI on stdin (needs `gh auth login` first):
+ *
+ *   npm run get-refresh-token -- --save owner/repo GMAIL_REFRESH_TOKEN_DHIBIN
  */
 import http from "node:http";
+import { spawnSync } from "node:child_process";
 import { google } from "googleapis";
 
 const PORT = 53682;
 const REDIRECT_URI = `http://localhost:${PORT}/oauth2callback`;
+
+// --save owner/repo SECRET_NAME: hand the token to `gh secret set` instead of
+// printing it, so it never lands on a screen, a terminal log or a chat.
+const saveAt = process.argv.indexOf("--save");
+const save = saveAt === -1 ? null : { repo: process.argv[saveAt + 1], name: process.argv[saveAt + 2] };
+if (save && (!/^[\w.-]+\/[\w.-]+$/.test(save.repo || "") || !/^[A-Z0-9_]+$/.test(save.name || ""))) {
+  console.error("Usage: --save owner/repo SECRET_NAME");
+  process.exit(1);
+}
 
 const clientId = process.env.GMAIL_CLIENT_ID;
 const clientSecret = process.env.GMAIL_CLIENT_SECRET;
@@ -75,14 +90,28 @@ const server = http.createServer(async (req, res) => {
       process.exit(1);
     }
 
-    console.log("\nRefresh token (store this as a GitHub Actions secret):\n");
-    console.log(tokens.refresh_token);
-    console.log("");
+    if (save) {
+      const r = spawnSync("gh", ["secret", "set", save.name, "--repo", save.repo], {
+        input: tokens.refresh_token,
+        stdio: ["pipe", "inherit", "inherit"],
+      });
+      if (r.status === 0) {
+        console.log(`\nSaved as ${save.name} in ${save.repo}. The token was not printed.`);
+      } else {
+        console.error(`\nCould not save it with the GitHub CLI${r.error ? ` (${r.error.message})` : ""}.`);
+        console.error("Run `gh auth login`, then run this again.");
+        process.exitCode = 1;
+      }
+    } else {
+      console.log("\nRefresh token (store this as a GitHub Actions secret):\n");
+      console.log(tokens.refresh_token);
+      console.log("");
+    }
   } catch (err) {
     console.error("Token exchange failed:", err.message);
   } finally {
     server.close();
-    process.exit(0);
+    process.exit(process.exitCode ?? 0);
   }
 });
 
