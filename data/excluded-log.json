@@ -1,6 +1,69 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-20T00:48:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Please Complete Your Open Access Article Publication Request",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-24T10:22:29.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Thank you for placing your order.",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-24T10:23:07.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Your RightsLink® Invoice for Wolters Kluwer Health, LLC APC600894688",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-24T13:04:05.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: JBJS Open Access Editorial Decision (JBJSOA-D-26-00231R3) - [EMID:47b6de3c0e085229]",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-24T13:05:54.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: JBJS Open Access Resubmission Confirmation",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-24T13:08:02.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: JBJS Open Access Manuscript Submission Confirmation (JBJSOA-D-26-00231) - [EMID:be8d45969a2fa3ec]",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T18:49:10.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Status Update Request – Manuscript CSS-26-379",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T18:49:29.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Urgent Status Inquiry – Manuscript CSS-26-253",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T18:51:38.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Follow-up on Manuscript Status – CSS-26-300",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-08-22T20:50:05.000Z",
       "reason": "forwarded_between_us",
       "subject": "[Manuscript Alert] Revision requested: Neural Correlates of Memory Consolidation",
