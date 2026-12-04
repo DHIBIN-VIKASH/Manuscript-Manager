@@ -1,6 +1,237 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-06-03T06:36:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Research Contents: Volume 35 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-04T06:40:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Immunology Contents: Volume 26 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-04T18:30:09.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Live Tomorrow: How To Win A Kaggle Competition- A Data-Centric Approach",
+      "from": "\"OpenCV.org\" <newsletter@opencv.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-05T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Heredity Contents: Volume 134 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-05T14:00:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 05th June 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-05T16:06:23.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Live Now: How To Win A Kaggle Competition- A Data-Centric Approach",
+      "from": "\"OpenCV.org\" <newsletter@opencv.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-06T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Photonics Contents: Volume 19 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-06T17:45:19.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "See OpenCV At CVPR 2025: Our Workshop, Booth, and Meetups",
+      "from": "\"OpenCV.org\" <newsletter@opencv.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-09T05:44:30.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "How can CIOs address rising geopolitical risks?",
+      "from": "Only McKinsey Perspectives <publishing@email.mckinsey.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-10T05:13:00.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What are the fashion industry’s biggest themes in 2025?",
+      "from": "Only McKinsey Perspectives <publishing@email.mckinsey.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-10T06:32:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Physics Contents: Volume 7 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-11T16:31:32.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Resending: See OpenCV At CVPR 2025: Our Workshop, Booth, and Meetups",
+      "from": "\"OpenCV.org\" <newsletter@opencv.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-13T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Death & Differentiation Contents: Volume 32 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-13T15:43:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Quantum Geometry in Condensed Matter: Fundamentals and Applications – Now Open for Submissions!",
+      "from": "Applied Physics Letters <journals@aip-info.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-13T16:04:23.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Is it wrong to use AI in my job application?",
+      "from": "\"Nature Briefing: Careers\" <careersbriefing@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-17T06:38:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Microbiology Contents: Volume 23 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-18T06:42:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Structural & Molecular Biology Contents: Volume 32 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-18T06:46:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Cell Biology Contents: Volume 27 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-19T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Biomedical Engineering Contents: Volume 9 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-19T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Aging Contents: Volume 5 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-19T11:28:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 19th June 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-20T06:34:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Nephrology Contents: Volume 21 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-24T06:34:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Microgravity Contents: 24 Jun 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-24T06:44:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Human Behaviour Contents: Volume 9 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-24T06:48:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Clinical Oncology Contents: Volume 22 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-25T06:32:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "International Journal of Oral Science Contents: 25 Jun 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-25T06:36:05.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Science of Learning Contents: 25 Jun 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-25T06:36:05.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Quantum Information Contents: 25 Jun 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-25T06:38:05.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Energy Contents: Volume 10 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-26T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Systems Biology and Applications Contents: 26 Jun 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-26T12:30:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 26th June 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-27T06:34:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Quantum Materials Contents: 27 Jun 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-06-27T15:03:23.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What we lose when we use AI for peer review",
+      "from": "\"Nature Briefing: Careers\" <careersbriefing@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-03T11:56:41.000Z",
       "reason": "forwarded_between_us",
       "subject": "Re: Urgent Status Inquiry – Manuscript CSS-26-253",
