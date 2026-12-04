@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-06-29T17:54:01.000Z",
+      "reason": "unrelated",
+      "subject": "Re: AAOS Abstract",
+      "from": "\"Hinojosa, Peyton N\" <pnhinojo@uab.edu>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-06-30T04:08:33.000Z",
+      "reason": "unrelated",
+      "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
+      "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-06-30T05:18:02.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Track your recent Co-Authored submission to The Lancet Healthy Longevity",
+      "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-06-30T06:32:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Microgravity Contents: 30 Jun 2026",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-05-29T06:40:01.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Heredity Contents: Volume 135 Number 5",
@@ -2070,34 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "🍏 Apple’s AI Comeback: Lifelike Siri, Smart Displays and Robots",
       "from": "Generative AI via LinkedIn <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-16T13:46:45.000Z",
-      "reason": "unrelated",
-      "subject": "Almost There! Unlock Free Perplexity Pro for Students",
-      "from": "SheerID Verification <Verify@sheerid.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-16T13:58:53.000Z",
-      "reason": "unrelated",
-      "subject": "Almost There! Unlock Free Perplexity Pro for Students",
-      "from": "SheerID Verification <Verify@sheerid.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-19T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Biomedical Engineering Contents: Volume 9 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-19T06:34:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Nephrology Contents: Volume 21 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:25:40.946Z",
+  "generatedAt": "2026-12-04T19:37:28.332Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -166,6 +166,74 @@
       ],
       "createdAt": "2026-08-31T19:45:31.000Z",
       "updatedAt": "2026-08-31T19:45:31.000Z"
+    },
+    {
+      "id": "aaos-lumbar-obesity-abstract",
+      "title": "AAOS Lumbar Obesity abstract",
+      "titleNormalized": "aaos lumbar obesity abstract",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "AAOS",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "AAOS",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-06-28T21:52:14.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-06-28T21:52:14.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "An author followed up asking the recipient to complete a disclosure form for their submitted AAOS abstract by July 1st.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f146c6c89ce5c3",
+                "messageId": "19f103802fe8cea5",
+                "subject": "Re: AAOS Abstract",
+                "from": "\"Hinojosa, Peyton N\" <pnhinojo@uab.edu>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-06-28T21:52:14.000Z",
+          "journal": "AAOS",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "An author followed up asking the recipient to complete a disclosure form for their submitted AAOS abstract by July 1st.",
+          "source": {
+            "threadId": "19f146c6c89ce5c3",
+            "messageId": "19f103802fe8cea5",
+            "subject": "Re: AAOS Abstract",
+            "from": "\"Hinojosa, Peyton N\" <pnhinojo@uab.edu>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-06-28T21:52:14.000Z",
+      "updatedAt": "2026-06-28T21:52:14.000Z"
     },
     {
       "id": "aggressive-lesions-of-the-c2-vertebra-a-systematic-review-of-tumour-bi",
@@ -1495,6 +1563,78 @@
       "updatedAt": "2026-02-19T05:41:16.000Z"
     },
     {
+      "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
+      "title": "Does Obesity really worsen Outcomes after Cervical Spine Surgery, or is there an Obesity Paradox? A Systematic Review & Meta-analysis",
+      "titleNormalized": "does obesity really worsen outcomes after cervical spine surgery or is there an obesity paradox a systematic review and meta analysis",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Clinical Spine Surgery",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-07-13T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Clinical Spine Surgery",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-06-29T01:52:04.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-06-29T01:52:04.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The journal returned the submission to the author for formatting corrections before it can be processed further.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f1113947c4c57b",
+                "messageId": "19f1113947c4c57b",
+                "subject": "Fwd: Please make changes to your Clinical Spine Surgery submission",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-06-29T01:52:04.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": null,
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-07-13T18:29:59.999Z",
+            "source": "stated",
+            "basis": "14 days from the email"
+          },
+          "note": "The journal returned the submission to the author for formatting corrections before it can be processed further.",
+          "source": {
+            "threadId": "19f1113947c4c57b",
+            "messageId": "19f1113947c4c57b",
+            "subject": "Fwd: Please make changes to your Clinical Spine Surgery submission",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-06-29T01:52:04.000Z",
+      "updatedAt": "2026-06-29T01:52:04.000Z"
+    },
+    {
       "id": "does-substance-use-shape-the-recovery-and-long-term-outcomes-after-spi",
       "title": "Does Substance Use shape the recovery and long-term outcomes after Spinal Cord Injury (SCI)? A systematic review and meta-analytic exploration of the spectrum of substance use disorder (SUD) in SCI patients",
       "titleNormalized": "does substance use shape the recovery and long term outcomes after spinal cord injury sci a systematic review and meta analytic exploration of the spectrum of substance use disorder sud in sci patients",
@@ -2511,6 +2651,78 @@
       ],
       "createdAt": "2025-11-23T07:43:12.000Z",
       "updatedAt": "2026-02-09T08:55:24.000Z"
+    },
+    {
+      "id": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
+      "title": "Substance use as a neglected mental health priority after spinal cord injury (SCI): a systematic review and meta-analysis of prevalence, psychosocial burden, and implications for integrated mental health services",
+      "titleNormalized": "substance use as a neglected mental health priority after spinal cord injury sci a systematic review and meta analysis of prevalence psychosocial burden and implications for integrated mental health services",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "International Journal of Mental Health Systems",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-07-01T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": "https://submission.springernature.com/submission/1a1825d4-1e4e-47b3-9bec-731b77d96e00",
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "International Journal of Mental Health Systems",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-06-28T16:15:09.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": "https://submission.springernature.com/submission/1a1825d4-1e4e-47b3-9bec-731b77d96e00",
+          "statusHistory": [
+            {
+              "timestamp": "2026-06-28T16:15:09.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The publisher sent a final reminder to complete and submit required amendments for a pending submission within 3 days.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f0ed19119cd659",
+                "messageId": "19f0f03673029c36",
+                "subject": "Fwd: Final reminder about your submission, \"Substance use as a neglected mental health priority after spinal cord injury (SCI): a systematic review and meta-analysis of prevalence, psychosocial burden, and implications for integrated mental health services\"",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-06-28T16:15:09.000Z",
+          "journal": "International Journal of Mental Health Systems",
+          "eventType": "sent_back",
+          "manuscriptNumber": null,
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-07-01T18:29:59.999Z",
+            "source": "stated",
+            "basis": "3 days from the email"
+          },
+          "note": "The publisher sent a final reminder to complete and submit required amendments for a pending submission within 3 days.",
+          "source": {
+            "threadId": "19f0ed19119cd659",
+            "messageId": "19f0f03673029c36",
+            "subject": "Fwd: Final reminder about your submission, \"Substance use as a neglected mental health priority after spinal cord injury (SCI): a systematic review and meta-analysis of prevalence, psychosocial burden, and implications for integrated mental health services\"",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-06-28T16:15:09.000Z",
+      "updatedAt": "2026-06-28T16:15:09.000Z"
     },
     {
       "id": "the-enigma-of-culture-negative-spondylodiscitis-comparable-outcomes-de",
