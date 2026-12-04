@@ -75,6 +75,13 @@ jobs:
           CLASSIFIER_PROVIDERS: groq,gemini-3.7-flash
           MAX_CLASSIFICATIONS_PER_RUN: ${{ inputs.classifications_per_month }}
           MAX_MESSAGES_PER_RUN: ${{ inputs.messages_per_month }}
+          # A backfill reads hundreds of messages back to back, and Gmail's
+          # per-user quota is a per-minute bucket -- shared with any other
+          # project reading the same inbox. Read slower than the hourly sync,
+          # and keep retrying long enough (backoff doubles to a 60s cap) for
+          # the bucket to refill, rather than losing the month after 15s.
+          GMAIL_PACING_MS: "400"
+          GMAIL_MAX_ATTEMPTS: "9"
         run: |
           set -u
           git config user.name "manuscript-tracker-bot"
