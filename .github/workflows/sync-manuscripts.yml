@@ -84,6 +84,10 @@ jobs:
           # per message (attemptsPerProvider is 2, behind a 2.5s pacer)
           # before the chain fell through to a provider that works.
           # Its key can stay set; add it back here if quota appears.
+          # The provider id stays "gemini-3.7-flash"; the model behind it is
+          # set here. gemini-3.7-flash itself is not offered to this key, so
+          # every Gemini call failed and Groq carried the whole load alone.
+          GEMINI_MODEL: gemini-3.5-flash
           CLASSIFIER_PROVIDERS: groq,gemini-3.7-flash
           # The backfill is done, so both inboxes now see only new mail — a
           # handful per run. Anything over this is deferred, never dropped.

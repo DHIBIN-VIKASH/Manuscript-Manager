@@ -88,6 +88,10 @@ jobs:
           # gemini-2.5-flash last: its free quota is separate from the other two,
           # so a backlog gets a third day's allowance rather than stopping when
           # the first two are spent.
+          # The provider id stays "gemini-3.7-flash"; the model behind it is
+          # set here. gemini-3.7-flash itself is not offered to this key, so
+          # every Gemini call failed and Groq carried the whole load alone.
+          GEMINI_MODEL: gemini-3.5-flash
           CLASSIFIER_PROVIDERS: groq,gemini-3.7-flash,gemini-2.5-flash
           MAX_CLASSIFICATIONS_PER_RUN: ${{ inputs.classifications_per_month || '60' }}
           MAX_MESSAGES_PER_RUN: ${{ inputs.messages_per_month || '1500' }}
