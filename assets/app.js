@@ -47,7 +47,7 @@ const BUCKET_HINTS = {
   in_review: "With the journal — submitted, under peer review, or accepted and awaiting publication. Submissions and review are one section: not every journal acknowledges a submission, and none writes to say a paper reached an editor, so separating them sorted papers by their journal's mail habits rather than by where they stood.",
   published: "Published, with DOI and article link where available.",
   review: "Emails the classifier would not guess at. Nothing here has been filed on a guess — check each one and correct the record.",
-  journals: "Every journal this group has submitted to, and what happened at each. Open one to see its papers and where each stands with that journal — not where the paper is now, which may be somewhere else entirely.",
+  journals: "Every journal I have submitted to, and what happened at each. Open one to see its papers and where each stands with that journal — not where the paper is now, which may be somewhere else entirely.",
 };
 
 const NEEDS_ACTION_REASON = {
