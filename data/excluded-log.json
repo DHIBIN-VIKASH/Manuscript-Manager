@@ -1,6 +1,62 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-11-30T09:10:33.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Explore your Open Access publishing options",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T09:10:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Explore your Open Access publishing options",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T12:58:06.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "It's time to establish your role in the field of digital healthcare",
+      "from": "DIGITAL HEALTH <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T16:24:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What’s Trending in Neurology – November 2026",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T18:18:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Submit your paper | Make an impact in your field",
+      "from": "Canadian Association of Radiologists Journal <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T19:02:32.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration",
+      "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T19:07:32.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration for Foot and Ankle Surgery",
+      "from": "Foot and Ankle Surgery <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-11-30T19:07:32.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration for Foot and Ankle Surgery",
+      "from": "Foot and Ankle Surgery <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-06-29T17:54:01.000Z",
       "reason": "unrelated",
       "subject": "Re: AAOS Abstract",
@@ -2042,62 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature Reviews Microbiology Contents: Volume 23 Number 9",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-13T13:04:21.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "How gait retraining could help your knees",
-      "from": "Stanford Report <noreply@stanford.edu>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-14T10:29:08.000Z",
-      "reason": "unrelated",
-      "subject": "Autumn Awaits! Launch Your Graduate Education",
-      "from": "Stanford University <no-reply@m.mail.coursera.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-14T16:06:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 14th August 2025",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-14T17:18:01.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "The submission deadline for the NVIDIA Academic Grant Program is approaching!",
-      "from": "NVIDIA <news@nvidia.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-14T23:24:52.000Z",
-      "reason": "unrelated",
-      "subject": "Important updates in Gemini Apps",
-      "from": "Google Gemini <google-gemini-noreply@google.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-15T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Aging Contents: Volume 5 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-15T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Photonics Contents: Volume 19 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-15T19:08:42.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "🍏 Apple’s AI Comeback: Lifelike Siri, Smart Displays and Robots",
-      "from": "Generative AI via LinkedIn <newsletters-noreply@linkedin.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
