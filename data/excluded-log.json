@@ -1,6 +1,293 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-07-01T05:08:46.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Siemens recruits artificial intelligence expert from Amazon",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-01T18:18:18.000Z",
+      "reason": "unrelated",
+      "subject": "Never procrastinate again",
+      "from": "Rian Doris <riandoris@flowstate.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-02T05:02:34.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Defeat of a ten year ban on state AI laws is a blow to tech industry",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-02T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Heredity Contents: Volume 134 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-02T22:10:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Important Update: Machine Learning Specialization Changes",
+      "from": "\"Introduction to Machine Learning: Supervised Learning\" <no-reply@t.mail.coursera.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-03T13:09:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "June Must-Reads: AI Agents, Dashboards, and More",
+      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-03T13:22:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 03rd July 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-04T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Photonics Contents: Volume 19 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-04T15:04:17.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Why US researchers should consider alternative careers",
+      "from": "\"Nature Briefing: Careers\" <careersbriefing@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-07T05:03:32.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Here is how AI can help to understand gut bacteria",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-08T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Physics Contents: Volume 7 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-10T13:08:25.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Worried About AI? Use It to Your Advantage",
+      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-10T14:06:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 10th July 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-12T05:02:12.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Google to pay $2.4 billion in deal to license tech of Windsurf: Report",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-15T12:14:36.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Special issue - 2024 WHO/UNICEF estimates of national immunization coverage_July 2025",
+      "from": "\"Immunization, Vaccines and Biologicals\" <globalimmunnews@campaign.who.int>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-16T06:38:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Microbiology Contents: Volume 23 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-16T06:40:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Physics Contents: Volume 21 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-17T05:16:09.000Z",
+      "reason": "unrelated",
+      "subject": "Dhibin Vikash, start a conversation with your new connection, Dharmaraj",
+      "from": "Dharmaraj T B via LinkedIn <invitations@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-17T10:24:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 17th July 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-17T13:50:37.000Z",
+      "reason": "unrelated",
+      "subject": "Your student status has been verified",
+      "from": "SheerID Verification <Verify@sheerid.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-18T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Aging Contents: Volume 5 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-18T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Biomedical Engineering Contents: Volume 9 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-18T06:38:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Cell Biology Contents: Volume 27 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-18T14:31:41.000Z",
+      "reason": "unrelated",
+      "subject": "IIT Madras BS in Data Science Programme just shared: We’ve crossed 60,000 followers on LinkedIn Today!!🔥\n\nThank you to each one of… 📢",
+      "from": "LinkedIn <updates-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-19T05:00:45.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Perplexity in talks with phone makers to pre-install Comet AI mobile browser on devices",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-19T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Astronomy Contents: Volume 9 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-20T05:00:37.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Uttar Pradesh state assembly to be first with AI review of legislative performance",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-21T05:00:43.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Jensen Huang, AI visionary in a leather jacket",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-22T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Nephrology Contents: Volume 21 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-23T06:42:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Death & Differentiation Contents: Volume 32 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-23T06:44:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Clinical Oncology Contents: Volume 22 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-24T04:03:33.000Z",
+      "reason": "unrelated",
+      "subject": "Your July update: Agent Mode for Gemini in Android Studio, the enhanced webstatus.dev and major updates to Gemini Code Assist.",
+      "from": "Google Developer Program <googledev-noreply@google.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-24T12:46:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 24th July 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-25T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Quantum Materials Contents: 25 Jul 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-25T15:00:53.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "I think I’ve spotted misconduct in a paper. Now what?",
+      "from": "\"Nature Briefing: Careers\" <careersbriefing@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-26T06:36:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Research Contents: Volume 35 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-30T06:36:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Quantum Information Contents: 30 Jul 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-30T06:36:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Science of Learning Contents: 30 Jul 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-31T06:34:05.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Systems Biology and Applications Contents: 31 Jul 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-31T06:46:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Gene Therapy Contents: Volume 32 Number 4",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-07-31T13:02:38.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "☀️July Must-Reads: Scalable AI, Career Insights, and More",
+      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-06-03T06:36:03.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Cell Research Contents: Volume 35 Number 6",
