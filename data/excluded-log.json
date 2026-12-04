@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-06-28T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Research Contents: Volume 35 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-04T01:55:44.000Z",
       "reason": "unrelated",
       "subject": "Folder shared with you: ‘10_Manuscript_3’",
