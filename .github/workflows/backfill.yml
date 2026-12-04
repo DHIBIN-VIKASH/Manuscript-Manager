@@ -15,6 +15,13 @@ name: Backfill a date range
 #
 # It commits after every month, so a failure in April keeps February and March.
 on:
+  # Once a day, after the free classifier quotas reset (Gemini's at midnight
+  # Pacific), sweep the whole tracked history again. Mail already decided is
+  # skipped by id, so each day only spends quota on what an earlier run had to
+  # defer -- a backlog bigger than one day's quota drains on its own. Once
+  # nothing is left deferred, a run costs a few minutes of Gmail listing.
+  schedule:
+    - cron: "41 8 * * *"
   workflow_dispatch:
     inputs:
       from:
@@ -78,9 +85,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          CLASSIFIER_PROVIDERS: groq,gemini-3.7-flash
-          MAX_CLASSIFICATIONS_PER_RUN: ${{ inputs.classifications_per_month }}
-          MAX_MESSAGES_PER_RUN: ${{ inputs.messages_per_month }}
+          # gemini-2.5-flash last: its free quota is separate from the other two,
+          # so a backlog gets a third day's allowance rather than stopping when
+          # the first two are spent.
+          CLASSIFIER_PROVIDERS: groq,gemini-3.7-flash,gemini-2.5-flash
+          MAX_CLASSIFICATIONS_PER_RUN: ${{ inputs.classifications_per_month || '60' }}
+          MAX_MESSAGES_PER_RUN: ${{ inputs.messages_per_month || '1500' }}
           # A backfill reads hundreds of messages back to back, and Gmail's
           # per-user quota is a per-minute bucket -- shared with any other
           # project reading the same inbox. Read slower than the hourly sync,
@@ -93,8 +103,10 @@ jobs:
           git config user.name "manuscript-tracker-bot"
           git config user.email "actions@users.noreply.github.com"
 
-          CURSOR="${{ inputs.from }}"
+          # A scheduled run has no inputs: it covers the whole tracked history.
+          CURSOR="${{ inputs.from || '2025-06-01' }}"
           FINAL="${{ inputs.to }}"
+          [ -n "$FINAL" ] || FINAL=$(date -u -d tomorrow +%Y-%m-%d)
           swept=0
           failed=0
           # A month whose mail was deferred rather than read. It exits 0 and

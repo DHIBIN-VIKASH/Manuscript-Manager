@@ -333,7 +333,10 @@ async function main() {
             consecutiveRateLimits++;
           }
           console.error(
-            `Providers unavailable for message ${msg.id}; deferring without penalty.`
+            `Providers unavailable for message ${msg.id}; deferring without penalty. ` +
+              // Which wall each provider hit -- without it a spent quota, a bad
+              // key and a retired model all look the same in the log.
+              `(${String(err.message || "").slice(0, 400)})`
           );
           defer(msg);
           continue;
