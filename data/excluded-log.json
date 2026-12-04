@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-01-21T07:00:15.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Request to present the Research Idea on 22nd Jan at 4.15 to 4.30",
+      "from": "DHIBIN VIKASH K P <dhibinvikash@outlook.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-11-28T06:34:03.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "npj Quantum Materials Contents: 28 Nov 2025",
