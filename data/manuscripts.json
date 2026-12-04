@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:55:28.030Z",
+  "generatedAt": "2026-12-04T19:13:33.096Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -177,9 +177,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-26-0330",
-      "currentStatus": "Submitted",
+      "currentJournal": "European Spine Journal",
+      "currentManuscriptNumber": "3eebce91-e9f6-4bef-a838-ef5cd14497df",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -211,6 +211,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": "3eebce91-e9f6-4bef-a838-ef5cd14497df",
+          "submittedDate": "2026-03-28T20:45:53.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-03-28T20:45:53.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the European Spine Journal due to major issues with the study's groupings.",
+              "manuscriptNumber": "3eebce91-e9f6-4bef-a838-ef5cd14497df",
+              "source": {
+                "threadId": "19d363233227c731",
+                "messageId": "19d363233227c731",
+                "subject": "Decision on your submission to European Spine Journal",
+                "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -230,10 +254,27 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-03-28T20:45:53.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "3eebce91-e9f6-4bef-a838-ef5cd14497df",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the European Spine Journal due to major issues with the study's groupings.",
+          "source": {
+            "threadId": "19d363233227c731",
+            "messageId": "19d363233227c731",
+            "subject": "Decision on your submission to European Spine Journal",
+            "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-02-19T14:34:06.000Z",
-      "updatedAt": "2026-02-19T14:34:06.000Z"
+      "updatedAt": "2026-03-28T20:45:53.000Z"
     },
     {
       "id": "air-normalised-vertebral-bone-quality-c-vbqair-score-a-reproducible-ma",
@@ -2475,15 +2516,15 @@
       "id": "the-enigma-of-culture-negative-spondylodiscitis-comparable-outcomes-de",
       "title": "The Enigma of Culture-Negative Spondylodiscitis: Comparable Outcomes Despite Diagnostic Uncertainty – A Systematic Review and Meta-analysis",
       "titleNormalized": "the enigma of culture negative spondylodiscitis comparable outcomes despite diagnostic uncertainty a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-25-1583.R2",
-      "currentStatus": "Submitted",
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
+      "currentJournal": "European Spine Journal",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Revision requested",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2541,6 +2582,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-03-29T15:28:38.000Z",
+          "outcome": "active",
+          "status": "revision_requested",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-03-29T15:28:38.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The corresponding author was asked to revise the manuscript, and contributing authors were notified to check their details.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19d3a361c0f54232",
+                "messageId": "19d3a361c0f54232",
+                "subject": "European Spine Journal: Decision on \"The Enigma of Culture-Negative Spondylodiscitis: Comparable Outcomes Despite Diagnostic Uncertainty – A Systematic Review and Meta-analysis\"",
+                "from": "European Spine Journal <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -2594,10 +2659,27 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-03-29T15:28:38.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The corresponding author was asked to revise the manuscript, and contributing authors were notified to check their details.",
+          "source": {
+            "threadId": "19d3a361c0f54232",
+            "messageId": "19d3a361c0f54232",
+            "subject": "European Spine Journal: Decision on \"The Enigma of Culture-Negative Spondylodiscitis: Comparable Outcomes Despite Diagnostic Uncertainty – A Systematic Review and Meta-analysis\"",
+            "from": "European Spine Journal <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-10-16T07:10:17.000Z",
-      "updatedAt": "2026-01-15T06:16:25.000Z"
+      "updatedAt": "2026-03-29T15:28:38.000Z"
     }
   ]
 }

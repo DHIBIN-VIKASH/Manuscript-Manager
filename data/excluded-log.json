@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-03-26T23:19:27.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Is your research ready to be published?",
+      "from": "Sage Author Support <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-03-27T06:38:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Energy Contents: Volume 11 Number 3",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-03-31T06:34:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Microgravity Contents: 31 Mar 2026",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-03-31T14:37:20.000Z",
+      "reason": "unrelated",
+      "subject": "Koita Foundation just shared: We are Hiring!\n\nWe have exciting opportunities both in NGO Transformation and… 📢",
+      "from": "LinkedIn <updates-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-02-06T21:00:08.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Read the February issue today",
@@ -2070,34 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "🏆 NEET-PG’25 Toppers are Marrow Plan C students",
       "from": "Team Marrow <noreply@marrowmed.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-22T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Energy Contents: Volume 10 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-26T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Microgravity Contents: 26 Aug 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-27T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "International Journal of Oral Science Contents: 27 Aug 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-27T06:36:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Quantum Information Contents: 27 Aug 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
