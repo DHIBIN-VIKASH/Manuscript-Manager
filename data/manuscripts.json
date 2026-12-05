@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:30:52.392Z",
+  "generatedAt": "2026-12-05T15:38:18.858Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -185,17 +185,17 @@
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
       "title": "A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation",
       "titleNormalized": "a locally executed agentic ai framework for deduplication screening and structured data extraction in spine surgery systematic reviews a prisma traice compliant evaluation",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation Running Title: Agentic AI in Systematic Reviews\" (0.98). Confirm these are different papers.",
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "JBJS Open Access",
       "currentManuscriptNumber": "JBJSOA-D-26-00102R2",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-07-07T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -228,10 +228,10 @@
         },
         {
           "journal": "JBJS Open Access",
-          "manuscriptNumber": "JBJSOA-D-26-00102",
+          "manuscriptNumber": "JBJSOA-D-26-00102R2",
           "submittedDate": "2026-06-30T00:47:46.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -284,6 +284,19 @@
                 "threadId": "19f15ff12db7ccad",
                 "messageId": "19f15ff12db7ccad",
                 "subject": "Fwd: Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00102R2) - [EMID:9397c478aff39afc]",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-06T14:18:55.000Z",
+              "eventType": "accepted",
+              "revisionRound": 2,
+              "note": "The manuscript was accepted and sent to copy editors for preparation of online publication.",
+              "manuscriptNumber": "JBJSOA-D-26-00102R2",
+              "source": {
+                "threadId": "19f37cbdcdc2c5e8",
+                "messageId": "19f37cbdcdc2c5e8",
+                "subject": "Fwd: JBJS Open Access Editorial Decision (JBJSOA-D-26-00102R2) - [EMID:bf8c7c82c795d0bb]",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             }
@@ -391,10 +404,27 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-06T14:18:55.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "accepted",
+          "manuscriptNumber": "JBJSOA-D-26-00102R2",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": 2,
+          "deadline": null,
+          "note": "The manuscript was accepted and sent to copy editors for preparation of online publication.",
+          "source": {
+            "threadId": "19f37cbdcdc2c5e8",
+            "messageId": "19f37cbdcdc2c5e8",
+            "subject": "Fwd: JBJS Open Access Editorial Decision (JBJSOA-D-26-00102R2) - [EMID:bf8c7c82c795d0bb]",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-03-12T11:59:46.000Z",
-      "updatedAt": "2026-06-30T00:47:46.000Z"
+      "updatedAt": "2026-07-06T14:18:55.000Z"
     },
     {
       "id": "a-patho-mechanical-classification-of-proximal-radius-fractures-predict",
@@ -931,6 +961,240 @@
       "updatedAt": "2026-04-18T04:41:42.000Z"
     },
     {
+      "id": "are-health-inequalities-between-india-s-states-narrowing-a-robustness-",
+      "title": "Are health inequalities between India’s states narrowing? A robustness-tested analysis of ten conditions, 1990–2023",
+      "titleNormalized": "are health inequalities between india s states narrowing a robustness tested analysis of ten conditions 1990 2023",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The International Journal of Health Planning and Management",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "The International Journal of Health Planning and Management",
+          "manuscriptNumber": "6288522",
+          "submittedDate": "2026-07-31T20:17:33.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-29T12:59:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged receipt and successful submission of a new manuscript.",
+              "manuscriptNumber": "6288522",
+              "source": {
+                "threadId": "19fb436734576dd4",
+                "messageId": "19fadf59394bc9c7",
+                "subject": "Manuscript submitted to The International Journal of Health Planning and Management",
+                "from": "The International Journal of Health Planning and Management <hpm@wiley.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-31T06:17:03.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to draft so the author can add required author details and a cover letter theme.",
+              "manuscriptNumber": "6288522",
+              "source": {
+                "threadId": "19fb6d1aefdef187",
+                "messageId": "19fb6d1aefdef187",
+                "subject": "Manuscript returned to draft: 6288522",
+                "from": "The International Journal of Health Planning and Management <hpm@wiley.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-31T20:17:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed successful receipt and submission of the author's manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19fb9d32e2308169",
+                "messageId": "19fb9d32e2308169",
+                "subject": "Manuscript submitted to The International Journal of Health Planning and Management",
+                "from": "The International Journal of Health Planning and Management <no-reply@researchexchange.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-29T12:59:40.000Z",
+          "journal": "The International Journal of Health Planning and Management",
+          "eventType": "new_submission",
+          "manuscriptNumber": "6288522",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt and successful submission of a new manuscript.",
+          "source": {
+            "threadId": "19fb436734576dd4",
+            "messageId": "19fadf59394bc9c7",
+            "subject": "Manuscript submitted to The International Journal of Health Planning and Management",
+            "from": "The International Journal of Health Planning and Management <hpm@wiley.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-31T06:17:03.000Z",
+          "journal": "The International Journal of Health Planning and Management",
+          "eventType": "sent_back",
+          "manuscriptNumber": "6288522",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-08-07T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned to draft so the author can add required author details and a cover letter theme.",
+          "source": {
+            "threadId": "19fb6d1aefdef187",
+            "messageId": "19fb6d1aefdef187",
+            "subject": "Manuscript returned to draft: 6288522",
+            "from": "The International Journal of Health Planning and Management <hpm@wiley.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-31T20:17:33.000Z",
+          "journal": "The International Journal of Health Planning and Management",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed successful receipt and submission of the author's manuscript.",
+          "source": {
+            "threadId": "19fb9d32e2308169",
+            "messageId": "19fb9d32e2308169",
+            "subject": "Manuscript submitted to The International Journal of Health Planning and Management",
+            "from": "The International Journal of Health Planning and Management <no-reply@researchexchange.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-31T20:17:33.000Z",
+      "updatedAt": "2026-07-31T20:17:33.000Z"
+    },
+    {
+      "id": "beyond-body-mass-index-obesity-and-adult-spinal-deformity-surgery-sepa",
+      "title": "Beyond Body Mass Index: Obesity and Adult Spinal Deformity Surgery – Separating perception from evidence: A systematic review and meta-analysis",
+      "titleNormalized": "beyond body mass index obesity and adult spinal deformity surgery separating perception from evidence a systematic review and meta analysis",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Clinical Spine Surgery",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-08-14T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Clinical Spine Surgery",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-31T02:11:22.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-26T17:41:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requested authorship and copyright verification for a submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f9f849915b99cf",
+                "messageId": "19f9f849915b99cf",
+                "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:8aeee56c6cdee8f1]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-31T02:11:22.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The journal returned the submission requiring formatting updates and missing files within 14 days.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19fb5f0c015f81c9",
+                "messageId": "19fb5f0c015f81c9",
+                "subject": "Fwd: Please make changes to your Clinical Spine Surgery submission",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-26T17:41:34.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requested authorship and copyright verification for a submitted manuscript.",
+          "source": {
+            "threadId": "19f9f849915b99cf",
+            "messageId": "19f9f849915b99cf",
+            "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:8aeee56c6cdee8f1]",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-31T02:11:22.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": null,
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-08-14T18:29:59.999Z",
+            "source": "stated",
+            "basis": "14 days from the email"
+          },
+          "note": "The journal returned the submission requiring formatting updates and missing files within 14 days.",
+          "source": {
+            "threadId": "19fb5f0c015f81c9",
+            "messageId": "19fb5f0c015f81c9",
+            "subject": "Fwd: Please make changes to your Clinical Spine Surgery submission",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-31T02:11:22.000Z",
+      "updatedAt": "2026-07-31T02:11:22.000Z"
+    },
+    {
       "id": "bridging-recovery-and-reintegration-predictors-of-return-to-work-follo",
       "title": "Bridging Recovery and Reintegration: Predictors of Return to Work following Spinal Cord Injury - A Systematic Review with Meta-analysis",
       "titleNormalized": "bridging recovery and reintegration predictors of return to work following spinal cord injury a systematic review with meta analysis",
@@ -1193,6 +1457,19 @@
                 "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:132783cebb0308bc]",
                 "from": "Clinical Spine Surgery <em@editorialmanager.com>"
               }
+            },
+            {
+              "timestamp": "2026-07-06T17:14:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient was asked to verify their authorship and copyright for a new manuscript submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f386cc74a76880",
+                "messageId": "19f386cc74a76880",
+                "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:bbeed13667649fb8]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -1248,10 +1525,27 @@
             "from": "Clinical Spine Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-06T17:14:40.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient was asked to verify their authorship and copyright for a new manuscript submission.",
+          "source": {
+            "threadId": "19f386cc74a76880",
+            "messageId": "19f386cc74a76880",
+            "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:bbeed13667649fb8]",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-02-19T14:49:18.000Z",
-      "updatedAt": "2026-06-22T10:50:30.000Z"
+      "updatedAt": "2026-07-06T17:14:40.000Z"
     },
     {
       "id": "can-bibliometric-growth-curves-forecast-the-uptake-of-medical-technolo",
@@ -1342,19 +1636,19 @@
       "id": "can-glucagon-like-peptide-1-receptor-agonists-affect-outcomes-after-sp",
       "title": "Can Glucagon-Like Peptide-1 Receptor Agonists Affect Outcomes After Spine Surgery? A Systematic Review and Meta-Analysis",
       "titleNormalized": "can glucagon like peptide 1 receptor agonists affect outcomes after spine surgery a systematic review and meta analysis",
-      "bucket": "revisions_pending",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": "f8ce3749-c2c4-4944-9acd-0627359e746f",
-      "currentStatus": "Revision requested",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.1007/s00586-026-10205-x",
+      "publicationLink": "https://rdcu.be/fuoXo",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -1426,10 +1720,10 @@
           "journal": "European Spine Journal",
           "manuscriptNumber": "f8ce3749-c2c4-4944-9acd-0627359e746f",
           "submittedDate": "2026-04-29T08:57:19.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
+          "outcome": "published",
+          "status": "published",
+          "doi": "10.1007/s00586-026-10205-x",
+          "publicationLink": "https://rdcu.be/fuoXo",
           "statusHistory": [
             {
               "timestamp": "2026-04-29T08:57:19.000Z",
@@ -1453,6 +1747,43 @@
               "source": {
                 "threadId": "19f0055152f731ce",
                 "messageId": "19f0055152f731ce",
+                "subject": "European Spine Journal: Decision on \"Can Glucagon-Like Peptide-1 Receptor Agonists Affect Outcomes After Spine Surgery? A Systematic Review and Meta-Analysis\"",
+                "from": "European Spine Journal <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-18T19:01:09.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The article was successfully published online with an assigned DOI.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f769a91f901322",
+                "messageId": "19f769a91f901322",
+                "subject": "Your article is ready to view and share",
+                "from": "Springer Nature <alerts@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-12T21:49:19.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-12T21:49:19.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "European Spine Journal accepted the co-authored manuscript for publication.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f584e5f6a7cbe7",
+                "messageId": "19f584e5f6a7cbe7",
                 "subject": "European Spine Journal: Decision on \"Can Glucagon-Like Peptide-1 Receptor Agonists Affect Outcomes After Spine Surgery? A Systematic Review and Meta-Analysis\"",
                 "from": "European Spine Journal <do-not-reply@springernature.com>"
               }
@@ -1562,10 +1893,44 @@
             "from": "European Spine Journal <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-12T21:49:19.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "European Spine Journal accepted the co-authored manuscript for publication.",
+          "source": {
+            "threadId": "19f584e5f6a7cbe7",
+            "messageId": "19f584e5f6a7cbe7",
+            "subject": "European Spine Journal: Decision on \"Can Glucagon-Like Peptide-1 Receptor Agonists Affect Outcomes After Spine Surgery? A Systematic Review and Meta-Analysis\"",
+            "from": "European Spine Journal <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-18T19:01:09.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The article was successfully published online with an assigned DOI.",
+          "source": {
+            "threadId": "19f769a91f901322",
+            "messageId": "19f769a91f901322",
+            "subject": "Your article is ready to view and share",
+            "from": "Springer Nature <alerts@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-28T04:10:50.000Z",
-      "updatedAt": "2026-06-25T19:50:04.000Z"
+      "updatedAt": "2026-07-18T19:01:09.000Z"
     },
     {
       "id": "can-the-signal-void-speak-air-normalised-vertebral-bone-quality-c-vbqa",
@@ -2133,6 +2498,74 @@
       "updatedAt": "2026-01-11T03:22:30.000Z"
     },
     {
+      "id": "convergence-and-divergence-in-osteoporosis-related-burden-across-the-s",
+      "title": "Convergence and divergence in osteoporosis-related burden across the states of India, 1990–2023: a subnational analysis of the Global Burden of Disease Study 2023",
+      "titleNormalized": "convergence and divergence in osteoporosis related burden across the states of india 1990 2023 a subnational analysis of the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The Lancet Regional Health – Southeast Asia",
+      "currentManuscriptNumber": "TLRHSOUTHEASTASIA-D-26-00985",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "The Lancet Regional Health – Southeast Asia",
+          "manuscriptNumber": "TLRHSOUTHEASTASIA-D-26-00985",
+          "submittedDate": "2026-07-26T18:01:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-26T18:01:29.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the new submission.",
+              "manuscriptNumber": "TLRHSOUTHEASTASIA-D-26-00985",
+              "source": {
+                "threadId": "19f9f96d1d87c483",
+                "messageId": "19f9f96d1d87c483",
+                "subject": "The Lancet Regional Health – Southeast Asia: Submission Confirmation",
+                "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-26T18:01:29.000Z",
+          "journal": "The Lancet Regional Health – Southeast Asia",
+          "eventType": "new_submission",
+          "manuscriptNumber": "TLRHSOUTHEASTASIA-D-26-00985",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the new submission.",
+          "source": {
+            "threadId": "19f9f96d1d87c483",
+            "messageId": "19f9f96d1d87c483",
+            "subject": "The Lancet Regional Health – Southeast Asia: Submission Confirmation",
+            "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-26T18:01:29.000Z",
+      "updatedAt": "2026-07-26T18:01:29.000Z"
+    },
+    {
       "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
       "title": "Does a longer wait for total knee arthroplasty worsen postoperative outcomes? A systematic review with exploratory meta-analysis",
       "titleNormalized": "does a longer wait for total knee arthroplasty worsen postoperative outcomes a systematic review with exploratory meta analysis",
@@ -2542,17 +2975,17 @@
       "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
       "title": "Does Obesity really worsen Outcomes after Cervical Spine Surgery, or is there an Obesity Paradox? A Systematic Review & Meta-analysis",
       "titleNormalized": "does obesity really worsen outcomes after cervical spine surgery or is there an obesity paradox a systematic review and meta analysis",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Clinical Spine Surgery",
       "currentManuscriptNumber": null,
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-07-13T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -2655,6 +3088,19 @@
                 "messageId": "19f1113947c4c57b",
                 "subject": "Fwd: Please make changes to your Clinical Spine Surgery submission",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-06T17:14:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient was asked to verify their authorship and copyright for a new manuscript submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f386cb1f5996df",
+                "messageId": "19f386cb1f5996df",
+                "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:964a4f469a8bf271]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
               }
             }
           ]
@@ -2770,10 +3216,27 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-06T17:14:34.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient was asked to verify their authorship and copyright for a new manuscript submission.",
+          "source": {
+            "threadId": "19f386cb1f5996df",
+            "messageId": "19f386cb1f5996df",
+            "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:964a4f469a8bf271]",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-29T01:52:04.000Z",
-      "updatedAt": "2026-06-29T01:52:04.000Z"
+      "updatedAt": "2026-07-06T17:14:34.000Z"
     },
     {
       "id": "does-obesity-reduce-the-value-of-spine-surgery-a-systematic-review-of-",
@@ -3150,17 +3613,17 @@
       "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
       "title": "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)",
       "titleNormalized": "evaluating large language models for patient facing total knee arthroplasty information in knee osteoarthritis development and application of the composite clinical reliability score ccrs",
-      "bucket": "needs_action",
+      "bucket": "revisions_pending",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score\" (0.86). Confirm these are different papers.",
-      "needsActionReason": "pre_review_edits",
+      "needsActionReason": null,
       "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "actionLabel": "Revision 1 requested",
       "currentJournal": "The Journal of Arthroplasty",
       "currentManuscriptNumber": "JOA-D-26-01135R1",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-06-21T18:29:59.999Z",
-      "deadlineSource": "assumed",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-07-26T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -3172,7 +3635,7 @@
           "manuscriptNumber": "JOA-D-26-01135R1",
           "submittedDate": "2026-04-23T17:16:32.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -3199,6 +3662,19 @@
                 "threadId": "19ec560fae1b7951",
                 "messageId": "19ec560fae1b7951",
                 "subject": "Fwd: Submission to The Journal of Arthroplasty requires action",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-19T08:24:37.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "A reminder that a revision for the manuscript is due by July 26, 2026.",
+              "manuscriptNumber": "JOA-D-26-01135R1",
+              "source": {
+                "threadId": "19f797a292250cfb",
+                "messageId": "19f797a292250cfb",
+                "subject": "Fwd: Revision of \"Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)\" is due soon",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             }
@@ -3243,10 +3719,31 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-19T08:24:37.000Z",
+          "journal": "The Journal Of Arthroplasty",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "JOA-D-26-01135R1",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2026-07-26T18:29:59.999Z",
+            "source": "stated",
+            "basis": "Jul 26, 2026"
+          },
+          "note": "A reminder that a revision for the manuscript is due by July 26, 2026.",
+          "source": {
+            "threadId": "19f797a292250cfb",
+            "messageId": "19f797a292250cfb",
+            "subject": "Fwd: Revision of \"Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)\" is due soon",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-04-23T17:16:32.000Z",
-      "updatedAt": "2026-06-14T09:05:28.000Z"
+      "updatedAt": "2026-07-19T08:24:37.000Z"
     },
     {
       "id": "evidence-generation-for-spine-surgical-technologies-in-india-and-the-w",
@@ -3881,17 +4378,17 @@
       "id": "identification-of-therapeutic-targets-and-gene-expression-profiling-to",
       "title": "Identification of Therapeutic Targets and Gene Expression Profiling to Unravel the Underlying Mechanisms and their Comprehensive Role in Intervertebral Disc Degeneration",
       "titleNormalized": "identification of therapeutic targets and gene expression profiling to unravel the underlying mechanisms and their comprehensive role in intervertebral disc degeneration",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "European Spine Journal",
-      "currentManuscriptNumber": "da29829a-e555-412c-ba9c-383f7b6e33cf",
-      "currentStatus": "Rejected",
-      "deadline": null,
-      "deadlineSource": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Cell and Tissue Research",
+      "currentManuscriptNumber": "8cfc1bbf-5789-4116-a24e-0da07ed5063d v1.0",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-07-17T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -3982,6 +4479,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Cell and Tissue Research",
+          "manuscriptNumber": "8cfc1bbf-5789-4116-a24e-0da07ed5063d v1.0",
+          "submittedDate": "2026-07-15T16:50:23.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-15T16:50:23.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned following a technical check with requested formatting amendments due within 2 days.",
+              "manuscriptNumber": "8cfc1bbf-5789-4116-a24e-0da07ed5063d v1.0",
+              "source": {
+                "threadId": "19f66afc4d83b9bf",
+                "messageId": "19f66afc4d83b9bf",
+                "subject": "Fwd: Cell and Tissue Research-Amendment required",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -4060,10 +4581,31 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-15T16:50:23.000Z",
+          "journal": "Cell and Tissue Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "8cfc1bbf-5789-4116-a24e-0da07ed5063d v1.0",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-07-17T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned following a technical check with requested formatting amendments due within 2 days.",
+          "source": {
+            "threadId": "19f66afc4d83b9bf",
+            "messageId": "19f66afc4d83b9bf",
+            "subject": "Fwd: Cell and Tissue Research-Amendment required",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-05-21T15:26:48.000Z",
-      "updatedAt": "2026-06-15T12:09:35.000Z"
+      "updatedAt": "2026-07-15T16:50:23.000Z"
     },
     {
       "id": "incidence-and-recovery-of-sexual-dysfunction-in-cauda-equina-syndrome-",
@@ -4661,13 +5203,26 @@
       "submissions": [
         {
           "journal": "JBJS Open Access",
-          "manuscriptNumber": "JBJSOA-D-26-00231R3",
+          "manuscriptNumber": "JBJSOA-D-26-00231",
           "submittedDate": "2026-08-31T14:48:39.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-07-22T19:04:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the new manuscript submission.",
+              "manuscriptNumber": "JBJSOA-D-26-00231",
+              "source": {
+                "threadId": "19f8b37211ce96f9",
+                "messageId": "19f8b37211ce96f9",
+                "subject": "JBJS Open Access Manuscript Submission Confirmation (JBJSOA-D-26-00231) - [EMID:be8d45969a2fa3ec]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            },
             {
               "timestamp": "2026-08-31T14:48:39.000Z",
               "eventType": "sent_back",
@@ -4698,6 +5253,23 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-07-22T19:04:34.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JBJSOA-D-26-00231",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the new manuscript submission.",
+          "source": {
+            "threadId": "19f8b37211ce96f9",
+            "messageId": "19f8b37211ce96f9",
+            "subject": "JBJS Open Access Manuscript Submission Confirmation (JBJSOA-D-26-00231) - [EMID:be8d45969a2fa3ec]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-08-31T14:48:39.000Z",
           "journal": "JBJS Open Access",
@@ -4749,14 +5321,14 @@
       "title": "Is motion preservation with three-level hybrid cervical surgery achieved without compromising clinical outcomes? A systematic review and meta-analysis",
       "titleNormalized": "is motion preservation with three level hybrid cervical surgery achieved without compromising clinical outcomes a systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-25-2098.R3",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1177/21925682261447886",
@@ -4863,6 +5435,30 @@
                 "messageId": "19dafa23b1e71926",
                 "subject": "Open access license chosen for your paper 10.1177/21925682261447886",
                 "from": "licensing-payment@sagepub.com"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-24T19:06:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-24T19:06:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f95552952dc5dc",
+                "messageId": "19f9585ae12f86c4",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -4987,28 +5583,45 @@
             "from": "licensing-payment@sagepub.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-24T19:06:34.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed the submission of the manuscript.",
+          "source": {
+            "threadId": "19f95552952dc5dc",
+            "messageId": "19f9585ae12f86c4",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-12-31T05:44:49.000Z",
-      "updatedAt": "2026-04-21T10:42:18.000Z"
+      "updatedAt": "2026-07-24T19:06:34.000Z"
     },
     {
       "id": "is-survival-in-primary-spinal-osteosarcoma-determined-by-surgical-marg",
       "title": "Is survival in primary spinal osteosarcoma determined by surgical margins or tumour biology? A systematic review",
       "titleNormalized": "is survival in primary spinal osteosarcoma determined by surgical margins or tumour biology a systematic review",
-      "bucket": "revisions_pending",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": "c4e2dc8a-2cb9-4899-95e2-02b76e483add",
-      "currentStatus": "Revision requested",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.1007/s00586-026-10225-7",
+      "publicationLink": "https://links.springernature.com/f/a/-gztm0Mikb6nuABrTiRsBw~~/AABE5hA~/VRiAugEVdrgYzWZokT-M1oz212D_60XPTAyhVVnsUDuKvACwUbI28a5ogvuxRoTuqRETN_ZyBD74wEo-Z3IeO9EEVhzZuQzm2vCVh_L4kVfb6N969fREJAAcB_uMIT6eTjW8Wma1AXomfBopzTkNQQ~~",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -5041,10 +5654,10 @@
           "journal": "European Spine Journal",
           "manuscriptNumber": "c4e2dc8a-2cb9-4899-95e2-02b76e483add",
           "submittedDate": "2026-03-09T11:38:57.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
+          "outcome": "published",
+          "status": "published",
+          "doi": "10.1007/s00586-026-10225-7",
+          "publicationLink": "https://links.springernature.com/f/a/-gztm0Mikb6nuABrTiRsBw~~/AABE5hA~/VRiAugEVdrgYzWZokT-M1oz212D_60XPTAyhVVnsUDuKvACwUbI28a5ogvuxRoTuqRETN_ZyBD74wEo-Z3IeO9EEVhzZuQzm2vCVh_L4kVfb6N969fREJAAcB_uMIT6eTjW8Wma1AXomfBopzTkNQQ~~",
           "statusHistory": [
             {
               "timestamp": "2026-03-09T11:38:57.000Z",
@@ -5068,6 +5681,56 @@
               "source": {
                 "threadId": "19ed068693d5b46e",
                 "messageId": "19ed068693d5b46e",
+                "subject": "European Spine Journal: Decision on \"Title: Is survival in primary spinal osteosarcoma determined by surgical margins or tumour biology? A systematic review\"",
+                "from": "European Spine Journal <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-23T11:01:32.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The article has been published online and is available with a DOI.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f8ea342db34a7b",
+                "messageId": "19f8ea342db34a7b",
+                "subject": "Your open access article is ready to view and share",
+                "from": "Springer Nature <alerts@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-19T17:23:03.000Z",
+          "outcome": "active",
+          "status": "revision_requested",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-10T07:56:04.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The corresponding author was asked to revise the manuscript on which the recipient is listed as a contributing author.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f4b06ca9f80030",
+                "messageId": "19f4b06ca9f80030",
+                "subject": "European Spine Journal: Decision on \"Title: Is survival in primary spinal osteosarcoma determined by surgical margins or tumour biology? A systematic review\"",
+                "from": "European Spine Journal <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-19T17:23:03.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript was accepted for publication in European Spine Journal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f7b671d6196de0",
+                "messageId": "19f7b671d6196de0",
                 "subject": "European Spine Journal: Decision on \"Title: Is survival in primary spinal osteosarcoma determined by surgical margins or tumour biology? A systematic review\"",
                 "from": "European Spine Journal <do-not-reply@springernature.com>"
               }
@@ -5126,10 +5789,61 @@
             "from": "European Spine Journal <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-10T07:56:04.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The corresponding author was asked to revise the manuscript on which the recipient is listed as a contributing author.",
+          "source": {
+            "threadId": "19f4b06ca9f80030",
+            "messageId": "19f4b06ca9f80030",
+            "subject": "European Spine Journal: Decision on \"Title: Is survival in primary spinal osteosarcoma determined by surgical margins or tumour biology? A systematic review\"",
+            "from": "European Spine Journal <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-19T17:23:03.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was accepted for publication in European Spine Journal.",
+          "source": {
+            "threadId": "19f7b671d6196de0",
+            "messageId": "19f7b671d6196de0",
+            "subject": "European Spine Journal: Decision on \"Title: Is survival in primary spinal osteosarcoma determined by surgical margins or tumour biology? A systematic review\"",
+            "from": "European Spine Journal <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-23T11:01:32.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The article has been published online and is available with a DOI.",
+          "source": {
+            "threadId": "19f8ea342db34a7b",
+            "messageId": "19f8ea342db34a7b",
+            "subject": "Your open access article is ready to view and share",
+            "from": "Springer Nature <alerts@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-03-09T11:38:57.000Z",
-      "updatedAt": "2026-06-16T12:29:24.000Z"
+      "updatedAt": "2026-07-23T11:01:32.000Z"
     },
     {
       "id": "is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-a-s",
@@ -5588,20 +6302,344 @@
       "updatedAt": "2026-11-30T21:00:32.000Z"
     },
     {
+      "id": "minimally-invasive-lumbar-spine-surgery-preserves-functional-recovery-",
+      "title": "Minimally invasive lumbar spine surgery preserves functional recovery in obese patients despite greater operative burden: a systematic review and meta-analysis",
+      "titleNormalized": "minimally invasive lumbar spine surgery preserves functional recovery in obese patients despite greater operative burden a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-26-1521",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-1521",
+          "submittedDate": "2026-07-28T18:18:53.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-28T18:18:53.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed the successful submission of the manuscript and provided its tracking ID.",
+              "manuscriptNumber": "GSJ-26-1521",
+              "source": {
+                "threadId": "19fa9f376b86aa13",
+                "messageId": "19fa9f376b86aa13",
+                "subject": "Global Spine Journal  GSJ-26-1521",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-28T18:18:53.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-1521",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed the successful submission of the manuscript and provided its tracking ID.",
+          "source": {
+            "threadId": "19fa9f376b86aa13",
+            "messageId": "19fa9f376b86aa13",
+            "subject": "Global Spine Journal  GSJ-26-1521",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-28T18:18:53.000Z",
+      "updatedAt": "2026-07-28T18:18:53.000Z"
+    },
+    {
+      "id": "naive-baselines-outperform-bayesian-age-period-cohort-forecasts-of-glo",
+      "title": "Naïve baselines outperform Bayesian age–period–cohort forecasts of Global Burden of Disease estimates: an out-of-sample evaluation of low back pain in India",
+      "titleNormalized": "naive baselines outperform bayesian age period cohort forecasts of global burden of disease estimates an out of sample evaluation of low back pain in india",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Annals of Epidemiology",
+      "currentManuscriptNumber": "AEP-D-26-01182",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Public Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-14T12:25:40.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-14T12:25:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Public Health requested verification of co-authorship for a new submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f60970d0993379",
+                "messageId": "19f60970d0993379",
+                "subject": "Please verify your contribution to Naïve baselines outperform Bayesian age–period–cohort forecasts of Global Burden of Disease estimates: an out-of-sample evaluation of low back pain in India",
+                "from": "Public Health <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Annals of Epidemiology",
+          "manuscriptNumber": "AEP-D-26-01182",
+          "submittedDate": "2026-07-14T16:18:38.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-14T16:18:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Annals of Epidemiology requested co-authorship verification for a new submission.",
+              "manuscriptNumber": "AEP-D-26-01182",
+              "source": {
+                "threadId": "19f616c56dec11e2",
+                "messageId": "19f616c56dec11e2",
+                "subject": "Confirm co-authorship of submission to Annals of Epidemiology",
+                "from": "Annals of Epidemiology <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-14T12:25:40.000Z",
+          "journal": "Public Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Public Health requested verification of co-authorship for a new submission.",
+          "source": {
+            "threadId": "19f60970d0993379",
+            "messageId": "19f60970d0993379",
+            "subject": "Please verify your contribution to Naïve baselines outperform Bayesian age–period–cohort forecasts of Global Burden of Disease estimates: an out-of-sample evaluation of low back pain in India",
+            "from": "Public Health <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-14T16:18:38.000Z",
+          "journal": "Annals of Epidemiology",
+          "eventType": "new_submission",
+          "manuscriptNumber": "AEP-D-26-01182",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Annals of Epidemiology requested co-authorship verification for a new submission.",
+          "source": {
+            "threadId": "19f616c56dec11e2",
+            "messageId": "19f616c56dec11e2",
+            "subject": "Confirm co-authorship of submission to Annals of Epidemiology",
+            "from": "Annals of Epidemiology <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-14T16:18:38.000Z",
+      "updatedAt": "2026-07-14T16:18:38.000Z"
+    },
+    {
+      "id": "national-and-subnational-burden-of-low-back-pain-in-india-1990-2023-a-",
+      "title": "National and subnational burden of low back pain in India, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
+      "titleNormalized": "national and subnational burden of low back pain in india 1990 2023 a systematic analysis for the global burden of disease study 2023",
+      "bucket": "revisions_pending",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
+      "currentJournal": "JBJS Open Access",
+      "currentManuscriptNumber": "JBJSOA-D-26-00213",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-08-19T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Spine Journal",
+          "manuscriptNumber": "isj_110_26",
+          "submittedDate": "2026-07-22T05:56:43.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-22T05:56:43.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was sent back for technical modifications before review, with a 7-day deadline.",
+              "manuscriptNumber": "isj_110_26",
+              "source": {
+                "threadId": "19f8865d5b9937e6",
+                "messageId": "19f8865d5b9937e6",
+                "subject": "Fwd: isj Article not as per instructions: isj_110_26",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": "JBJSOA-D-26-00213",
+          "submittedDate": "2026-07-29T16:46:26.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-08T09:31:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Co-authorship confirmation request for a manuscript submitted to JBJS Open Access.",
+              "manuscriptNumber": "JBJSOA-D-26-00213",
+              "source": {
+                "threadId": "19f411191afc5dce",
+                "messageId": "19f411191afc5dce",
+                "subject": "Co-authorship confirmation request (JBJSOA-D-26-00213) - [EMID:da3d7b3f110993f2]",
+                "from": "Sathish Muthu <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-29T16:46:26.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "The journal requested a revision for the submitted manuscript with a specified due date.",
+              "manuscriptNumber": "JBJSOA-D-26-00213",
+              "source": {
+                "threadId": "19faec52fb9d4916",
+                "messageId": "19faec52fb9d4916",
+                "subject": "Fwd: JBJS Open Access Editorial Decision (JBJSOA-D-26-00213) - [EMID:795480f41ad97985]",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-08T09:31:38.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JBJSOA-D-26-00213",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Co-authorship confirmation request for a manuscript submitted to JBJS Open Access.",
+          "source": {
+            "threadId": "19f411191afc5dce",
+            "messageId": "19f411191afc5dce",
+            "subject": "Co-authorship confirmation request (JBJSOA-D-26-00213) - [EMID:da3d7b3f110993f2]",
+            "from": "Sathish Muthu <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-22T05:56:43.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "sent_back",
+          "manuscriptNumber": "isj_110_26",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-07-29T18:29:59.999Z",
+            "source": "stated",
+            "basis": "7 days from the email"
+          },
+          "note": "The manuscript was sent back for technical modifications before review, with a 7-day deadline.",
+          "source": {
+            "threadId": "19f8865d5b9937e6",
+            "messageId": "19f8865d5b9937e6",
+            "subject": "Fwd: isj Article not as per instructions: isj_110_26",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-29T16:46:26.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "JBJSOA-D-26-00213",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2026-08-19T18:29:59.999Z",
+            "source": "stated",
+            "basis": "Aug 19 2026 11:59PM"
+          },
+          "note": "The journal requested a revision for the submitted manuscript with a specified due date.",
+          "source": {
+            "threadId": "19faec52fb9d4916",
+            "messageId": "19faec52fb9d4916",
+            "subject": "Fwd: JBJS Open Access Editorial Decision (JBJSOA-D-26-00213) - [EMID:795480f41ad97985]",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-29T16:46:26.000Z",
+      "updatedAt": "2026-07-29T16:46:26.000Z"
+    },
+    {
       "id": "proximal-junctional-odontoid-fracture-after-cervical-fusion-a-distinct",
       "title": "Proximal Junctional Odontoid Fracture After Cervical Fusion: A Distinct Failure Mechanism at the Craniovertebral Junction",
       "titleNormalized": "proximal junctional odontoid fracture after cervical fusion a distinct failure mechanism at the craniovertebral junction",
-      "bucket": "needs_action",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
+      "needsActionReason": null,
       "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "actionLabel": "Revision  requested",
       "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": null,
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-01-22T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Revision requested",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": "https://submission.springernature.com/submission/7c584731-dd17-4c83-9a46-afe47b682279",
       "authorAccounts": [
@@ -5637,7 +6675,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-01-19T15:09:52.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": "https://submission.springernature.com/submission/7c584731-dd17-4c83-9a46-afe47b682279",
           "statusHistory": [
@@ -5652,6 +6690,19 @@
                 "messageId": "19bd6ce22fbc8141",
                 "subject": "Re: Final reminder about your submission, \"Proximal Junctional Odontoid Fracture After Cervical Fusion: A Distinct Failure Mechanism at the Craniovertebral Junction\"",
                 "from": "Springer Nature Submissions <kavinaya.palraj@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-03T04:50:21.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The corresponding author was asked to revise the manuscript on which the recipient is listed as a co-author.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f265044230a459",
+                "messageId": "19f265044230a459",
+                "subject": "European Spine Journal: Decision on \"Proximal Junctional Odontoid Fracture After Cervical Fusion: A Distinct Failure Mechanism at the Craniovertebral Junction\"",
+                "from": "European Spine Journal <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -5695,10 +6746,27 @@
             "from": "Springer Nature Submissions <kavinaya.palraj@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-03T04:50:21.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The corresponding author was asked to revise the manuscript on which the recipient is listed as a co-author.",
+          "source": {
+            "threadId": "19f265044230a459",
+            "messageId": "19f265044230a459",
+            "subject": "European Spine Journal: Decision on \"Proximal Junctional Odontoid Fracture After Cervical Fusion: A Distinct Failure Mechanism at the Craniovertebral Junction\"",
+            "from": "European Spine Journal <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-19T15:09:52.000Z",
-      "updatedAt": "2026-01-19T15:09:52.000Z"
+      "updatedAt": "2026-07-03T04:50:21.000Z"
     },
     {
       "id": "response-to-the-letter-to-the-editor-on-role-of-prophylactic-negative-",
@@ -5991,14 +7059,14 @@
       "title": "Should spinal Ewing’s sarcoma be managed differently from extremity disease? A systematic review of outcomes and treatment limitations",
       "titleNormalized": "should spinal ewing s sarcoma be managed differently from extremity disease a systematic review of outcomes and treatment limitations",
       "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Asian Spine Journal",
-      "currentManuscriptNumber": "ASJ-2026-0363",
-      "currentStatus": "Rejected",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -6091,6 +7159,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-24T18:13:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-24T18:13:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f95552952dc5dc",
+                "messageId": "19f95552952dc5dc",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -6165,10 +7257,27 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-24T18:13:34.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed the submission of the manuscript.",
+          "source": {
+            "threadId": "19f95552952dc5dc",
+            "messageId": "19f95552952dc5dc",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-04-16T11:55:02.000Z",
-      "updatedAt": "2026-06-23T12:01:37.000Z"
+      "updatedAt": "2026-07-24T18:13:34.000Z"
     },
     {
       "id": "substance-use-as",
@@ -6439,6 +7548,562 @@
       "updatedAt": "2026-06-28T16:15:09.000Z"
     },
     {
+      "id": "the-burden-of-fragility-and-fall-related-fractures-in-older-adults-in-",
+      "title": "The burden of fragility and fall-related fractures in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023 and the health-system gaps that must be closed",
+      "titleNormalized": "the burden of fragility and fall related fractures in older adults in india and south asia 1990 2023 a subnational analysis from the global burden of disease study 2023 and the health system gaps that must be closed",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Osteoporosis International",
+      "currentManuscriptNumber": "OSIN-D-26-01665",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Osteoporosis International",
+          "manuscriptNumber": "OSIN-D-26-01665",
+          "submittedDate": "2026-07-12T19:30:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-12T19:30:29.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Osteoporosis International notified the recipient of a new co-authored submission.",
+              "manuscriptNumber": "OSIN-D-26-01665",
+              "source": {
+                "threadId": "19f57cf4488c3323",
+                "messageId": "19f57cf4488c3323",
+                "subject": "OSIN-D-26-01665 - Please verify if you are a co-author - [EMID:fa88801688c1e524]",
+                "from": "OSIN- Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-12T19:30:29.000Z",
+          "journal": "Osteoporosis International",
+          "eventType": "new_submission",
+          "manuscriptNumber": "OSIN-D-26-01665",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Osteoporosis International notified the recipient of a new co-authored submission.",
+          "source": {
+            "threadId": "19f57cf4488c3323",
+            "messageId": "19f57cf4488c3323",
+            "subject": "OSIN-D-26-01665 - Please verify if you are a co-author - [EMID:fa88801688c1e524]",
+            "from": "OSIN- Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-12T19:30:29.000Z",
+      "updatedAt": "2026-07-12T19:30:29.000Z"
+    },
+    {
+      "id": "the-burden-of-fragility-and-fall-related-fractures-in-older-adults-in--2",
+      "title": "The burden of fragility and fall-related fractures in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "titleNormalized": "the burden of fragility and fall related fractures in older adults in india and south asia 1990 2023 a subnational analysis from the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"The burden of fragility and fall-related fractures in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023 and the health-system gaps that must be closed\" (0.93). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The Lancet Public Health",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "The Lancet Public Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-01T03:54:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-01T03:54:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient was added as a contributing author to a newly submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f1bd075f90602a",
+                "messageId": "19f1bd075f90602a",
+                "subject": "Track your recent Co-Authored submission to The Lancet Public Health",
+                "from": "The Lancet Public Health Team <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-01T03:54:34.000Z",
+          "journal": "The Lancet Public Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient was added as a contributing author to a newly submitted manuscript.",
+          "source": {
+            "threadId": "19f1bd075f90602a",
+            "messageId": "19f1bd075f90602a",
+            "subject": "Track your recent Co-Authored submission to The Lancet Public Health",
+            "from": "The Lancet Public Health Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-01T03:54:34.000Z",
+      "updatedAt": "2026-07-01T03:54:34.000Z"
+    },
+    {
+      "id": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
+      "title": "The burden of knee osteoarthritis in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "titleNormalized": "the burden of knee osteoarthritis in older adults in india and south asia 1990 2023 a subnational analysis from the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Indian Journal of Orthopaedics",
+      "currentManuscriptNumber": "EMID:5921e96dcf190a1d",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "BMJ Global Health",
+          "manuscriptNumber": "bmjgh-2026-025841",
+          "submittedDate": "2026-07-02T13:47:45.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-02T13:47:45.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is under consideration at BMJ Global Health.",
+              "manuscriptNumber": "bmjgh-2026-025841",
+              "source": {
+                "threadId": "19f2315e302f09bf",
+                "messageId": "19f2315e302f09bf",
+                "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-025841",
+                "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMJ Global Health",
+          "manuscriptNumber": "bmjgh-2026-025841",
+          "submittedDate": "2026-07-04T12:04:40.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-04T12:04:40.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected after editorial assessment without peer review.",
+              "manuscriptNumber": "bmjgh-2026-025841",
+              "source": {
+                "threadId": "19f2d043adbd9ba2",
+                "messageId": "19f2d043adbd9ba2",
+                "subject": "BMJ Global Health - Decision on Manuscript ID bmjgh-2026-025841",
+                "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "SSM - Population Health",
+          "manuscriptNumber": "SSMPH-D-26-01425",
+          "submittedDate": "2026-07-04T13:48:42.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-04T13:48:42.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient was asked to verify their co-authorship for a newly submitted manuscript.",
+              "manuscriptNumber": "SSMPH-D-26-01425",
+              "source": {
+                "threadId": "19f2d637a62e7684",
+                "messageId": "19f2d637a62e7684",
+                "subject": "Confirm co-authorship of submission to SSM - Population Health",
+                "from": "SSM - Population Health <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Archives of Gerontology and Geriatrics",
+          "manuscriptNumber": "AGG-D-26-03307",
+          "submittedDate": "2026-07-08T13:01:46.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-08T13:01:46.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Co-authorship confirmation request for a newly submitted manuscript.",
+              "manuscriptNumber": "AGG-D-26-03307",
+              "source": {
+                "threadId": "19f41d1f24683986",
+                "messageId": "19f41d1f24683986",
+                "subject": "Confirm co-authorship of submission to Archives of Gerontology and Geriatrics",
+                "from": "Archives of Gerontology and Geriatrics <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": "EMID:5921e96dcf190a1d",
+          "submittedDate": "2026-07-14T18:44:31.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-14T18:44:31.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Indian Journal of Orthopaedics acknowledged receipt of a co-authored submission.",
+              "manuscriptNumber": "EMID:5921e96dcf190a1d",
+              "source": {
+                "threadId": "19f61f1e604dbd4d",
+                "messageId": "19f61f1e604dbd4d",
+                "subject": "Indian Journal of Orthopaedics - Submission Confirmation The burden of knee osteoarthritis in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023 for co-author - [EMID:5921e96dcf190a1d]",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-02T13:47:45.000Z",
+          "journal": "BMJ Global Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "bmjgh-2026-025841",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is under consideration at BMJ Global Health.",
+          "source": {
+            "threadId": "19f2315e302f09bf",
+            "messageId": "19f2315e302f09bf",
+            "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-025841",
+            "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-04T12:04:40.000Z",
+          "journal": "BMJ Global Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "bmjgh-2026-025841",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected after editorial assessment without peer review.",
+          "source": {
+            "threadId": "19f2d043adbd9ba2",
+            "messageId": "19f2d043adbd9ba2",
+            "subject": "BMJ Global Health - Decision on Manuscript ID bmjgh-2026-025841",
+            "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-04T13:48:42.000Z",
+          "journal": "SSM - Population Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "SSMPH-D-26-01425",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient was asked to verify their co-authorship for a newly submitted manuscript.",
+          "source": {
+            "threadId": "19f2d637a62e7684",
+            "messageId": "19f2d637a62e7684",
+            "subject": "Confirm co-authorship of submission to SSM - Population Health",
+            "from": "SSM - Population Health <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-08T13:01:46.000Z",
+          "journal": "Archives of Gerontology and Geriatrics",
+          "eventType": "new_submission",
+          "manuscriptNumber": "AGG-D-26-03307",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Co-authorship confirmation request for a newly submitted manuscript.",
+          "source": {
+            "threadId": "19f41d1f24683986",
+            "messageId": "19f41d1f24683986",
+            "subject": "Confirm co-authorship of submission to Archives of Gerontology and Geriatrics",
+            "from": "Archives of Gerontology and Geriatrics <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-14T18:44:31.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "new_submission",
+          "manuscriptNumber": "EMID:5921e96dcf190a1d",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Indian Journal of Orthopaedics acknowledged receipt of a co-authored submission.",
+          "source": {
+            "threadId": "19f61f1e604dbd4d",
+            "messageId": "19f61f1e604dbd4d",
+            "subject": "Indian Journal of Orthopaedics - Submission Confirmation The burden of knee osteoarthritis in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023 for co-author - [EMID:5921e96dcf190a1d]",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-14T18:44:31.000Z",
+      "updatedAt": "2026-07-14T18:44:31.000Z"
+    },
+    {
+      "id": "the-burden-of-mental-disorders-in-india-and-its-states-1990-2023-and-t",
+      "title": "The burden of mental disorders in India and its states, 1990–2023, and the mental health system response: a subnational analysis from the Global Burden of Disease Study 2023",
+      "titleNormalized": "the burden of mental disorders in india and its states 1990 2023 and the mental health system response a subnational analysis from the global burden of disease study 2023",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Clinical Psychologist",
+      "currentManuscriptNumber": "CPAPS-OA-2026-136",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-08-06T18:29:59.999Z",
+      "deadlineSource": "assumed",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "International Journal of Mental Health Systems",
+          "manuscriptNumber": "fab6c6ea-546e-4aa4-93cf-0e34ce3c1a3b",
+          "submittedDate": "2026-07-04T11:44:41.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-04T11:44:41.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged receipt of a new submission listing the recipient as a co-author.",
+              "manuscriptNumber": "fab6c6ea-546e-4aa4-93cf-0e34ce3c1a3b",
+              "source": {
+                "threadId": "19f2cf1f0b53840f",
+                "messageId": "19f2cf1f0b53840f",
+                "subject": "International Journal of Mental Health Systems - Receipt of Manuscript 'The burden of...'",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "International Journal of Mental Health Systems",
+          "manuscriptNumber": "fab6c6ea-546e-4aa4-93cf-0e34ce3c1a3b",
+          "submittedDate": "2026-07-10T05:13:52.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-10T05:13:52.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The submitted manuscript was assessed and rejected for publication.",
+              "manuscriptNumber": "fab6c6ea-546e-4aa4-93cf-0e34ce3c1a3b",
+              "source": {
+                "threadId": "19f4a724a58eb35b",
+                "messageId": "19f4a724a58eb35b",
+                "subject": "Decision on your submission to International Journal of Mental Health Systems",
+                "from": "International Journal of Mental Health Systems <mildred.antonio@springer.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Clinical Psychologist",
+          "manuscriptNumber": "CPAPS-OA-2026-136",
+          "submittedDate": "2026-07-30T08:24:15.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-23T14:20:03.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was sent back for formatting corrections prior to peer review.",
+              "manuscriptNumber": "CPAPS-OA-2026-136",
+              "source": {
+                "threadId": "19f8f5903e2e2a65",
+                "messageId": "19f8f5903e2e2a65",
+                "subject": "Fwd: Clinical Psychologist - CPAPS-OA-2026-136 requires some revisions [ref: SE-1-a]",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-30T08:24:15.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author for formatting corrections prior to peer review.",
+              "manuscriptNumber": "CPAPS-OA-2026-136",
+              "source": {
+                "threadId": "19fb21fc67df2e0a",
+                "messageId": "19fb21fc67df2e0a",
+                "subject": "Fwd: Clinical Psychologist - CPAPS-OA-2026-136 requires some revisions [ref: SE-1-a]",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-04T11:44:41.000Z",
+          "journal": "International Journal of Mental Health Systems",
+          "eventType": "new_submission",
+          "manuscriptNumber": "fab6c6ea-546e-4aa4-93cf-0e34ce3c1a3b",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt of a new submission listing the recipient as a co-author.",
+          "source": {
+            "threadId": "19f2cf1f0b53840f",
+            "messageId": "19f2cf1f0b53840f",
+            "subject": "International Journal of Mental Health Systems - Receipt of Manuscript 'The burden of...'",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-10T05:13:52.000Z",
+          "journal": "International Journal of Mental Health Systems",
+          "eventType": "rejected",
+          "manuscriptNumber": "fab6c6ea-546e-4aa4-93cf-0e34ce3c1a3b",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The submitted manuscript was assessed and rejected for publication.",
+          "source": {
+            "threadId": "19f4a724a58eb35b",
+            "messageId": "19f4a724a58eb35b",
+            "subject": "Decision on your submission to International Journal of Mental Health Systems",
+            "from": "International Journal of Mental Health Systems <mildred.antonio@springer.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-23T14:20:03.000Z",
+          "journal": "Clinical Psychologist",
+          "eventType": "sent_back",
+          "manuscriptNumber": "CPAPS-OA-2026-136",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-07-30T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was sent back for formatting corrections prior to peer review.",
+          "source": {
+            "threadId": "19f8f5903e2e2a65",
+            "messageId": "19f8f5903e2e2a65",
+            "subject": "Fwd: Clinical Psychologist - CPAPS-OA-2026-136 requires some revisions [ref: SE-1-a]",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-30T08:24:15.000Z",
+          "journal": "Clinical Psychologist",
+          "eventType": "sent_back",
+          "manuscriptNumber": "CPAPS-OA-2026-136",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-08-06T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned to the author for formatting corrections prior to peer review.",
+          "source": {
+            "threadId": "19fb21fc67df2e0a",
+            "messageId": "19fb21fc67df2e0a",
+            "subject": "Fwd: Clinical Psychologist - CPAPS-OA-2026-136 requires some revisions [ref: SE-1-a]",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-30T08:24:15.000Z",
+      "updatedAt": "2026-07-30T08:24:15.000Z"
+    },
+    {
       "id": "the-enigma-of-culture-negative-spondylodiscitis-comparable-outcomes-de",
       "title": "The Enigma of Culture-Negative Spondylodiscitis: Comparable Outcomes Despite Diagnostic Uncertainty – A Systematic Review and Meta-analysis",
       "titleNormalized": "the enigma of culture negative spondylodiscitis comparable outcomes despite diagnostic uncertainty a systematic review and meta analysis",
@@ -6677,6 +8342,74 @@
       ],
       "createdAt": "2025-10-16T07:10:17.000Z",
       "updatedAt": "2026-06-09T16:03:17.000Z"
+    },
+    {
+      "id": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea",
+      "title": "When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates help, and when do they harm? An out-of-sample evaluation across four conditions and 31 Indian states",
+      "titleNormalized": "when do bayesian age period cohort forecasts of global burden of disease estimates help and when do they harm an out of sample evaluation across four conditions and 31 indian states",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Evaluation in Clinical Practice",
+      "currentManuscriptNumber": "7144305",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "manuscriptNumber": "7144305",
+          "submittedDate": "2026-07-16T18:01:57.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-16T18:01:57.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Confirmation that the manuscript was successfully submitted to the journal.",
+              "manuscriptNumber": "7144305",
+              "source": {
+                "threadId": "19f6c17a75321180",
+                "messageId": "19f6c17a75321180",
+                "subject": "Manuscript submitted to Journal of Evaluation in Clinical Practice",
+                "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-07-16T18:01:57.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "new_submission",
+          "manuscriptNumber": "7144305",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Confirmation that the manuscript was successfully submitted to the journal.",
+          "source": {
+            "threadId": "19f6c17a75321180",
+            "messageId": "19f6c17a75321180",
+            "subject": "Manuscript submitted to Journal of Evaluation in Clinical Practice",
+            "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-07-16T18:01:57.000Z",
+      "updatedAt": "2026-07-16T18:01:57.000Z"
     }
   ]
 }

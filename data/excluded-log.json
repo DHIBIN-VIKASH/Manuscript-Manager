@@ -1,6 +1,503 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-07-01T15:28:54.000Z",
+      "reason": "unrelated",
+      "subject": "Head, Electrical Engineering IIT Kanpur recently posted",
+      "from": "LinkedIn <updates-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-01T16:07:45.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Submit your manuscript",
+      "from": "\"American Orthopaedic Society for Sports Medicine (AOSSM)\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-02T10:44:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 02nd July 2026",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-02T15:15:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Explore the June Issue of HSS",
+      "from": "HSS Journal on behalf of Arthrex <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-03T06:28:22.000Z",
+      "reason": "unrelated",
+      "subject": "Reminder: Complete your transfer to BMJ Connections Mental Health",
+      "from": "BMJ Connections Mental Health <onbehalfof@manuscriptcentral.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-03T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Photonics Contents: Volume 20 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-03T12:53:36.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Discover articles on cervical cancer and HPV",
+      "from": "Cancer Control <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-04T06:33:18.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Access our most recent publications",
+      "from": "Cephalalgia Reports <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-04T06:37:21.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Your work deserves expert recognition",
+      "from": "Global Spine Journal <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-04T08:34:22.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Your work deserves expert recognition",
+      "from": "\"Journal of Orthopaedics, Trauma and Rehabilitation\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-06T02:27:38.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI: Investors rush to fund solutions for India's AI power crunch",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-06T08:02:25.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Top 5 News In Digital Health And Healthcare AI This Week",
+      "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-07T06:36:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Neuroscience Contents: Volume 29 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-08T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Physics Contents: Volume 8 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-08T06:40:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Death & Differentiation Contents: Volume 33 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-08T12:12:43.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "📝 Updates in Marrow to reflect the new NEET-PG pattern",
+      "from": "Team Marrow <noreply@marrowmed.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-09T09:30:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 09th July 2026",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-09T13:11:23.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "The Either/Or Decisions Shaping Your AI Stack",
+      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-10T12:44:53.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Editor spotlight: Dechao Feng, MD, PhD, Zhejiang Provincial People's Hospital, China",
+      "from": "Sage Open Medicine <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-10T19:15:38.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration for Archives of Gerontology and Geriatrics",
+      "from": "Archives of Gerontology and Geriatrics <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-11T06:34:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Heredity Contents: Volume 135 Number 6",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-11T16:21:36.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: Decision on your submission to European Spine Journal",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-13T00:32:32.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Assistive and therapeutic robotics for clinical applications | Ready to publish?",
+      "from": "\"Rachel Jones, Publishing Editor\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-13T06:26:37.000Z",
+      "reason": "unrelated",
+      "subject": "Reminder: Complete your transfer to BMJ Connections Mental Health",
+      "from": "BMJ Connections Mental Health <onbehalfof@manuscriptcentral.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-14T18:11:33.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration for Public Health",
+      "from": "Public Health <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-15T06:38:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Microbiology Contents: Volume 24 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-15T09:00:25.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Why should you publish a book?",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-15T13:20:52.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Discover the impact our journal is making",
+      "from": "\"Ear, Nose & Throat Journal\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-16T06:36:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Structural & Molecular Biology Contents: Volume 33 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-16T12:06:27.000Z",
+      "reason": "predatory_solicitation",
+      "subject": "Follow-Up: Article Submission: JIDTM",
+      "from": "\"infections@medwinresearch.com\" <infections@medwinresearch.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-16T17:09:07.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Submit your manuscript",
+      "from": "Canadian Association of Radiologists Journal <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-16T18:01:52.000Z",
+      "reason": "unrelated",
+      "subject": "Action Recommended:  Connect your ORCID iD to your submission to Journal of Evaluation in Clinical Practice",
+      "from": "Journal of Evaluation in Clinical Practice <no-reply@researchexchange.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-17T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Aging Contents: Volume 6 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-17T14:08:54.000Z",
+      "reason": "unrelated",
+      "subject": "Action Recommended:  Connect your ORCID iD to your submission to Journal of Evaluation in Clinical Practice",
+      "from": "Journal of Evaluation in Clinical Practice <no-reply@researchexchange.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-17T21:13:52.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "OpenAI Dev News: OpenAI Build Week, GPT-5.6, ChatGPT Work",
+      "from": "OpenAI <noreply@email.openai.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-18T06:32:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Astronomy Contents: Volume 10 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-20T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Nephrology Contents: Volume 22 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-20T07:04:48.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Explore featured research on surgery",
+      "from": "Journal of International Medical Research <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-20T14:31:04.000Z",
+      "reason": "unrelated",
+      "subject": "You have 1 new message",
+      "from": "LinkedIn <notifications-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-21T19:24:35.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Copyright agreement & co-author account activation",
+      "from": "Indian Spine Journal <editor@isjonline.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-22T06:34:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Energy Contents: Volume 11 Number 7",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-22T06:40:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Clinical Oncology Contents: Volume 23 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-22T14:01:35.000Z",
+      "reason": "unrelated",
+      "subject": "Password Reset",
+      "from": "Zotero <do-not-reply@zotero.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-22T16:31:34.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: Cartilage - ScholarOne Manuscripts Password Request",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-22T22:03:47.000Z",
+      "reason": "unrelated",
+      "subject": "Decision on manuscript: 7144305",
+      "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-23T08:31:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Your personal space to enhance your Springer Nature author experience",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-23T09:00:48.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Make your research go further—publish it as a book",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-23T14:38:15.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "📈📈 Google boosts capex again on AI push",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-24T11:58:05.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "prompt engineers are yappers",
+      "from": "Suhas Motwani <prodfolks@substack.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-24T12:09:30.000Z",
+      "reason": "unrelated",
+      "subject": "Confirm co-authorship of submission to SSM - Population Health",
+      "from": "SSM - Population Health <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-24T15:07:26.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What’s Trending in Neurology – July 2026",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-25T10:23:43.000Z",
+      "reason": "predatory_solicitation",
+      "subject": "Got a medical manuscript ready? Submit to Journal of Clinical Medicine and Research",
+      "from": "Omniscisent Editorial-079 <editor079@opapublish.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-26T17:43:35.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration for The Lancet Regional Health – Southeast Asia",
+      "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-27T07:21:32.000Z",
+      "reason": "unrelated",
+      "subject": "Your Submission TLRHSOUTHEASTASIA-D-26-00985",
+      "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-27T17:01:31.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Submit your manuscript",
+      "from": "Technology and Disability <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-28T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Microgravity Contents: 28 Jul 2026",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-28T08:31:21.000Z",
+      "reason": "unrelated",
+      "subject": "Discover your author benefits at Springer Nature",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-28T11:24:50.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Starts Tomorrow | Marrow National NEET-PG Mock ‘26 (New pattern)",
+      "from": "Team Marrow <noreply@marrowmed.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-29T06:32:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "International Journal of Oral Science Contents: 29 Jul 2026",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-29T06:36:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Science of Learning Contents: 29 Jul 2026",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-29T11:16:08.000Z",
+      "reason": "unrelated",
+      "subject": "Agata accepted your invitation, explore their network",
+      "from": "\"Agata Krasoń, PhD via LinkedIn\" <invitations@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-29T12:46:25.000Z",
+      "reason": "unrelated",
+      "subject": "I had one day to finish it",
+      "from": "Rian Doris <riandoris@flowstate.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-29T20:16:19.000Z",
+      "reason": "predatory_solicitation",
+      "subject": "Dear Kolarpatti Ponnusamy D.V.: You Are Invited to Give a Presentation on Your Research Works at the Conferences",
+      "from": "Gu Yi <Gu.Yi@iceeieng.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-30T06:34:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Systems Biology and Applications Contents: 30 Jul 2026",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-30T12:36:37.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Discover publishing resources available to you",
+      "from": "Cancer Control <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-30T16:03:31.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Community Update - New Author Guidelines",
+      "from": "Journal of Neurotrauma <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-31T06:34:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Quantum Materials Contents: 31 Jul 2026",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-31T06:52:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Research Contents: Volume 36 Number 8",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-31T09:03:26.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Writing a book is easier than you think",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-31T15:01:54.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "July 2026 – What’s Trending in Neurology",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-07-31T16:35:40.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "New journal launch: Governance Review",
+      "from": "Sage <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-06-01T19:11:32.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "How AI is moving from assistants to autonomous systems?",
@@ -1600,503 +2097,6 @@
       "timestamp": "2026-03-27T06:38:02.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Nature Energy Contents: Volume 11 Number 3",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-03-31T06:34:04.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Microgravity Contents: 31 Mar 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-03-31T14:37:20.000Z",
-      "reason": "unrelated",
-      "subject": "Koita Foundation just shared: We are Hiring!\n\nWe have exciting opportunities both in NGO Transformation and… 📢",
-      "from": "LinkedIn <updates-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-06T21:00:08.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Read the February issue today",
-      "from": "Physics Today <PhysicsToday@aipcomm.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-07T06:36:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Death & Differentiation Contents: Volume 33 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-09T12:06:29.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "New journal launch | Respiratory Care Reports",
-      "from": "Sage <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-09T13:36:03.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Sharing has ended for Article GSJ 1426267",
-      "from": "GSJ_SAGEpub@tnq.co.in",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-10T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Physics Contents: Volume 8 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-10T14:07:09.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cochrane Colloquium 2026 - Call for abstracts now open",
-      "from": "Cochrane <no-reply@cochrane.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-11T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Heredity Contents: Volume 135 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-11T06:40:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Microbiology Contents: Volume 24 Number 3",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-13T04:53:15.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "🤖 10+ AI Use Cases | 🎯 20+ Gen AI Tools | ⚡ Claude & Runway & More",
-      "from": "The Economic Times <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-13T13:08:35.000Z",
-      "reason": "unrelated",
-      "subject": "Transfer Offer for Your Submission to Knee Surgery, Sports Traumatology, Arthroscopy (ksa.202600201) - [EMID:009243b760bb34b4]",
-      "from": "KSSTA Editorial Office <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-13T13:25:37.000Z",
-      "reason": "unrelated",
-      "subject": "Thank you for registering on the Journal of Experimental Orthopaedics website",
-      "from": "JEO Editorial Office <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-14T06:40:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Cell Biology Contents: Volume 28 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-14T11:19:28.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Resources to support your research",
-      "from": "Sage Author Support <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-17T06:38:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Research Contents: Volume 36 Number 3",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-17T10:09:18.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash K P, your Bella Vita Organic order has been packed!",
-      "from": "Shiprocket <info@net.shiprocket.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-17T13:04:56.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash K P, your Bella Vita Organic order has been picked.",
-      "from": "Shiprocket <info@net.shiprocket.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-17T16:05:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Read the first articles from Immunity & Inflammation",
-      "from": "Springer Nature <springernature@comms.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-17T21:37:02.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash K P, your Bella Vita Organic order has been shipped.",
-      "from": "Shiprocket <info@net.shiprocket.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-19T02:47:39.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash K P your Bella Vita Organic order has reached your city.",
-      "from": "Shiprocket <info@net.shiprocket.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-19T03:26:32.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash K P, your Bella Vita Organic order is out for delivery!",
-      "from": "Shiprocket <info@net.shiprocket.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-19T03:34:50.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash K P, your Bella Vita Organic order is arriving early!",
-      "from": "Shiprocket <info@net.shiprocket.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-19T04:53:17.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Empowering Bharat with AI Literacy | 20+ Gen AI Tools | 10+ Real Use Cases | 3-Hour Live Session",
-      "from": "The Economic Times <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-19T06:38:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Structural & Molecular Biology Contents: Volume 33 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-19T08:38:00.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash K P, your Bella Vita Organic order has been delivered!",
-      "from": "Shiprocket <info@net.shiprocket.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-19T14:12:50.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Supporters' eNews February 2026",
-      "from": "Cochrane <no-reply@cochrane.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-20T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Aging Contents: Volume 6 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-20T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Nephrology Contents: Volume 22 Number 3",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-21T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Astronomy Contents: Volume 10 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-21T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Biomedical Engineering Contents: Volume 10 Number 2",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-24T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Microgravity Contents: 24 Feb 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-24T06:40:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Clinical Oncology Contents: Volume 23 Number 3",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-24T18:18:32.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Invitation to review for Knee Surgery, Sports Traumatology, Arthroscopy (ksa.202600497)",
-      "from": "KSSTA Editorial Office <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-25T00:24:32.000Z",
-      "reason": "unrelated",
-      "subject": "Important: We've updated our terms.",
-      "from": "GoDaddy <email@e.godaddy.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-25T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "International Journal of Oral Science Contents: 25 Feb 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-25T06:34:05.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Quantum Information Contents: 25 Feb 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-25T06:38:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Science of Learning Contents: 25 Feb 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-25T06:52:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Gene Therapy Contents: Volume 33 Number 1",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-25T12:50:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 25th February 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-26T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Systems Biology and Applications Contents: 26 Feb 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-26T14:05:23.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "February Must-Reads: Claude Code, Agentic Data Analysis, and More",
-      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-26T14:34:10.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 26th February 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-27T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Quantum Materials Contents: 27 Feb 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-28T03:58:46.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Entrepreneurship Program | 5-Week Live Cohort | 20 Expert-Led Modules",
-      "from": "The Economic Times <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-28T05:39:29.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Our invitation to review for Knee Surgery, Sports Traumatology, Arthroscopy (ksa.202600497) - [EMID:aae86c052996b3c4]",
-      "from": "KSSTA Editorial Office <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-02-28T23:19:18.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Is your research ready to be published?",
-      "from": "Sage Author Support <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-01T14:06:18.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Set Yourself Up for a Successful Year of Learning",
-      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-02T12:38:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 02nd January 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-05T06:34:01.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Research Contents: Volume 36 Number 1",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-07T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Photonics Contents: Volume 20 Number 1",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-08T14:10:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 08th January 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-08T14:11:01.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Our December Must-Reads Are Still Fresh in January",
-      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-08T22:39:57.000Z",
-      "reason": "unrelated",
-      "subject": "This Course and Specialization are Ending Soon",
-      "from": "\"Introduction to Machine Learning: Supervised Learning\" <no-reply@t.mail.coursera.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-09T06:32:01.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Physics Contents: Volume 8 Number 1",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-09T06:38:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Gene Therapy Contents: Volume 32 Number 6",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-10T04:34:02.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Audit Proposal Approved",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-10T13:04:37.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Confidently publish your research on infectious disease epidemiology and immunology",
-      "from": "\"Umair Shafique, MSc, Executive Editor\" <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-12T05:46:45.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "European Spine Journal - Receipt of Manuscript 'Proximal Junctional Odontoid...'",
-      "from": "Springer Nature <do-not-reply@springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-12T20:26:43.000Z",
-      "reason": "unrelated",
-      "subject": "Re: SCOPE study onepager",
-      "from": "\"Stipe Ćorluka\" <stipe@corluka.hr>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-13T00:57:06.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "BioSpine 2026 – Advanced Science Forum Abstract submission – You have been registered as an author (PN:147322)",
-      "from": "biospine-26 <gwt.biospine@express.converia.de>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-13T01:03:09.000Z",
-      "reason": "unrelated",
-      "subject": "Re: SCOPE study onepager",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-13T14:18:30.000Z",
-      "reason": "unrelated",
-      "subject": "Ajeet accepted your invitation, explore their network",
-      "from": "Ajeet Kumar via LinkedIn <invitations@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-13T15:16:24.000Z",
-      "reason": "unrelated",
-      "subject": "Shrirang D accepted your invitation, explore their network",
-      "from": "Shrirang D Sapate via LinkedIn <invitations@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-14T08:05:23.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Your work deserves expert recognition",
-      "from": "\"Journal of Orthopaedics, Trauma and Rehabilitation\" <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-14T09:08:39.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Your work deserves expert recognition",
-      "from": "Global Spine Journal <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-14T10:35:35.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Resources to support your research",
-      "from": "Sage Author Support <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-16T06:34:09.000Z",
-      "reason": "unrelated",
-      "subject": "Re: SCOPE study onepager",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-16T15:51:27.000Z",
-      "reason": "unrelated",
-      "subject": "Re: C2 lesions study JNS Studies",
-      "from": "Vibhu Krishnan <drvibu007@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-17T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Heredity Contents: Volume 135 Number 1",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-01-17T06:40:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Death & Differentiation Contents: Volume 33 Number 1",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
