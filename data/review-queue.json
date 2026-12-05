@@ -1,3 +1,44 @@
 {
-  "review": []
+  "review": [
+    {
+      "timestamp": "2026-06-19T13:40:58.000Z",
+      "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
+      "relevant": false,
+      "eventType": "other",
+      "title": null,
+      "journal": null,
+      "subject": "We've completed some quality checks on your submission",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "medium",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 12
+      }
+    },
+    {
+      "timestamp": "2026-06-24T13:55:36.000Z",
+      "reason": "The subject says \"Springer's tracking link, sent once on receipt\" (new_submission), but it was read as under_review. One of the two is wrong.",
+      "relevant": true,
+      "eventType": "under_review",
+      "title": "Substance use as a neglected mental health priority after spinal cord injury (SCI): a systematic review and meta-analysis of prevalence, psychosocial burden, and implications for integrated mental health services",
+      "journal": "International Journal of Mental Health Systems",
+      "subject": "Track the status of your submission at International Journal of Mental Health Systems",
+      "from": "info@researchsquare.com",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "high",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 12
+      }
+    }
+  ]
 }
