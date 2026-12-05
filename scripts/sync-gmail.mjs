@@ -2,7 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { buildClient, fetchNewMessages, credentialsFor, providerOf } from "./lib/mailbox.mjs";
-import { classifyEmail } from "./lib/classify.mjs";
+import { classifyEmail, classifyBatch, BATCH_SIZE } from "./lib/classify.mjs";
 import { applyEvent } from "./lib/registry.mjs";
 import { PREFILTER } from "./lib/prefilter.mjs";
 import { classifyBySubject } from "./lib/subject-rules.mjs";
@@ -265,6 +265,42 @@ async function main() {
       }
     };
 
+    /*
+     * Ask in batches, up front.
+     *
+     * The free tiers ration requests, and every request resends ~4k tokens of
+     * instructions, so one email per request spent a day's quota on 45 emails
+     * and a backfill crawled at 40 seconds each. The emails this loop would
+     * classify -- the same prefilter, the same "not from us", the same budget
+     * -- are asked a dozen at a time here, and the loop below files the
+     * answers exactly as before. A quota wall comes back as the same
+     * deferrable error the single path throws, so deferral is unchanged.
+     */
+    const answers = new Map();
+    if (BATCH_SIZE > 1) {
+      const ready = messages
+        .filter((m) => PREFILTER.test(`${m.subject} ${m.from} ${m.text}`) && !isFromOurselves(m.from, ours))
+        .slice(0, accountBudget);
+      for (let i = 0; i < ready.length; i += BATCH_SIZE) {
+        const chunk = ready.slice(i, i + BATCH_SIZE);
+        try {
+          const results = await classifyBatch(
+            chunk.map((m) => ({ subject: m.subject, from: m.from, date: m.date, text: m.text }))
+          );
+          chunk.forEach((m, k) => answers.set(m.id, results[k]));
+        } catch (err) {
+          // Every model is out: the rest of the run would get the same answer.
+          for (const m of ready.slice(i)) answers.set(m.id, err);
+          break;
+        }
+      }
+      if (ready.length) {
+        console.log(
+          `[${account.label}] asked about ${ready.length} candidate(s) in batches of up to ${BATCH_SIZE}.`
+        );
+      }
+    }
+
     for (const msg of messages) {
       const candidateText = `${msg.subject} ${msg.from} ${msg.text}`;
       if (!PREFILTER.test(candidateText)) {
@@ -311,12 +347,16 @@ async function main() {
       try {
         accountBudget--;
         totalClassified++;
-        result = await classifyEmail({
-          subject: msg.subject,
-          from: msg.from,
-          date: msg.date,
-          text: msg.text,
-        });
+        const answered = answers.get(msg.id);
+        if (answered instanceof Error) throw answered;
+        result =
+          answered ??
+          (await classifyEmail({
+            subject: msg.subject,
+            from: msg.from,
+            date: msg.date,
+            text: msg.text,
+          }));
       } catch (err) {
         // Rate limit, outage, malformed response — usually transient. Leaving the
         // id out of seenIds is what makes the email retryable instead of lost.

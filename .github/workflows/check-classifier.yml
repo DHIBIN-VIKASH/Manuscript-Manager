@@ -9,6 +9,10 @@ on:
         description: "Restrict to these provider ids, comma-separated (e.g. cerebras,groq). Blank = full chain."
         required: false
         default: ""
+      batch_size:
+        description: "Emails per request. 1 = one at a time; 12 = how the sync asks."
+        required: false
+        default: "12"
       list_models:
         description: "Set to 1 to list the model ids each key can reach, instead of classifying."
         required: false
@@ -34,4 +38,5 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash
           CLASSIFIER_PROVIDERS: ${{ inputs.providers }}
           LIST_MODELS: ${{ inputs.list_models }}
+          CLASSIFY_BATCH_SIZE: ${{ inputs.batch_size || '12' }}
         run: npm run check-classifier
