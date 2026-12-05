@@ -1,6 +1,66 @@
 {
   "review": [
     {
+      "timestamp": "2026-08-23T18:34:27.000Z",
+      "reason": "unverified low-confidence call (second opinion switched off to save quota)",
+      "relevant": false,
+      "eventType": "other",
+      "title": null,
+      "journal": null,
+      "subject": "RE: Urgent Status Inquiry – Manuscript CSS-26-253",
+      "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "low",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 12
+      }
+    },
+    {
+      "timestamp": "2026-08-23T18:37:04.000Z",
+      "reason": "unverified low-confidence call (second opinion switched off to save quota)",
+      "relevant": false,
+      "eventType": "other",
+      "title": null,
+      "journal": null,
+      "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
+      "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "low",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 12
+      }
+    },
+    {
+      "timestamp": "2026-08-28T15:10:08.000Z",
+      "reason": "The subject says \"Returned to the author's queue\" (sent_back), but it was read as revision_requested. One of the two is wrong.",
+      "relevant": true,
+      "eventType": "revision_requested",
+      "title": "Is Morbid Obesity a Risk Factor or Simply a Surgical Challenge? A Systematic Review and Meta-Analysis of Spine Surgery Outcomes",
+      "journal": "JBJS Open Access",
+      "subject": "Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00231R1)",
+      "from": "Josh Modarres <jmodarres@jbjs.org>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "high",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 12
+      }
+    },
+    {
       "timestamp": "2026-06-19T13:40:58.000Z",
       "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
       "relevant": false,
