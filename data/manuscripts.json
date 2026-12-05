@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:02:01.031Z",
+  "generatedAt": "2026-12-05T15:03:15.295Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -354,8 +354,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Indian Journal of Orthopaedics",
-      "currentManuscriptNumber": null,
+      "currentJournal": "Asian Spine Journal",
+      "currentManuscriptNumber": "ASJ-2025-0867",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -412,6 +412,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Asian Spine Journal",
+          "manuscriptNumber": "ASJ-2025-0867",
+          "submittedDate": "2025-12-26T08:08:49.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-12-26T08:08:49.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Asian Spine Journal sent a submission acknowledgement for a co-authored manuscript.",
+              "manuscriptNumber": "ASJ-2025-0867",
+              "source": {
+                "threadId": "19b59b406db66272",
+                "messageId": "19b59b406db66272",
+                "subject": "Asian Spine Journal - Account Created in ScholarOne Manuscripts",
+                "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -448,10 +472,27 @@
             "from": "JOIO Editorial Office <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2025-12-26T08:08:49.000Z",
+          "journal": "Asian Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "ASJ-2025-0867",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Asian Spine Journal sent a submission acknowledgement for a co-authored manuscript.",
+          "source": {
+            "threadId": "19b59b406db66272",
+            "messageId": "19b59b406db66272",
+            "subject": "Asian Spine Journal - Account Created in ScholarOne Manuscripts",
+            "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-11-19T10:13:33.000Z",
-      "updatedAt": "2025-12-09T09:15:52.000Z"
+      "updatedAt": "2025-12-26T08:08:49.000Z"
     },
     {
       "id": "bridging-recovery-and-reintegration-predictors-of-return-to-work-follo",
@@ -2509,6 +2550,74 @@
       ],
       "createdAt": "2025-12-31T05:44:49.000Z",
       "updatedAt": "2026-02-18T14:20:35.000Z"
+    },
+    {
+      "id": "is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-a-s",
+      "title": "Is Three-Level Hybrid Cervical Surgery as Safe as Three-Level ACDF? A systematic review and Meta-analysis",
+      "titleNormalized": "is three level hybrid cervical surgery as safe as three level acdf a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-25-2073",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-2073",
+          "submittedDate": "2025-12-28T17:44:11.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-12-28T17:44:11.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submission acknowledgement confirming that the manuscript has been successfully submitted to Global Spine Journal.",
+              "manuscriptNumber": "GSJ-25-2073",
+              "source": {
+                "threadId": "19b660f802e08934",
+                "messageId": "19b660f802e08934",
+                "subject": "Global Spine Journal  GSJ-25-2073",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2025-12-28T17:44:11.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-2073",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submission acknowledgement confirming that the manuscript has been successfully submitted to Global Spine Journal.",
+          "source": {
+            "threadId": "19b660f802e08934",
+            "messageId": "19b660f802e08934",
+            "subject": "Global Spine Journal  GSJ-25-2073",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2025-12-28T17:44:11.000Z",
+      "updatedAt": "2025-12-28T17:44:11.000Z"
     },
     {
       "id": "journal-self-citation-and-the-two-year-impact-factor-window-in-orthopa",

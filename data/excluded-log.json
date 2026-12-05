@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-12-22T01:03:24.000Z",
+      "reason": "unrelated",
+      "subject": "Vy for Windows is ready for you!",
+      "from": "Kiana <kiana@mail-vercept.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-23T06:32:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Energy Contents: Volume 10 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-26T06:34:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Quantum Materials Contents: 26 Dec 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-12-31T06:36:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Science of Learning Contents: 31 Dec 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-11-19T06:34:03.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Nature Reviews Clinical Oncology Contents: Volume 22 Number 12",
@@ -2070,34 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature alert for 25th September 2025",
       "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-26T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Quantum Materials Contents: 26 Sep 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-26T13:32:11.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cochrane Supporters' eNews September 2025",
-      "from": "Cochrane <no-reply@cochrane.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-30T06:34:06.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Microgravity Contents: 30 Sep 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-30T06:52:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Death & Disease Contents: 30 Sep 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
