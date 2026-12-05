@@ -1,6 +1,26 @@
 {
   "review": [
     {
+      "timestamp": "2026-11-19T10:32:27.000Z",
+      "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
+      "relevant": true,
+      "eventType": "new_submission",
+      "title": null,
+      "journal": "The National Medical Journal of India",
+      "subject": "Acknowledgement For New Submission",
+      "from": "The National Medical Journal of India <no-reply@editorialassist.com>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "medium",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 12
+      }
+    },
+    {
       "timestamp": "2026-09-02T14:45:36.000Z",
       "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
       "relevant": false,
