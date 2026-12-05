@@ -1,6 +1,46 @@
 {
   "review": [
     {
+      "timestamp": "2026-09-02T14:45:36.000Z",
+      "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
+      "relevant": false,
+      "eventType": "other",
+      "title": "Validity and Reliability of the MISS-INC (L) Invasiveness Classification: A Multicentre Study of 426 Lumbar Procedures",
+      "journal": "JBJS Open Access",
+      "subject": "Co-authorship confirmation request (JBJSOA-D-26-00301) - [EMID:1c71d4ec3d8a6a2c]",
+      "from": "Sathish Muthu <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "medium",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 8
+      }
+    },
+    {
+      "timestamp": "2026-09-05T07:34:11.000Z",
+      "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
+      "relevant": false,
+      "eventType": "other",
+      "title": null,
+      "journal": null,
+      "subject": "Fwd: Decision on your submission to Archives of Orthopaedic and Trauma Surgery",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-2.5-flash",
+        "primaryModel": "gemini-2.5-flash",
+        "primaryConfidence": "medium",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off",
+        "batchSize": 12
+      }
+    },
+    {
       "timestamp": "2026-08-23T18:34:27.000Z",
       "reason": "unverified low-confidence call (second opinion switched off to save quota)",
       "relevant": false,
