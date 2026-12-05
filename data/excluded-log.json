@@ -1,6 +1,76 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-02-02T03:30:38.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: OSTEO AND EWINGS",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-02T03:32:00.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: SECONDARY PAPERS",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-02T11:40:18.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "2026 Cochrane Colloquium - Krakow, Poland",
+      "from": "Cochrane <no-reply@cochrane.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-02T20:23:51.000Z",
+      "reason": "unrelated",
+      "subject": "Your Brain Wasn't Designed to Work Alone",
+      "from": "Steven Kotler <sk@stevenkotler.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-02T21:01:32.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Read the February issue today",
+      "from": "Physics Today <PhysicsToday@aipcomm.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-05T11:36:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 05th February 2026",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-05T18:39:55.000Z",
+      "reason": "unrelated",
+      "subject": "Reminder to unlock your Physics Today access",
+      "from": "Physics Today <physicstoday@aipcomm.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-06T06:32:19.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Photonics Contents: Volume 20 Number 2",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-10T17:18:03.000Z",
+      "reason": "unrelated",
+      "subject": "REVISION OF SERVICE CHARGES",
+      "from": "Karur Vysya Bank <KVB-no.reply@kvbmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-02-12T14:04:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 12th February 2026",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-01-21T07:18:11.000Z",
       "reason": "unrelated",
       "subject": "Re: Request to present the Research Idea on 22nd Jan at 4.15 to 4.30",
@@ -2028,76 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "New Microsoft Research Forum episode coming September 24!",
       "from": "Microsoft Research <MSRInfo@email.microsoft.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-19T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Biomedical Engineering Contents: Volume 9 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-19T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Astronomy Contents: Volume 9 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-19T06:38:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Clinical Oncology Contents: Volume 22 Number 10",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-19T15:00:57.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Peer Review Week: How to fight bullying reviewers",
-      "from": "\"Nature Briefing: Careers\" <careersbriefing@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-24T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "International Journal of Oral Science Contents: 24 Sep 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-24T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Quantum Information Contents: 24 Sep 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-24T06:36:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Science of Learning Contents: 24 Sep 2025",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-24T06:38:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Heredity Contents: Volume 134 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-24T12:22:47.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash, bring your ideas to life",
-      "from": "Google Gemini <google-gemini-noreply@google.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-25T06:36:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Latest articles published in npj Systems Biology and Applications",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
