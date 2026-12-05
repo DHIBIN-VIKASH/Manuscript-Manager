@@ -157,3 +157,43 @@ export function normalizeResult(raw) {
     summary: str(raw.summary) || "",
   };
 }
+
+/*
+ * BATCHED ANSWERS.
+ *
+ * Free tiers ration REQUESTS a day, not emails, and every request resends the
+ * same ~4k-token instructions. Asking for a dozen verdicts in one request
+ * turns one day's quota into a dozen days' worth. Each verdict carries the id
+ * it was given, so an answer can never be filed against the wrong email; one
+ * that is missing or malformed simply falls back to being asked alone.
+ */
+const BATCH_ITEM_PROPERTIES = { id: { type: "string" }, ...PROPERTIES };
+
+export const BATCH_JSON_SCHEMA = {
+  type: "object",
+  properties: {
+    results: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: BATCH_ITEM_PROPERTIES,
+        required: Object.keys(BATCH_ITEM_PROPERTIES),
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ["results"],
+  additionalProperties: false,
+};
+
+export function toGeminiBatchSchema() {
+  const item = toGeminiSchema({
+    properties: BATCH_ITEM_PROPERTIES,
+    required: Object.keys(BATCH_ITEM_PROPERTIES),
+  });
+  return {
+    type: "object",
+    properties: { results: { type: "array", items: item } },
+    required: ["results"],
+  };
+}

@@ -1,4 +1,4 @@
-import { STRICT_JSON_SCHEMA, toGeminiSchema } from "./schema.mjs";
+import { STRICT_JSON_SCHEMA, toGeminiSchema, toGeminiBatchSchema } from "./schema.mjs";
 
 /**
  * Free-tier LLM backends, all reached over plain fetch (Node 18+ has it built in)
@@ -164,10 +164,14 @@ function geminiProvider({
 }) {
   const pace = createPacer(minIntervalMs);
   const schema = toGeminiSchema();
+  const batchSchema = toGeminiBatchSchema();
 
   return {
     id,
     model,
+    // Gemini's free tier allows 250k tokens a minute, so a dozen emails fit in
+    // one request. Groq's 8k does not, which is why only Gemini batches.
+    batchable: true,
     async listModels() {
       const res = await fetch(
         "https://generativelanguage.googleapis.com/v1beta/models",
@@ -178,7 +182,7 @@ function geminiProvider({
       const data = JSON.parse(text);
       return (data.models || []).map((m) => (m.name || "").replace(/^models\//, ""));
     },
-    async complete({ system, user }) {
+    async complete({ system, user, batch = false }) {
       await pace();
       const url =
         `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
@@ -190,10 +194,11 @@ function geminiProvider({
           generationConfig: {
             temperature: 0,
             responseMimeType: "application/json",
-            responseSchema: schema,
+            responseSchema: batch ? batchSchema : schema,
             // Generous: on thinking-capable models reasoning tokens count here,
-            // and a MAX_TOKENS cutoff would truncate the JSON mid-object.
-            maxOutputTokens: 8192,
+            // and a MAX_TOKENS cutoff would truncate the JSON mid-object. A
+            // batch answers a dozen emails, so it gets room for a dozen.
+            maxOutputTokens: batch ? 32768 : 8192,
           },
         },
       });
@@ -375,6 +380,15 @@ export function buildProviderChain(env = process.env) {
         apiKey: env.GEMINI_API_KEY,
       })
     );
+    // Free-tier quotas are per model, so a third model is a third day's
+    // allowance on the same key. Last of the three: the lightest model.
+    chain.push(
+      geminiProvider({
+        id: "gemini-2.5-flash-lite",
+        model: env.GEMINI_LITE_MODEL || "gemini-2.5-flash-lite",
+        apiKey: env.GEMINI_API_KEY,
+      })
+    );
   }
 
   if (env.CEREBRAS_API_KEY) {
@@ -441,9 +455,11 @@ export function buildProviderChain(env = process.env) {
  */
 export async function completeWithChain(
   chain,
-  { system, user, skipIds = [], attemptsPerProvider = 2 }
+  { system, user, skipIds = [], attemptsPerProvider = 2, batch = false }
 ) {
-  const usable = chain.filter((p) => !skipIds.includes(p.id));
+  const usable = chain.filter(
+    (p) => !skipIds.includes(p.id) && (!batch || p.batchable)
+  );
   if (!usable.length) {
     throw new ProviderError("no provider available for this request");
   }
@@ -456,7 +472,7 @@ export async function completeWithChain(
   for (const provider of usable) {
     for (let attempt = 1; attempt <= attemptsPerProvider; attempt++) {
       try {
-        const raw = await provider.complete({ system, user });
+        const raw = await provider.complete({ system, user, batch });
         return { raw, providerId: provider.id, model: provider.model };
       } catch (err) {
         failures.push(`${provider.id}: ${err.message}`);

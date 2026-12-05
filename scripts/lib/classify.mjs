@@ -239,7 +239,15 @@ export async function classifyEmail({ subject, from, date, text }) {
   if (!primary) {
     throw new Error(`${first.providerId} returned an unusable object`);
   }
+  return settle(primary, first, user, chain);
+}
 
+/**
+ * Everything after the first answer: whether it is trusted, flagged, or put
+ * to a second model. Shared by the single and batched paths so an email is
+ * judged the same way however it was asked.
+ */
+async function settle(primary, first, user, chain) {
   const meta = {
     primaryProvider: first.providerId,
     primaryModel: first.model,
@@ -356,4 +364,102 @@ export async function classifyEmail({ subject, from, date, text }) {
 
   meta.agreement = "agreed";
   return { ...merged, needsReview: false, reviewReason: null, meta };
+}
+
+/* ----------------------------------------------------------------- batches */
+
+const BATCH_INSTRUCTIONS = `
+
+---
+
+BATCH MODE
+You will receive several emails, each opened by a line "=== EMAIL <id> ===". Judge every email ON ITS OWN, exactly as if it were the only one: an email never borrows a title, journal, manuscript number or verdict from another email in the batch. Return {"results": [...]} with exactly one object per email, each carrying that email's id in "id".`;
+
+const BATCH_SYSTEM = SYSTEM + BATCH_INSTRUCTIONS;
+
+/** How many emails go in one request. 1 turns batching off. */
+export const BATCH_SIZE = Math.max(1, Number(process.env.CLASSIFY_BATCH_SIZE || 12));
+
+/**
+ * Classify several emails in ONE request.
+ *
+ * Resolves to an array aligned with `emails`: each entry is a classification
+ * or an Error. A whole-batch failure the provider calls temporary (a quota, a
+ * busy model) is thrown, so the caller can defer the lot exactly as it would a
+ * single email. Anything else -- a reply missing an email, an unusable object,
+ * a malformed batch -- falls back to asking that email alone, so batching can
+ * cost an email time but never its answer.
+ */
+export async function classifyBatch(emails) {
+  const chain = getChain();
+  const users = emails.map((e) => buildUserPrompt(e));
+  if (emails.length === 1 || !chain.some((p) => p.batchable)) {
+    return settleEach(emails);
+  }
+
+  const ids = emails.map((_, i) => `E${i + 1}`);
+  const user = users.map((u, i) => `=== EMAIL ${ids[i]} ===\n${u}`).join("\n\n");
+
+  let first;
+  try {
+    first = await completeWithChain(chain, { system: BATCH_SYSTEM, user, batch: true });
+  } catch (err) {
+    if (err.deferrable ?? err.rateLimited) {
+      // Every batching model is out for now. The single path may still reach
+      // one that cannot batch (Groq) -- but probe with one email first: if
+      // that is out too, asking the other eleven only burns the run's time on
+      // the same refusal. Thrown, so the caller defers the lot.
+      const [probe] = await settleEach(emails.slice(0, 1));
+      if (probe instanceof Error && (probe.deferrable ?? probe.rateLimited)) throw probe;
+      return [probe, ...(await settleEach(emails.slice(1)))];
+    }
+    console.error(`Batch of ${emails.length} failed (${err.message}); asking each alone.`);
+    return settleEach(emails);
+  }
+
+  const byId = new Map();
+  for (const item of Array.isArray(first.raw?.results) ? first.raw.results : []) {
+    if (item && typeof item.id === "string" && !byId.has(item.id.trim())) {
+      byId.set(item.id.trim(), item);
+    }
+  }
+
+  const out = [];
+  let missing = 0;
+  for (let i = 0; i < emails.length; i++) {
+    const primary = normalizeResult(byId.get(ids[i]));
+    if (!primary) {
+      missing++;
+      out.push(null);
+      continue;
+    }
+    try {
+      const result = await settle(primary, first, users[i], chain);
+      result.meta.batchSize = emails.length;
+      out.push(result);
+    } catch (err) {
+      out.push(err);
+    }
+  }
+  if (missing) {
+    console.error(
+      `Batch answer from ${first.providerId} lacked ${missing} of ${emails.length} email(s); asking those alone.`
+    );
+    const redo = await settleEach(emails.filter((_, i) => out[i] === null));
+    let k = 0;
+    for (let i = 0; i < out.length; i++) if (out[i] === null) out[i] = redo[k++];
+  }
+  return out;
+}
+
+async function settleEach(emails) {
+  const out = [];
+  for (const email of emails) {
+    try {
+      out.push(await classifyEmail(email));
+    } catch (err) {
+      out.push(err);
+    }
+  }
+  return out;
 }

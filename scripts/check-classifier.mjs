@@ -6,7 +6,7 @@
  * output shows not just "the API responded" but "it got the hard ones right".
  */
 import { buildProviderChain } from "./lib/providers.mjs";
-import { classifyEmail } from "./lib/classify.mjs";
+import { classifyEmail, classifyBatch, BATCH_SIZE } from "./lib/classify.mjs";
 
 const FIXTURES = [
   {
@@ -136,11 +136,20 @@ if (process.env.LIST_MODELS) {
   process.exit(0);
 }
 
+// Asked the way the sync asks: all fixtures in one batch when batching is on,
+// so this proves batched answers, not just single ones.
+const answers =
+  BATCH_SIZE > 1
+    ? await classifyBatch(FIXTURES.map((f) => f.email)).catch((err) => FIXTURES.map(() => err))
+    : null;
+if (answers) console.log(`Asked all ${FIXTURES.length} fixtures in one batched request.\n`);
+
 let failures = 0;
-for (const fixture of FIXTURES) {
+for (const [index, fixture] of FIXTURES.entries()) {
   console.log(`--- ${fixture.name}`);
   try {
-    const r = await classifyEmail(fixture.email);
+    const r = answers ? answers[index] : await classifyEmail(fixture.email);
+    if (r instanceof Error) throw r;
     const checks = Object.entries(fixture.expect).map(([k, v]) => [k, r[k], r[k] === v]);
     const passed = checks.every(([, , ok]) => ok);
     if (!passed) failures++;

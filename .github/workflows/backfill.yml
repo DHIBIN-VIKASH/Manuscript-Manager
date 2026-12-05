@@ -92,10 +92,11 @@ jobs:
           # set here. gemini-3.7-flash itself is not offered to this key, so
           # every Gemini call failed and Groq carried the whole load alone.
           GEMINI_MODEL: gemini-3.5-flash
-          # Gemini first: Groq's free gpt-oss-120b caps at 200k tokens a day, about
-          # 45 emails, and once spent every email waited out two 429s before falling
-          # through -- months took 48 minutes instead of a few.
-          CLASSIFIER_PROVIDERS: gemini-3.7-flash,gemini-2.5-flash,groq
+          # Gemini first: it answers a dozen emails per request (CLASSIFY_BATCH_SIZE),
+          # and each of the three models has its own free daily allowance. Groq's
+          # 200k tokens a day is about 45 single emails, so it is the last resort.
+          CLASSIFIER_PROVIDERS: gemini-3.7-flash,gemini-2.5-flash,gemini-2.5-flash-lite,groq
+          CLASSIFY_BATCH_SIZE: "12"
           MAX_CLASSIFICATIONS_PER_RUN: ${{ inputs.classifications_per_month || '60' }}
           MAX_MESSAGES_PER_RUN: ${{ inputs.messages_per_month || '1500' }}
           # A backfill reads hundreds of messages back to back, and Gmail's
