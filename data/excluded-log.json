@@ -1,6 +1,104 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-01T10:13:06.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What does your child’s report card miss?",
+      "from": "The Economic Times <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-01T12:21:13.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Newsletter - Out Now",
+      "from": "Nature Portfolio <nature-portfolio@comms.nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-01T18:42:08.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Review needed for Indra J Das's journal: Manuscript ID WdrVQd",
+      "from": "\"Academia.edu\" <updates@academia-mail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T14:06:27.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "A boost for next-generation batteries",
+      "from": "Stanford Report <noreply@stanford.edu>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T15:01:48.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Join me live November 12!",
+      "from": "Writing in the Sciences <no-reply@t.send.coursera.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T15:03:36.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Missed my recent manuscript writing workshop? It's now available on demand!",
+      "from": "Writing in the Sciences <no-reply@t.send.coursera.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T09:28:00.000Z",
+      "reason": "unrelated",
+      "subject": "You started a submission to Journal of Orthopaedics and Traumatology",
+      "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T09:31:34.000Z",
+      "reason": "unrelated",
+      "subject": "Registration Welcome Notification for Sports Medicine - Open",
+      "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T09:48:58.000Z",
+      "reason": "unrelated",
+      "subject": "You started a submission to Knee Surgery & Related Research",
+      "from": "\"Knee Surgery & Related Research\" <paolo.aragones@springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T10:27:59.000Z",
+      "reason": "unrelated",
+      "subject": "You started a submission to Patient Safety in Surgery",
+      "from": "Patient Safety in Surgery <sneha.anand@springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T10:50:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 03rd December 2026",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-04T17:35:49.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "A new look for Translational Data Science for Social Impact",
+      "from": "Sage <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-05T05:33:32.000Z",
+      "reason": "predatory_solicitation",
+      "subject": "Re: Fw: Dr. Ponnusamy - contribute to - Advances in Local and Regional Anesthesia - Current Trends and Clinical Updates",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-05T09:13:11.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Explore your Open Access publishing options",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-11-01T23:28:15.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Is your research ready to be published?",
@@ -2000,104 +2098,6 @@
       "reason": "unrelated",
       "subject": "Confirm co-authorship of submission to SSM - Population Health",
       "from": "SSM - Population Health <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-24T15:07:26.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "What’s Trending in Neurology – July 2026",
-      "from": "Sage Neurology <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-25T10:23:43.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Got a medical manuscript ready? Submit to Journal of Clinical Medicine and Research",
-      "from": "Omniscisent Editorial-079 <editor079@opapublish.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-26T17:43:35.000Z",
-      "reason": "unrelated",
-      "subject": "Editorial Manager Registration for The Lancet Regional Health – Southeast Asia",
-      "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-27T07:21:32.000Z",
-      "reason": "unrelated",
-      "subject": "Your Submission TLRHSOUTHEASTASIA-D-26-00985",
-      "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-27T17:01:31.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Submit your manuscript",
-      "from": "Technology and Disability <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-28T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Microgravity Contents: 28 Jul 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-28T08:31:21.000Z",
-      "reason": "unrelated",
-      "subject": "Discover your author benefits at Springer Nature",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-28T11:24:50.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Starts Tomorrow | Marrow National NEET-PG Mock ‘26 (New pattern)",
-      "from": "Team Marrow <noreply@marrowmed.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-29T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "International Journal of Oral Science Contents: 29 Jul 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-29T06:36:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Science of Learning Contents: 29 Jul 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-29T11:16:08.000Z",
-      "reason": "unrelated",
-      "subject": "Agata accepted your invitation, explore their network",
-      "from": "\"Agata Krasoń, PhD via LinkedIn\" <invitations@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-29T12:46:25.000Z",
-      "reason": "unrelated",
-      "subject": "I had one day to finish it",
-      "from": "Rian Doris <riandoris@flowstate.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-29T20:16:19.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Dear Kolarpatti Ponnusamy D.V.: You Are Invited to Give a Presentation on Your Research Works at the Conferences",
-      "from": "Gu Yi <Gu.Yi@iceeieng.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-30T06:34:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Systems Biology and Applications Contents: 30 Jul 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
