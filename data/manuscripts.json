@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:16:16.256Z",
+  "generatedAt": "2026-12-05T15:21:42.315Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -547,7 +547,7 @@
       "actionLabel": null,
       "currentJournal": "Asian Spine Journal",
       "currentManuscriptNumber": "ASJ-2025-0867",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -608,8 +608,8 @@
           "journal": "Asian Spine Journal",
           "manuscriptNumber": "ASJ-2025-0867",
           "submittedDate": "2025-12-26T08:08:49.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -624,6 +624,19 @@
                 "messageId": "19b59b406db66272",
                 "subject": "Asian Spine Journal - Account Created in ScholarOne Manuscripts",
                 "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-30T10:27:59.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The Asian Spine Journal rejected the submitted manuscript after peer review.",
+              "manuscriptNumber": "ASJ-2025-0867",
+              "source": {
+                "threadId": "19dddee5a6d2915d",
+                "messageId": "19dddee5a6d2915d",
+                "subject": "Fwd: Asian Spine Journal - Decision on Manuscript ID ASJ-2025-0867",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             }
           ]
@@ -680,10 +693,95 @@
             "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-30T10:27:59.000Z",
+          "journal": "Asian Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "ASJ-2025-0867",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The Asian Spine Journal rejected the submitted manuscript after peer review.",
+          "source": {
+            "threadId": "19dddee5a6d2915d",
+            "messageId": "19dddee5a6d2915d",
+            "subject": "Fwd: Asian Spine Journal - Decision on Manuscript ID ASJ-2025-0867",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-11-19T10:13:33.000Z",
-      "updatedAt": "2025-12-26T08:08:49.000Z"
+      "updatedAt": "2026-04-30T10:27:59.000Z"
+    },
+    {
+      "id": "are-current-management-strategies-adequate-for-metastatic-sarcoma-of-t",
+      "title": "Are Current Management Strategies Adequate for Metastatic Sarcoma of the Spine? A Systematic Review",
+      "titleNormalized": "are current management strategies adequate for metastatic sarcoma of the spine a systematic review",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Clinical Spine Surgery",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Clinical Spine Surgery",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-04-18T04:41:42.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-18T04:41:42.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Request to verify authorship and copyright agreement for a manuscript submission to Clinical Spine Surgery.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19d9ee5035658247",
+                "messageId": "19d9ee5035658247",
+                "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:867c11ffcc831b32]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-04-18T04:41:42.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Request to verify authorship and copyright agreement for a manuscript submission to Clinical Spine Surgery.",
+          "source": {
+            "threadId": "19d9ee5035658247",
+            "messageId": "19d9ee5035658247",
+            "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:867c11ffcc831b32]",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-04-18T04:41:42.000Z",
+      "updatedAt": "2026-04-18T04:41:42.000Z"
     },
     {
       "id": "bridging-recovery-and-reintegration-predictors-of-return-to-work-follo",
@@ -987,8 +1085,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-26-0172",
+      "currentJournal": "European Spine Journal",
+      "currentManuscriptNumber": "f8ce3749-c2c4-4944-9acd-0627359e746f",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -1002,8 +1100,8 @@
           "journal": "Global Spine Journal",
           "manuscriptNumber": "GSJ-26-0172",
           "submittedDate": "2026-01-28T04:10:50.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1044,6 +1142,43 @@
                 "messageId": "19c7478873175158",
                 "subject": "Global Spine Journal  GSJ-26-0172",
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-06T14:20:30.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected after peer review.",
+              "manuscriptNumber": "GSJ-26-0172",
+              "source": {
+                "threadId": "19d632a9a01bd7f7",
+                "messageId": "19d632a9a01bd7f7",
+                "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-0172",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": "f8ce3749-c2c4-4944-9acd-0627359e746f",
+          "submittedDate": "2026-04-29T08:57:19.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-29T08:57:19.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "European Spine Journal acknowledged receipt of a new manuscript submission.",
+              "manuscriptNumber": "f8ce3749-c2c4-4944-9acd-0627359e746f",
+              "source": {
+                "threadId": "19dd874fd1914be8",
+                "messageId": "19dd874fd1914be8",
+                "subject": "European Spine Journal - Receipt of Manuscript 'Can Glucagon-Like Peptide-1...'",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -1100,10 +1235,44 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-06T14:20:30.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "GSJ-26-0172",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected after peer review.",
+          "source": {
+            "threadId": "19d632a9a01bd7f7",
+            "messageId": "19d632a9a01bd7f7",
+            "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-0172",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-29T08:57:19.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "f8ce3749-c2c4-4944-9acd-0627359e746f",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "European Spine Journal acknowledged receipt of a new manuscript submission.",
+          "source": {
+            "threadId": "19dd874fd1914be8",
+            "messageId": "19dd874fd1914be8",
+            "subject": "European Spine Journal - Receipt of Manuscript 'Can Glucagon-Like Peptide-1...'",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-28T04:10:50.000Z",
-      "updatedAt": "2026-02-19T05:56:22.000Z"
+      "updatedAt": "2026-04-29T08:57:19.000Z"
     },
     {
       "id": "can-the-signal-void-speak-air-normalised-vertebral-bone-quality-c-vbqa",
@@ -1172,6 +1341,78 @@
       ],
       "createdAt": "2025-10-16T15:10:34.000Z",
       "updatedAt": "2025-10-16T15:10:34.000Z"
+    },
+    {
+      "id": "comparative-clinical-reliability-of-large-language-models-in-patient-f",
+      "title": "Comparative Clinical Reliability of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma for Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)",
+      "titleNormalized": "comparative clinical reliability of large language models in patient facing information on platelet rich plasma for knee osteoarthritis development and application of the composite clinical reliability score ccrs",
+      "bucket": "revisions_pending",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)\" (0.94). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
+      "currentJournal": "Indian Journal of Orthopaedics",
+      "currentManuscriptNumber": "JOIO-D-26-00051R1",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-05-17T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": "JOIO-D-26-00051R1",
+          "submittedDate": "2026-04-21T23:35:11.000Z",
+          "outcome": "active",
+          "status": "revision_requested",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-21T23:35:11.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "The manuscript can be accepted pending corrections requested by reviewers, due before 17 May 2026.",
+              "manuscriptNumber": "JOIO-D-26-00051R1",
+              "source": {
+                "threadId": "19db265d242c4037",
+                "messageId": "19db265d242c4037",
+                "subject": "Fwd: Your Submission JOIO-D-26-00051R1",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-04-21T23:35:11.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "JOIO-D-26-00051R1",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2026-05-17T18:29:59.999Z",
+            "source": "stated",
+            "basis": "17 May 2026"
+          },
+          "note": "The manuscript can be accepted pending corrections requested by reviewers, due before 17 May 2026.",
+          "source": {
+            "threadId": "19db265d242c4037",
+            "messageId": "19db265d242c4037",
+            "subject": "Fwd: Your Submission JOIO-D-26-00051R1",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-04-21T23:35:11.000Z",
+      "updatedAt": "2026-04-21T23:35:11.000Z"
     },
     {
       "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject",
@@ -1676,8 +1917,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-26-0171",
+      "currentJournal": "European Spine Journal",
+      "currentManuscriptNumber": "f7d327e8-fe0c-4d20-b13a-21f404f0bcf6",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -1691,8 +1932,8 @@
           "journal": "Global Spine Journal",
           "manuscriptNumber": "GSJ-26-0171",
           "submittedDate": "2026-01-28T04:10:25.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1733,6 +1974,67 @@
                 "messageId": "19c746ab55094fbe",
                 "subject": "Global Spine Journal  GSJ-26-0171",
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-29T09:00:36.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "Global Spine Journal rejected the submitted manuscript after peer review.",
+              "manuscriptNumber": "GSJ-26-0171",
+              "source": {
+                "threadId": "19d96250099324a9",
+                "messageId": "19dd877ff891cd24",
+                "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-0171",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-0171",
+          "submittedDate": "2026-04-16T11:54:20.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-16T11:54:20.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "Global Spine Journal rejected manuscript GSJ-26-0171 after peer review.",
+              "manuscriptNumber": "GSJ-26-0171",
+              "source": {
+                "threadId": "19d96250099324a9",
+                "messageId": "19d96250099324a9",
+                "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-0171",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": "f7d327e8-fe0c-4d20-b13a-21f404f0bcf6",
+          "submittedDate": "2026-04-30T11:06:59.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-30T11:06:59.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The European Spine Journal acknowledged receipt of a newly submitted manuscript.",
+              "manuscriptNumber": "f7d327e8-fe0c-4d20-b13a-21f404f0bcf6",
+              "source": {
+                "threadId": "19dde121063ff6e2",
+                "messageId": "19dde121063ff6e2",
+                "subject": "European Spine Journal - Receipt of Manuscript 'Does Anatomy Outweigh...'",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -1789,10 +2091,61 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-16T11:54:20.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "GSJ-26-0171",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Global Spine Journal rejected manuscript GSJ-26-0171 after peer review.",
+          "source": {
+            "threadId": "19d96250099324a9",
+            "messageId": "19d96250099324a9",
+            "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-0171",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-29T09:00:36.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "GSJ-26-0171",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Global Spine Journal rejected the submitted manuscript after peer review.",
+          "source": {
+            "threadId": "19d96250099324a9",
+            "messageId": "19dd877ff891cd24",
+            "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-0171",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-30T11:06:59.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "f7d327e8-fe0c-4d20-b13a-21f404f0bcf6",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The European Spine Journal acknowledged receipt of a newly submitted manuscript.",
+          "source": {
+            "threadId": "19dde121063ff6e2",
+            "messageId": "19dde121063ff6e2",
+            "subject": "European Spine Journal - Receipt of Manuscript 'Does Anatomy Outweigh...'",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-28T04:10:25.000Z",
-      "updatedAt": "2026-02-19T05:41:16.000Z"
+      "updatedAt": "2026-04-30T11:06:59.000Z"
     },
     {
       "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
@@ -2003,6 +2356,74 @@
       "updatedAt": "2026-11-30T15:37:14.000Z"
     },
     {
+      "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
+      "title": "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)",
+      "titleNormalized": "evaluating large language models for patient facing total knee arthroplasty information in knee osteoarthritis development and application of the composite clinical reliability score ccrs",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score\" (0.86). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The Journal of Arthroplasty",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "The Journal of Arthroplasty",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-04-23T17:16:32.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-23T17:16:32.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A co-author verification request was sent for a newly submitted manuscript to The Journal of Arthroplasty.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19dbb57e4592b944",
+                "messageId": "19dbb57e4592b944",
+                "subject": "Confirm co-authorship of submission to The Journal of Arthroplasty",
+                "from": "The Journal Of Arthroplasty <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-04-23T17:16:32.000Z",
+          "journal": "The Journal of Arthroplasty",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A co-author verification request was sent for a newly submitted manuscript to The Journal of Arthroplasty.",
+          "source": {
+            "threadId": "19dbb57e4592b944",
+            "messageId": "19dbb57e4592b944",
+            "subject": "Confirm co-authorship of submission to The Journal of Arthroplasty",
+            "from": "The Journal Of Arthroplasty <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-04-23T17:16:32.000Z",
+      "updatedAt": "2026-04-23T17:16:32.000Z"
+    },
+    {
       "id": "evidence-generation-for-spine-surgical-technologies-in-india-and-the-w",
       "title": "Evidence generation for spine surgical technologies in India and the WHO South-East Asia Region: a cross-sectional bibliometric analysis of publications, trial registries and patents, 1990–2026",
       "titleNormalized": "evidence generation for spine surgical technologies in india and the who south east asia region a cross sectional bibliometric analysis of publications trial registries and patents 1990 2026",
@@ -2149,7 +2570,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-25-2064.R2",
+      "currentManuscriptNumber": "GSJ-25-2064.R3",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -2161,7 +2582,7 @@
       "submissions": [
         {
           "journal": "Global Spine Journal",
-          "manuscriptNumber": "GSJ-25-2064.R2",
+          "manuscriptNumber": "GSJ-25-2064.R3",
           "submittedDate": "2025-12-26T07:11:05.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -2204,6 +2625,19 @@
                 "threadId": "19cf025d1073ebc2",
                 "messageId": "19cf025d1073ebc2",
                 "subject": "Global Spine Journal  GSJ-25-2064.R2",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-10T14:57:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": 3,
+              "note": "Confirmation that revision round 3 of the manuscript has been successfully submitted.",
+              "manuscriptNumber": "GSJ-25-2064.R3",
+              "source": {
+                "threadId": "19d77e5fe6f582d1",
+                "messageId": "19d77e5fe6f582d1",
+                "subject": "Global Spine Journal  GSJ-25-2064.R3",
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -2261,10 +2695,27 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-10T14:57:35.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-2064.R3",
+          "label": "Submitted",
+          "revisionRound": 3,
+          "deadline": null,
+          "note": "Confirmation that revision round 3 of the manuscript has been successfully submitted.",
+          "source": {
+            "threadId": "19d77e5fe6f582d1",
+            "messageId": "19d77e5fe6f582d1",
+            "subject": "Global Spine Journal  GSJ-25-2064.R3",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-12-26T07:11:05.000Z",
-      "updatedAt": "2026-03-15T06:18:56.000Z"
+      "updatedAt": "2026-04-10T14:57:35.000Z"
     },
     {
       "id": "how-do-large-language-models-perform-for-patient-based-queries-on-tota",
@@ -2378,6 +2829,78 @@
       ],
       "createdAt": "2026-01-25T19:48:38.000Z",
       "updatedAt": "2026-03-15T05:04:29.000Z"
+    },
+    {
+      "id": "incidence-and-recovery-of-sexual-dysfunction-in-cauda-equina-syndrome-",
+      "title": "Incidence & Recovery of Sexual Dysfunction in Cauda Equina Syndrome following Surgical Decompression: A Systematic Review and Meta-analysis",
+      "titleNormalized": "incidence and recovery of sexual dysfunction in cauda equina syndrome following surgical decompression a systematic review and meta analysis",
+      "bucket": "revisions_pending",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
+      "currentJournal": "Indian Journal of Orthopaedics",
+      "currentManuscriptNumber": "JOIO-D-25-00513R1",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-05-15T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": "JOIO-D-25-00513R1",
+          "submittedDate": "2026-04-21T23:35:43.000Z",
+          "outcome": "active",
+          "status": "revision_requested",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-21T23:35:43.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "Major revisions were requested for the submitted manuscript, with a revised version due by 15 May 2026.",
+              "manuscriptNumber": "JOIO-D-25-00513R1",
+              "source": {
+                "threadId": "19db266506351c19",
+                "messageId": "19db266506351c19",
+                "subject": "Fwd: Major Revisions requested JOIO-D-25-00513R1",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-04-21T23:35:43.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "JOIO-D-25-00513R1",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2026-05-15T18:29:59.999Z",
+            "source": "stated",
+            "basis": "15 May 2026"
+          },
+          "note": "Major revisions were requested for the submitted manuscript, with a revised version due by 15 May 2026.",
+          "source": {
+            "threadId": "19db266506351c19",
+            "messageId": "19db266506351c19",
+            "subject": "Fwd: Major Revisions requested JOIO-D-25-00513R1",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-04-21T23:35:43.000Z",
+      "updatedAt": "2026-04-21T23:35:43.000Z"
     },
     {
       "id": "infrared-thermography-as-adjunctive-imaging-in-spine-surgery-evaluatin",
@@ -2850,11 +3373,11 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-25-2098.R2",
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "GSJ-25-2098.R3",
+      "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
+      "doi": "10.1177/21925682261447886",
       "publicationLink": null,
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
@@ -2865,8 +3388,8 @@
           "manuscriptNumber": "GSJ-25-2098.R2",
           "submittedDate": "2025-12-31T05:44:49.000Z",
           "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
+          "status": "revision_requested",
+          "doi": "10.1177/21925682261447886",
           "publicationLink": null,
           "statusHistory": [
             {
@@ -2906,6 +3429,58 @@
                 "messageId": "19cc77c025d6d027",
                 "subject": "Global Spine Journal  GSJ-25-2098.R2",
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-16T11:56:39.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 2,
+              "note": "Global Spine Journal requested major revisions for manuscript GSJ-25-2098.R2.",
+              "manuscriptNumber": "GSJ-25-2098.R2",
+              "source": {
+                "threadId": "19d96271b88e40ae",
+                "messageId": "19d96271b88e40ae",
+                "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-25-2098.R2",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-20T02:55:13.000Z",
+              "eventType": "new_submission",
+              "revisionRound": 3,
+              "note": "Confirmation of successful online resubmission for revision 3 of manuscript GSJ-25-2098.R3.",
+              "manuscriptNumber": "GSJ-25-2098.R3",
+              "source": {
+                "threadId": "19da8d03f941ecf5",
+                "messageId": "19da8d03f941ecf5",
+                "subject": "Global Spine Journal  GSJ-25-2098.R3",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-20T21:01:22.000Z",
+              "eventType": "accepted",
+              "revisionRound": 3,
+              "note": "The manuscript was accepted, and proofs will be sent from the production system in approximately 25 business days.",
+              "manuscriptNumber": "GSJ-25-2098.R3",
+              "source": {
+                "threadId": "19dacb2a54fee897",
+                "messageId": "19dacb2a54fee897",
+                "subject": "Global Spine Journal - Next steps for your article",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-21T10:42:18.000Z",
+              "eventType": "accepted",
+              "revisionRound": 3,
+              "note": "The open access license has been recorded, and the accepted paper will soon be published.",
+              "manuscriptNumber": "GSJ-25-2098.R3",
+              "source": {
+                "threadId": "19dafa23b1e71926",
+                "messageId": "19dafa23b1e71926",
+                "subject": "Open access license chosen for your paper 10.1177/21925682261447886",
+                "from": "licensing-payment@sagepub.com"
               }
             }
           ]
@@ -2962,10 +3537,78 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-16T11:56:39.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "GSJ-25-2098.R2",
+          "label": "Revision requested",
+          "revisionRound": 2,
+          "deadline": null,
+          "note": "Global Spine Journal requested major revisions for manuscript GSJ-25-2098.R2.",
+          "source": {
+            "threadId": "19d96271b88e40ae",
+            "messageId": "19d96271b88e40ae",
+            "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-25-2098.R2",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-20T02:55:13.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-2098.R3",
+          "label": "Submitted",
+          "revisionRound": 3,
+          "deadline": null,
+          "note": "Confirmation of successful online resubmission for revision 3 of manuscript GSJ-25-2098.R3.",
+          "source": {
+            "threadId": "19da8d03f941ecf5",
+            "messageId": "19da8d03f941ecf5",
+            "subject": "Global Spine Journal  GSJ-25-2098.R3",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-20T21:01:22.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "accepted",
+          "manuscriptNumber": "GSJ-25-2098.R3",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": 3,
+          "deadline": null,
+          "note": "The manuscript was accepted, and proofs will be sent from the production system in approximately 25 business days.",
+          "source": {
+            "threadId": "19dacb2a54fee897",
+            "messageId": "19dacb2a54fee897",
+            "subject": "Global Spine Journal - Next steps for your article",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-21T10:42:18.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "accepted",
+          "manuscriptNumber": "GSJ-25-2098.R3",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": 3,
+          "deadline": null,
+          "note": "The open access license has been recorded, and the accepted paper will soon be published.",
+          "source": {
+            "threadId": "19dafa23b1e71926",
+            "messageId": "19dafa23b1e71926",
+            "subject": "Open access license chosen for your paper 10.1177/21925682261447886",
+            "from": "licensing-payment@sagepub.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-12-31T05:44:49.000Z",
-      "updatedAt": "2026-03-07T08:48:39.000Z"
+      "updatedAt": "2026-04-21T10:42:18.000Z"
     },
     {
       "id": "is-survival-in-primary-spinal-osteosarcoma-determined-by-surgical-marg",
@@ -3859,6 +4502,115 @@
       ],
       "createdAt": "2025-11-23T07:43:12.000Z",
       "updatedAt": "2026-02-09T08:55:24.000Z"
+    },
+    {
+      "id": "should-spinal-ewing-s-sarcoma-be-managed-differently-from-extremity-di",
+      "title": "Should spinal Ewing’s sarcoma be managed differently from extremity disease? A systematic review of outcomes and treatment limitations",
+      "titleNormalized": "should spinal ewing s sarcoma be managed differently from extremity disease a systematic review of outcomes and treatment limitations",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-26-0701",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-0701",
+          "submittedDate": "2026-04-08T05:57:43.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-08T05:57:43.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is under consideration.",
+              "manuscriptNumber": "GSJ-26-0701",
+              "source": {
+                "threadId": "19d6bab025038378",
+                "messageId": "19d6bab025038378",
+                "subject": "Global Spine Journal  GSJ-26-0701",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-0701",
+          "submittedDate": "2026-04-16T11:55:02.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-04-16T11:55:02.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "Desk rejection decision notice from Global Spine Journal for manuscript GSJ-26-0701.",
+              "manuscriptNumber": "GSJ-26-0701",
+              "source": {
+                "threadId": "19d96259c79fc21d",
+                "messageId": "19d96259c79fc21d",
+                "subject": "Fwd: Decision on Manuscript ID GSJ-26-0701 - Global Spine Journal",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-04-08T05:57:43.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-0701",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is under consideration.",
+          "source": {
+            "threadId": "19d6bab025038378",
+            "messageId": "19d6bab025038378",
+            "subject": "Global Spine Journal  GSJ-26-0701",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-16T11:55:02.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "GSJ-26-0701",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Desk rejection decision notice from Global Spine Journal for manuscript GSJ-26-0701.",
+          "source": {
+            "threadId": "19d96259c79fc21d",
+            "messageId": "19d96259c79fc21d",
+            "subject": "Fwd: Decision on Manuscript ID GSJ-26-0701 - Global Spine Journal",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-04-16T11:55:02.000Z",
+      "updatedAt": "2026-04-16T11:55:02.000Z"
     },
     {
       "id": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
