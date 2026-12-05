@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-01-21T07:18:11.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Request to present the Research Idea on 22nd Jan at 4.15 to 4.30",
+      "from": "Shalini Sahay <shalini.sahay@metropolisindia.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-12-22T01:03:24.000Z",
       "reason": "unrelated",
       "subject": "Vy for Windows is ready for you!",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Latest articles published in npj Systems Biology and Applications",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-09-25T12:20:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 25th September 2025",
-      "from": "Nature <alerts@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
