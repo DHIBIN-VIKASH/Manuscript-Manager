@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-07-30T06:32:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "International Journal of Oral Science Contents: 30 Jul 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-11-30T09:10:33.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Explore your Open Access publishing options",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "🫣 AI doesn’t push to prod. You do.",
       "from": "GitHub via LinkedIn <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-13T06:38:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Microbiology Contents: Volume 23 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
