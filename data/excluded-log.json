@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-11-19T06:34:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Clinical Oncology Contents: Volume 22 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-11-20T08:08:59.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Check out the five most read articles of 2025",
+      "from": "Orthopaedic Journal of Sports Medicine <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-11-25T06:34:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "npj Microgravity Contents: 25 Nov 2025",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-11-27T14:14:26.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Supporters' eNews November 2025",
+      "from": "Cochrane <no-reply@cochrane.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-10-18T15:16:18.000Z",
       "reason": "unrelated",
       "subject": "Fwd: all articles on npw",
@@ -2070,34 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Cell Death & Disease Contents: 30 Sep 2025",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-01T07:08:43.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI: US tech titan earnings rise on AI as economy roils",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-01T19:16:41.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "GPT-5 launch is expected in August 2025. Here’s everything we know so far",
-      "from": "Generative AI via LinkedIn <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-02T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Heredity Contents: Volume 134 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-05T05:23:06.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI: A second brain with AI",
-      "from": "ET AI <newsletter@economictimesnews.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
