@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-09-04T04:28:29.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What Can You Learn From Your Digital Twin: BioTwin Review",
+      "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-09-04T13:06:14.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "The Programming Skills You Need for Today's Data Roles",
+      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-09-15T11:37:46.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "AI Is Reshaping Hiring Practices — And How You Can Stay Ahead",
+      "from": "The Economic Times <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-07-30T06:32:03.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "International Journal of Oral Science Contents: 30 Jul 2025",
@@ -2077,27 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "How I learnt to win competitive grants",
       "from": "\"Nature Briefing: Careers\" <careersbriefing@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-12T06:44:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Cell Biology Contents: Volume 27 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-12T15:33:34.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "The 7 Must-Haves For The Doctor Of the 21st Century",
-      "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-12T21:39:55.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "🫣 AI doesn’t push to prod. You do.",
-      "from": "GitHub via LinkedIn <newsletters-noreply@linkedin.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
