@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2025-10-18T15:16:18.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: all articles on npw",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-10-20T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Clinical Oncology Contents: Volume 22 Number 11",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-10-23T11:00:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 23rd October 2025",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2025-10-25T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Energy Contents: Volume 10 Number 10",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2025-09-04T04:28:29.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "What Can You Learn From Your Digital Twin: BioTwin Review",
@@ -2070,34 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "ET AI: A second brain with AI",
       "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-06T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Physics Contents: Volume 7 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-06T06:40:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Death & Differentiation Contents: Volume 32 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-07T13:02:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 07th August 2025",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2025-08-08T15:01:13.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "How I learnt to win competitive grants",
-      "from": "\"Nature Briefing: Careers\" <careersbriefing@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
