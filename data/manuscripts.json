@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:30:59.030Z",
+  "generatedAt": "2026-12-06T00:12:49.615Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -9771,6 +9771,19 @@
                 "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
                 "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-05T17:34:28.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted to Therapeutic Advances in Neurological Disorders and assigned manuscript ID TAN-26-MA-0034.",
+              "manuscriptNumber": "TAN-26-MA-0034",
+              "source": {
+                "threadId": "1a2474586d8ef6bd",
+                "messageId": "1a2474586d8ef6bd",
+                "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+                "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+              }
             }
           ]
         }
@@ -9809,10 +9822,27 @@
             "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-05T17:34:28.000Z",
+          "journal": "Therapeutic Advances in Neurological Disorders",
+          "eventType": "new_submission",
+          "manuscriptNumber": "TAN-26-MA-0034",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted to Therapeutic Advances in Neurological Disorders and assigned manuscript ID TAN-26-MA-0034.",
+          "source": {
+            "threadId": "1a2474586d8ef6bd",
+            "messageId": "1a2474586d8ef6bd",
+            "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+            "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:10:02.000Z",
-      "updatedAt": "2026-12-03T00:24:10.000Z"
+      "updatedAt": "2026-12-05T17:34:28.000Z"
     },
     {
       "id": "intraoperative-neurophysiological-monitoring-and-new-neurological-defi",
