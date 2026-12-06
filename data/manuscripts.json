@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:28:42.686Z",
+  "generatedAt": "2026-12-06T23:28:04.455Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -5910,6 +5910,19 @@
                   "bucketPin": "in_review"
                 }
               }
+            },
+            {
+              "timestamp": "2026-12-06T22:54:32.000Z",
+              "eventType": "accepted",
+              "revisionRound": 2,
+              "note": "The manuscript has been accepted for publication in Clinical Spine Surgery, but remains on hold until co-authors complete their authorship verification.",
+              "manuscriptNumber": "CSS-26-378R2",
+              "source": {
+                "threadId": "1a24d90ebb46cfad",
+                "messageId": "1a24d90ebb46cfad",
+                "subject": "Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
+                "from": "Samantha Porter <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -6143,10 +6156,27 @@
             }
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T22:54:32.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "CSS-26-378R2",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": 2,
+          "deadline": null,
+          "note": "The manuscript has been accepted for publication in Clinical Spine Surgery, but remains on hold until co-authors complete their authorship verification.",
+          "source": {
+            "threadId": "1a24d90ebb46cfad",
+            "messageId": "1a24d90ebb46cfad",
+            "subject": "Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
+            "from": "Samantha Porter <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-29T01:52:04.000Z",
-      "updatedAt": "2026-12-06T05:33:31.277Z",
+      "updatedAt": "2026-12-06T22:54:32.000Z",
       "overrides": {
         "currentStatus": "Accepted (awaiting publication)"
       },
