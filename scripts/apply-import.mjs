@@ -11,7 +11,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { applyEvent } from "./lib/registry.mjs";
+import { applyEvent, settleResemblanceFlags } from "./lib/registry.mjs";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const P = {
@@ -204,6 +204,7 @@ db.manuscripts.sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
 excludedLog.excluded = excludedLog.excluded.slice(0, 300);
 reviewQueue.review = reviewQueue.review.slice(0, 200);
 
+settleResemblanceFlags(db);
 await saveJson(P.manuscripts, db);
 await saveJson(P.state, state);
 await saveJson(P.excluded, excludedLog);

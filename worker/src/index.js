@@ -522,8 +522,18 @@ async function commitMerge(keepId, mergeId, env) {
     // Facts, not status: take them from whichever record has them.
     keep.doi ||= drop.doi || null;
     keep.publicationLink ||= drop.publicationLink || null;
-    // A flag on either half is a flag on the whole.
-    if (drop.needsReview) {
+    // A flag on either half is a flag on the whole -- except "this resembles
+    // that", once this and that are one card. Carried over, it was how a card
+    // ended up flagged as resembling its own title.
+    const aboutThisPair = (reason) => {
+      const named = /^Title closely resembles "([\s\S]*)" \((?:0|1)\.\d+\)/.exec(reason || "")?.[1];
+      return named != null && [keep.title, drop.title].includes(named);
+    };
+    if (aboutThisPair(keep.reviewReason)) {
+      keep.reviewReason = null;
+      keep.needsReview = (keep.timeline || []).some((t) => t.needsReview);
+    }
+    if (drop.needsReview && !aboutThisPair(drop.reviewReason)) {
       keep.needsReview = true;
       keep.reviewReason ||= drop.reviewReason || null;
     }

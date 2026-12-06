@@ -487,6 +487,13 @@ export function applyEvent(registry, event) {
     }
   }
 
+  // A letter about a paper is not that paper: "Response to the Letter to the
+  // Editor on 'Role of Prophylactic NPWT…'" scores 0.95 against the review it
+  // answers, and was flagged for a person to tell apart on every sync.
+  if (byTitle?.nearMiss && kindOfTitle(event.title) !== (byTitle.nearMiss.manuscript.kind === "letter" ? "letter" : "paper")) {
+    byTitle.nearMiss = null;
+  }
+
   if (!manuscript) {
     manuscript = {
       id: uniqueId(registry, event.title),
@@ -932,6 +939,42 @@ export function undoManualUpdate(registry, { id, entry }) {
   manuscript.undone = [...(manuscript.undone || []), { label: mark.label, journal: mark.journal, markedAt: mark.source.markedAt, undoneAt: new Date().toISOString() }];
   foldPublisherSubmissions(manuscript);
   return manuscript;
+}
+
+const kindOfTitle = (title) => (looksLikeLetter(title) ? "letter" : "paper");
+const RESEMBLES = /^Title closely resembles "([\s\S]*)" \((?:0|1)\.\d+\)/;
+
+/**
+ * Clears "Title closely resembles …" flags that no longer ask anything.
+ *
+ * The flag is raised once, when a card is created next to a similar one, and
+ * stays until a person clears it. Two kinds outlived their question:
+ *
+ *   - the other card has since been merged in or away -- the flag then names
+ *     a title no other card has, often this card's own ("Not superior is not
+ *     the same as no difference" resembled itself after its twin was merged);
+ *   - one is a letter and the other the paper it is about.
+ *
+ * Neither needs a person. A flag whose other card still exists, of the same
+ * kind, is left alone: that question is still open. Returns how many it cleared.
+ */
+export function settleResemblanceFlags(registry) {
+  let cleared = 0;
+  for (const m of registry.manuscripts) {
+    const hit = RESEMBLES.exec(m.reviewReason || "");
+    if (!hit) continue;
+    const named = hit[1];
+    const other = registry.manuscripts.find(
+      (x) => x !== m && [x.title, ...(x.titleAliases || [])].some((t) => normalizeTitle(t) === normalizeTitle(named))
+    );
+    const myKind = m.kind === "letter" ? "letter" : "paper";
+    const otherKind = other ? (other.kind === "letter" ? "letter" : "paper") : null;
+    if (other && otherKind === myKind) continue;
+    m.reviewReason = null;
+    m.needsReview = (m.timeline || []).some((t) => t.needsReview);
+    cleared++;
+  }
+  return cleared;
 }
 
 /** The review reason this module used to raise for a publisher-signed email. */

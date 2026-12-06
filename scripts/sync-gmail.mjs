@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { buildClient, fetchNewMessages, credentialsFor, providerOf } from "./lib/mailbox.mjs";
 import { classifyEmail, classifyBatch, BATCH_SIZE } from "./lib/classify.mjs";
-import { applyEvent } from "./lib/registry.mjs";
+import { applyEvent, settleResemblanceFlags } from "./lib/registry.mjs";
 import { PREFILTER } from "./lib/prefilter.mjs";
 import { classifyBySubject } from "./lib/subject-rules.mjs";
 import { ourAddresses, isFromOurselves } from "./lib/ourselves.mjs";
@@ -571,6 +571,7 @@ async function main() {
    */
   manuscriptsDb.manuscripts.sort((a, b) => a.id.localeCompare(b.id));
 
+  settleResemblanceFlags(manuscriptsDb);
   await saveJson(P.manuscripts, manuscriptsDb);
   await saveJson(P.state, state);
   await saveJson(P.excluded, excludedLog);

@@ -4,7 +4,7 @@
  *
  *   node scripts/check-registry.mjs
  */
-import { applyEvent, applyEdit, applyManualUpdate, undoManualUpdate, isPinned, titleSimilarity, baseManuscriptNumber,
+import { applyEvent, applyEdit, applyManualUpdate, undoManualUpdate, settleResemblanceFlags, isPinned, titleSimilarity, baseManuscriptNumber,
   isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS, foldPublisherSubmissions } from "./lib/registry.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
@@ -801,6 +801,25 @@ const sinceFor = (state) =>
   applyManualUpdate(r, { id: m.id, action: "accepted", journal: "Journal W", at: "2026-12-08T00:00:00Z" });
   undoManualUpdate(r, { id: m.id, entry: m.timeline.find((t) => t.source.manual).source.messageId });
   check("a section pinned by hand is pinned again", m.overrides.bucket === "needs_action" && m.bucket === "needs_action");
+}
+
+// Resemblance flags that no longer ask anything.
+{
+  const r = { manuscripts: [] };
+  const P = "Role of Prophylactic Negative Pressure Wound Therapy in Reducing Surgical-Site Infections in Spine Surgery";
+  applyEvent(r, ev({ title: P, journal: "GSJ", eventType: "published", timestamp: "2026-05-01T00:00:00Z", source: { messageId: "f1" } }));
+  applyEvent(r, ev({ title: `Response to the Letter to the Editor on "${P}"`, journal: "GSJ", eventType: "published", timestamp: "2026-11-01T00:00:00Z", source: { messageId: "f2" } }));
+  const letter = r.manuscripts.find((m) => m.kind === "letter");
+  check("a letter is not flagged as resembling the paper it is about", letter && !letter.needsReview);
+
+  const self = { id: "s", title: "Same Title", kind: "letter", timeline: [], needsReview: true,
+    reviewReason: 'Title closely resembles "Same Title" (0.96). Confirm these are different papers.' };
+  const live = { id: "a", title: "Alpha study of things", kind: "paper", timeline: [], needsReview: true,
+    reviewReason: 'Title closely resembles "Alpha study of thing" (0.97). Confirm these are different papers.' };
+  const twin = { id: "b", title: "Alpha study of thing", kind: "paper", timeline: [] };
+  const n = settleResemblanceFlags({ manuscripts: [self, live, twin] });
+  check("a flag naming no other card (merged away) is cleared", !self.needsReview && n === 1);
+  check("a flag whose other card still exists is kept", live.needsReview);
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");
