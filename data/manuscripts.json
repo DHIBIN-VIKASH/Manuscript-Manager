@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:58:11.518Z",
+  "generatedAt": "2026-12-06T12:11:19.493Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -16243,17 +16243,17 @@
       "id": "retracted-orthopaedic-clinical-studies-in-systematic-reviews-meta-anal",
       "title": "Retracted Orthopaedic Clinical Studies in Systematic Reviews, Meta-Analyses, and Guidelines: A Meta-Epidemiological Cohort Study",
       "titleNormalized": "retracted orthopaedic clinical studies in systematic reviews meta analyses and guidelines a meta epidemiological cohort study",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "JBJS Open Access",
-      "currentManuscriptNumber": "f319435637dfa663",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-10T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": "JBJSOA-D-26-00444",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -16293,6 +16293,35 @@
                 "messageId": "1a23c418a3573331",
                 "subject": "Fwd: New JBJS Open Access Submission Return to Author - [EMID:f319435637dfa663]",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-04T06:30:00.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submitted to a journal, marked by you on the dashboard.",
+              "manuscriptNumber": null,
+              "source": {
+                "messageId": "manual-2026-12-06T12:11:10.980Z",
+                "manual": true,
+                "markedAt": "2026-12-06T12:11:10.980Z",
+                "action": "submitted",
+                "before": {
+                  "bucket": "needs_action",
+                  "currentStatus": "Sent back for edits",
+                  "currentJournal": "JBJS Open Access",
+                  "currentManuscriptNumber": "f319435637dfa663",
+                  "actionFlag": true,
+                  "actionLabel": "Amendments requested",
+                  "deadline": "2026-12-10T18:29:59.999Z",
+                  "deadlineSource": "stated",
+                  "needsActionReason": "pre_review_edits",
+                  "doi": null,
+                  "publicationLink": null,
+                  "updatedAt": "2026-12-03T14:14:05.000Z"
+                },
+                "subject": "Marked on the dashboard: Submitted to a journal",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -16336,10 +16365,43 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T06:30:00.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submitted to a journal, marked by you on the dashboard.",
+          "source": {
+            "messageId": "manual-2026-12-06T12:11:10.980Z",
+            "manual": true,
+            "markedAt": "2026-12-06T12:11:10.980Z",
+            "action": "submitted",
+            "before": {
+              "bucket": "needs_action",
+              "currentStatus": "Sent back for edits",
+              "currentJournal": "JBJS Open Access",
+              "currentManuscriptNumber": "f319435637dfa663",
+              "actionFlag": true,
+              "actionLabel": "Amendments requested",
+              "deadline": "2026-12-10T18:29:59.999Z",
+              "deadlineSource": "stated",
+              "needsActionReason": "pre_review_edits",
+              "doi": null,
+              "publicationLink": null,
+              "updatedAt": "2026-12-03T14:14:05.000Z"
+            },
+            "subject": "Marked on the dashboard: Submitted to a journal",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T14:14:05.000Z",
-      "updatedAt": "2026-12-03T14:14:05.000Z",
+      "updatedAt": "2026-12-06T12:11:10.980Z",
       "kind": "paper"
     },
     {
