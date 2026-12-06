@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T03:32:41.691Z",
+  "generatedAt": "2026-12-06T03:36:12.927Z",
   "manuscripts": [
     {
-      "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
-      "title": "A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation Running Title: Agentic AI in Systematic Reviews",
-      "titleNormalized": "a locally executed agentic ai framework for deduplication screening and structured data extraction in spine surgery systematic reviews a prisma traice compliant evaluation running title agentic ai in systematic reviews",
-      "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
+      "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
+      "title": "A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation",
+      "titleNormalized": "a locally executed agentic ai framework for deduplication screening and structured data extraction in spine surgery systematic reviews a prisma traice compliant evaluation",
+      "bucket": "published",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation Running Title: Agentic AI in Systematic Reviews\" (0.98). Confirm these are different papers.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "npj Digital Medicine",
-      "currentManuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
-      "currentStatus": "Rejected",
+      "currentJournal": "JBJS Open Access",
+      "currentManuscriptNumber": "JBJSOA-D-26-00102R2",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.2106/jbjs.oa.26.00102",
+      "publicationLink": "https://doi.org/10.2106/jbjs.oa.26.00102",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -60,149 +60,6 @@
           ]
         },
         {
-          "journal": "npj Digital Medicine",
-          "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
-          "submittedDate": "2026-03-14T05:31:17.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-03-14T05:31:17.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Acknowledgement of manuscript receipt listing the recipient as a co-author.",
-              "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
-              "source": {
-                "threadId": "19cead3d43669f92",
-                "messageId": "19cead3d43669f92",
-                "subject": "npj Digital Medicine - Receipt of Manuscript 'A Locally Executed...'",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "npj Digital Medicine",
-          "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
-          "submittedDate": "2026-03-21T14:27:34.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-03-21T14:27:34.000Z",
-              "eventType": "rejected",
-              "revisionRound": null,
-              "note": "The manuscript was rejected by npj Digital Medicine because it was considered out of scope.",
-              "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
-              "source": {
-                "threadId": "19d10cb52882a12a",
-                "messageId": "19d10cb52882a12a",
-                "subject": "Decision on your submission to npj Digital Medicine",
-                "from": "npj Digital Medicine <npjdigitalmed@nature.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-01-14T05:26:37.000Z",
-          "journal": "Global Spine Journal",
-          "eventType": "new_submission",
-          "manuscriptNumber": "GSJ-26-0101",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript has been successfully submitted and is under consideration.",
-          "source": {
-            "threadId": "19bbaf85af83f3f9",
-            "messageId": "19bbaf85af83f3f9",
-            "subject": "Global Spine Journal  GSJ-26-0101",
-            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-01-21T14:15:51.000Z",
-          "journal": "Global Spine Journal",
-          "eventType": "new_submission",
-          "manuscriptNumber": "GSJ-26-0101",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The journal acknowledged receipt of the new submission and assigned manuscript ID GSJ-26-0101.",
-          "source": {
-            "threadId": "19be0e96499c6c9e",
-            "messageId": "19be0e96499c6c9e",
-            "subject": "Global Spine Journal  GSJ-26-0101",
-            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-03-14T05:31:17.000Z",
-          "journal": "npj Digital Medicine",
-          "eventType": "new_submission",
-          "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "Acknowledgement of manuscript receipt listing the recipient as a co-author.",
-          "source": {
-            "threadId": "19cead3d43669f92",
-            "messageId": "19cead3d43669f92",
-            "subject": "npj Digital Medicine - Receipt of Manuscript 'A Locally Executed...'",
-            "from": "Springer Nature <do-not-reply@springernature.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-03-21T14:27:34.000Z",
-          "journal": "npj Digital Medicine",
-          "eventType": "rejected",
-          "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
-          "label": "Rejected",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript was rejected by npj Digital Medicine because it was considered out of scope.",
-          "source": {
-            "threadId": "19d10cb52882a12a",
-            "messageId": "19d10cb52882a12a",
-            "subject": "Decision on your submission to npj Digital Medicine",
-            "from": "npj Digital Medicine <npjdigitalmed@nature.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-01-21T14:15:51.000Z",
-      "updatedAt": "2026-03-21T14:27:34.000Z"
-    },
-    {
-      "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
-      "title": "A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation",
-      "titleNormalized": "a locally executed agentic ai framework for deduplication screening and structured data extraction in spine surgery systematic reviews a prisma traice compliant evaluation",
-      "bucket": "published",
-      "needsReview": true,
-      "reviewReason": "Title closely resembles \"A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation Running Title: Agentic AI in Systematic Reviews\" (0.98). Confirm these are different papers.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "JBJS Open Access",
-      "currentManuscriptNumber": "JBJSOA-D-26-00102R2",
-      "currentStatus": "Published",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": "10.2106/jbjs.oa.26.00102",
-      "publicationLink": "https://doi.org/10.2106/jbjs.oa.26.00102",
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
           "journal": "MedComm",
           "manuscriptNumber": "MCO2-2026-6988",
           "submittedDate": "2026-03-12T11:59:46.000Z",
@@ -222,6 +79,30 @@
                 "messageId": "19ce1eacdec5d283",
                 "subject": "MedComm - Manuscript ID MCO2-2026-6988 [email ref: SE-6-a]",
                 "from": "MedComm <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "npj Digital Medicine",
+          "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
+          "submittedDate": "2026-03-14T05:31:17.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-03-14T05:31:17.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Acknowledgement of manuscript receipt listing the recipient as a co-author.",
+              "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
+              "source": {
+                "threadId": "19cead3d43669f92",
+                "messageId": "19cead3d43669f92",
+                "subject": "npj Digital Medicine - Receipt of Manuscript 'A Locally Executed...'",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -305,6 +186,40 @@
       ],
       "timeline": [
         {
+          "timestamp": "2026-01-14T05:26:37.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-0101",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been successfully submitted and is under consideration.",
+          "source": {
+            "threadId": "19bbaf85af83f3f9",
+            "messageId": "19bbaf85af83f3f9",
+            "subject": "Global Spine Journal  GSJ-26-0101",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-01-21T14:15:51.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-0101",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt of the new submission and assigned manuscript ID GSJ-26-0101.",
+          "source": {
+            "threadId": "19be0e96499c6c9e",
+            "messageId": "19be0e96499c6c9e",
+            "subject": "Global Spine Journal  GSJ-26-0101",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-03-12T11:59:46.000Z",
           "journal": "MedComm",
           "eventType": "new_submission",
@@ -318,6 +233,40 @@
             "messageId": "19ce1eacdec5d283",
             "subject": "MedComm - Manuscript ID MCO2-2026-6988 [email ref: SE-6-a]",
             "from": "MedComm <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-03-14T05:31:17.000Z",
+          "journal": "npj Digital Medicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Acknowledgement of manuscript receipt listing the recipient as a co-author.",
+          "source": {
+            "threadId": "19cead3d43669f92",
+            "messageId": "19cead3d43669f92",
+            "subject": "npj Digital Medicine - Receipt of Manuscript 'A Locally Executed...'",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-03-21T14:27:34.000Z",
+          "journal": "npj Digital Medicine",
+          "eventType": "rejected",
+          "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by npj Digital Medicine because it was considered out of scope.",
+          "source": {
+            "threadId": "19d10cb52882a12a",
+            "messageId": "19d10cb52882a12a",
+            "subject": "Decision on your submission to npj Digital Medicine",
+            "from": "npj Digital Medicine <npjdigitalmed@nature.com>"
           },
           "needsReview": false
         },
@@ -423,7 +372,7 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-03-12T11:59:46.000Z",
+      "createdAt": "2026-01-21T14:15:51.000Z",
       "updatedAt": "2026-07-06T14:18:55.000Z",
       "overrides": {
         "bucket": "published",
@@ -457,9 +406,24 @@
               "to": "https://doi.org/10.2106/jbjs.oa.26.00102"
             }
           ]
+        },
+        {
+          "at": "2026-12-06T03:36:12.927Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
+              "to": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
+              "events": 4
+            }
+          ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "titleAliases": [
+        "A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation Running Title: Agentic AI in Systematic Reviews"
+      ]
     },
     {
       "id": "a-mechanism-based-approach-to-complex-proximal-radius-fractures-a-trea",
@@ -3536,6 +3500,54 @@
       ],
       "submissions": [
         {
+          "journal": "International Orthopaedics",
+          "manuscriptNumber": "58cf8b58-2639-4166-b44d-bf3a06fe243f",
+          "submittedDate": "2026-01-10T17:01:30.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-01-10T17:01:30.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by International Orthopaedics.",
+              "manuscriptNumber": "58cf8b58-2639-4166-b44d-bf3a06fe243f",
+              "source": {
+                "threadId": "19ba8db1ace0057b",
+                "messageId": "19ba8db1ace0057b",
+                "subject": "Decision on your submission to International Orthopaedics",
+                "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-01-11T03:22:30.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-01-11T03:22:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript on which the recipient is a co-author was received by the journal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19bab13a4d042464",
+                "messageId": "19bab13a4d042464",
+                "subject": "Indian Journal of Orthopaedics - Submission Confirmation Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score for co-author - [EMID:cd44e02f6a206183]",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "Indian Journal of Orthopaedics",
           "manuscriptNumber": "JOIO-D-26-00051R1",
           "submittedDate": "2026-04-21T23:35:11.000Z",
@@ -3562,6 +3574,40 @@
       ],
       "timeline": [
         {
+          "timestamp": "2026-01-10T17:01:30.000Z",
+          "journal": "International Orthopaedics",
+          "eventType": "rejected",
+          "manuscriptNumber": "58cf8b58-2639-4166-b44d-bf3a06fe243f",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by International Orthopaedics.",
+          "source": {
+            "threadId": "19ba8db1ace0057b",
+            "messageId": "19ba8db1ace0057b",
+            "subject": "Decision on your submission to International Orthopaedics",
+            "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-01-11T03:22:30.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A new manuscript on which the recipient is a co-author was received by the journal.",
+          "source": {
+            "threadId": "19bab13a4d042464",
+            "messageId": "19bab13a4d042464",
+            "subject": "Indian Journal of Orthopaedics - Submission Confirmation Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score for co-author - [EMID:cd44e02f6a206183]",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-04-21T23:35:11.000Z",
           "journal": "Indian Journal of Orthopaedics",
           "eventType": "revision_requested",
@@ -3583,7 +3629,7 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-04-21T23:35:11.000Z",
+      "createdAt": "2026-01-11T03:22:30.000Z",
       "updatedAt": "2026-04-21T23:35:11.000Z",
       "overrides": {
         "bucket": "published",
@@ -3623,22 +3669,37 @@
               "clearedByMove": true
             }
           ]
+        },
+        {
+          "at": "2026-12-06T03:36:12.927Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "comparative-evaluation-of-large-language-models-in-patient-facing-info",
+              "to": "comparative-clinical-reliability-of-large-language-models-in-patient-f",
+              "events": 2
+            }
+          ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "titleAliases": [
+        "Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score"
+      ]
     },
     {
-      "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject",
-      "title": "Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — radiographic analysis of 3,500 simulated pedicle-screw trajectories in 1,750 lumbar vertebrae",
-      "titleNormalized": "comparative ct based bone density of traditional pedicle screw trajectory cortical bone trajectory and modified cortical bone trajectory radiographic analysis of 3 500 simulated pedicle screw trajectories in 1 750 lumbar vertebrae",
+      "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject-2",
+      "title": "Comparative CT- Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — Radiographic Analysis of 3500 Simulated Pedicle- Screw Trajectories in 1750 Lumbar Vertebrae",
+      "titleNormalized": "comparative ct based bone density of traditional pedicle screw trajectory cortical bone trajectory and modified cortical bone trajectory radiographic analysis of 3500 simulated pedicle screw trajectories in 1750 lumbar vertebrae",
       "bucket": "published",
-      "needsReview": false,
-      "reviewReason": null,
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — radiographic analysis of 3,500 simulated pedicle-screw trajectories in 1,750 lumbar vertebrae\" (0.97). Confirm these are different papers.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-25-1465.R3",
+      "currentManuscriptNumber": "GSJ 1426267",
       "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
@@ -3746,6 +3807,30 @@
                 "messageId": "19c40e0272273fe7",
                 "subject": "Open access license chosen for your paper 10.1177/21925682261426267",
                 "from": "licensing-payment@sagepub.com"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "SAGE",
+          "manuscriptNumber": "GSJ 1426267",
+          "submittedDate": "2026-02-09T13:22:21.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": "https://sage.proofcentral.com/en-us/landing-page.html?token=9f121c9a0fd09544142dc0d08981e5",
+          "statusHistory": [
+            {
+              "timestamp": "2026-02-09T13:22:21.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The article has been shared for proofing and validating ORCID with a deadline of 1 day.",
+              "manuscriptNumber": "GSJ 1426267",
+              "source": {
+                "threadId": "19c42913fb4f8971",
+                "messageId": "19c42913fb4f8971",
+                "subject": "Article GSJ 1426267 has been shared for proofing and validating ORCID",
+                "from": "GSJ_SAGEpub@tnq.co.in"
               }
             }
           ]
@@ -3870,93 +3955,7 @@
             "from": "licensing-payment@sagepub.com"
           },
           "needsReview": false
-        }
-      ],
-      "createdAt": "2025-09-29T13:38:01.000Z",
-      "updatedAt": "2026-02-09T05:29:18.000Z",
-      "overrides": {
-        "bucket": "published",
-        "currentStatus": "Published",
-        "doi": "10.1177/21925682261426267",
-        "publicationLink": "https://doi.org/10.1177/21925682261426267"
-      },
-      "edits": [
-        {
-          "at": "2026-12-06T03:32:41.691Z",
-          "by": "Dhibin's website (research page), applied by Claude",
-          "changes": [
-            {
-              "field": "bucket",
-              "from": "in_review",
-              "to": "published"
-            },
-            {
-              "field": "currentStatus",
-              "from": "Accepted (awaiting publication)",
-              "to": "Published"
-            },
-            {
-              "field": "doi",
-              "from": "10.1177/21925682261426267",
-              "to": "10.1177/21925682261426267"
-            },
-            {
-              "field": "publicationLink",
-              "from": null,
-              "to": "https://doi.org/10.1177/21925682261426267"
-            }
-          ]
-        }
-      ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
-    },
-    {
-      "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject-2",
-      "title": "Comparative CT- Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — Radiographic Analysis of 3500 Simulated Pedicle- Screw Trajectories in 1750 Lumbar Vertebrae",
-      "titleNormalized": "comparative ct based bone density of traditional pedicle screw trajectory cortical bone trajectory and modified cortical bone trajectory radiographic analysis of 3500 simulated pedicle screw trajectories in 1750 lumbar vertebrae",
-      "bucket": "published",
-      "needsReview": true,
-      "reviewReason": "Title closely resembles \"Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — radiographic analysis of 3,500 simulated pedicle-screw trajectories in 1,750 lumbar vertebrae\" (0.97). Confirm these are different papers.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ 1426267",
-      "currentStatus": "Published",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": "10.1177/21925682261426267",
-      "publicationLink": "https://doi.org/10.1177/21925682261426267",
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "SAGE",
-          "manuscriptNumber": "GSJ 1426267",
-          "submittedDate": "2026-02-09T13:22:21.000Z",
-          "outcome": "active",
-          "status": "accepted",
-          "doi": null,
-          "publicationLink": "https://sage.proofcentral.com/en-us/landing-page.html?token=9f121c9a0fd09544142dc0d08981e5",
-          "statusHistory": [
-            {
-              "timestamp": "2026-02-09T13:22:21.000Z",
-              "eventType": "accepted",
-              "revisionRound": null,
-              "note": "The article has been shared for proofing and validating ORCID with a deadline of 1 day.",
-              "manuscriptNumber": "GSJ 1426267",
-              "source": {
-                "threadId": "19c42913fb4f8971",
-                "messageId": "19c42913fb4f8971",
-                "subject": "Article GSJ 1426267 has been shared for proofing and validating ORCID",
-                "from": "GSJ_SAGEpub@tnq.co.in"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
+        },
         {
           "timestamp": "2026-02-09T13:22:21.000Z",
           "journal": "SAGE",
@@ -3975,7 +3974,7 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-02-09T13:22:21.000Z",
+      "createdAt": "2025-09-29T13:38:01.000Z",
       "updatedAt": "2026-02-09T13:22:21.000Z",
       "overrides": {
         "bucket": "published",
@@ -4015,118 +4014,24 @@
               "to": "Global Spine Journal"
             }
           ]
-        }
-      ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
-    },
-    {
-      "id": "comparative-evaluation-of-large-language-models-in-patient-facing-info",
-      "title": "Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score",
-      "titleNormalized": "comparative evaluation of large language models in patient facing information on platelet rich plasma therapy for knee osteoarthritis using the composite clinical reliability score",
-      "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Indian Journal of Orthopaedics",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "International Orthopaedics",
-          "manuscriptNumber": "58cf8b58-2639-4166-b44d-bf3a06fe243f",
-          "submittedDate": "2026-01-10T17:01:30.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-01-10T17:01:30.000Z",
-              "eventType": "rejected",
-              "revisionRound": null,
-              "note": "The manuscript was rejected by International Orthopaedics.",
-              "manuscriptNumber": "58cf8b58-2639-4166-b44d-bf3a06fe243f",
-              "source": {
-                "threadId": "19ba8db1ace0057b",
-                "messageId": "19ba8db1ace0057b",
-                "subject": "Decision on your submission to International Orthopaedics",
-                "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
-              }
-            }
-          ]
         },
         {
-          "journal": "Indian Journal of Orthopaedics",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-01-11T03:22:30.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+          "at": "2026-12-06T03:36:12.927Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
             {
-              "timestamp": "2026-01-11T03:22:30.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "A new manuscript on which the recipient is a co-author was received by the journal.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "19bab13a4d042464",
-                "messageId": "19bab13a4d042464",
-                "subject": "Indian Journal of Orthopaedics - Submission Confirmation Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score for co-author - [EMID:cd44e02f6a206183]",
-                "from": "JOIO Editorial Office <em@editorialmanager.com>"
-              }
+              "field": "merged",
+              "from": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject",
+              "to": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject-2",
+              "events": 7
             }
           ]
         }
       ],
-      "timeline": [
-        {
-          "timestamp": "2026-01-10T17:01:30.000Z",
-          "journal": "International Orthopaedics",
-          "eventType": "rejected",
-          "manuscriptNumber": "58cf8b58-2639-4166-b44d-bf3a06fe243f",
-          "label": "Rejected",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript was rejected by International Orthopaedics.",
-          "source": {
-            "threadId": "19ba8db1ace0057b",
-            "messageId": "19ba8db1ace0057b",
-            "subject": "Decision on your submission to International Orthopaedics",
-            "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-01-11T03:22:30.000Z",
-          "journal": "Indian Journal of Orthopaedics",
-          "eventType": "new_submission",
-          "manuscriptNumber": null,
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "A new manuscript on which the recipient is a co-author was received by the journal.",
-          "source": {
-            "threadId": "19bab13a4d042464",
-            "messageId": "19bab13a4d042464",
-            "subject": "Indian Journal of Orthopaedics - Submission Confirmation Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score for co-author - [EMID:cd44e02f6a206183]",
-            "from": "JOIO Editorial Office <em@editorialmanager.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-01-11T03:22:30.000Z",
-      "updatedAt": "2026-01-11T03:22:30.000Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "titleAliases": [
+        "Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — radiographic analysis of 3,500 simulated pedicle-screw trajectories in 1,750 lumbar vertebrae"
+      ]
     },
     {
       "id": "compartment-specific-joint-space-width-and-knee-osteoarthritis-outcome",
@@ -6968,6 +6873,43 @@
               }
             }
           ]
+        },
+        {
+          "journal": "The Journal of Arthroplasty",
+          "manuscriptNumber": "YARTH_62989",
+          "submittedDate": "2026-10-26T13:25:29.000Z",
+          "outcome": "published",
+          "status": "published",
+          "doi": null,
+          "publicationLink": "https://authors.elsevier.com/c/1o88g38vD3Hj4c",
+          "statusHistory": [
+            {
+              "timestamp": "2026-10-26T13:25:29.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Elsevier confirmed that the Rights and Access form was completed for the accepted article.",
+              "manuscriptNumber": "YARTH62989",
+              "source": {
+                "threadId": "1a178633649da4b0",
+                "messageId": "1a178633649da4b0",
+                "subject": "Rights and Access form Completed form for your article [YARTH_62989]",
+                "from": "Elsevier - Author Forms <oasupport@elsevier.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-19T05:26:12.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The published article is now available online with author corrections incorporated.",
+              "manuscriptNumber": "YARTH_62989",
+              "source": {
+                "threadId": "1a1f24508de49959",
+                "messageId": "1a1f24508de49959",
+                "subject": "Share your article [YARTH_62989] published in The Journal of Arthroplasty",
+                "from": "Elsevier - article status <noreplyrs@elsevier.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -7067,106 +7009,7 @@
             "from": "The Journal Of Arthroplasty <em@editorialmanager.com>"
           },
           "needsReview": false
-        }
-      ],
-      "createdAt": "2026-04-23T17:16:32.000Z",
-      "updatedAt": "2026-08-17T15:02:38.000Z",
-      "overrides": {
-        "bucket": "published",
-        "currentStatus": "Published",
-        "doi": "10.1016/j.arth.2026.10.030",
-        "publicationLink": "https://doi.org/10.1016/j.arth.2026.10.030"
-      },
-      "edits": [
-        {
-          "at": "2026-12-06T03:32:41.691Z",
-          "by": "Dhibin's website (research page), applied by Claude",
-          "changes": [
-            {
-              "field": "bucket",
-              "from": "revisions_pending",
-              "to": "published"
-            },
-            {
-              "field": "currentStatus",
-              "from": "Revision requested",
-              "to": "Published"
-            },
-            {
-              "field": "doi",
-              "from": null,
-              "to": "10.1016/j.arth.2026.10.030"
-            },
-            {
-              "field": "publicationLink",
-              "from": null,
-              "to": "https://doi.org/10.1016/j.arth.2026.10.030"
-            }
-          ]
-        }
-      ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
-    },
-    {
-      "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop-2",
-      "title": "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score",
-      "titleNormalized": "evaluating large language models for patient facing total knee arthroplasty information in knee osteoarthritis development and application of the composite clinical reliability score",
-      "bucket": "published",
-      "needsReview": true,
-      "reviewReason": "Title closely resembles \"Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)\" (0.99). Confirm these are different papers.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "The Journal of Arthroplasty",
-      "currentManuscriptNumber": "YARTH_62989",
-      "currentStatus": "Published",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": "https://authors.elsevier.com/c/1o88g38vD3Hj4c",
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "The Journal of Arthroplasty",
-          "manuscriptNumber": "YARTH_62989",
-          "submittedDate": "2026-10-26T13:25:29.000Z",
-          "outcome": "published",
-          "status": "published",
-          "doi": null,
-          "publicationLink": "https://authors.elsevier.com/c/1o88g38vD3Hj4c",
-          "statusHistory": [
-            {
-              "timestamp": "2026-10-26T13:25:29.000Z",
-              "eventType": "accepted",
-              "revisionRound": null,
-              "note": "Elsevier confirmed that the Rights and Access form was completed for the accepted article.",
-              "manuscriptNumber": "YARTH62989",
-              "source": {
-                "threadId": "1a178633649da4b0",
-                "messageId": "1a178633649da4b0",
-                "subject": "Rights and Access form Completed form for your article [YARTH_62989]",
-                "from": "Elsevier - Author Forms <oasupport@elsevier.com>"
-              }
-            },
-            {
-              "timestamp": "2026-11-19T05:26:12.000Z",
-              "eventType": "published",
-              "revisionRound": null,
-              "note": "The published article is now available online with author corrections incorporated.",
-              "manuscriptNumber": "YARTH_62989",
-              "source": {
-                "threadId": "1a1f24508de49959",
-                "messageId": "1a1f24508de49959",
-                "subject": "Share your article [YARTH_62989] published in The Journal of Arthroplasty",
-                "from": "Elsevier - article status <noreplyrs@elsevier.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
+        },
         {
           "timestamp": "2026-10-26T13:25:29.000Z",
           "journal": "The Journal of Arthroplasty",
@@ -7202,8 +7045,58 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-10-26T13:25:29.000Z",
-      "updatedAt": "2026-11-19T05:26:12.000Z"
+      "createdAt": "2026-04-23T17:16:32.000Z",
+      "updatedAt": "2026-11-19T05:26:12.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1016/j.arth.2026.10.030",
+        "publicationLink": "https://doi.org/10.1016/j.arth.2026.10.030"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "revisions_pending",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Revision requested",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": null,
+              "to": "10.1016/j.arth.2026.10.030"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1016/j.arth.2026.10.030"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T03:36:12.927Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop-2",
+              "to": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
+              "events": 2
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "titleAliases": [
+        "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score"
+      ]
     },
     {
       "id": "evidence-generation-for-spine-surgical-technologies-in-india-and-the-w",
@@ -9888,6 +9781,30 @@
       ],
       "submissions": [
         {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1680",
+          "submittedDate": "2025-10-31T04:42:07.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-10-31T04:42:07.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-25-1680",
+              "source": {
+                "threadId": "19a3892a8269ab27",
+                "messageId": "19a3892a8269ab27",
+                "subject": "Global Spine Journal  GSJ-25-1680",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "World Journal of Radiology",
           "manuscriptNumber": "116736",
           "submittedDate": "2026-01-27T00:34:34.000Z",
@@ -9914,6 +9831,23 @@
       ],
       "timeline": [
         {
+          "timestamp": "2025-10-31T04:42:07.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1680",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "19a3892a8269ab27",
+            "messageId": "19a3892a8269ab27",
+            "subject": "Global Spine Journal  GSJ-25-1680",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-01-27T00:34:34.000Z",
           "journal": "World Journal of Radiology",
           "eventType": "accepted",
@@ -9931,7 +9865,7 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-01-27T00:34:34.000Z",
+      "createdAt": "2025-10-31T04:42:07.000Z",
       "updatedAt": "2026-01-27T00:34:34.000Z",
       "overrides": {
         "bucket": "published",
@@ -9965,77 +9899,24 @@
               "to": "https://doi.org/10.4329/wjr.v18.i3.116736"
             }
           ]
-        }
-      ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
-    },
-    {
-      "id": "infrared-thermography-as-an-adjunctive-imaging-tool-in-spine-surgery-c",
-      "title": "Infrared thermography as an adjunctive imaging tool in spine surgery: Can thermal asymmetry predict symptomatic level and postoperative recovery?",
-      "titleNormalized": "infrared thermography as an adjunctive imaging tool in spine surgery can thermal asymmetry predict symptomatic level and postoperative recovery",
-      "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-25-1680",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
+        },
         {
-          "journal": "Global Spine Journal",
-          "manuscriptNumber": "GSJ-25-1680",
-          "submittedDate": "2025-10-31T04:42:07.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+          "at": "2026-12-06T03:36:12.927Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
             {
-              "timestamp": "2025-10-31T04:42:07.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "The manuscript was successfully submitted and is now under consideration.",
-              "manuscriptNumber": "GSJ-25-1680",
-              "source": {
-                "threadId": "19a3892a8269ab27",
-                "messageId": "19a3892a8269ab27",
-                "subject": "Global Spine Journal  GSJ-25-1680",
-                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
-              }
+              "field": "merged",
+              "from": "infrared-thermography-as-an-adjunctive-imaging-tool-in-spine-surgery-c",
+              "to": "infrared-thermography-as-adjunctive-imaging-in-spine-surgery-evaluatin",
+              "events": 1
             }
           ]
         }
       ],
-      "timeline": [
-        {
-          "timestamp": "2025-10-31T04:42:07.000Z",
-          "journal": "Global Spine Journal",
-          "eventType": "new_submission",
-          "manuscriptNumber": "GSJ-25-1680",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript was successfully submitted and is now under consideration.",
-          "source": {
-            "threadId": "19a3892a8269ab27",
-            "messageId": "19a3892a8269ab27",
-            "subject": "Global Spine Journal  GSJ-25-1680",
-            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2025-10-31T04:42:07.000Z",
-      "updatedAt": "2025-10-31T04:42:07.000Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "titleAliases": [
+        "Infrared thermography as an adjunctive imaging tool in spine surgery: Can thermal asymmetry predict symptomatic level and postoperative recovery?"
+      ]
     },
     {
       "id": "instrumented-gait-analysis-in-degenerative-cervical-myelopathy-a-syste",
@@ -10662,153 +10543,6 @@
         }
       ],
       "editedAt": "2026-12-06T03:32:41.691Z"
-    },
-    {
-      "id": "is-is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-",
-      "title": "Is Is Three-Level Hybrid Cervical Surgery as Safe as Three-Level ACDF? A systematic review and Meta-analysis",
-      "titleNormalized": "is is three level hybrid cervical surgery as safe as three level acdf a systematic review and meta analysis",
-      "bucket": "needs_action",
-      "needsReview": true,
-      "reviewReason": "Title closely resembles \"Is Three-Level Hybrid Cervical Surgery as Safe as Three-Level ACDF? A systematic review and Meta-analysis\" (0.99). Confirm these are different papers.",
-      "needsActionReason": "rejected_needs_resubmission",
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "International Orthopaedics",
-      "currentManuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
-      "currentStatus": "Rejected",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "International Orthopaedics",
-          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1 v1.0",
-          "submittedDate": "2026-05-11T23:38:28.000Z",
-          "outcome": "active",
-          "status": "sent_back",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-05-08T09:07:51.000Z",
-              "eventType": "sent_back",
-              "revisionRound": null,
-              "note": "The manuscript was returned during technical check for a funding declaration, with a revised version due within 2 days.",
-              "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1 v1.0",
-              "source": {
-                "threadId": "19e06d7de118e575",
-                "messageId": "19e06d7de118e575",
-                "subject": "Fwd: International Orthopaedics-Amendment required",
-                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-              }
-            },
-            {
-              "timestamp": "2026-05-11T23:38:28.000Z",
-              "eventType": "sent_back",
-              "revisionRound": null,
-              "note": "The manuscript requires technical amendments and was placed back in the author menu for revision within 2 days.",
-              "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
-              "source": {
-                "threadId": "19e06d7de118e575",
-                "messageId": "19e196805bfaaead",
-                "subject": "Fwd: International Orthopaedics-Amendment required",
-                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "International Orthopaedics",
-          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
-          "submittedDate": "2026-05-18T13:14:12.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-05-18T13:14:12.000Z",
-              "eventType": "rejected",
-              "revisionRound": null,
-              "note": "The manuscript was rejected for publication.",
-              "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
-              "source": {
-                "threadId": "19e3b39016b31955",
-                "messageId": "19e3b39016b31955",
-                "subject": "Decision on your submission to International Orthopaedics",
-                "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-05-08T09:07:51.000Z",
-          "journal": "International Orthopaedics",
-          "eventType": "sent_back",
-          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1 v1.0",
-          "label": "Sent back for edits",
-          "revisionRound": null,
-          "deadline": {
-            "due": "2026-05-10T18:29:59.999Z",
-            "source": "stated",
-            "basis": "2 days from the email"
-          },
-          "note": "The manuscript was returned during technical check for a funding declaration, with a revised version due within 2 days.",
-          "source": {
-            "threadId": "19e06d7de118e575",
-            "messageId": "19e06d7de118e575",
-            "subject": "Fwd: International Orthopaedics-Amendment required",
-            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-05-11T23:38:28.000Z",
-          "journal": "International Orthopaedics",
-          "eventType": "sent_back",
-          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
-          "label": "Sent back for edits",
-          "revisionRound": null,
-          "deadline": {
-            "due": "2026-05-14T18:29:59.999Z",
-            "source": "stated",
-            "basis": "2 days from the email"
-          },
-          "note": "The manuscript requires technical amendments and was placed back in the author menu for revision within 2 days.",
-          "source": {
-            "threadId": "19e06d7de118e575",
-            "messageId": "19e196805bfaaead",
-            "subject": "Fwd: International Orthopaedics-Amendment required",
-            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-05-18T13:14:12.000Z",
-          "journal": "International Orthopaedics",
-          "eventType": "rejected",
-          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
-          "label": "Rejected",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript was rejected for publication.",
-          "source": {
-            "threadId": "19e3b39016b31955",
-            "messageId": "19e3b39016b31955",
-            "subject": "Decision on your submission to International Orthopaedics",
-            "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-05-18T13:14:12.000Z",
-      "updatedAt": "2026-05-18T13:14:12.000Z"
     },
     {
       "id": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste",
@@ -12678,6 +12412,67 @@
           ]
         },
         {
+          "journal": "International Orthopaedics",
+          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1 v1.0",
+          "submittedDate": "2026-05-11T23:38:28.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-05-08T09:07:51.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned during technical check for a funding declaration, with a revised version due within 2 days.",
+              "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1 v1.0",
+              "source": {
+                "threadId": "19e06d7de118e575",
+                "messageId": "19e06d7de118e575",
+                "subject": "Fwd: International Orthopaedics-Amendment required",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-05-11T23:38:28.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript requires technical amendments and was placed back in the author menu for revision within 2 days.",
+              "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
+              "source": {
+                "threadId": "19e06d7de118e575",
+                "messageId": "19e196805bfaaead",
+                "subject": "Fwd: International Orthopaedics-Amendment required",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "International Orthopaedics",
+          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
+          "submittedDate": "2026-05-18T13:14:12.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-05-18T13:14:12.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication.",
+              "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
+              "source": {
+                "threadId": "19e3b39016b31955",
+                "messageId": "19e3b39016b31955",
+                "subject": "Decision on your submission to International Orthopaedics",
+                "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "Asian Spine Journal",
           "manuscriptNumber": "ASJ-2026-0524",
           "submittedDate": "2026-06-25T11:58:42.000Z",
@@ -12823,6 +12618,65 @@
           "needsReview": false
         },
         {
+          "timestamp": "2026-05-08T09:07:51.000Z",
+          "journal": "International Orthopaedics",
+          "eventType": "sent_back",
+          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1 v1.0",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-05-10T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned during technical check for a funding declaration, with a revised version due within 2 days.",
+          "source": {
+            "threadId": "19e06d7de118e575",
+            "messageId": "19e06d7de118e575",
+            "subject": "Fwd: International Orthopaedics-Amendment required",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-05-11T23:38:28.000Z",
+          "journal": "International Orthopaedics",
+          "eventType": "sent_back",
+          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-05-14T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript requires technical amendments and was placed back in the author menu for revision within 2 days.",
+          "source": {
+            "threadId": "19e06d7de118e575",
+            "messageId": "19e196805bfaaead",
+            "subject": "Fwd: International Orthopaedics-Amendment required",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-05-18T13:14:12.000Z",
+          "journal": "International Orthopaedics",
+          "eventType": "rejected",
+          "manuscriptNumber": "8ee3f790-8e88-442e-b9fe-ad55f8ca94d1",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication.",
+          "source": {
+            "threadId": "19e3b39016b31955",
+            "messageId": "19e3b39016b31955",
+            "subject": "Decision on your submission to International Orthopaedics",
+            "from": "International Orthopaedics <MariaMerrieJul.Ladag@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-06-25T11:58:42.000Z",
           "journal": "Asian Spine Journal",
           "eventType": "rejected",
@@ -12913,7 +12767,24 @@
         }
       ],
       "createdAt": "2025-12-28T17:44:11.000Z",
-      "updatedAt": "2026-09-03T20:07:33.000Z"
+      "updatedAt": "2026-09-03T20:07:33.000Z",
+      "titleAliases": [
+        "Is Is Three-Level Hybrid Cervical Surgery as Safe as Three-Level ACDF? A systematic review and Meta-analysis"
+      ],
+      "edits": [
+        {
+          "at": "2026-12-06T03:36:12.927Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "is-is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-",
+              "to": "is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-a-s",
+              "events": 3
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "journal-self-citation-and-the-two-year-impact-factor-window-in-36-orth",
@@ -17075,9 +16946,9 @@
       "updatedAt": "2026-11-13T08:13:34.000Z"
     },
     {
-      "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid",
-      "title": "Reoperation and severity-graded complications after three-level hybrid...",
-      "titleNormalized": "reoperation and severity graded complications after three level hybrid",
+      "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid-2",
+      "title": "Reoperation and severity-graded complications after three-level hybrid cervical surgery versus three-level anterior fusion at short- to long-term follow-up: an overlap-corrected systematic review and meta-analysis",
+      "titleNormalized": "reoperation and severity graded complications after three level hybrid cervical surgery versus three level anterior fusion at short to long term follow up an overlap corrected systematic review and meta analysis",
       "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
@@ -17086,7 +16957,7 @@
       "actionLabel": null,
       "currentJournal": null,
       "currentManuscriptNumber": null,
-      "currentStatus": "Under review",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -17095,6 +16966,30 @@
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
       "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-21T13:56:08.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-21T13:56:08.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was confirmed by Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1fdf4e055c705a",
+                "messageId": "1a1fe649f0db721c",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
         {
           "journal": "European Spine Journal",
           "manuscriptNumber": null,
@@ -17118,46 +17013,26 @@
               }
             }
           ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-27T08:13:26.000Z",
-          "outcome": "active",
-          "status": "under_review",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-24T08:13:00.000Z",
-              "eventType": "under_review",
-              "revisionRound": null,
-              "note": "The manuscript has entered the peer review stage.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a20c9d8b8656c5d",
-                "messageId": "1a20c9d8b8656c5d",
-                "subject": "A quick update while your manuscript is being reviewed",
-                "from": "Springer Nature <springernature@research.springernature.com>"
-              }
-            },
-            {
-              "timestamp": "2026-11-27T08:13:26.000Z",
-              "eventType": "under_review",
-              "revisionRound": null,
-              "note": "An update on open access options while the manuscript is progressing.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a21c11030ba919f",
-                "messageId": "1a21c11030ba919f",
-                "subject": "Explore your Open Access publishing options",
-                "from": "Springer Nature <springernature@research.springernature.com>"
-              }
-            }
-          ]
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-11-21T13:56:08.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A new manuscript submission was confirmed by Springer Nature.",
+          "source": {
+            "threadId": "1a1fdf4e055c705a",
+            "messageId": "1a1fe649f0db721c",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-11-22T09:10:38.000Z",
           "journal": "European Spine Journal",
@@ -17210,76 +17085,25 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-11-27T08:13:26.000Z",
-      "updatedAt": "2026-11-27T08:13:26.000Z"
-    },
-    {
-      "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid-2",
-      "title": "Reoperation and severity-graded complications after three-level hybrid cervical surgery versus three-level anterior fusion at short- to long-term follow-up: an overlap-corrected systematic review and meta-analysis",
-      "titleNormalized": "reoperation and severity graded complications after three level hybrid cervical surgery versus three level anterior fusion at short to long term follow up an overlap corrected systematic review and meta analysis",
-      "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": null,
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+      "createdAt": "2026-11-21T13:56:08.000Z",
+      "updatedAt": "2026-11-27T08:13:26.000Z",
+      "titleAliases": [
+        "Reoperation and severity-graded complications after three-level hybrid..."
       ],
-      "submissions": [
+      "edits": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-21T13:56:08.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+          "at": "2026-12-06T03:36:12.927Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
             {
-              "timestamp": "2026-11-21T13:56:08.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "A new manuscript submission was confirmed by Springer Nature.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a1fdf4e055c705a",
-                "messageId": "1a1fe649f0db721c",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
+              "field": "merged",
+              "from": "reoperation-and-severity-graded-complications-after-three-level-hybrid",
+              "to": "reoperation-and-severity-graded-complications-after-three-level-hybrid-2",
+              "events": 3
             }
           ]
         }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-11-21T13:56:08.000Z",
-          "journal": "Springer Nature",
-          "eventType": "new_submission",
-          "manuscriptNumber": null,
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "A new manuscript submission was confirmed by Springer Nature.",
-          "source": {
-            "threadId": "1a1fdf4e055c705a",
-            "messageId": "1a1fe649f0db721c",
-            "subject": "Track the status of your manuscript",
-            "from": "Springer Nature <do-not-reply@springernature.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-11-21T13:56:08.000Z",
-      "updatedAt": "2026-11-21T13:56:08.000Z"
+      ]
     },
     {
       "id": "response-to-the-letter-to-the-editor-on-role-of-prophylactic-negative-",
