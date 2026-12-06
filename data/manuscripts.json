@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:32:17.595Z",
+  "generatedAt": "2026-12-06T05:09:56.324Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -87,8 +87,8 @@
           "journal": "npj Digital Medicine",
           "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
           "submittedDate": "2026-03-14T05:31:17.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -103,6 +103,19 @@
                 "messageId": "19cead3d43669f92",
                 "subject": "npj Digital Medicine - Receipt of Manuscript 'A Locally Executed...'",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-03-21T14:27:34.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by npj Digital Medicine because it was considered out of scope.",
+              "manuscriptNumber": "c4f2091d-49ab-47a8-95c5-c637c9c91381",
+              "source": {
+                "threadId": "19d10cb52882a12a",
+                "messageId": "19d10cb52882a12a",
+                "subject": "Decision on your submission to npj Digital Medicine",
+                "from": "npj Digital Medicine <npjdigitalmed@nature.com>"
               }
             }
           ]
@@ -448,14 +461,64 @@
       ],
       "submissions": [
         {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-24T11:59:26.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-24T11:59:26.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the successful submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a20d6cd7d9ceabd",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-25T12:32:03.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature acknowledged the new submission of the author's manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a212b113cafb180",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "European Journal of Orthopaedic Surgery & Traumatology",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-24T08:14:25.000Z",
+          "submittedDate": "2026-11-23T11:33:38.000Z",
           "outcome": "active",
           "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-23T11:33:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted to Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2082ee0262ad8f",
+                "messageId": "1a2082ee0262ad8f",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-24T08:14:25.000Z",
               "eventType": "new_submission",
@@ -488,7 +551,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-23T11:33:38.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Journal of Orthopaedic Surgery & Traumatology",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -1845,12 +1908,25 @@
         {
           "journal": "Human Resources for Health",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-19T08:09:05.000Z",
+          "submittedDate": "2026-11-18T03:09:30.000Z",
           "outcome": "active",
           "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-18T03:09:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1ec86276dae6c1",
+                "messageId": "1a1eca1d49765ebc",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-19T08:09:05.000Z",
               "eventType": "new_submission",
@@ -1883,7 +1959,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-18T03:09:30.000Z",
-          "journal": "Springer Nature",
+          "journal": "Human Resources for Health",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -2549,6 +2625,19 @@
                 "subject": "Submission to Healthcare Analytics - manuscript number",
                 "from": "Healthcare Analytics <em@editorialmanager.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-04T05:27:49.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "Co-author verification request for a submitted manuscript",
+              "manuscriptNumber": "HEALTH-D-26-00805",
+              "source": {
+                "threadId": "1a23f85e8202ad7f",
+                "messageId": "1a23f85e8202ad7f",
+                "subject": "Confirm co-authorship of submission to Healthcare Analytics",
+                "from": "Healthcare Analytics <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -3123,116 +3212,6 @@
       ],
       "kind": "letter",
       "editedAt": "2026-12-06T04:41:38.933Z"
-    },
-    {
-      "id": "clinical-and-radiographic-outcomes-of-c7-preserving-versus-conventiona",
-      "title": "Clinical and Radiographic Outcomes of C7-Preserving Versus Conventional Cervical Laminoplasty: A Systematic Review and Meta-analysis",
-      "titleNormalized": "clinical and radiographic outcomes of c7 preserving versus conventional cervical laminoplasty a systematic review and meta analysis",
-      "bucket": "needs_action",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Journal of Clinical Neuroscience",
-      "currentManuscriptNumber": "JOCN-D-26-03443",
-      "currentStatus": "Rejected",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "Journal of Clinical Neuroscience",
-          "manuscriptNumber": "JOCN-D-26-03443",
-          "submittedDate": "2026-09-20T16:12:34.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-09-20T16:12:34.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Co-authorship confirmation request for a submission to Journal of Clinical Neuroscience.",
-              "manuscriptNumber": "JOCN-D-26-03443",
-              "source": {
-                "threadId": "1a0bf97477df0e35",
-                "messageId": "1a0bf97477df0e35",
-                "subject": "Confirm co-authorship of submission to Journal of Clinical Neuroscience",
-                "from": "Journal of Clinical Neuroscience <em@editorialmanager.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Journal of Clinical Neuroscience",
-          "manuscriptNumber": "JOCN-D-26-03443",
-          "submittedDate": "2026-09-21T09:09:13.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-09-21T09:09:13.000Z",
-              "eventType": "rejected",
-              "revisionRound": null,
-              "note": "The manuscript was rejected by the Journal of Clinical Neuroscience due to a lack of sufficient novelty.",
-              "manuscriptNumber": "JOCN-D-26-03443",
-              "source": {
-                "threadId": "1a0c33a40d233180",
-                "messageId": "1a0c33a40d233180",
-                "subject": "Fwd: Decision on submission to Journal of Clinical Neuroscience",
-                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-09-20T16:12:34.000Z",
-          "journal": "Journal of Clinical Neuroscience",
-          "eventType": "new_submission",
-          "manuscriptNumber": "JOCN-D-26-03443",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "Co-authorship confirmation request for a submission to Journal of Clinical Neuroscience.",
-          "source": {
-            "threadId": "1a0bf97477df0e35",
-            "messageId": "1a0bf97477df0e35",
-            "subject": "Confirm co-authorship of submission to Journal of Clinical Neuroscience",
-            "from": "Journal of Clinical Neuroscience <em@editorialmanager.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-09-21T09:09:13.000Z",
-          "journal": "Journal of Clinical Neuroscience",
-          "eventType": "rejected",
-          "manuscriptNumber": "JOCN-D-26-03443",
-          "label": "Rejected",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript was rejected by the Journal of Clinical Neuroscience due to a lack of sufficient novelty.",
-          "source": {
-            "threadId": "1a0c33a40d233180",
-            "messageId": "1a0c33a40d233180",
-            "subject": "Fwd: Decision on submission to Journal of Clinical Neuroscience",
-            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-09-21T09:09:13.000Z",
-      "updatedAt": "2026-09-21T09:09:13.000Z",
-      "kind": "paper"
     },
     {
       "id": "clustering-exposure-and-adherence-three-reasons-for-caution-in-dose-re",
@@ -3987,7 +3966,7 @@
         {
           "journal": "Springer Nature",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-25T11:57:40.000Z",
+          "submittedDate": "2026-11-24T12:52:41.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
@@ -4331,8 +4310,8 @@
           "journal": "Journal of Neurosurgery: Spine",
           "manuscriptNumber": "SPINE26-1301",
           "submittedDate": "2026-09-21T18:31:40.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -4348,18 +4327,44 @@
                 "subject": "Your Journal of Neurosurgery: Spine submission - SPINE26-1301",
                 "from": "jnsspine@msubmit.net"
               }
+            },
+            {
+              "timestamp": "2026-09-23T00:36:58.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication.",
+              "manuscriptNumber": "SPINE26-1301",
+              "source": {
+                "threadId": "1a0cbb205bb4bcb2",
+                "messageId": "1a0cbb205bb4bcb2",
+                "subject": "Fwd: SPINE26-1301: Decision Letter",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
             }
           ]
         },
         {
           "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-19T08:09:28.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "manuscriptNumber": "4bd5f61a-6949-4673-a43a-a286d2725407",
+          "submittedDate": "2026-11-18T02:39:28.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-18T02:39:28.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1ec86276dae6c1",
+                "messageId": "1a1ec86276dae6c1",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-19T08:09:28.000Z",
               "eventType": "new_submission",
@@ -4372,18 +4377,7 @@
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": "4bd5f61a-6949-4673-a43a-a286d2725407",
-          "submittedDate": "2026-11-19T23:56:25.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-19T23:56:25.000Z",
               "eventType": "rejected",
@@ -4402,12 +4396,38 @@
         {
           "journal": "Springer Nature",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-26T08:15:49.000Z",
+          "submittedDate": "2026-11-22T07:48:04.000Z",
           "outcome": "active",
           "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-22T07:48:04.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was confirmed by Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a201b8ca8274ea1",
+                "messageId": "1a20239ff2671c38",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-24T11:52:23.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the successful submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a20d6662dd030ef",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-26T08:15:49.000Z",
               "eventType": "under_review",
@@ -4571,7 +4591,7 @@
         },
         {
           "timestamp": "2026-11-18T02:39:28.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -4909,14 +4929,51 @@
       ],
       "submissions": [
         {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-07T04:05:07.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-07T04:05:07.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was confirmed.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1b20fda7ed31f8",
+                "messageId": "1a1b42e880797064",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "European Spine Journal",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-08T19:09:18.000Z",
+          "submittedDate": "2026-11-06T18:16:09.000Z",
           "outcome": "active",
           "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-06T18:16:09.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was confirmed.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1b20fda7ed31f8",
+                "messageId": "1a1b213551996f04",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-08T19:09:18.000Z",
               "eventType": "new_submission",
@@ -4973,7 +5030,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-06T18:16:09.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -5102,7 +5159,7 @@
         {
           "journal": "Springer Nature",
           "manuscriptNumber": null,
-          "submittedDate": "2026-12-04T02:50:31.000Z",
+          "submittedDate": "2026-12-02T12:11:03.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
@@ -5229,6 +5286,43 @@
       ],
       "submissions": [
         {
+          "journal": "Journal of Clinical Neuroscience",
+          "manuscriptNumber": "JOCN-D-26-03443",
+          "submittedDate": "2026-09-20T16:12:34.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-09-20T16:12:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Co-authorship confirmation request for a submission to Journal of Clinical Neuroscience.",
+              "manuscriptNumber": "JOCN-D-26-03443",
+              "source": {
+                "threadId": "1a0bf97477df0e35",
+                "messageId": "1a0bf97477df0e35",
+                "subject": "Confirm co-authorship of submission to Journal of Clinical Neuroscience",
+                "from": "Journal of Clinical Neuroscience <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-09-21T09:09:13.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the Journal of Clinical Neuroscience due to a lack of sufficient novelty.",
+              "manuscriptNumber": "JOCN-D-26-03443",
+              "source": {
+                "threadId": "1a0c33a40d233180",
+                "messageId": "1a0c33a40d233180",
+                "subject": "Fwd: Decision on submission to Journal of Clinical Neuroscience",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "Neurosurgical Review",
           "manuscriptNumber": "882331d2-0847-405b-bfc2-a88771c559fb",
           "submittedDate": "2026-09-26T07:13:20.000Z",
@@ -5305,6 +5399,40 @@
       ],
       "timeline": [
         {
+          "timestamp": "2026-09-20T16:12:34.000Z",
+          "journal": "Journal of Clinical Neuroscience",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOCN-D-26-03443",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Co-authorship confirmation request for a submission to Journal of Clinical Neuroscience.",
+          "source": {
+            "threadId": "1a0bf97477df0e35",
+            "messageId": "1a0bf97477df0e35",
+            "subject": "Confirm co-authorship of submission to Journal of Clinical Neuroscience",
+            "from": "Journal of Clinical Neuroscience <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-21T09:09:13.000Z",
+          "journal": "Journal of Clinical Neuroscience",
+          "eventType": "rejected",
+          "manuscriptNumber": "JOCN-D-26-03443",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the Journal of Clinical Neuroscience due to a lack of sufficient novelty.",
+          "source": {
+            "threadId": "1a0c33a40d233180",
+            "messageId": "1a0c33a40d233180",
+            "subject": "Fwd: Decision on submission to Journal of Clinical Neuroscience",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-09-21T15:11:10.000Z",
           "journal": "Neurosurgical Review",
           "eventType": "new_submission",
@@ -5373,11 +5501,12 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-09-26T07:13:20.000Z",
+      "createdAt": "2026-09-21T09:09:13.000Z",
       "updatedAt": "2026-11-11T09:09:50.000Z",
       "titleAliases": [
         "Does It Matter Whether C7 Is Preserved During Cervical Laminoplasty? A...",
-        "Should C7 Be Preserved During Cervical Laminoplasty? A Systematic Review and Meta-analysis"
+        "Should C7 Be Preserved During Cervical Laminoplasty? A Systematic Review and Meta-analysis",
+        "Clinical and Radiographic Outcomes of C7-Preserving Versus Conventional Cervical Laminoplasty: A Systematic Review and Meta-analysis"
       ],
       "edits": [
         {
@@ -5389,6 +5518,18 @@
               "from": "should-c7-be-preserved-during-cervical-laminoplasty-a-systematic-revie",
               "to": "does-it-matter-whether-c7-is-preserved-during-cervical-laminoplasty-a",
               "events": 3
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T05:09:56.324Z",
+          "by": "Claude, at Dhibin's request (duplicate scan; retitles confirmed in Drive)",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "clinical-and-radiographic-outcomes-of-c7-preserving-versus-conventiona",
+              "to": "does-it-matter-whether-c7-is-preserved-during-cervical-laminoplasty-a",
+              "events": 2
             }
           ]
         }
@@ -5804,174 +5945,6 @@
         }
       ],
       "editedAt": "2026-12-06T03:32:41.691Z",
-      "kind": "paper"
-    },
-    {
-      "id": "does-substance-use-shape-the-recovery-and-long-term-outcomes-after-spi",
-      "title": "Does Substance Use shape the recovery and long-term outcomes after Spinal Cord Injury (SCI)? A systematic review and meta-analytic exploration of the spectrum of substance use disorder (SUD) in SCI patients",
-      "titleNormalized": "does substance use shape the recovery and long term outcomes after spinal cord injury sci a systematic review and meta analytic exploration of the spectrum of substance use disorder sud in sci patients",
-      "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-25-1901",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "Global Spine Journal",
-          "manuscriptNumber": "GSJ-25-1901",
-          "submittedDate": "2025-12-03T11:53:40.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2025-12-03T11:53:40.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "The manuscript was successfully submitted and is now under consideration.",
-              "manuscriptNumber": "GSJ-25-1901",
-              "source": {
-                "threadId": "19ae40f9cf03c1a8",
-                "messageId": "19ae40f9cf03c1a8",
-                "subject": "Global Spine Journal  GSJ-25-1901",
-                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "BMJ Mental Health",
-          "manuscriptNumber": "bmjment-2026-302923",
-          "submittedDate": "2026-06-12T04:05:36.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-06-12T04:05:36.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "BMJ Mental Health acknowledged receipt of a newly submitted manuscript.",
-              "manuscriptNumber": "bmjment-2026-302923",
-              "source": {
-                "threadId": "19eba01c11e9df91",
-                "messageId": "19eba01c11e9df91",
-                "subject": "BMJ Mental Health - Manuscript ID bmjment-2026-302923",
-                "from": "BMJ Mental Health <onbehalfof@manuscriptcentral.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "BMJ Mental Health",
-          "manuscriptNumber": "bmjment-2026-302923",
-          "submittedDate": "2026-06-13T12:39:36.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-06-13T12:39:36.000Z",
-              "eventType": "rejected",
-              "revisionRound": null,
-              "note": "BMJ Mental Health rejected the submitted manuscript.",
-              "manuscriptNumber": "bmjment-2026-302923",
-              "source": {
-                "threadId": "19ec0d1e18bcd1c9",
-                "messageId": "19ec0feaa082bae8",
-                "subject": "Fwd: BMJ Mental Health - Decision on Manuscript ID bmjment-2026-302923",
-                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2025-12-03T11:53:40.000Z",
-          "journal": "Global Spine Journal",
-          "eventType": "new_submission",
-          "manuscriptNumber": "GSJ-25-1901",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript was successfully submitted and is now under consideration.",
-          "source": {
-            "threadId": "19ae40f9cf03c1a8",
-            "messageId": "19ae40f9cf03c1a8",
-            "subject": "Global Spine Journal  GSJ-25-1901",
-            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-06-12T04:05:36.000Z",
-          "journal": "BMJ Mental Health",
-          "eventType": "new_submission",
-          "manuscriptNumber": "bmjment-2026-302923",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "BMJ Mental Health acknowledged receipt of a newly submitted manuscript.",
-          "source": {
-            "threadId": "19eba01c11e9df91",
-            "messageId": "19eba01c11e9df91",
-            "subject": "BMJ Mental Health - Manuscript ID bmjment-2026-302923",
-            "from": "BMJ Mental Health <onbehalfof@manuscriptcentral.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-06-13T12:39:36.000Z",
-          "journal": "BMJ Mental Health",
-          "eventType": "rejected",
-          "manuscriptNumber": "bmjment-2026-302923",
-          "label": "Rejected",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "BMJ Mental Health rejected the submitted manuscript.",
-          "source": {
-            "threadId": "19ec0d1e18bcd1c9",
-            "messageId": "19ec0feaa082bae8",
-            "subject": "Fwd: BMJ Mental Health - Decision on Manuscript ID bmjment-2026-302923",
-            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-06-23T06:42:24.000Z",
-          "journal": "BMJ Connections Mental Health",
-          "eventType": "other",
-          "manuscriptNumber": null,
-          "label": "Update",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The manuscript was transferred to a new journal and awaits final submission completion by the author.",
-          "source": {
-            "threadId": "19ef337450659540",
-            "messageId": "19ef337450659540",
-            "subject": "Reminder: Complete your transfer to BMJ Connections Mental Health",
-            "from": "BMJ Connections Mental Health <onbehalfof@manuscriptcentral.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2025-12-03T11:53:40.000Z",
-      "updatedAt": "2026-06-23T06:42:24.000Z",
       "kind": "paper"
     },
     {
@@ -6747,6 +6720,19 @@
               }
             },
             {
+              "timestamp": "2026-04-16T11:54:20.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "Global Spine Journal rejected manuscript GSJ-26-0171 after peer review.",
+              "manuscriptNumber": "GSJ-26-0171",
+              "source": {
+                "threadId": "19d96250099324a9",
+                "messageId": "19d96250099324a9",
+                "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-0171",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
               "timestamp": "2026-04-29T09:00:36.000Z",
               "eventType": "rejected",
               "revisionRound": null,
@@ -6801,12 +6787,25 @@
         {
           "journal": "International Orthopaedics",
           "manuscriptNumber": "bf68a212-4125-42db-a6d4-5b15095d4a88",
-          "submittedDate": "2026-08-24T03:04:53.000Z",
+          "submittedDate": "2026-08-20T12:38:16.000Z",
           "outcome": "rejected",
           "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-08-20T12:38:16.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Acknowledgement that the manuscript was successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a01f2de980f3d64",
+                "messageId": "1a01f2de980f3d64",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-08-24T03:04:53.000Z",
               "eventType": "sent_back",
@@ -6838,12 +6837,25 @@
         {
           "journal": "Journal of Orthopaedics and Traumatology",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-22T05:26:56.000Z",
+          "submittedDate": "2026-08-29T16:18:06.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-08-29T16:18:06.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Confirmation that the manuscript has been successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a04e4bc731e15ce",
+                "messageId": "1a04e50686c8d402",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-22T05:26:56.000Z",
               "eventType": "new_submission",
@@ -6995,7 +7007,7 @@
         },
         {
           "timestamp": "2026-08-20T12:38:16.000Z",
-          "journal": "Springer Nature",
+          "journal": "International Orthopaedics",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -7033,7 +7045,7 @@
         },
         {
           "timestamp": "2026-08-29T16:18:06.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedics and Traumatology",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -7505,75 +7517,6 @@
       "kind": "paper"
     },
     {
-      "id": "higher-risk-com",
-      "title": "Higher Risk, Com",
-      "titleNormalized": "higher risk com",
-      "bucket": "in_review",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Wolters Kluwer (journal not named yet)",
-      "currentManuscriptNumber": "CSS-26-300",
-      "currentStatus": "Under review",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "Wolters Kluwer",
-          "manuscriptNumber": "CSS-26-300",
-          "submittedDate": "2026-11-30T00:42:43.000Z",
-          "outcome": "active",
-          "status": "under_review",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-30T00:42:43.000Z",
-              "eventType": "under_review",
-              "revisionRound": null,
-              "note": "Editorial staff provided an update regarding the ongoing difficulty in securing reviewers for the manuscript.",
-              "manuscriptNumber": "CSS-26-300",
-              "source": {
-                "threadId": "1a02e642cf593be3",
-                "messageId": "1a229e79f3c33b68",
-                "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
-                "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-11-30T00:42:43.000Z",
-          "journal": "Wolters Kluwer",
-          "eventType": "under_review",
-          "manuscriptNumber": "CSS-26-300",
-          "label": "Under review",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "Editorial staff provided an update regarding the ongoing difficulty in securing reviewers for the manuscript.",
-          "source": {
-            "threadId": "1a02e642cf593be3",
-            "messageId": "1a229e79f3c33b68",
-            "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
-            "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-11-30T00:42:43.000Z",
-      "updatedAt": "2026-11-30T00:42:43.000Z",
-      "kind": "paper"
-    },
-    {
       "id": "higher-risk-comparable-recovery-the-impact-of-obesity-on-outcomes-afte",
       "title": "Higher Risk, Comparable Recovery: The Impact of Obesity on Outcomes after Lumbar Spine Surgery – A Systematic Review and Meta-Analysis",
       "titleNormalized": "higher risk comparable recovery the impact of obesity on outcomes after lumbar spine surgery a systematic review and meta analysis",
@@ -7596,10 +7539,10 @@
       "submissions": [
         {
           "journal": "Clinical Spine Surgery",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "CSS-26-300",
           "submittedDate": "2026-05-15T02:45:38.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -7614,6 +7557,19 @@
                 "messageId": "19e29867442207a4",
                 "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:cade5dba3050bbd8]",
                 "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-30T00:42:43.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "Editorial staff provided an update regarding the ongoing difficulty in securing reviewers for the manuscript.",
+              "manuscriptNumber": "CSS-26-300",
+              "source": {
+                "threadId": "1a02e642cf593be3",
+                "messageId": "1a229e79f3c33b68",
+                "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
+                "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
               }
             }
           ]
@@ -7636,11 +7592,45 @@
             "from": "Clinical Spine Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-30T00:42:43.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "under_review",
+          "manuscriptNumber": "CSS-26-300",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Editorial staff provided an update regarding the ongoing difficulty in securing reviewers for the manuscript.",
+          "source": {
+            "threadId": "1a02e642cf593be3",
+            "messageId": "1a229e79f3c33b68",
+            "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
+            "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-05-15T02:45:38.000Z",
-      "updatedAt": "2026-05-15T02:45:38.000Z",
-      "kind": "paper"
+      "updatedAt": "2026-11-30T00:42:43.000Z",
+      "kind": "paper",
+      "titleAliases": [
+        "Higher Risk, Com"
+      ],
+      "edits": [
+        {
+          "at": "2026-12-06T05:09:56.324Z",
+          "by": "Claude, at Dhibin's request (duplicate scan; retitles confirmed in Drive)",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "higher-risk-com",
+              "to": "higher-risk-comparable-recovery-the-impact-of-obesity-on-outcomes-afte",
+              "events": 1
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "how-common-is-dysphagia-after-anterior-cervical-spine-surgery-what-dri",
@@ -9113,6 +9103,19 @@
                 "messageId": "1a236e22437bba18",
                 "subject": "Your manuscript has been opted in to In Review",
                 "from": "noreply@springernature.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T05:30:01.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Confirmation of manuscript submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a6191bf436f9",
+                "messageId": "1a23a6191bf436f9",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             },
             {
@@ -12474,18 +12477,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Knee Surgery & Related Research",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-04T09:11:09.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-04T09:11:09.000Z",
               "eventType": "new_submission",
@@ -12837,7 +12829,7 @@
       "submissions": [
         {
           "journal": "Sports Medicine - Open",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "SMOA-D-26-01470",
           "submittedDate": "2026-12-03T09:40:33.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -12856,18 +12848,7 @@
                 "subject": "Your PDF for your Sports Medicine - Open submission has been created",
                 "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Sports Medicine - Open",
-          "manuscriptNumber": "SMOA-D-26-01470",
-          "submittedDate": "2026-12-03T11:07:47.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-03T11:07:47.000Z",
               "eventType": "new_submission",
@@ -13895,12 +13876,25 @@
         {
           "journal": "Health Research Policy and Systems",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-29T08:11:25.000Z",
+          "submittedDate": "2026-11-28T18:11:35.000Z",
           "outcome": "active",
           "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-28T18:11:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The publisher confirmed the submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a22327d8a4f35bc",
+                "messageId": "1a2235b0993b0865",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-29T08:11:25.000Z",
               "eventType": "new_submission",
@@ -13933,7 +13927,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-28T18:11:35.000Z",
-          "journal": "Springer Nature",
+          "journal": "Health Research Policy and Systems",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -14460,6 +14454,19 @@
                 "messageId": "19fa9f376b86aa13",
                 "subject": "Global Spine Journal  GSJ-26-1521",
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-09-03T05:38:50.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected after review.",
+              "manuscriptNumber": "GSJ-26-1521",
+              "source": {
+                "threadId": "1a065c799f3bd1fd",
+                "messageId": "1a065c799f3bd1fd",
+                "subject": "Fwd: Global Spine Journal - Decision on Manuscript ID GSJ-26-1521",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             },
             {
@@ -15824,7 +15831,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-11-21T13:56:08.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -15851,6 +15858,32 @@
                 "threadId": "1a20285982635780",
                 "messageId": "1a20285982635780",
                 "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-24T08:13:00.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript has entered the peer review stage.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20c9d8b8656c5d",
+                "messageId": "1a20c9d8b8656c5d",
+                "subject": "A quick update while your manuscript is being reviewed",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-27T08:13:26.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "An update on open access options while the manuscript is progressing.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a21c11030ba919f",
+                "messageId": "1a21c11030ba919f",
+                "subject": "Explore your Open Access publishing options",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
             }
@@ -15894,7 +15927,7 @@
         },
         {
           "timestamp": "2026-11-24T08:13:00.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -15911,7 +15944,7 @@
         },
         {
           "timestamp": "2026-11-27T08:13:26.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -16413,14 +16446,51 @@
       ],
       "submissions": [
         {
-          "journal": "European Spine Journal",
+          "journal": "Springer Nature",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-22T09:10:39.000Z",
+          "submittedDate": "2026-11-26T12:10:32.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-26T12:10:32.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A manuscript has been successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a217bede0b48766",
+                "messageId": "1a217c3bb67cbd5c",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": "818d71ea-0241-4807-a18a-db470032f016",
+          "submittedDate": "2026-11-21T11:54:05.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-21T11:54:05.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was confirmed by Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1fdf4e055c705a",
+                "messageId": "1a1fdf4e055c705a",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-22T09:10:39.000Z",
               "eventType": "new_submission",
@@ -16433,18 +16503,7 @@
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "European Spine Journal",
-          "manuscriptNumber": "818d71ea-0241-4807-a18a-db470032f016",
-          "submittedDate": "2026-11-25T07:10:01.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-25T07:10:01.000Z",
               "eventType": "rejected",
@@ -16463,12 +16522,25 @@
         {
           "journal": "Journal of Orthopaedic Surgery and Research",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-26T08:13:36.000Z",
+          "submittedDate": "2026-11-25T13:05:46.000Z",
           "outcome": "active",
           "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-25T13:05:46.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A manuscript has been successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a212cff0ffb1c09",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-26T08:13:36.000Z",
               "eventType": "new_submission",
@@ -16501,7 +16573,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-21T11:54:05.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -16552,7 +16624,7 @@
         },
         {
           "timestamp": "2026-11-25T13:05:46.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedic Surgery and Research",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -17231,26 +17303,87 @@
       "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
-      "id": "substance-use-as",
-      "title": "Substance use as...",
-      "titleNormalized": "substance use as",
-      "bucket": "in_review",
-      "needsReview": false,
+      "id": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
+      "title": "Substance use as a neglected mental health priority after spinal cord injury (SCI): a systematic review and meta-analysis of prevalence, psychosocial burden, and implications for integrated mental health services",
+      "titleNormalized": "substance use as a neglected mental health priority after spinal cord injury sci a systematic review and meta analysis of prevalence psychosocial burden and implications for integrated mental health services",
+      "bucket": "revisions_pending",
+      "needsReview": true,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "International Journal of Mental Health Systems",
-      "currentManuscriptNumber": "aec4776a-508a-4a00-bd96-4834678bad32",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
+      "currentJournal": "Topics in Spinal Cord Injury Rehabilitation",
+      "currentManuscriptNumber": "SCIJOURNAL-D-26-00087",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-09-30T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
-      "publicationLink": null,
+      "publicationLink": "https://submission.springernature.com/submission/1a1825d4-1e4e-47b3-9bec-731b77d96e00",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
       "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-25-1901",
+          "submittedDate": "2025-12-03T11:53:40.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2025-12-03T11:53:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-25-1901",
+              "source": {
+                "threadId": "19ae40f9cf03c1a8",
+                "messageId": "19ae40f9cf03c1a8",
+                "subject": "Global Spine Journal  GSJ-25-1901",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMJ Mental Health",
+          "manuscriptNumber": "bmjment-2026-302923",
+          "submittedDate": "2026-06-12T04:05:36.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-06-12T04:05:36.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "BMJ Mental Health acknowledged receipt of a newly submitted manuscript.",
+              "manuscriptNumber": "bmjment-2026-302923",
+              "source": {
+                "threadId": "19eba01c11e9df91",
+                "messageId": "19eba01c11e9df91",
+                "subject": "BMJ Mental Health - Manuscript ID bmjment-2026-302923",
+                "from": "BMJ Mental Health <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-06-13T12:39:36.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "BMJ Mental Health rejected the submitted manuscript.",
+              "manuscriptNumber": "bmjment-2026-302923",
+              "source": {
+                "threadId": "19ec0d1e18bcd1c9",
+                "messageId": "19ec0feaa082bae8",
+                "subject": "Fwd: BMJ Mental Health - Decision on Manuscript ID bmjment-2026-302923",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
         {
           "journal": "International Journal of Mental Health Systems",
           "manuscriptNumber": "aec4776a-508a-4a00-bd96-4834678bad32",
@@ -17274,52 +17407,31 @@
               }
             }
           ]
-        }
-      ],
-      "timeline": [
+        },
         {
-          "timestamp": "2026-06-19T13:41:36.000Z",
-          "journal": "International Journal of Mental Health Systems",
-          "eventType": "new_submission",
-          "manuscriptNumber": "aec4776a-508a-4a00-bd96-4834678bad32",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The journal acknowledged receipt of a submitted manuscript undergoing initial technical checks.",
-          "source": {
-            "threadId": "19ee01d9777bafee",
-            "messageId": "19ee01d9777bafee",
-            "subject": "International Journal of Mental Health Systems - Receipt of Manuscript 'Substance use as...'",
-            "from": "Springer Nature <do-not-reply@springernature.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-06-19T13:41:36.000Z",
-      "updatedAt": "2026-06-19T13:41:36.000Z",
-      "kind": "paper"
-    },
-    {
-      "id": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
-      "title": "Substance use as a neglected mental health priority after spinal cord injury (SCI): a systematic review and meta-analysis of prevalence, psychosocial burden, and implications for integrated mental health services",
-      "titleNormalized": "substance use as a neglected mental health priority after spinal cord injury sci a systematic review and meta analysis of prevalence psychosocial burden and implications for integrated mental health services",
-      "bucket": "revisions_pending",
-      "needsReview": true,
-      "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision 1 requested",
-      "currentJournal": "Topics in Spinal Cord Injury Rehabilitation",
-      "currentManuscriptNumber": "SCIJOURNAL-D-26-00087",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-09-30T18:29:59.999Z",
-      "deadlineSource": "stated",
-      "doi": null,
-      "publicationLink": "https://submission.springernature.com/submission/1a1825d4-1e4e-47b3-9bec-731b77d96e00",
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
+          "journal": "BMJ Connections Mental Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-06-23T06:42:24.000Z",
+          "outcome": "active",
+          "status": "other",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-06-23T06:42:24.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The manuscript was transferred to a new journal and awaits final submission completion by the author.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19ef337450659540",
+                "messageId": "19ef337450659540",
+                "subject": "Reminder: Complete your transfer to BMJ Connections Mental Health",
+                "from": "BMJ Connections Mental Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
         {
           "journal": "International Journal of Mental Health Systems",
           "manuscriptNumber": "rs-10091392",
@@ -17423,6 +17535,74 @@
       ],
       "timeline": [
         {
+          "timestamp": "2025-12-03T11:53:40.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-25-1901",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "19ae40f9cf03c1a8",
+            "messageId": "19ae40f9cf03c1a8",
+            "subject": "Global Spine Journal  GSJ-25-1901",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-06-12T04:05:36.000Z",
+          "journal": "BMJ Mental Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "bmjment-2026-302923",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMJ Mental Health acknowledged receipt of a newly submitted manuscript.",
+          "source": {
+            "threadId": "19eba01c11e9df91",
+            "messageId": "19eba01c11e9df91",
+            "subject": "BMJ Mental Health - Manuscript ID bmjment-2026-302923",
+            "from": "BMJ Mental Health <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-06-13T12:39:36.000Z",
+          "journal": "BMJ Mental Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "bmjment-2026-302923",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMJ Mental Health rejected the submitted manuscript.",
+          "source": {
+            "threadId": "19ec0d1e18bcd1c9",
+            "messageId": "19ec0feaa082bae8",
+            "subject": "Fwd: BMJ Mental Health - Decision on Manuscript ID bmjment-2026-302923",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-06-19T13:41:36.000Z",
+          "journal": "International Journal of Mental Health Systems",
+          "eventType": "new_submission",
+          "manuscriptNumber": "aec4776a-508a-4a00-bd96-4834678bad32",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt of a submitted manuscript undergoing initial technical checks.",
+          "source": {
+            "threadId": "19ee01d9777bafee",
+            "messageId": "19ee01d9777bafee",
+            "subject": "International Journal of Mental Health Systems - Receipt of Manuscript 'Substance use as...'",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-06-19T13:55:27.000Z",
           "journal": "International Journal of Mental Health Systems",
           "eventType": "new_submission",
@@ -17457,6 +17637,23 @@
             "messageId": "19eef3a4cb861604",
             "subject": "Re: International Journal of Mental Health Systems-Amendment required",
             "from": "Springer Nature Submissions <mildred.antonio@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-06-23T06:42:24.000Z",
+          "journal": "BMJ Connections Mental Health",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was transferred to a new journal and awaits final submission completion by the author.",
+          "source": {
+            "threadId": "19ef337450659540",
+            "messageId": "19ef337450659540",
+            "subject": "Reminder: Complete your transfer to BMJ Connections Mental Health",
+            "from": "BMJ Connections Mental Health <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
         },
@@ -17541,9 +17738,39 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-06-28T16:15:09.000Z",
+      "createdAt": "2025-12-03T11:53:40.000Z",
       "updatedAt": "2026-09-02T16:04:03.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "titleAliases": [
+        "Does Substance Use shape the recovery and long-term outcomes after Spinal Cord Injury (SCI)? A systematic review and meta-analytic exploration of the spectrum of substance use disorder (SUD) in SCI patients",
+        "Substance use as..."
+      ],
+      "edits": [
+        {
+          "at": "2026-12-06T05:09:56.324Z",
+          "by": "Claude, at Dhibin's request (duplicate scan; retitles confirmed in Drive)",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "does-substance-use-shape-the-recovery-and-long-term-outcomes-after-spi",
+              "to": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
+              "events": 4
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T05:09:56.324Z",
+          "by": "Claude, at Dhibin's request (duplicate scan; retitles confirmed in Drive)",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "substance-use-as",
+              "to": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
+              "events": 1
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
@@ -17656,18 +17883,7 @@
                 "subject": "Track the status of your submission to Journal of Orthopaedics and Traumatology",
                 "from": "info@researchsquare.com"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Journal of Orthopaedics and Traumatology",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-04T09:11:04.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-04T09:11:04.000Z",
               "eventType": "new_submission",
@@ -18027,7 +18243,7 @@
         {
           "journal": "Springer Nature",
           "manuscriptNumber": null,
-          "submittedDate": "2026-09-26T06:50:33.000Z",
+          "submittedDate": "2026-09-20T17:56:17.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
@@ -18373,10 +18589,10 @@
         },
         {
           "journal": "Public Health",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "PUHE-D-26-03801",
           "submittedDate": "2026-08-16T19:19:34.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -18392,18 +18608,7 @@
                 "subject": "Please verify your contribution to The burden of mental disorders in India and its states, 1990–2023, and the mental health system response: a subnational analysis from the Global Burden of Disease Study 2023",
                 "from": "Public Health <em@editorialmanager.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Public Health",
-          "manuscriptNumber": "PUHE-D-26-03801",
-          "submittedDate": "2026-08-20T08:20:44.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-08-20T08:20:44.000Z",
               "eventType": "rejected",
@@ -19077,18 +19282,7 @@
                 "subject": "Track the status of your submission to npj Regenerative Medicine",
                 "from": "info@researchsquare.com"
               }
-            }
-          ]
-        },
-        {
-          "journal": "npj Regenerative Medicine",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-04T09:11:04.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-04T09:11:04.000Z",
               "eventType": "new_submission",
@@ -19266,12 +19460,25 @@
         {
           "journal": "European Journal of Orthopaedic Surgery & Traumatology",
           "manuscriptNumber": "6830e865-9958-4931-9522-ac23ee4ff916",
-          "submittedDate": "2026-11-02T01:30:24.000Z",
+          "submittedDate": "2026-10-29T01:24:26.000Z",
           "outcome": "rejected",
           "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-10-29T01:24:26.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the successful submission of a new manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a18542331355738",
+                "messageId": "1a18542331355738",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-02T01:30:24.000Z",
               "eventType": "rejected",
@@ -19290,12 +19497,25 @@
         {
           "journal": "Humanities and Social Sciences Communications",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-12T06:15:05.000Z",
+          "submittedDate": "2026-10-30T00:17:07.000Z",
           "outcome": "rejected",
           "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-10-30T00:17:07.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and the submission was acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a18a2aefd31c3b3",
+                "messageId": "1a18a2aefd31c3b3",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-12T06:15:05.000Z",
               "eventType": "rejected",
@@ -19314,12 +19534,38 @@
         {
           "journal": "Biochemia Medica",
           "manuscriptNumber": "BM-2026-11-87",
-          "submittedDate": "2026-11-23T12:24:32.000Z",
+          "submittedDate": "2026-11-06T18:12:21.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-06T18:12:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was confirmed.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1b20fda7ed31f8",
+                "messageId": "1a1b20fda7ed31f8",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-12T09:10:15.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript entered the peer review stage.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1cf05380d64a84",
+                "messageId": "1a1cf05b2febc203",
+                "subject": "A quick update while your manuscript is being reviewed",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-23T12:24:32.000Z",
               "eventType": "new_submission",
@@ -19397,7 +19643,7 @@
         },
         {
           "timestamp": "2026-10-29T01:24:26.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Journal of Orthopaedic Surgery & Traumatology",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -19414,7 +19660,7 @@
         },
         {
           "timestamp": "2026-10-30T00:17:07.000Z",
-          "journal": "Springer Nature",
+          "journal": "Humanities and Social Sciences Communications",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -19448,7 +19694,7 @@
         },
         {
           "timestamp": "2026-11-06T18:12:21.000Z",
-          "journal": "Springer Nature",
+          "journal": "Biochemia Medica",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -19482,7 +19728,7 @@
         },
         {
           "timestamp": "2026-11-12T09:10:15.000Z",
-          "journal": "Springer Nature",
+          "journal": "Biochemia Medica",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -19716,6 +19962,19 @@
               }
             },
             {
+              "timestamp": "2026-09-20T18:37:31.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Co-authorship confirmation request for a new submission to Annals of Epidemiology.",
+              "manuscriptNumber": "AEP-D-26-01659",
+              "source": {
+                "threadId": "1a0c01c03a35d057",
+                "messageId": "1a0c01c03a35d057",
+                "subject": "Confirm co-authorship of submission to Annals of Epidemiology",
+                "from": "Annals of Epidemiology <em@editorialmanager.com>"
+              }
+            },
+            {
               "timestamp": "2026-09-21T21:50:32.000Z",
               "eventType": "rejected",
               "revisionRound": null,
@@ -19784,8 +20043,8 @@
           "journal": "Journal of Epidemiology & Community Health",
           "manuscriptNumber": "jech-2026-227223",
           "submittedDate": "2026-08-20T01:29:42.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -19826,6 +20085,19 @@
                 "messageId": "1a01cc9cb4a2c5f3",
                 "subject": "Journal of Epidemiology & Community Health - Manuscript ID jech-2026-227223",
                 "from": "\"Journal of Epidemiology & Community Health\" <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-08-20T10:05:29.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The journal rejected the submitted manuscript due to space constraints.",
+              "manuscriptNumber": "jech-2026-227223",
+              "source": {
+                "threadId": "1a01ea12f92459ee",
+                "messageId": "1a01ea2035dcc11e",
+                "subject": "Fwd: jech-2026-227223 Manuscript decision Theory and methods",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             }
           ]

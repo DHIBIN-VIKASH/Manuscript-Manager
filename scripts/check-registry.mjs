@@ -714,6 +714,28 @@ const sinceFor = (state) =>
   check("a status update joins the open submission before it",
     r3.manuscripts[0].submissions.length === 1 && r3.manuscripts[0].submissions[0].status === "under_review");
   check("folding is idempotent", foldPublisherSubmissions(r3.manuscripts[0]).submissions.length === 1);
+
+  // Pings are placed one by one: a "submitted" ping after a rejection is a new
+  // journal, not the one that just said no.
+  const r4 = { manuscripts: [] };
+  const T4 = "Pings Spanning Two Submissions";
+  applyEvent(r4, ev({ title: T4, journal: "Springer Nature", eventType: "new_submission", timestamp: "2026-11-18T00:00:00Z", source: { messageId: "q1" } }));
+  applyEvent(r4, ev({ title: T4, journal: "Patient Safety in Surgery", manuscriptNumber: "PSS-1", eventType: "rejected", timestamp: "2026-11-19T12:00:00Z", source: { messageId: "q2" } }));
+  applyEvent(r4, ev({ title: T4, journal: "Springer Nature", eventType: "new_submission", timestamp: "2026-11-22T00:00:00Z", source: { messageId: "q3" } }));
+  applyEvent(r4, ev({ title: T4, journal: "Springer Nature", eventType: "under_review", timestamp: "2026-11-26T00:00:00Z", source: { messageId: "q4" } }));
+  const m4 = r4.manuscripts[0];
+  const pss = m4.submissions.find((s) => s.journal === "Patient Safety in Surgery");
+  check("the ping before the decision joins that journal", pss.statusHistory.some((h) => h.source.messageId === "q1"));
+  check("the pings after the rejection do not", !pss.statusHistory.some((h) => ["q3", "q4"].includes(h.source.messageId)));
+  check("and the card says the new journal is not named yet", m4.currentJournal === "Springer Nature (journal not named yet)");
+
+  // A number in a publisher email ties it to that journal's submission.
+  const r5 = { manuscripts: [] };
+  const T5 = "Numbered Publisher Follow-up";
+  applyEvent(r5, ev({ title: T5, journal: "Clinical Spine Surgery", manuscriptNumber: "CSS-26-300", eventType: "new_submission", timestamp: "2026-05-15T00:00:00Z", source: { messageId: "c1" } }));
+  applyEvent(r5, ev({ title: T5, journal: "Wolters Kluwer", manuscriptNumber: "CSS-26-300", eventType: "under_review", timestamp: "2026-11-30T00:00:00Z", source: { messageId: "c2" } }));
+  check("a publisher email carrying the journal's number joins it, months later",
+    r5.manuscripts[0].submissions.length === 1 && r5.manuscripts[0].currentJournal === "Clinical Spine Surgery");
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

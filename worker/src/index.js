@@ -486,15 +486,28 @@ async function commitMerge(keepId, mergeId, env) {
       (a, b) => new Date(a.timestamp) - new Date(b.timestamp)
     );
 
-    const haveSubmission = new Set(
-      (keep.submissions || []).map((x) => `${(x.journal || "").toLowerCase()}|${x.manuscriptNumber || ""}`)
-    );
+    // A submission both records hold has its two histories combined. Keeping
+    // only the surviving record's copy dropped whatever the other one knew --
+    // a rejection, typically -- and left the paper "live" at that journal.
+    // Mirrors absorbSubmission in scripts/lib/registry.mjs.
+    keep.submissions ||= [];
     for (const sub of drop.submissions || []) {
       const key = `${(sub.journal || "").toLowerCase()}|${sub.manuscriptNumber || ""}`;
-      if (!haveSubmission.has(key)) {
-        keep.submissions = [...(keep.submissions || []), sub];
-        haveSubmission.add(key);
+      const twin = keep.submissions.find((x) => `${(x.journal || "").toLowerCase()}|${x.manuscriptNumber || ""}` === key);
+      if (!twin) { keep.submissions.push(sub); continue; }
+      const seenIds = new Set((twin.statusHistory || []).map((h) => h.source?.messageId).filter(Boolean));
+      twin.statusHistory = [...(twin.statusHistory || []),
+        ...(sub.statusHistory || []).filter((h) => !h.source?.messageId || !seenIds.has(h.source.messageId))]
+        .sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
+      if (new Date(sub.submittedDate) < new Date(twin.submittedDate)) twin.submittedDate = sub.submittedDate;
+      let outcome = "active";
+      for (const h of twin.statusHistory) {
+        if (h.eventType === "rejected") outcome = "rejected";
+        else if (h.eventType === "published") outcome = "published";
+        else if (h.eventType === "transferred") outcome = "transferred";
+        if (h.eventType !== "other") twin.status = h.eventType;
       }
+      twin.outcome = outcome;
     }
     keep.submissions.sort((a, b) => new Date(a.submittedDate || 0) - new Date(b.submittedDate || 0));
 
