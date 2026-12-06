@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:12:49.615Z",
+  "generatedAt": "2026-12-06T03:32:41.691Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -185,7 +185,7 @@
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
       "title": "A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation",
       "titleNormalized": "a locally executed agentic ai framework for deduplication screening and structured data extraction in spine surgery systematic reviews a prisma traice compliant evaluation",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation Running Title: Agentic AI in Systematic Reviews\" (0.98). Confirm these are different papers.",
       "needsActionReason": null,
@@ -193,11 +193,11 @@
       "actionLabel": null,
       "currentJournal": "JBJS Open Access",
       "currentManuscriptNumber": "JBJSOA-D-26-00102R2",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.2106/jbjs.oa.26.00102",
+      "publicationLink": "https://doi.org/10.2106/jbjs.oa.26.00102",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -424,7 +424,42 @@
         }
       ],
       "createdAt": "2026-03-12T11:59:46.000Z",
-      "updatedAt": "2026-07-06T14:18:55.000Z"
+      "updatedAt": "2026-07-06T14:18:55.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.2106/jbjs.oa.26.00102",
+        "publicationLink": "https://doi.org/10.2106/jbjs.oa.26.00102"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Accepted (awaiting publication)",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": null,
+              "to": "10.2106/jbjs.oa.26.00102"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.2106/jbjs.oa.26.00102"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "a-mechanism-based-approach-to-complex-proximal-radius-fractures-a-trea",
@@ -1176,19 +1211,19 @@
       "id": "aggressive-lesions-of-the-c2-vertebra-a-systematic-review-of-tumour-bi",
       "title": "Aggressive Lesions of the C2 Vertebra: A Systematic Review of Tumour Biology, Clinical Presentation and Management Strategies",
       "titleNormalized": "aggressive lesions of the c2 vertebra a systematic review of tumour biology clinical presentation and management strategies",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "European Spine Journal",
+      "currentJournal": "Indian Journal of Orthopaedics",
       "currentManuscriptNumber": "3eebce91-e9f6-4bef-a838-ef5cd14497df",
-      "currentStatus": "Rejected",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.1007/s43465-026-01993-x",
+      "publicationLink": "https://doi.org/10.1007/s43465-026-01993-x",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -1320,7 +1355,48 @@
         }
       ],
       "createdAt": "2026-02-19T14:34:06.000Z",
-      "updatedAt": "2026-03-28T20:45:53.000Z"
+      "updatedAt": "2026-03-28T20:45:53.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1007/s43465-026-01993-x",
+        "publicationLink": "https://doi.org/10.1007/s43465-026-01993-x",
+        "currentJournal": "Indian Journal of Orthopaedics"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Rejected",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": null,
+              "to": "10.1007/s43465-026-01993-x"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1007/s43465-026-01993-x"
+            },
+            {
+              "field": "currentJournal",
+              "from": "European Spine Journal",
+              "to": "Indian Journal of Orthopaedics"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "air-normalised-vertebral-bone-quality-c-vbqair-score-a-reproducible-ma",
@@ -3442,19 +3518,19 @@
       "id": "comparative-clinical-reliability-of-large-language-models-in-patient-f",
       "title": "Comparative Clinical Reliability of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma for Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)",
       "titleNormalized": "comparative clinical reliability of large language models in patient facing information on platelet rich plasma for knee osteoarthritis development and application of the composite clinical reliability score ccrs",
-      "bucket": "revisions_pending",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)\" (0.94). Confirm these are different papers.",
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision 1 requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Indian Journal of Orthopaedics",
       "currentManuscriptNumber": "JOIO-D-26-00051R1",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-05-17T18:29:59.999Z",
-      "deadlineSource": "stated",
-      "doi": null,
-      "publicationLink": null,
+      "currentStatus": "Published",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": "10.1007/s43465-026-01827-w",
+      "publicationLink": "https://doi.org/10.1007/s43465-026-01827-w",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -3508,13 +3584,54 @@
         }
       ],
       "createdAt": "2026-04-21T23:35:11.000Z",
-      "updatedAt": "2026-04-21T23:35:11.000Z"
+      "updatedAt": "2026-04-21T23:35:11.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1007/s43465-026-01827-w",
+        "publicationLink": "https://doi.org/10.1007/s43465-026-01827-w"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "revisions_pending",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Revision requested",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": null,
+              "to": "10.1007/s43465-026-01827-w"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1007/s43465-026-01827-w"
+            },
+            {
+              "field": "deadline",
+              "from": null,
+              "to": null,
+              "clearedByMove": true
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject",
       "title": "Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — radiographic analysis of 3,500 simulated pedicle-screw trajectories in 1,750 lumbar vertebrae",
       "titleNormalized": "comparative ct based bone density of traditional pedicle screw trajectory cortical bone trajectory and modified cortical bone trajectory radiographic analysis of 3 500 simulated pedicle screw trajectories in 1 750 lumbar vertebrae",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
@@ -3522,11 +3639,11 @@
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-25-1465.R3",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1177/21925682261426267",
-      "publicationLink": null,
+      "publicationLink": "https://doi.org/10.1177/21925682261426267",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -3756,25 +3873,60 @@
         }
       ],
       "createdAt": "2025-09-29T13:38:01.000Z",
-      "updatedAt": "2026-02-09T05:29:18.000Z"
+      "updatedAt": "2026-02-09T05:29:18.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1177/21925682261426267",
+        "publicationLink": "https://doi.org/10.1177/21925682261426267"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Accepted (awaiting publication)",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": "10.1177/21925682261426267",
+              "to": "10.1177/21925682261426267"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1177/21925682261426267"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject-2",
       "title": "Comparative CT- Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — Radiographic Analysis of 3500 Simulated Pedicle- Screw Trajectories in 1750 Lumbar Vertebrae",
       "titleNormalized": "comparative ct based bone density of traditional pedicle screw trajectory cortical bone trajectory and modified cortical bone trajectory radiographic analysis of 3500 simulated pedicle screw trajectories in 1750 lumbar vertebrae",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — radiographic analysis of 3,500 simulated pedicle-screw trajectories in 1,750 lumbar vertebrae\" (0.97). Confirm these are different papers.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ 1426267",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": "https://sage.proofcentral.com/en-us/landing-page.html?token=9f121c9a0fd09544142dc0d08981e5",
+      "doi": "10.1177/21925682261426267",
+      "publicationLink": "https://doi.org/10.1177/21925682261426267",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -3824,7 +3976,48 @@
         }
       ],
       "createdAt": "2026-02-09T13:22:21.000Z",
-      "updatedAt": "2026-02-09T13:22:21.000Z"
+      "updatedAt": "2026-02-09T13:22:21.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1177/21925682261426267",
+        "publicationLink": "https://doi.org/10.1177/21925682261426267",
+        "currentJournal": "Global Spine Journal"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Accepted (awaiting publication)",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": null,
+              "to": "10.1177/21925682261426267"
+            },
+            {
+              "field": "publicationLink",
+              "from": "https://sage.proofcentral.com/en-us/landing-page.html?token=9f121c9a0fd09544142dc0d08981e5",
+              "to": "https://doi.org/10.1177/21925682261426267"
+            },
+            {
+              "field": "currentJournal",
+              "from": null,
+              "to": "Global Spine Journal"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "comparative-evaluation-of-large-language-models-in-patient-facing-info",
@@ -5656,7 +5849,7 @@
       "actionLabel": null,
       "currentJournal": "Clinical Spine Surgery",
       "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -6029,7 +6222,30 @@
         }
       ],
       "createdAt": "2026-06-29T01:52:04.000Z",
-      "updatedAt": "2026-11-29T22:01:30.000Z"
+      "updatedAt": "2026-11-29T22:01:30.000Z",
+      "overrides": {
+        "bucket": "in_review",
+        "currentStatus": "Accepted (awaiting publication)"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "in_review"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Submitted",
+              "to": "Accepted (awaiting publication)"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "does-obesity-reduce-the-value-of-spine-surgery-a-systematic-review-of-",
@@ -6660,7 +6876,7 @@
       "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
       "title": "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)",
       "titleNormalized": "evaluating large language models for patient facing total knee arthroplasty information in knee osteoarthritis development and application of the composite clinical reliability score ccrs",
-      "bucket": "revisions_pending",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score\" (0.86). Confirm these are different papers.",
       "needsActionReason": null,
@@ -6668,11 +6884,11 @@
       "actionLabel": null,
       "currentJournal": "The Journal of Arthroplasty",
       "currentManuscriptNumber": "JOA-D-26-01135R1",
-      "currentStatus": "Revision requested",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.1016/j.arth.2026.10.030",
+      "publicationLink": "https://doi.org/10.1016/j.arth.2026.10.030",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -6854,7 +7070,42 @@
         }
       ],
       "createdAt": "2026-04-23T17:16:32.000Z",
-      "updatedAt": "2026-08-17T15:02:38.000Z"
+      "updatedAt": "2026-08-17T15:02:38.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1016/j.arth.2026.10.030",
+        "publicationLink": "https://doi.org/10.1016/j.arth.2026.10.030"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "revisions_pending",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Revision requested",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": null,
+              "to": "10.1016/j.arth.2026.10.030"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1016/j.arth.2026.10.030"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop-2",
@@ -7648,7 +7899,7 @@
       "id": "how-common-is-dysphagia-after-anterior-cervical-spine-surgery-what-dri",
       "title": "How Common Is Dysphagia After Anterior Cervical Spine Surgery, What Drives It, and Can It Be Prevented? An Umbrella Review of Systematic Evidence",
       "titleNormalized": "how common is dysphagia after anterior cervical spine surgery what drives it and can it be prevented an umbrella review of systematic evidence",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
@@ -7656,11 +7907,11 @@
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-25-2064.R4",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1177/21925682261462860",
-      "publicationLink": null,
+      "publicationLink": "https://doi.org/10.1177/21925682261462860",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -7954,7 +8205,42 @@
         }
       ],
       "createdAt": "2025-12-26T07:11:05.000Z",
-      "updatedAt": "2026-06-11T13:51:37.000Z"
+      "updatedAt": "2026-06-11T13:51:37.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1177/21925682261462860",
+        "publicationLink": "https://doi.org/10.1177/21925682261462860"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Accepted (awaiting publication)",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": "10.1177/21925682261462860",
+              "to": "10.1177/21925682261462860"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1177/21925682261462860"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "how-do-large-language-models-perform-for-patient-based-queries-on-tota",
@@ -9584,7 +9870,7 @@
       "id": "infrared-thermography-as-adjunctive-imaging-in-spine-surgery-evaluatin",
       "title": "Infrared thermography as adjunctive imaging in spine surgery: Evaluating thermal asymmetry for predicting symptomatic level and recovery",
       "titleNormalized": "infrared thermography as adjunctive imaging in spine surgery evaluating thermal asymmetry for predicting symptomatic level and recovery",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Infrared thermography as an adjunctive imaging tool in spine surgery: Can thermal asymmetry predict symptomatic level and postoperative recovery?\" (0.90). Confirm these are different papers.",
       "needsActionReason": null,
@@ -9592,11 +9878,11 @@
       "actionLabel": null,
       "currentJournal": "World Journal of Radiology",
       "currentManuscriptNumber": "116736",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.4329/wjr.v18.i3.116736",
+      "publicationLink": "https://doi.org/10.4329/wjr.v18.i3.116736",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -9646,7 +9932,42 @@
         }
       ],
       "createdAt": "2026-01-27T00:34:34.000Z",
-      "updatedAt": "2026-01-27T00:34:34.000Z"
+      "updatedAt": "2026-01-27T00:34:34.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.4329/wjr.v18.i3.116736",
+        "publicationLink": "https://doi.org/10.4329/wjr.v18.i3.116736"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Accepted (awaiting publication)",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": null,
+              "to": "10.4329/wjr.v18.i3.116736"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.4329/wjr.v18.i3.116736"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "infrared-thermography-as-an-adjunctive-imaging-tool-in-spine-surgery-c",
@@ -10093,7 +10414,7 @@
       "id": "is-implant-removal-after-thoracolumbar-fracture-fixation-truly-necessa",
       "title": "Is Implant Removal after Thoracolumbar Fracture Fixation Truly Necessary? A Systematic Review and Meta-analysis of Radiological, Functional and Safety Outcomes",
       "titleNormalized": "is implant removal after thoracolumbar fracture fixation truly necessary a systematic review and meta analysis of radiological functional and safety outcomes",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
@@ -10101,11 +10422,11 @@
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-25-1991",
-      "currentStatus": "Submitted",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1177/21925682261434578",
-      "publicationLink": null,
+      "publicationLink": "https://doi.org/10.1177/21925682261434578",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -10305,7 +10626,42 @@
         }
       ],
       "createdAt": "2025-12-14T22:47:51.000Z",
-      "updatedAt": "2026-03-06T07:09:47.000Z"
+      "updatedAt": "2026-03-06T07:09:47.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1177/21925682261434578",
+        "publicationLink": "https://doi.org/10.1177/21925682261434578"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Submitted",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": "10.1177/21925682261434578",
+              "to": "10.1177/21925682261434578"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1177/21925682261434578"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "is-is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-",
@@ -11520,19 +11876,19 @@
       "id": "is-motion-preservation-with-three-level-hybrid-cervical-surgery-achiev",
       "title": "Is motion preservation with three-level hybrid cervical surgery achieved without compromising clinical outcomes? A systematic review and meta-analysis",
       "titleNormalized": "is motion preservation with three level hybrid cervical surgery achieved without compromising clinical outcomes a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Archives of Orthopaedic and Trauma Surgery",
+      "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "cbfdd76d-5726-48a8-92d8-44e90115871b",
-      "currentStatus": "Rejected",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1177/21925682261447886",
-      "publicationLink": null,
+      "publicationLink": "https://doi.org/10.1177/21925682261447886",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -11844,7 +12200,48 @@
         }
       ],
       "createdAt": "2025-12-31T05:44:49.000Z",
-      "updatedAt": "2026-08-21T04:45:16.000Z"
+      "updatedAt": "2026-08-21T04:45:16.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1177/21925682261447886",
+        "publicationLink": "https://doi.org/10.1177/21925682261447886",
+        "currentJournal": "Global Spine Journal"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Rejected",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": "10.1177/21925682261447886",
+              "to": "10.1177/21925682261447886"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1177/21925682261447886"
+            },
+            {
+              "field": "currentJournal",
+              "from": "Archives of Orthopaedic and Trauma Surgery",
+              "to": "Global Spine Journal"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "is-survival-in-primary-spinal-osteosarcoma-determined-by-surgical-marg",
@@ -15134,17 +15531,17 @@
       "id": "national-and-subnational-burden-of-low-back-pain-in-india-1990-2023-a-",
       "title": "National and subnational burden of low back pain in India, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
       "titleNormalized": "national and subnational burden of low back pain in india 1990 2023 a systematic analysis for the global burden of disease study 2023",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "JBJS Open Access",
       "currentManuscriptNumber": "JBJSOA-D-26-00213R2",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-10-10T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -15513,7 +15910,36 @@
         }
       ],
       "createdAt": "2026-07-29T16:46:26.000Z",
-      "updatedAt": "2026-10-03T13:11:22.000Z"
+      "updatedAt": "2026-10-03T13:11:22.000Z",
+      "overrides": {
+        "bucket": "in_review",
+        "currentStatus": "Accepted (awaiting publication)"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "needs_action",
+              "to": "in_review"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Sent back for edits",
+              "to": "Accepted (awaiting publication)"
+            },
+            {
+              "field": "deadline",
+              "from": null,
+              "to": null,
+              "clearedByMove": true
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "not-superior-is-not-the-same-as-no-difference-interpreting-the-radiofr",
@@ -17089,7 +17515,7 @@
       "id": "role-of-prophylactic-negative-pressure-wound-therapy-in-reducing-surgi",
       "title": "Role of Prophylactic Negative Pressure Wound Therapy in reducing Surgical-Site Infections in Spine Surgery – A Systematic Review and Meta-analysis",
       "titleNormalized": "role of prophylactic negative pressure wound therapy in reducing surgical site infections in spine surgery a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
@@ -17097,11 +17523,11 @@
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-25-1821.R1",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1177/21925682261426264",
-      "publicationLink": null,
+      "publicationLink": "https://doi.org/10.1177/21925682261426264",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -17241,7 +17667,42 @@
         }
       ],
       "createdAt": "2025-11-23T07:43:12.000Z",
-      "updatedAt": "2026-02-09T08:55:24.000Z"
+      "updatedAt": "2026-02-09T08:55:24.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1177/21925682261426264",
+        "publicationLink": "https://doi.org/10.1177/21925682261426264"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Accepted (awaiting publication)",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": "10.1177/21925682261426264",
+              "to": "10.1177/21925682261426264"
+            },
+            {
+              "field": "publicationLink",
+              "from": null,
+              "to": "https://doi.org/10.1177/21925682261426264"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "severe-heterotopic-ossification-abolishes-segmental-motion-after-cervi",
@@ -19675,7 +20136,7 @@
       "id": "the-enigma-of-culture-negative-spondylodiscitis-comparable-outcomes-de",
       "title": "The Enigma of Culture-Negative Spondylodiscitis: Comparable Outcomes Despite Diagnostic Uncertainty – A Systematic Review and Meta-analysis",
       "titleNormalized": "the enigma of culture negative spondylodiscitis comparable outcomes despite diagnostic uncertainty a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
@@ -19683,11 +20144,11 @@
       "actionLabel": null,
       "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": "41d7c415-214d-4bea-b15b-e4e6929bc794",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1007/s00586-026-10091-3",
-      "publicationLink": "https://links.springernature.com/f/a/IcFR3mJ_hSyF1zBh60PWKw~~/AABE5hA~/rCTEbdJ0F-O7kz0V6IsFu_vZFNx9I3BYYqd3y5sc2eGzA3b8Us9VQOSpuDkkDpHJn_w-yj96BsOLOPiK7n0XPt3LKQCR7whMU_Zt4nqdlTJ7vbO1yZKlYRjmIz7kvJvYhuzqFfGvtrbWk9bcaZtki-FGCwtKUkDuUaj86dL3ODRuHlaX50E5xxhK-eZKnPpWdoyn4BTnjVdd9SDnbeqhdw~~",
+      "publicationLink": "https://doi.org/10.1007/s00586-026-10091-3",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -19939,7 +20400,42 @@
         }
       ],
       "createdAt": "2025-10-16T07:10:17.000Z",
-      "updatedAt": "2026-08-26T06:50:41.000Z"
+      "updatedAt": "2026-08-26T06:50:41.000Z",
+      "overrides": {
+        "bucket": "published",
+        "currentStatus": "Published",
+        "doi": "10.1007/s00586-026-10091-3",
+        "publicationLink": "https://doi.org/10.1007/s00586-026-10091-3"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T03:32:41.691Z",
+          "by": "Dhibin's website (research page), applied by Claude",
+          "changes": [
+            {
+              "field": "bucket",
+              "from": "in_review",
+              "to": "published"
+            },
+            {
+              "field": "currentStatus",
+              "from": "Accepted (awaiting publication)",
+              "to": "Published"
+            },
+            {
+              "field": "doi",
+              "from": "10.1007/s00586-026-10091-3",
+              "to": "10.1007/s00586-026-10091-3"
+            },
+            {
+              "field": "publicationLink",
+              "from": "https://links.springernature.com/f/a/IcFR3mJ_hSyF1zBh60PWKw~~/AABE5hA~/rCTEbdJ0F-O7kz0V6IsFu_vZFNx9I3BYYqd3y5sc2eGzA3b8Us9VQOSpuDkkDpHJn_w-yj96BsOLOPiK7n0XPt3LKQCR7whMU_Zt4nqdlTJ7vbO1yZKlYRjmIz7kvJvYhuzqFfGvtrbWk9bcaZtki-FGCwtKUkDuUaj86dL3ODRuHlaX50E5xxhK-eZKnPpWdoyn4BTnjVdd9SDnbeqhdw~~",
+              "to": "https://doi.org/10.1007/s00586-026-10091-3"
+            }
+          ]
+        }
+      ],
+      "editedAt": "2026-12-06T03:32:41.691Z"
     },
     {
       "id": "the-ongoing-controversy-around-low-dose-olanzapine-for-postoperative-n",
