@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:33:31.280Z",
+  "generatedAt": "2026-12-06T07:48:12.805Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -5266,17 +5266,17 @@
     },
     {
       "id": "does-it-matter-whether-c7-is-preserved-during-cervical-laminoplasty-a",
-      "title": "Does It Matter Whether C7 Is Preserved During Cervical Laminoplasty?",
-      "titleNormalized": "does it matter whether c7 is preserved during cervical laminoplasty",
-      "bucket": "in_review",
+      "title": "Does It Matter Whether C7 Is Preserved During Cervical Laminoplasty? A Systematic Review and Meta-analysis Showing That the Answer Depends on the Door Technique",
+      "titleNormalized": "does it matter whether c7 is preserved during cervical laminoplasty a systematic review and meta analysis showing that the answer depends on the door technique",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Orthopaedics and Traumatology",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -5374,10 +5374,10 @@
         },
         {
           "journal": "Journal of Orthopaedics and Traumatology",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
           "submittedDate": "2026-11-11T09:09:50.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -5392,6 +5392,19 @@
                 "messageId": "1a1c9def4a00df4e",
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-06T06:57:53.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the Journal of Orthopaedics and Traumatology.",
+              "manuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
+              "source": {
+                "threadId": "1a24a2524e656321",
+                "messageId": "1a24a2524e656321",
+                "subject": "Decision on your submission to Journal of Orthopaedics and Traumatology",
+                "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
               }
             }
           ]
@@ -5499,10 +5512,27 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T06:57:53.000Z",
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "eventType": "rejected",
+          "manuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the Journal of Orthopaedics and Traumatology.",
+          "source": {
+            "threadId": "1a24a2524e656321",
+            "messageId": "1a24a2524e656321",
+            "subject": "Decision on your submission to Journal of Orthopaedics and Traumatology",
+            "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-09-21T09:09:13.000Z",
-      "updatedAt": "2026-11-11T09:09:50.000Z",
+      "updatedAt": "2026-12-06T06:57:53.000Z",
       "titleAliases": [
         "Does It Matter Whether C7 Is Preserved During Cervical Laminoplasty? A...",
         "Should C7 Be Preserved During Cervical Laminoplasty? A Systematic Review and Meta-analysis",

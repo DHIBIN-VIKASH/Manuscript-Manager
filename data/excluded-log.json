@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-06T02:58:51.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: forecasting paper to BMC Medical Informatics and Decision Making",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-01T10:13:06.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "What does your child’s report card miss?",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "prompt engineers are yappers",
       "from": "Suhas Motwani <prodfolks@substack.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-24T12:09:30.000Z",
-      "reason": "unrelated",
-      "subject": "Confirm co-authorship of submission to SSM - Population Health",
-      "from": "SSM - Population Health <em@editorialmanager.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
