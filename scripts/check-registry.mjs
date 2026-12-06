@@ -4,7 +4,7 @@
  *
  *   node scripts/check-registry.mjs
  */
-import { applyEvent, applyEdit, isPinned, titleSimilarity, baseManuscriptNumber,
+import { applyEvent, applyEdit, applyManualUpdate, isPinned, titleSimilarity, baseManuscriptNumber,
   isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS, foldPublisherSubmissions } from "./lib/registry.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
@@ -736,6 +736,36 @@ const sinceFor = (state) =>
   applyEvent(r5, ev({ title: T5, journal: "Wolters Kluwer", manuscriptNumber: "CSS-26-300", eventType: "under_review", timestamp: "2026-11-30T00:00:00Z", source: { messageId: "c2" } }));
   check("a publisher email carrying the journal's number joins it, months later",
     r5.manuscripts[0].submissions.length === 1 && r5.manuscripts[0].currentJournal === "Clinical Spine Surgery");
+}
+
+// Updates marked on the dashboard, for mail that went to a co-author.
+{
+  const r = { manuscripts: [] };
+  const T = "Revision Submitted From A Co-author Account";
+  applyEvent(r, ev({ title: T, journal: "Spine Journal X", manuscriptNumber: "SJX-26-1", eventType: "new_submission", timestamp: "2026-08-01T00:00:00Z", source: { messageId: "m1" } }));
+  applyEvent(r, ev({ title: T, journal: "Spine Journal X", manuscriptNumber: "SJX-26-1", eventType: "revision_requested", timestamp: "2026-09-01T00:00:00Z", deadline: "2026-09-30T00:00:00Z", source: { messageId: "m2" } }));
+  const m = r.manuscripts[0];
+  m.overrides = { bucket: true };
+  m.bucket = "needs_action";
+  applyManualUpdate(r, { id: m.id, action: "resubmitted", at: "2026-12-06T05:00:00Z" });
+  const last = m.timeline.at(-1);
+  check("a marked resubmission moves the card back to the journal", m.bucket === "in_review" && m.currentStatus === "Under review");
+  check("it clears the finished revision deadline", !m.actionFlag && !m.deadline);
+  check("it releases an older hand placement", !m.overrides.bucket);
+  check("the press time goes on the timeline", last.source.manual && last.source.markedAt === "2026-12-06T05:00:00.000Z" && last.timestamp === "2026-12-06T05:00:00.000Z");
+  check("it joins the open submission and keeps its number",
+    m.submissions.length === 1 && last.manuscriptNumber === "SJX-26-1");
+
+  applyManualUpdate(r, { id: m.id, action: "published", journal: "Another Journal", at: "2026-12-06T06:00:00Z", happenedOn: "2026-10-01T12:00:00Z", doi: "10.1/x" });
+  check("a known date is what the timeline sorts by, the press time is still kept",
+    m.timeline.some((t) => t.timestamp === "2026-10-01T12:00:00.000Z" && t.source.markedAt === "2026-12-06T06:00:00.000Z"));
+  check("a marked publication lands in Published with its DOI", m.bucket === "published" && m.doi === "10.1/x");
+  let threw = false;
+  try { applyManualUpdate(r, { id: m.id, action: "nonsense", at: "2026-12-06T07:00:00Z" }); } catch { threw = true; }
+  check("an unknown action is refused", threw);
+  threw = false;
+  try { applyManualUpdate(r, { id: "no-such-card", action: "accepted" }); } catch { threw = true; }
+  check("an unknown card is refused", threw);
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

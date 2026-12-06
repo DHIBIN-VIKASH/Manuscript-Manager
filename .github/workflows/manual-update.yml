@@ -1,0 +1,82 @@
+name: Record a status change marked on the dashboard
+
+# Started by the "Update status" button in a card's drawer, for news that went
+# to a co-author's inbox and so will never reach the sync. See
+# scripts/manual-update.mjs.
+on:
+  workflow_dispatch:
+    inputs:
+      manuscript_id:
+        description: "Card id"
+        required: true
+      action:
+        description: "resubmitted | submitted | revision_requested | accepted | published | rejected"
+        required: true
+      marked_at:
+        description: "When the button was pressed (ISO time)"
+        required: true
+      journal:
+        description: "Journal (blank = the card's current journal)"
+        required: false
+        default: ""
+      happened_on:
+        description: "When it actually happened, if known (ISO date)"
+        required: false
+        default: ""
+      note:
+        required: false
+        default: ""
+      doi:
+        required: false
+        default: ""
+      link:
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+# Same group as the sync: both rewrite data/manuscripts.json, so they queue
+# rather than race.
+concurrency:
+  group: sync-manuscripts
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Apply the change
+        env:
+          MANUSCRIPT_ID: ${{ inputs.manuscript_id }}
+          ACTION: ${{ inputs.action }}
+          MARKED_AT: ${{ inputs.marked_at }}
+          JOURNAL: ${{ inputs.journal }}
+          HAPPENED_ON: ${{ inputs.happened_on }}
+          NOTE: ${{ inputs.note }}
+          DOI: ${{ inputs.doi }}
+          LINK: ${{ inputs.link }}
+        run: node scripts/manual-update.mjs
+      - name: Commit
+        # Inputs reach the shell through env, never pasted into the script.
+        env:
+          ACTION: ${{ inputs.action }}
+          MANUSCRIPT_ID: ${{ inputs.manuscript_id }}
+        run: |
+          git config user.name "manuscript-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/manuscripts.json
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "Marked on the dashboard: $ACTION for $MANUSCRIPT_ID"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME" || exit 1
+            sleep $((attempt * 3))
+          done
+          exit 1

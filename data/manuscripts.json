@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:15:43.213Z",
+  "generatedAt": "2026-12-06T05:30:37.173Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -1303,15 +1303,15 @@
       "id": "air-normalised-vertebral-bone-quality-c-vbqair-score-a-reproducible-qu",
       "title": "Air-Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible, Quantitative Imaging Biomarker for Opportunistic Osteoporosis Screening on Cervical Spine MRI",
       "titleNormalized": "air normalised vertebral bone quality c vbqair score a reproducible quantitative imaging biomarker for opportunistic osteoporosis screening on cervical spine mri",
-      "bucket": "needs_action",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment\" (0.84). Confirm these are different papers.",
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Meta-Radiology",
-      "currentManuscriptNumber": "METRAD-D-26-00215",
-      "currentStatus": "Rejected",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -1478,6 +1478,31 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Meta-Radiology",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-06T05:30:38.171Z",
+          "outcome": "published",
+          "status": "published",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-06T05:30:38.171Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "Published, marked by you. Published per my website; exact date not known. The inbox holds only a Meta-Radiology rejection (METRAD-D-26-00215, 6 Oct 2026).",
+              "manuscriptNumber": null,
+              "source": {
+                "messageId": "manual-2026-12-06T05:30:38.171Z",
+                "manual": true,
+                "markedAt": "2026-12-06T05:30:38.171Z",
+                "subject": "Marked on the dashboard: Published",
+                "from": "You (dashboard)"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -1616,10 +1641,28 @@
             "from": "Jun Liu <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T05:30:38.171Z",
+          "journal": "Meta-Radiology",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Published, marked by you. Published per my website; exact date not known. The inbox holds only a Meta-Radiology rejection (METRAD-D-26-00215, 6 Oct 2026).",
+          "source": {
+            "messageId": "manual-2026-12-06T05:30:38.171Z",
+            "manual": true,
+            "markedAt": "2026-12-06T05:30:38.171Z",
+            "subject": "Marked on the dashboard: Published",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-10-16T15:10:34.000Z",
-      "updatedAt": "2026-10-06T15:16:32.000Z",
+      "updatedAt": "2026-12-06T05:30:38.171Z",
       "titleAliases": [
         "Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment",
         "Can the Signal Void Speak? Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment"
@@ -17138,17 +17181,17 @@
       "id": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
       "title": "Substance use as a neglected mental health priority after spinal cord injury (SCI): a systematic review and meta-analysis of prevalence, psychosocial burden, and implications for integrated mental health services",
       "titleNormalized": "substance use as a neglected mental health priority after spinal cord injury sci a systematic review and meta analysis of prevalence psychosocial burden and implications for integrated mental health services",
-      "bucket": "revisions_pending",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision 1 requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Topics in Spinal Cord Injury Rehabilitation",
       "currentManuscriptNumber": "SCIJOURNAL-D-26-00087",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-09-30T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Under review",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": "https://submission.springernature.com/submission/1a1825d4-1e4e-47b3-9bec-731b77d96e00",
       "authorAccounts": [
@@ -17345,7 +17388,7 @@
           "manuscriptNumber": "SCIJOURNAL-D-26-00087",
           "submittedDate": "2026-09-02T16:04:03.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -17360,6 +17403,20 @@
                 "messageId": "1a062dd3c60dbf9a",
                 "subject": "Fwd: TSCIR / Revision Requested",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-06T05:30:37.171Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "Revision / amendment submitted, marked by you. Revision submitted from Dr Satish's account, so no email reached this inbox.",
+              "manuscriptNumber": "SCIJOURNAL-D-26-00087",
+              "source": {
+                "messageId": "manual-2026-12-06T05:30:37.171Z",
+                "manual": true,
+                "markedAt": "2026-12-06T05:30:37.171Z",
+                "subject": "Marked on the dashboard: Revision / amendment submitted",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -17568,10 +17625,28 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T05:30:37.171Z",
+          "journal": "Topics in Spinal Cord Injury Rehabilitation",
+          "eventType": "under_review",
+          "manuscriptNumber": "SCIJOURNAL-D-26-00087",
+          "label": "Under review · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Revision / amendment submitted, marked by you. Revision submitted from Dr Satish's account, so no email reached this inbox.",
+          "source": {
+            "messageId": "manual-2026-12-06T05:30:37.171Z",
+            "manual": true,
+            "markedAt": "2026-12-06T05:30:37.171Z",
+            "subject": "Marked on the dashboard: Revision / amendment submitted",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-12-03T11:53:40.000Z",
-      "updatedAt": "2026-09-02T16:04:03.000Z",
+      "updatedAt": "2026-12-06T05:30:37.171Z",
       "kind": "paper",
       "titleAliases": [
         "Does Substance Use shape the recovery and long-term outcomes after Spinal Cord Injury (SCI)? A systematic review and meta-analytic exploration of the spectrum of substance use disorder (SUD) in SCI patients",

@@ -544,6 +544,38 @@ body[data-view="letters"] .page-tab[data-page="letters"] .page-tab-count {
   color: var(--muted); line-height: 1.45;
 }
 
+/* --- "Update status": news that went to a co-author's inbox --- */
+.mark-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 4px 0 18px; }
+.mark-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 16px; border-radius: 100px; border: 1px solid var(--brand);
+  background: var(--brand-wash); color: var(--brand);
+  font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer;
+}
+.mark-btn:hover { background: var(--brand); color: #fff; }
+.mark-btn-icon { font-size: 1rem; line-height: 1; }
+.mark-cta-help { font-size: .76rem; color: var(--muted); }
+.mark-picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
+.mark-chip {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left;
+  padding: 11px 13px; border-radius: 12px; border: 1px solid var(--line-strong);
+  background: var(--surface); color: var(--ink-soft); font: inherit; cursor: pointer;
+}
+.mark-chip:hover { background: var(--surface-2); }
+.mark-chip.active { border-color: var(--brand); background: var(--brand-wash); color: var(--brand); }
+.mark-chip-label { font-size: .86rem; font-weight: 600; }
+.mark-chip-dest { display: inline-flex; align-items: center; gap: 6px; font-size: .74rem; color: var(--muted); }
+.mark-chip-dest .bucket-icon { width: 18px; height: 18px; font-size: .68rem; overflow: hidden; }
+.mark-done {
+  margin: 0 0 16px; padding: 11px 14px; border-radius: 12px;
+  background: var(--brand-wash); color: var(--brand); font-size: .84rem; line-height: 1.5;
+}
+.mark-done a { color: inherit; font-weight: 600; }
+.tl-manual {
+  margin-top: 6px; font-size: .74rem; color: var(--brand);
+  font-family: 'JetBrains Mono', monospace;
+}
+
 /* --- the edit form --- */
 .edit-intro {
   font-size: .84rem; color: var(--muted); line-height: 1.55;

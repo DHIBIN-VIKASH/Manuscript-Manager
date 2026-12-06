@@ -300,3 +300,39 @@ export async function waitForFreshData(previousGeneratedAt, timeoutMs = 90000) {
   }
   return null;
 }
+
+/**
+ * Records a status change marked by hand (the "Update status" button).
+ *
+ * Starts .github/workflows/manual-update.yml with the change as its inputs;
+ * that run applies it to data/manuscripts.json and commits. Always uses this
+ * browser's own token: the same "Actions: Read and write" permission that
+ * starts a sync starts this, and nothing more is needed.
+ *
+ * Resolves once GitHub has accepted the request, with the run's page if it
+ * could be found quickly. The data file catches up a minute or two later.
+ */
+export async function dispatchManualUpdate(inputs) {
+  if (!getToken()) {
+    const err = new Error("A GitHub token is needed to record this.");
+    err.code = "auth";
+    throw err;
+  }
+  const clean = Object.fromEntries(
+    Object.entries(inputs).map(([k, v]) => [k, v == null ? "" : String(v)])
+  );
+  const requestedAt = Date.now();
+  await api(`/actions/workflows/manual-update.yml/dispatches`, {
+    method: "POST",
+    body: JSON.stringify({ ref: BRANCH, inputs: clean }),
+  });
+  try {
+    for (let i = 0; i < 4; i++) {
+      await new Promise((r) => setTimeout(r, 2500));
+      const data = await api(`/actions/workflows/manual-update.yml/runs?per_page=5`);
+      const run = (data.workflow_runs || []).find((r) => new Date(r.created_at).getTime() >= requestedAt - 15000);
+      if (run) return { runUrl: run.html_url };
+    }
+  } catch { /* the request itself went through; the link is a nicety */ }
+  return { runUrl: null };
+}

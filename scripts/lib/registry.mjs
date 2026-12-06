@@ -430,9 +430,12 @@ export function applyEvent(registry, event) {
   // it over is the one thing a delete has to prevent.
   if (isTombstoned(registry, event)) return null;
 
-  const byNumber = findByManuscriptNumber(registry, event.journal, event.manuscriptNumber);
-  const byTitle = byNumber ? null : findByTitle(registry, event.title);
-  let manuscript = byNumber || byTitle?.manuscript || null;
+  // An update marked on the dashboard names its card outright.
+  const byId = event.manuscriptId ? registry.manuscripts.find((m) => m.id === event.manuscriptId) || null : null;
+  if (event.manuscriptId && !byId) throw new Error(`No manuscript with id "${event.manuscriptId}".`);
+  const byNumber = byId ? null : findByManuscriptNumber(registry, event.journal, event.manuscriptNumber);
+  const byTitle = byId || byNumber ? null : findByTitle(registry, event.title);
+  let manuscript = byId || byNumber || byTitle?.manuscript || null;
 
   // One email describes one event. The sync window deliberately overlaps and a
   // re-import or a replayed run can present the same message twice, so filing
@@ -769,6 +772,82 @@ export function settleSubmission(sub) {
 export function sameSubmission(a, b) {
   if ((a.journal || "").trim().toLowerCase() !== (b.journal || "").trim().toLowerCase()) return false;
   return !a.manuscriptNumber || !b.manuscriptNumber || baseManuscriptNumber(a.manuscriptNumber) === baseManuscriptNumber(b.manuscriptNumber);
+}
+
+/**
+ * What a person can say happened, from the dashboard.
+ *
+ * Some news never reaches this inbox: a paper is often submitted, revised or
+ * accepted through a co-author's account, and the journal writes only to them.
+ * The tracker would otherwise go on showing "Needs action" for work already
+ * done. Each choice is an ordinary event, so it moves the card, clears a
+ * finished deadline and updates the journal exactly as the email would have.
+ * Section, in brackets, is where it lands.
+ */
+export const MANUAL_ACTIONS = {
+  resubmitted: { eventType: "under_review", label: "Revision / amendment submitted", section: "With the journal" },
+  submitted: { eventType: "new_submission", label: "Submitted to a journal", section: "With the journal" },
+  revision_requested: { eventType: "revision_requested", label: "Revision requested", section: "Revisions pending" },
+  accepted: { eventType: "accepted", label: "Accepted", section: "With the journal" },
+  published: { eventType: "published", label: "Published", section: "Published" },
+  rejected: { eventType: "rejected", label: "Rejected", section: "Needs action" },
+};
+
+/**
+ * Records an update marked on the dashboard as an event on that card.
+ *
+ * `at` is when the button was pressed: the record says when the person said
+ * so, not a date nobody gave. `happenedOn`, if they know it, is when it
+ * actually happened, and is what the timeline sorts by.
+ */
+export function applyManualUpdate(registry, { id, action, journal, at, happenedOn, note, doi, publicationLink }) {
+  const spec = MANUAL_ACTIONS[action];
+  if (!spec) throw new Error(`"${action}" is not something the dashboard can record.`);
+  const manuscript = registry.manuscripts.find((m) => m.id === id);
+  if (!manuscript) throw new Error(`No manuscript with id "${id}".`);
+  const clicked = new Date(at || Date.now()).toISOString();
+  const when = happenedOn ? new Date(happenedOn).toISOString() : clicked;
+  const target = (journal || manuscript.currentJournal || "").replace(/\s*\(journal not named yet\)$/, "").trim();
+  if (!target) throw new Error("Say which journal this happened at.");
+
+  // The person's newest word on where the paper is outranks an older hand
+  // placement: a card pinned to "Needs action" must be able to leave it.
+  if (manuscript.overrides) delete manuscript.overrides.bucket;
+  const open = (manuscript.submissions || []).find(
+    (s) => s.journal.trim().toLowerCase() === target.toLowerCase() && s.outcome === "active"
+  );
+  const messageId = `manual-${clicked}`;
+  applyEvent(registry, {
+    manuscriptId: id,
+    title: manuscript.title,
+    journal: target,
+    manuscriptNumber: action === "submitted" ? null : open?.manuscriptNumber || null,
+    eventType: spec.eventType,
+    revisionRound: null,
+    // Applied as of the press, so it is the card's newest word and moves it
+    // even when the thing itself happened before the last email; re-dated below.
+    timestamp: clicked,
+    summary: note ? `${spec.label}, marked by you. ${note}` : `${spec.label}, marked by you on the dashboard.`,
+    doi: doi || null,
+    publicationLink: publicationLink || null,
+    needsReview: false,
+    source: { messageId, manual: true, markedAt: clicked, subject: `Marked on the dashboard: ${spec.label}`, from: "You (dashboard)" },
+  });
+  const entry = manuscript.timeline.find((t) => t.source?.messageId === messageId);
+  if (entry) entry.label = `${STATUS_LABELS[spec.eventType] || spec.label} · marked by you`;
+  if (when !== clicked) {
+    for (const t of manuscript.timeline) if (t.source?.messageId === messageId) t.timestamp = when;
+    for (const sub of manuscript.submissions || []) {
+      for (const h of sub.statusHistory || []) if (h.source?.messageId === messageId) h.timestamp = when;
+      sub.statusHistory?.sort((x, y) => new Date(x.timestamp) - new Date(y.timestamp));
+      if (sub.statusHistory?.some((h) => h.source?.messageId === messageId) && new Date(when) < new Date(sub.submittedDate)) {
+        sub.submittedDate = when;
+      }
+    }
+    manuscript.timeline.sort((x, y) => new Date(x.timestamp) - new Date(y.timestamp));
+  }
+  foldPublisherSubmissions(manuscript);
+  return manuscript;
 }
 
 /** The review reason this module used to raise for a publisher-signed email. */

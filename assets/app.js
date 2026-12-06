@@ -1,5 +1,5 @@
 import { requireUnlock, signOut } from "./auth.js";
-import { runSync, waitForFreshData, hasToken, hasOwnToken, setToken, usingProxy, rememberPassphrase } from "./sync.js";
+import { runSync, waitForFreshData, hasToken, hasOwnToken, setToken, usingProxy, rememberPassphrase, dispatchManualUpdate } from "./sync.js";
 import { loadConfig } from "./config.js";
 import { FIELDS, SECTIONS, KINDS, isPinned, editingAvailable, saveEdit, deleteManuscript, mergeManuscripts, diff } from "./edit.js";
 
@@ -770,8 +770,12 @@ const pinMark = (m, field) =>
 const MAIL_EVENTS = new Set(["sent_back", "revision_requested"]);
 
 function sourceMailHtml(e) {
-  if (!MAIL_EVENTS.has(e.eventType)) return "";
   const src = e.source || {};
+  // Marked on the dashboard: there is no email, only the moment it was said.
+  if (src.manual) {
+    return `<div class="tl-manual">Marked by you on the dashboard · ${esc(fmtStamp(src.markedAt))}</div>`;
+  }
+  if (!MAIL_EVENTS.has(e.eventType)) return "";
   const id = src.messageId || src.threadId;
   const subject = src.subject || "";
   if (!id && !subject) return "";
@@ -837,11 +841,13 @@ function drawerHtml(m) {
       </div>`)
     .join("");
 
-  const doiBox = m.doi || m.publicationLink
+  // Only a real publication gets the green box. A submission-portal link
+  // filed as the "publication link" made unpublished papers look published.
+  const doiBox = m.doi || (m.publicationLink && m.bucket === "published")
     ? `<div class="d-doi-box">
         <span class="doi-lab">Published</span>
         ${m.doi ? `<div><b>DOI:</b> <a href="https://doi.org/${esc(m.doi)}" target="_blank" rel="noopener">${esc(m.doi)}</a></div>` : ""}
-        ${m.publicationLink ? `<div><a href="${esc(m.publicationLink)}" target="_blank" rel="noopener">${esc(m.publicationLink)}</a></div>` : ""}
+        ${m.publicationLink && m.bucket === "published" ? `<div><a href="${esc(m.publicationLink)}" target="_blank" rel="noopener">${esc(m.publicationLink)}</a></div>` : ""}
       </div>`
     : "";
 
@@ -857,6 +863,12 @@ function drawerHtml(m) {
       ${deadlineChip(m)}
       ${m.actionFlag ? `<span class="action-flag">● ${esc(m.actionLabel || "Action")}</span>` : ""}
       ${attnReason ? `<span class="pill needs_action">${esc(attnReason)}</span>` : ""}
+    </div>
+    <div class="mark-cta">
+      <button type="button" id="mark-open" class="mark-btn">
+        <span class="mark-btn-icon" aria-hidden="true">↦</span><span>Update status</span>
+      </button>
+      <span class="mark-cta-help">For news that went to a co-author's inbox, not yours.</span>
     </div>
     ${doiBox}
     ${notes}
@@ -1086,12 +1098,16 @@ function editFormHtml(m) {
 // hand back to automation during this edit.
 let drawerId = null;
 let editing = null;
+// The "Update status" form, open or not. Separate from editing: one corrects
+// the record, the other says something new happened.
+let marking = null;
 
 function openDrawer(id) {
   const m = state.manuscripts.find((x) => x.id === id);
   if (!m) return;
   drawerId = id;
   editing = null;
+  marking = null;
   renderDrawer();
   $("#drawer").hidden = false;
   $("#drawer-overlay").hidden = false;
@@ -1102,6 +1118,12 @@ function renderDrawer() {
   const m = state.manuscripts.find((x) => x.id === drawerId);
   if (!m) return closeDrawer();
   const editBtn = $("#drawer-edit");
+  if (marking) {
+    $("#drawer-body").innerHTML = markFormHtml(m);
+    editBtn.hidden = true;
+    wireMarkForm(m);
+    return;
+  }
   if (editing) {
     $("#drawer-body").innerHTML = editFormHtml(m);
     editBtn.hidden = true;
@@ -1113,7 +1135,197 @@ function renderDrawer() {
     const available = editingAvailable();
     editBtn.hidden = !available.ok;
     editBtn.title = available.ok ? "Correct a field or move this to another section" : available.reason;
+    $("#mark-open")?.addEventListener("click", () => {
+      marking = { action: null, dirty: false };
+      renderDrawer();
+    });
   }
+}
+
+/*
+ * "Update status": news the inbox will never see.
+ *
+ * Papers are often submitted or revised through a co-author's account, and the
+ * journal writes only to them -- so the card sat in "Needs action" for work
+ * already done. Here the person says what happened; the moment they press the
+ * button is recorded with it and goes on the timeline. A GitHub Actions run
+ * (manual-update.yml) writes it into the data, as the sync would an email.
+ * Mirrors MANUAL_ACTIONS in scripts/lib/registry.mjs.
+ */
+const MARK_ACTIONS = [
+  { action: "resubmitted", label: "Revision / amendment submitted", bucket: "in_review", status: "Under review", eventType: "under_review" },
+  { action: "submitted", label: "Submitted to a journal", bucket: "in_review", status: "Submitted", eventType: "new_submission" },
+  { action: "accepted", label: "Accepted", bucket: "in_review", status: "Accepted (awaiting publication)", eventType: "accepted" },
+  { action: "published", label: "Published", bucket: "published", status: "Published", eventType: "published" },
+  { action: "revision_requested", label: "Revision requested", bucket: "revisions_pending", status: "Revision requested", eventType: "revision_requested" },
+  { action: "rejected", label: "Rejected", bucket: "needs_action", status: "Rejected", eventType: "rejected" },
+];
+
+function fmtStamp(iso) {
+  if (!iso) return "—";
+  const d = new Date(iso);
+  if (isNaN(d)) return "—";
+  return d.toLocaleString(undefined, { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit" });
+}
+
+function markFormHtml(m) {
+  const journal = (m.currentJournal || "").replace(/\s*\(journal not named yet\)$/, "");
+  const chips = MARK_ACTIONS.map((a) => {
+    const meta = bucketMeta(a.bucket);
+    return `
+      <button type="button" class="mark-chip ${marking.action === a.action ? "active" : ""}" data-action="${a.action}"
+              aria-pressed="${marking.action === a.action}">
+        <span class="mark-chip-label">${esc(a.label)}</span>
+        <span class="mark-chip-dest"><span class="bucket-icon ${meta.pill}">${meta.icon}</span>${esc(meta.label)}</span>
+      </button>`;
+  }).join("");
+  return `
+    <form id="mark-form" class="edit-form">
+      <h2 class="d-title">Update status</h2>
+      <p class="edit-intro">
+        <b>${esc(m.title.length > 110 ? m.title.slice(0, 107) + "…" : m.title)}</b><br />
+        Say what happened. The card moves to the section shown, and the moment you press
+        <b>Record</b> is noted on its timeline. Use this for mail that went to a co-author.
+      </p>
+
+      <div class="edit-field">
+        <div class="edit-label-row"><label>What happened</label></div>
+        <div class="mark-picker">${chips}</div>
+      </div>
+
+      <div class="edit-field">
+        <div class="edit-label-row"><label for="mark-journal">Journal</label></div>
+        <input id="mark-journal" name="journal" type="text" value="${esc(journal)}" placeholder="Which journal" />
+        <p class="edit-help">Change it if this happened at a different journal, e.g. a new submission elsewhere.</p>
+      </div>
+
+      <div class="edit-field">
+        <div class="edit-label-row"><label for="mark-when">When it happened (optional)</label></div>
+        <input id="mark-when" name="when" type="date" max="${new Date().toISOString().slice(0, 10)}" />
+        <p class="edit-help">Leave blank and it is dated now. The time you press Record is kept either way.</p>
+      </div>
+
+      <div class="edit-field mark-published-only" hidden>
+        <div class="edit-label-row"><label for="mark-doi">DOI or link (optional)</label></div>
+        <input id="mark-doi" name="doi" type="text" placeholder="10.xxxx/… or https://…" />
+      </div>
+
+      <div class="edit-field">
+        <div class="edit-label-row"><label for="mark-note">Note (optional)</label></div>
+        <textarea id="mark-note" name="note" rows="2" placeholder="e.g. Submitted by Dr Satish from his account"></textarea>
+      </div>
+
+      <p id="mark-error" class="lock-error" hidden role="alert"></p>
+
+      <div class="edit-actions">
+        <button type="button" id="mark-cancel" class="sync-close">Cancel</button>
+        <button type="submit" id="mark-save" class="lock-btn" disabled>Record</button>
+      </div>
+    </form>`;
+}
+
+function wireMarkForm(m) {
+  const form = $("#mark-form");
+  form.querySelector(".mark-picker").addEventListener("click", (e) => {
+    const chip = e.target.closest(".mark-chip");
+    if (!chip) return;
+    marking.action = chip.dataset.action;
+    marking.dirty = true;
+    $$(".mark-chip", form).forEach((c) => {
+      const on = c === chip;
+      c.classList.toggle("active", on);
+      c.setAttribute("aria-pressed", String(on));
+    });
+    form.querySelector(".mark-published-only").hidden = marking.action !== "published";
+    $("#mark-save").disabled = false;
+  });
+  form.addEventListener("input", () => { marking.dirty = true; });
+  $("#mark-cancel").addEventListener("click", () => {
+    if (marking.dirty && !confirm("Discard this update?")) return;
+    marking = null;
+    renderDrawer();
+  });
+  form.addEventListener("submit", (e) => { e.preventDefault(); void submitMark(m); });
+}
+
+async function submitMark(m) {
+  const spec = MARK_ACTIONS.find((a) => a.action === marking?.action);
+  if (!spec) return;
+  const error = $("#mark-error");
+  const save = $("#mark-save");
+  const journal = $("#mark-journal").value.trim();
+  if (!journal) {
+    error.textContent = "Say which journal this happened at.";
+    error.hidden = false;
+    return;
+  }
+  // The press itself, to the second: this is the time the record keeps.
+  const markedAt = new Date().toISOString();
+  const day = $("#mark-when").value;
+  // A date alone means midday that day, so no time zone can tip it into the next.
+  const happenedOn = day ? new Date(`${day}T12:00:00`).toISOString() : "";
+  const ref = $("#mark-doi")?.value.trim() || "";
+  const isLink = /^https?:\/\//i.test(ref);
+  const inputs = {
+    manuscript_id: m.id,
+    action: spec.action,
+    marked_at: markedAt,
+    journal,
+    happened_on: happenedOn,
+    note: $("#mark-note").value.trim(),
+    doi: spec.action === "published" && ref && !isLink ? ref.replace(/^https?:\/\/(dx\.)?doi\.org\//i, "") : "",
+    link: spec.action === "published" && isLink ? ref : "",
+  };
+
+  error.hidden = true;
+  save.disabled = true;
+  save.textContent = "Recording…";
+  try {
+    const { runUrl } = await dispatchManualUpdate(inputs);
+    applyMarkLocally(m, spec, inputs);
+    marking = null;
+    renderCounts();
+    render();
+    renderDrawer();
+    const done = document.createElement("div");
+    done.className = "mark-done";
+    done.innerHTML = `Recorded at ${esc(fmtStamp(markedAt))}. Saved to the tracker in a minute or two` +
+      (runUrl ? ` — <a href="${esc(runUrl)}" target="_blank" rel="noopener">watch it</a>.` : ".");
+    $("#drawer-body").prepend(done);
+  } catch (err) {
+    save.disabled = false;
+    save.textContent = "Record";
+    if (err.code === "auth") {
+      if (await askForToken({ forceToken: true })) void submitMark(m);
+      return;
+    }
+    error.textContent = err.message || "This could not be recorded.";
+    error.hidden = false;
+    console.error(err);
+  }
+}
+
+/** What the run will do, shown now rather than after the commit is served. */
+function applyMarkLocally(m, spec, inputs) {
+  const at = inputs.happened_on || inputs.marked_at;
+  m.timeline = [...(m.timeline || []), {
+    timestamp: at,
+    journal: inputs.journal,
+    eventType: spec.eventType,
+    label: `${spec.status} · marked by you`,
+    note: inputs.note ? `${spec.label}, marked by you. ${inputs.note}` : `${spec.label}, marked by you on the dashboard.`,
+    source: { manual: true, markedAt: inputs.marked_at, messageId: `manual-${inputs.marked_at}` },
+  }];
+  m.bucket = spec.bucket;
+  m.currentStatus = spec.status;
+  m.currentJournal = inputs.journal;
+  m.actionFlag = spec.eventType === "revision_requested";
+  if (!m.actionFlag) m.deadline = null;
+  m.needsActionReason = spec.eventType === "rejected" ? "rejected_needs_resubmission" : null;
+  if (inputs.doi) m.doi = inputs.doi;
+  if (inputs.link) m.publicationLink = inputs.link;
+  if (m.overrides) delete m.overrides.bucket;
+  m.updatedAt = at;
 }
 
 function wireEditForm(m) {
@@ -1397,6 +1609,8 @@ function wire() {
   const leaveDrawer = () => {
     if (editing?.dirty && !confirm("Discard the changes you have not saved?")) return;
     if (editing) { editing = null; renderDrawer(); return; }
+    if (marking?.dirty && !confirm("Discard this update?")) return;
+    if (marking) { marking = null; renderDrawer(); return; }
     closeDrawer();
   };
   $("#drawer-close").addEventListener("click", leaveDrawer);
