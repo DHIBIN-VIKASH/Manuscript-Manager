@@ -214,9 +214,41 @@ function findByTitle(registry, title) {
     }
   }
 
+  // A title cut off mid-sentence. Springer's "Track the status" mail ends
+  // long titles with "...", and taken literally the stub matched nothing and
+  // opened a second card for the same paper -- thirty-four of them, found by
+  // hand. The stub is the start of the real title, so match it as one, either
+  // way round (the stub may arrive first). Six words at least, and exactly
+  // one paper, or it is left to a person: a short stub like "The burden of
+  // ... in India" begins several of this registry's papers.
+  const prefixMatch = matchTruncated(registry, title);
+  if (prefixMatch) return { manuscript: prefixMatch, nearMiss: null };
+
   const nearMiss =
     near && nearScore >= NEAR_MISS_THRESHOLD ? { manuscript: near, score: nearScore } : null;
   return { manuscript: null, nearMiss };
+}
+
+const CUT_OFF = /(\.\.\.|…)\s*$/;
+const MIN_STUB_WORDS = 6;
+
+function stubOf(title) {
+  if (!CUT_OFF.test(String(title || "").trim())) return null;
+  const stub = normalizeTitle(String(title).replace(/^\s*title:\s*/i, "").replace(CUT_OFF, ""));
+  return stub.split(" ").length >= MIN_STUB_WORDS ? stub : null;
+}
+
+function matchTruncated(registry, title) {
+  const incoming = normalizeTitle(String(title || "").replace(/^\s*title:\s*/i, ""));
+  const incomingStub = stubOf(title);
+  const hits = registry.manuscripts.filter((m) =>
+    [m.title, ...(m.titleAliases || [])].some((known) => {
+      const knownStub = stubOf(known);
+      const k = normalizeTitle(String(known).replace(/^\s*title:\s*/i, ""));
+      return (incomingStub && k.startsWith(incomingStub)) || (knownStub && incoming.startsWith(knownStub));
+    })
+  );
+  return hits.length === 1 ? hits[0] : null;
 }
 
 function uniqueId(registry, title) {
