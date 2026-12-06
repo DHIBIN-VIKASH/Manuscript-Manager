@@ -431,12 +431,12 @@
       "title": "A Mechanism-based Approach to Complex Proximal Radius Fractures: A Treatment Algorithm and Descriptive Case Series",
       "titleNormalized": "a mechanism based approach to complex proximal radius fractures a treatment algorithm and descriptive case series",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "European Journal of Orthopaedic Surgery & Traumatology",
       "currentManuscriptNumber": null,
       "currentStatus": "Under review",
       "deadline": null,
@@ -452,7 +452,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-11-24T08:14:25.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -468,18 +468,7 @@
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-27T09:09:47.000Z",
-          "outcome": "active",
-          "status": "under_review",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-27T09:09:47.000Z",
               "eventType": "under_review",
@@ -567,7 +556,7 @@
         },
         {
           "timestamp": "2026-11-27T09:09:47.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Journal of Orthopaedic Surgery & Traumatology",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -789,11 +778,11 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Patient Safety in Surgery",
+          "manuscriptNumber": "rs-11971874",
           "submittedDate": "2026-12-03T11:52:04.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -809,18 +798,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": "rs-11971874",
-          "submittedDate": "2026-12-04T13:54:52.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-03T12:08:37.000Z",
               "eventType": "new_submission",
@@ -853,7 +831,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-03T11:52:04.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -1848,12 +1826,12 @@
       "title": "Behind the operating room door: what do we know about burnout among spine surgeons? A systematic review and meta-analysis",
       "titleNormalized": "behind the operating room door what do we know about burnout among spine surgeons a systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Human Resources for Health",
       "currentManuscriptNumber": null,
       "currentStatus": "Under review",
       "deadline": null,
@@ -1869,7 +1847,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-11-19T08:09:05.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1885,18 +1863,7 @@
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-20T08:09:01.000Z",
-          "outcome": "active",
-          "status": "under_review",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-20T08:09:01.000Z",
               "eventType": "under_review",
@@ -1950,7 +1917,7 @@
         },
         {
           "timestamp": "2026-11-20T08:09:01.000Z",
-          "journal": "Springer Nature",
+          "journal": "Human Resources for Health",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -2310,8 +2277,8 @@
       "title": "Can Atlantoaxial Stability be Restored Without Fusion? Outcomes of Temporary C1-C2 Fixation with Implant Removal: Systematic Review and Meta-analysis",
       "titleNormalized": "can atlantoaxial stability be restored without fusion outcomes of temporary c1 c2 fixation with implant removal systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Wolters Kluwer\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -2526,7 +2493,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Healthcare Analytics",
       "currentManuscriptNumber": null,
       "currentStatus": null,
       "deadline": null,
@@ -3358,12 +3325,12 @@
       "title": "Comment on \"Robotic-assisted total knee arthroplasty demonstrates superior early functional outcomes compared with conventional total knee arthroplasty: a quasi-randomised controlled trial\"",
       "titleNormalized": "comment on robotic assisted total knee arthroplasty demonstrates superior early functional outcomes compared with conventional total knee arthroplasty a quasi randomised controlled trial",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -4001,12 +3968,12 @@
       "title": "Compartment-specific joint space width and knee osteoarthritis outcomes: measurement, alignment and the limits of mediation. Comment on Jung et al.",
       "titleNormalized": "compartment specific joint space width and knee osteoarthritis outcomes measurement alignment and the limits of mediation comment on jung et al",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -4255,12 +4222,12 @@
       "title": "Cortical breach of S2 alar-iliac (S2AI) screws: a systematic review and meta-analysis of incidence, patterns, countermeasures, and a proposed unified breach classification",
       "titleNormalized": "cortical breach of s2 alar iliac s2ai screws a systematic review and meta analysis of incidence patterns countermeasures and a proposed unified breach classification",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
       "currentManuscriptNumber": null,
       "currentStatus": "Under review",
       "deadline": null,
@@ -4925,12 +4892,12 @@
       "title": "Diagnostic Accuracy of Intraoperative Neurophysiological Monitoring in Spine Surgery: An Umbrella Review and Study-Level Reanalysis",
       "titleNormalized": "diagnostic accuracy of intraoperative neurophysiological monitoring in spine surgery an umbrella review and study level reanalysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": null,
       "currentStatus": "Under review",
       "deadline": null,
@@ -4946,7 +4913,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-11-08T19:09:18.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -4960,6 +4927,19 @@
                 "threadId": "1a1bc90bab676a14",
                 "messageId": "1a1bc90bab676a14",
                 "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-12T09:09:35.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript entered the peer review stage.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a1cf05380d64a84",
+                "messageId": "1a1cf05380d64a84",
+                "subject": "A quick update while your manuscript is being reviewed",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
             }
@@ -4985,30 +4965,6 @@
                 "messageId": "1a1bca14a585f4bd",
                 "subject": "Preprint submission notification",
                 "from": "info@researchsquare.com"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-12T09:09:35.000Z",
-          "outcome": "active",
-          "status": "under_review",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-12T09:09:35.000Z",
-              "eventType": "under_review",
-              "revisionRound": null,
-              "note": "The manuscript entered the peer review stage.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a1cf05380d64a84",
-                "messageId": "1a1cf05380d64a84",
-                "subject": "A quick update while your manuscript is being reviewed",
-                "from": "Springer Nature <springernature@research.springernature.com>"
               }
             }
           ]
@@ -5085,7 +5041,7 @@
         },
         {
           "timestamp": "2026-11-12T09:09:35.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -5127,12 +5083,12 @@
       "title": "Does a longer wait for total knee arthroplasty worsen postoperative outcomes? A systematic review with exploratory meta-analysis",
       "titleNormalized": "does a longer wait for total knee arthroplasty worsen postoperative outcomes a systematic review with exploratory meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -5256,8 +5212,8 @@
       "title": "Does It Matter Whether C7 Is Preserved During Cervical Laminoplasty?",
       "titleNormalized": "does it matter whether c7 is preserved during cervical laminoplasty",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -5273,11 +5229,11 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Neurosurgical Review",
+          "manuscriptNumber": "882331d2-0847-405b-bfc2-a88771c559fb",
           "submittedDate": "2026-09-26T07:13:20.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -5306,18 +5262,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Neurosurgical Review",
-          "manuscriptNumber": "882331d2-0847-405b-bfc2-a88771c559fb",
-          "submittedDate": "2026-10-15T19:16:55.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-10-15T19:16:55.000Z",
               "eventType": "rejected",
@@ -5361,7 +5306,7 @@
       "timeline": [
         {
           "timestamp": "2026-09-21T15:11:10.000Z",
-          "journal": "Springer Nature",
+          "journal": "Neurosurgical Review",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -5378,7 +5323,7 @@
         },
         {
           "timestamp": "2026-09-26T07:13:20.000Z",
-          "journal": "Springer Nature",
+          "journal": "Neurosurgical Review",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -6051,7 +5996,7 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Current Medicine Research and Practice",
           "manuscriptNumber": null,
           "submittedDate": "2026-10-08T08:10:43.000Z",
           "outcome": "active",
@@ -6097,18 +6042,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Current Medicine Research and Practice",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-10-15T14:27:04.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-10-15T14:27:04.000Z",
               "eventType": "new_submission",
@@ -6200,7 +6134,7 @@
       "timeline": [
         {
           "timestamp": "2026-10-06T10:05:05.000Z",
-          "journal": "Springer Nature",
+          "journal": "Current Medicine Research and Practice",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -6217,7 +6151,7 @@
         },
         {
           "timestamp": "2026-10-07T08:21:05.000Z",
-          "journal": "Springer Nature",
+          "journal": "Current Medicine Research and Practice",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -6234,7 +6168,7 @@
         },
         {
           "timestamp": "2026-10-08T08:10:43.000Z",
-          "journal": "Springer Nature",
+          "journal": "Current Medicine Research and Practice",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -6748,8 +6682,8 @@
       "title": "Extent of tumour removal, vertebral level and denosumab use in giant cell tumour of the cervical spine: a systematic review with individual patient data synthesis",
       "titleNormalized": "extent of tumour removal vertebral level and denosumab use in giant cell tumour of the cervical spine a systematic review with individual patient data synthesis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -6902,7 +6836,7 @@
           ]
         },
         {
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedics and Traumatology",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-22T05:26:56.000Z",
           "outcome": "active",
@@ -6922,18 +6856,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Journal of Orthopaedics and Traumatology",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-23T08:09:12.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-23T08:09:12.000Z",
               "eventType": "new_submission",
@@ -7144,7 +7067,7 @@
         },
         {
           "timestamp": "2026-11-22T05:26:56.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedics and Traumatology",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -7457,12 +7380,12 @@
       "title": "Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals",
       "titleNormalized": "hidden clocks a census of manuscript timeline disclosure in 5 188 medline journals and an audit of advertised review times in 36 orthopaedic journals",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Scientometrics",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -7483,30 +7406,6 @@
           "publicationLink": null,
           "statusHistory": [
             {
-              "timestamp": "2026-10-20T08:53:21.000Z",
-              "eventType": "rejected",
-              "revisionRound": null,
-              "note": "The submitted manuscript was rejected by the journal.",
-              "manuscriptNumber": "8263f122-f518-455e-af79-f264a5b2ae77",
-              "source": {
-                "threadId": "1a15883fba41591d",
-                "messageId": "1a15883fba41591d",
-                "subject": "Decision on your submission to Scientometrics",
-                "from": "Scientometrics <jeevitha.a@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-10-27T13:06:25.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
               "timestamp": "2026-10-06T13:44:28.000Z",
               "eventType": "new_submission",
               "revisionRound": null,
@@ -7517,6 +7416,19 @@
                 "messageId": "1a111757d6df8f96",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-10-20T08:53:21.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The submitted manuscript was rejected by the journal.",
+              "manuscriptNumber": "8263f122-f518-455e-af79-f264a5b2ae77",
+              "source": {
+                "threadId": "1a15883fba41591d",
+                "messageId": "1a15883fba41591d",
+                "subject": "Decision on your submission to Scientometrics",
+                "from": "Scientometrics <jeevitha.a@springernature.com>"
               }
             },
             {
@@ -7538,7 +7450,7 @@
       "timeline": [
         {
           "timestamp": "2026-10-06T13:44:28.000Z",
-          "journal": "Springer Nature",
+          "journal": "Scientometrics",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -7572,7 +7484,7 @@
         },
         {
           "timestamp": "2026-10-27T13:06:25.000Z",
-          "journal": "Springer Nature",
+          "journal": "Scientometrics",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -7597,12 +7509,12 @@
       "title": "Higher Risk, Com",
       "titleNormalized": "higher risk com",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Wolters Kluwer\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Wolters Kluwer (journal not named yet)",
       "currentManuscriptNumber": "CSS-26-300",
       "currentStatus": "Under review",
       "deadline": null,
@@ -8610,8 +8522,8 @@
       "title": "Incidence, Chronology, and Risk Factors of Rod Fracture Following Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis",
       "titleNormalized": "incidence chronology and risk factors of rod fracture following adult spinal deformity surgery a systematic review and meta analysis",
       "bucket": "revisions_pending",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": true,
       "actionLabel": "Revision  requested",
@@ -8651,13 +8563,13 @@
           ]
         },
         {
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "manuscriptNumber": null,
           "submittedDate": "2026-09-18T00:09:39.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "revision_requested",
           "doi": null,
-          "publicationLink": "https://notifications.springernature.com/notifications/921c90d7-958f-456e-aee4-b69b73cf2cae?channel=email",
+          "publicationLink": null,
           "statusHistory": [
             {
               "timestamp": "2026-09-16T22:18:36.000Z",
@@ -8684,18 +8596,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "European Spine Journal",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-07T18:43:18.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-07T18:43:18.000Z",
               "eventType": "revision_requested",
@@ -8732,7 +8633,7 @@
         },
         {
           "timestamp": "2026-09-16T22:18:36.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -8749,7 +8650,7 @@
         },
         {
           "timestamp": "2026-09-18T00:09:39.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -9193,7 +9094,7 @@
           ]
         },
         {
-          "journal": "Springer Nature",
+          "journal": "International Journal for Equity in Health",
           "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
           "submittedDate": "2026-12-02T13:11:59.000Z",
           "outcome": "active",
@@ -9213,18 +9114,7 @@
                 "subject": "Your manuscript has been opted in to In Review",
                 "from": "noreply@springernature.com"
               }
-            }
-          ]
-        },
-        {
-          "journal": "International Journal for Equity in Health",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-03T08:13:06.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-03T08:13:06.000Z",
               "eventType": "new_submission",
@@ -9295,7 +9185,7 @@
         },
         {
           "timestamp": "2026-12-02T13:11:59.000Z",
-          "journal": "Springer Nature",
+          "journal": "International Journal for Equity in Health",
           "eventType": "new_submission",
           "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
           "label": "Submitted",
@@ -9686,8 +9576,8 @@
       "title": "Intraoperative neurophysiological monitoring and new neurological deficit after spine surgery: an umbrella review with deduplicated re-analysis of comparative studies",
       "titleNormalized": "intraoperative neurophysiological monitoring and new neurological deficit after spine surgery an umbrella review with deduplicated re analysis of comparative studies",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -9703,7 +9593,7 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedics and Traumatology",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-13T19:09:11.000Z",
           "outcome": "active",
@@ -9723,18 +9613,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Journal of Orthopaedics and Traumatology",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-14T09:09:03.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-14T09:09:03.000Z",
               "eventType": "new_submission",
@@ -9754,7 +9633,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-13T19:09:11.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedics and Traumatology",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -11240,8 +11119,8 @@
       "title": "Is motion preservation with three-level hybrid cervical surgery achieved without compromising clinical outcomes? A systematic review and meta-analysis",
       "titleNormalized": "is motion preservation with three level hybrid cervical surgery achieved without compromising clinical outcomes a systematic review and meta analysis",
       "bucket": "published",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -11359,11 +11238,11 @@
           ]
         },
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Archives of Orthopaedic and Trauma Surgery",
+          "manuscriptNumber": "cbfdd76d-5726-48a8-92d8-44e90115871b",
           "submittedDate": "2026-07-24T19:06:34.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -11379,18 +11258,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Archives of Orthopaedic and Trauma Surgery",
-          "manuscriptNumber": "cbfdd76d-5726-48a8-92d8-44e90115871b",
-          "submittedDate": "2026-08-21T04:45:16.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-08-21T04:45:16.000Z",
               "eventType": "rejected",
@@ -11529,7 +11397,7 @@
         },
         {
           "timestamp": "2026-07-24T19:06:34.000Z",
-          "journal": "Springer Nature",
+          "journal": "Archives of Orthopaedic and Trauma Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -11853,8 +11721,8 @@
       "title": "Is the Value of Spine Surgery in Patients With Obesity Known? A Systematic Review of Economic Evidence Across Surgical Procedures",
       "titleNormalized": "is the value of spine surgery in patients with obesity known a systematic review of economic evidence across surgical procedures",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -11931,13 +11799,13 @@
           ]
         },
         {
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-08T13:48:05.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
-          "publicationLink": "https://notifications.springernature.com/notifications/f5ca36cc-edea-4d23-925a-43d6da7d3c5d?channel=email",
+          "publicationLink": null,
           "statusHistory": [
             {
               "timestamp": "2026-11-08T13:48:05.000Z",
@@ -11951,18 +11819,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "European Spine Journal",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-09T09:18:04.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-09T09:18:04.000Z",
               "eventType": "new_submission",
@@ -12033,7 +11890,7 @@
         },
         {
           "timestamp": "2026-11-08T13:48:05.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -12118,8 +11975,8 @@
       "title": "Is Three-Level Hybrid Cervical Surgery as Safe as Three-Level ACDF? A systematic review and Meta-analysis",
       "titleNormalized": "is three level hybrid cervical surgery as safe as three level acdf a systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -12261,30 +12118,6 @@
           "manuscriptNumber": "80eb4dbb-0b91-4884-8209-101fb9547876 v1.0",
           "submittedDate": "2026-08-29T08:38:22.000Z",
           "outcome": "active",
-          "status": "sent_back",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-08-29T08:38:22.000Z",
-              "eventType": "sent_back",
-              "revisionRound": null,
-              "note": "Technical check requires the author to remove the funding statement from the manuscript text within 2 days.",
-              "manuscriptNumber": "80eb4dbb-0b91-4884-8209-101fb9547876 v1.0",
-              "source": {
-                "threadId": "1a04cac2239983e9",
-                "messageId": "1a04cac2239983e9",
-                "subject": "Fwd: Archives of Orthopaedic and Trauma Surgery-Amendment required",
-                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-08-29T16:13:03.000Z",
-          "outcome": "active",
           "status": "new_submission",
           "doi": null,
           "publicationLink": null,
@@ -12300,6 +12133,19 @@
                 "messageId": "1a03e5b4ad695e7a",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-08-29T08:38:22.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Technical check requires the author to remove the funding statement from the manuscript text within 2 days.",
+              "manuscriptNumber": "80eb4dbb-0b91-4884-8209-101fb9547876 v1.0",
+              "source": {
+                "threadId": "1a04cac2239983e9",
+                "messageId": "1a04cac2239983e9",
+                "subject": "Fwd: Archives of Orthopaedic and Trauma Surgery-Amendment required",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             },
             {
@@ -12455,7 +12301,7 @@
         },
         {
           "timestamp": "2026-08-26T13:56:04.000Z",
-          "journal": "Springer Nature",
+          "journal": "Archives of Orthopaedic and Trauma Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -12493,7 +12339,7 @@
         },
         {
           "timestamp": "2026-08-29T16:13:03.000Z",
-          "journal": "Springer Nature",
+          "journal": "Archives of Orthopaedic and Trauma Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -12552,8 +12398,8 @@
       "title": "Kinematic versus mechanical alignment in an Asian cohort: reported P values that cannot be reproduced and limb alignment that did not differ. Matters arising from Neo et al.",
       "titleNormalized": "kinematic versus mechanical alignment in an asian cohort reported p values that cannot be reproduced and limb alignment that did not differ matters arising from neo et al",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -12578,6 +12424,19 @@
           "publicationLink": null,
           "statusHistory": [
             {
+              "timestamp": "2026-12-03T11:50:27.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A manuscript submission was confirmed by Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a6191bf436f9",
+                "messageId": "1a23bbddc002cd7a",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
               "timestamp": "2026-12-03T11:55:20.000Z",
               "eventType": "new_submission",
               "revisionRound": null,
@@ -12601,30 +12460,6 @@
                 "messageId": "1a23ef63355809e4",
                 "subject": "Re: Knee Surgery & Related Research-Amendment required",
                 "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-04T03:26:24.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-12-03T11:50:27.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "A manuscript submission was confirmed by Springer Nature.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a23a6191bf436f9",
-                "messageId": "1a23bbddc002cd7a",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             },
             {
@@ -12670,7 +12505,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-03T11:50:27.000Z",
-          "journal": "Springer Nature",
+          "journal": "Knee Surgery & Related Research",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -12725,7 +12560,7 @@
         },
         {
           "timestamp": "2026-12-04T03:26:24.000Z",
-          "journal": "Springer Nature",
+          "journal": "Knee Surgery & Related Research",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -13377,12 +13212,12 @@
       "title": "Letter to the Editor Regarding \"Early spine surgery is associated with better outcomes in patients with a thoracic spinal cord injury: national database retrospective analysis\"",
       "titleNormalized": "letter to the editor regarding early spine surgery is associated with better outcomes in patients with a thoracic spinal cord injury national database retrospective analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -13397,30 +13232,6 @@
           "journal": "European Spine Journal",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-25T18:05:51.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-25T18:05:51.000Z",
-              "eventType": "revision_requested",
-              "revisionRound": null,
-              "note": "The corresponding author was asked to revise the manuscript on which the recipient is a co-author.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a213e2ca051f629",
-                "messageId": "1a213e2ca051f629",
-                "subject": "European Spine Journal: Decision on \"Letter to the Editor Regarding \"Early spine surgery is associated with better outcomes in patients with a thoracic spinal cord injury: national database retrospective analysis\"\"",
-                "from": "European Spine Journal <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-27T11:57:37.000Z",
           "outcome": "active",
           "status": "new_submission",
           "doi": null,
@@ -13437,6 +13248,19 @@
                 "messageId": "1a1d55a916f87b4d",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-25T18:05:51.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The corresponding author was asked to revise the manuscript on which the recipient is a co-author.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a213e2ca051f629",
+                "messageId": "1a213e2ca051f629",
+                "subject": "European Spine Journal: Decision on \"Letter to the Editor Regarding \"Early spine surgery is associated with better outcomes in patients with a thoracic spinal cord injury: national database retrospective analysis\"\"",
+                "from": "European Spine Journal <do-not-reply@springernature.com>"
               }
             },
             {
@@ -13471,7 +13295,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-13T07:30:44.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -13505,7 +13329,7 @@
         },
         {
           "timestamp": "2026-11-26T14:49:13.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -13522,7 +13346,7 @@
         },
         {
           "timestamp": "2026-11-27T11:57:37.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -13854,11 +13678,11 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-25T12:32:17.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -13887,18 +13711,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-26T15:01:10.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-26T15:01:10.000Z",
               "eventType": "revision_requested",
@@ -13918,7 +13731,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-24T13:04:58.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -13935,7 +13748,7 @@
         },
         {
           "timestamp": "2026-11-25T12:32:17.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -14063,8 +13876,8 @@
       "title": "Market entry before randomised evidence: time from US regulatory clearance to randomised controlled trials for spine surgical technologies, 1987–2025. A registry-linked longitudinal study",
       "titleNormalized": "market entry before randomised evidence time from us regulatory clearance to randomised controlled trials for spine surgical technologies 1987 2025 a registry linked longitudinal study",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -14084,7 +13897,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-11-29T08:11:25.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -14100,18 +13913,7 @@
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-02T09:13:02.000Z",
-          "outcome": "active",
-          "status": "under_review",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-02T09:13:02.000Z",
               "eventType": "under_review",
@@ -14165,7 +13967,7 @@
         },
         {
           "timestamp": "2026-12-02T09:13:02.000Z",
-          "journal": "Springer Nature",
+          "journal": "Health Research Policy and Systems",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -14622,8 +14424,8 @@
       "title": "Obesity and outcomes after minimally invasive lumbar spine surgery: a systematic review and meta-analysis",
       "titleNormalized": "obesity and outcomes after minimally invasive lumbar spine surgery a systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -14685,43 +14487,6 @@
           "publicationLink": null,
           "statusHistory": [
             {
-              "timestamp": "2026-08-27T05:47:32.000Z",
-              "eventType": "sent_back",
-              "revisionRound": null,
-              "note": "Technical check requires the author to remove author details, ethics, and funding statements from the manuscript text within 2 days.",
-              "manuscriptNumber": "9964d6ee-6e7e-4e1e-a1cb-767c123b5fd6 v1.0",
-              "source": {
-                "threadId": "1a041c2ce5a6c014",
-                "messageId": "1a041c2ce5a6c014",
-                "subject": "Fwd: European Spine Journal-Amendment required",
-                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-              }
-            },
-            {
-              "timestamp": "2026-09-26T12:03:38.000Z",
-              "eventType": "rejected",
-              "revisionRound": null,
-              "note": "The manuscript was rejected due to space limitations and negative reviewer feedback.",
-              "manuscriptNumber": "9964d6ee-6e7e-4e1e-a1cb-767c123b5fd6",
-              "source": {
-                "threadId": "1a0dd99877120f8f",
-                "messageId": "1a0dd99877120f8f",
-                "subject": "Decision on your submission to European Spine Journal",
-                "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-08-29T16:27:12.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
               "timestamp": "2026-08-25T17:48:05.000Z",
               "eventType": "new_submission",
               "revisionRound": null,
@@ -14735,6 +14500,19 @@
               }
             },
             {
+              "timestamp": "2026-08-27T05:47:32.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Technical check requires the author to remove author details, ethics, and funding statements from the manuscript text within 2 days.",
+              "manuscriptNumber": "9964d6ee-6e7e-4e1e-a1cb-767c123b5fd6 v1.0",
+              "source": {
+                "threadId": "1a041c2ce5a6c014",
+                "messageId": "1a041c2ce5a6c014",
+                "subject": "Fwd: European Spine Journal-Amendment required",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
               "timestamp": "2026-08-29T16:27:12.000Z",
               "eventType": "new_submission",
               "revisionRound": null,
@@ -14745,6 +14523,19 @@
                 "messageId": "1a04e58ba0556345",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-09-26T12:03:38.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected due to space limitations and negative reviewer feedback.",
+              "manuscriptNumber": "9964d6ee-6e7e-4e1e-a1cb-767c123b5fd6",
+              "source": {
+                "threadId": "1a0dd99877120f8f",
+                "messageId": "1a0dd99877120f8f",
+                "subject": "Decision on your submission to European Spine Journal",
+                "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
               }
             }
           ]
@@ -14818,7 +14609,7 @@
         },
         {
           "timestamp": "2026-08-25T17:48:05.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -14856,7 +14647,7 @@
         },
         {
           "timestamp": "2026-08-29T16:27:12.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -14983,12 +14774,12 @@
       "title": "Obstructive Sleep Apnea and Spine Surgery: Implications for Spinal Pathology and Perioperative Outcomes — A Systematic Review and Meta-analysis",
       "titleNormalized": "obstructive sleep apnea and spine surgery implications for spinal pathology and perioperative outcomes a systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -15004,33 +14795,9 @@
           "manuscriptNumber": "3ae32099-d266-42b9-9aa1-e212e417785b",
           "submittedDate": "2026-08-14T07:22:26.000Z",
           "outcome": "active",
-          "status": "sent_back",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-08-14T07:22:26.000Z",
-              "eventType": "sent_back",
-              "revisionRound": 1,
-              "note": "The manuscript was returned during technical check for formatting amendments with a 2-day deadline.",
-              "manuscriptNumber": "3ae32099-d266-42b9-9aa1-e212e417785b",
-              "source": {
-                "threadId": "19fff2693d506215",
-                "messageId": "19fff2693d506215",
-                "subject": "Fwd: European Spine Journal-Amendment required",
-                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-08-15T09:40:34.000Z",
-          "outcome": "active",
           "status": "new_submission",
           "doi": null,
-          "publicationLink": "https://notifications.springernature.com/notifications/1c052cd5-8628-49a3-bed3-74d47b0a55e0?channel=email",
+          "publicationLink": null,
           "statusHistory": [
             {
               "timestamp": "2026-08-13T11:43:56.000Z",
@@ -15043,6 +14810,19 @@
                 "messageId": "19ffaefa148d029b",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-08-14T07:22:26.000Z",
+              "eventType": "sent_back",
+              "revisionRound": 1,
+              "note": "The manuscript was returned during technical check for formatting amendments with a 2-day deadline.",
+              "manuscriptNumber": "3ae32099-d266-42b9-9aa1-e212e417785b",
+              "source": {
+                "threadId": "19fff2693d506215",
+                "messageId": "19fff2693d506215",
+                "subject": "Fwd: European Spine Journal-Amendment required",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             },
             {
@@ -15101,7 +14881,7 @@
       "timeline": [
         {
           "timestamp": "2026-08-13T11:43:56.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15139,7 +14919,7 @@
         },
         {
           "timestamp": "2026-08-15T09:40:34.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15173,7 +14953,7 @@
         },
         {
           "timestamp": "2026-11-08T15:16:59.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15220,7 +15000,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Patient Safety in Surgery",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -15232,7 +15012,7 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-28T17:15:38.000Z",
           "outcome": "active",
@@ -15254,6 +15034,19 @@
               }
             },
             {
+              "timestamp": "2026-11-29T08:11:14.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged receipt of the submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2265bda0441ec8",
+                "messageId": "1a2265bda0441ec8",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
               "timestamp": "2026-12-01T17:58:39.000Z",
               "eventType": "new_submission",
               "revisionRound": null,
@@ -15267,36 +15060,12 @@
               }
             }
           ]
-        },
-        {
-          "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-29T08:11:14.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-29T08:11:14.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "The journal acknowledged receipt of the submitted manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a2265bda0441ec8",
-                "messageId": "1a2265bda0441ec8",
-                "subject": "Your manuscript is submitted. Here's what happens next.",
-                "from": "Springer Nature <springernature@research.springernature.com>"
-              }
-            }
-          ]
         }
       ],
       "timeline": [
         {
           "timestamp": "2026-11-28T17:15:38.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15330,7 +15099,7 @@
         },
         {
           "timestamp": "2026-12-01T17:58:39.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15372,8 +15141,8 @@
       "title": "Proximal Junctional Odontoid Fracture After Cervical Fusion: A Distinct Failure Mechanism at the Craniovertebral Junction",
       "titleNormalized": "proximal junctional odontoid fracture after cervical fusion a distinct failure mechanism at the craniovertebral junction",
       "bucket": "published",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -15476,13 +15245,13 @@
           ]
         },
         {
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "manuscriptNumber": null,
           "submittedDate": "2026-10-11T06:33:26.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "accepted",
           "doi": null,
-          "publicationLink": "https://notifications.springernature.com/notifications/2ff13c13-8d96-4624-9a2a-af4149cd35ab?channel=email",
+          "publicationLink": null,
           "statusHistory": [
             {
               "timestamp": "2026-10-11T06:33:26.000Z",
@@ -15496,18 +15265,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "European Spine Journal",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-16T07:33:43.000Z",
-          "outcome": "active",
-          "status": "accepted",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-16T07:33:43.000Z",
               "eventType": "accepted",
@@ -15599,7 +15357,7 @@
         },
         {
           "timestamp": "2026-10-11T06:33:26.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15699,11 +15457,11 @@
           ]
         },
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "World Journal of Emergency Surgery",
+          "manuscriptNumber": "cc8d3af6-3f6a-466f-89d7-85f0db671b2d",
           "submittedDate": "2026-11-26T12:05:14.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -15745,18 +15503,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "World Journal of Emergency Surgery",
-          "manuscriptNumber": "cc8d3af6-3f6a-466f-89d7-85f0db671b2d",
-          "submittedDate": "2026-11-27T06:09:24.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-27T06:09:24.000Z",
               "eventType": "rejected",
@@ -15793,7 +15540,7 @@
         },
         {
           "timestamp": "2026-11-24T18:01:18.000Z",
-          "journal": "Springer Nature",
+          "journal": "World Journal of Emergency Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15810,7 +15557,7 @@
         },
         {
           "timestamp": "2026-11-25T05:00:27.000Z",
-          "journal": "Springer Nature",
+          "journal": "World Journal of Emergency Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -15827,7 +15574,7 @@
         },
         {
           "timestamp": "2026-11-26T12:05:14.000Z",
-          "journal": "Springer Nature",
+          "journal": "World Journal of Emergency Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -16056,12 +15803,12 @@
       "title": "Reoperation and severity-graded complications after three-level hybrid cervical surgery versus three-level anterior fusion at short- to long-term follow-up: an overlap-corrected systematic review and meta-analysis",
       "titleNormalized": "reoperation and severity graded complications after three level hybrid cervical surgery versus three level anterior fusion at short to long term follow up an overlap corrected systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -16073,7 +15820,7 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-21T13:56:08.000Z",
           "outcome": "active",
@@ -16093,18 +15840,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "European Spine Journal",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-22T09:10:38.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-22T09:10:38.000Z",
               "eventType": "new_submission",
@@ -16124,7 +15860,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-21T13:56:08.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -16660,12 +16396,12 @@
       "title": "Severe Heterotopic Ossification Abolishes Segmental Motion After Cervical Disc Arthroplasty, but the Adjacent-Segment Consequence Remains Unproven: A Systematic Review and Meta-analysis",
       "titleNormalized": "severe heterotopic ossification abolishes segmental motion after cervical disc arthroplasty but the adjacent segment consequence remains unproven a systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Journal of Orthopaedic Surgery and Research",
       "currentManuscriptNumber": null,
       "currentStatus": "Under review",
       "deadline": null,
@@ -16729,7 +16465,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-11-26T08:13:36.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -16745,18 +16481,7 @@
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-27T09:10:19.000Z",
-          "outcome": "active",
-          "status": "under_review",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-11-27T09:10:19.000Z",
               "eventType": "under_review",
@@ -16878,7 +16603,7 @@
         },
         {
           "timestamp": "2026-11-27T09:10:19.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedic Surgery and Research",
           "eventType": "under_review",
           "manuscriptNumber": null,
           "label": "Under review",
@@ -16946,8 +16671,8 @@
       "title": "Should spinal Ewing’s sarcoma be managed differently from extremity disease? A systematic review of outcomes and treatment limitations",
       "titleNormalized": "should spinal ewing s sarcoma be managed differently from extremity disease a systematic review of outcomes and treatment limitations",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -17048,8 +16773,8 @@
           ]
         },
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "European Spine Journal",
+          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67 v2.0",
           "submittedDate": "2026-07-24T18:13:34.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -17070,43 +16795,6 @@
               }
             },
             {
-              "timestamp": "2026-08-07T20:42:49.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "The manuscript was successfully submitted.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "19fddf6d5216caf6",
-                "messageId": "19fddf6d5216caf6",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            },
-            {
-              "timestamp": "2026-08-11T13:28:30.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature acknowledged receipt of a newly submitted manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "19ff102a4f457e74",
-                "messageId": "19ff102a4f457e74",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "European Spine Journal",
-          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67 v2.0",
-          "submittedDate": "2026-08-11T13:27:49.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
               "timestamp": "2026-08-05T17:45:53.000Z",
               "eventType": "revision_requested",
               "revisionRound": null,
@@ -17117,6 +16805,19 @@
                 "messageId": "19fd30820ad677ab",
                 "subject": "European Spine Journal: Decision on \"Should spinal Ewing’s sarcoma be managed differently from extremity disease? A systematic review of outcomes and treatment limitations\"",
                 "from": "European Spine Journal <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-08-07T20:42:49.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19fddf6d5216caf6",
+                "messageId": "19fddf6d5216caf6",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             },
             {
@@ -17143,6 +16844,19 @@
                 "messageId": "19ff10204985e28d",
                 "subject": "Re: European Spine Journal-Amendment required",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-08-11T13:28:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature acknowledged receipt of a newly submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19ff102a4f457e74",
+                "messageId": "19ff102a4f457e74",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -17223,7 +16937,7 @@
         },
         {
           "timestamp": "2026-07-24T18:13:34.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -17257,7 +16971,7 @@
         },
         {
           "timestamp": "2026-08-07T20:42:49.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -17316,7 +17030,7 @@
         },
         {
           "timestamp": "2026-08-11T13:28:30.000Z",
-          "journal": "Springer Nature",
+          "journal": "European Spine Journal",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -17341,12 +17055,12 @@
       "title": "Single tumours, a unit discrepancy in dose scaling and a threshold that the data cannot define: matters arising from Liu et al",
       "titleNormalized": "single tumours a unit discrepancy in dose scaling and a threshold that the data cannot define matters arising from liu et al",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Stem Cell Research & Therapy",
       "currentManuscriptNumber": "8d6039b9-92ac-4a59-8609-a106dcdef895",
       "currentStatus": "Submitted",
       "deadline": null,
@@ -17366,6 +17080,19 @@
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-12-03T13:04:17.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the submission of the author's manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a6191bf436f9",
+                "messageId": "1a23c01760e0cd78",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-12-03T13:15:28.000Z",
               "eventType": "new_submission",
@@ -17391,30 +17118,6 @@
                 "subject": "Re: Stem Cell Research & Therapy-Amendment required | MSID : 929fba83-4b77-4321-86d0-10eec80381c9",
                 "from": "Springer Nature Submissions <monisha.sivakumar@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": "8d6039b9-92ac-4a59-8609-a106dcdef895",
-          "submittedDate": "2026-12-05T14:59:12.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-12-03T13:04:17.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature confirmed the submission of the author's manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a23a6191bf436f9",
-                "messageId": "1a23c01760e0cd78",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
             },
             {
               "timestamp": "2026-12-05T14:59:12.000Z",
@@ -17435,7 +17138,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-03T13:04:17.000Z",
-          "journal": "Springer Nature",
+          "journal": "Stem Cell Research & Therapy",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -17490,7 +17193,7 @@
         },
         {
           "timestamp": "2026-12-05T14:59:12.000Z",
-          "journal": "Springer Nature",
+          "journal": "Stem Cell Research & Therapy",
           "eventType": "new_submission",
           "manuscriptNumber": "8d6039b9-92ac-4a59-8609-a106dcdef895",
           "label": "Submitted",
@@ -18185,8 +17888,8 @@
       "title": "The burden of knee osteoarthritis in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
       "titleNormalized": "the burden of knee osteoarthritis in older adults in india and south asia 1990 2023 a subnational analysis from the global burden of disease study 2023",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -19178,8 +18881,8 @@
       "title": "The ongoing controversy around low-dose olanzapine for postoperative nausea: a critical commentary",
       "titleNormalized": "the ongoing controversy around low dose olanzapine for postoperative nausea a critical commentary",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
@@ -19195,11 +18898,11 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-27T12:11:44.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -19228,18 +18931,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-02T17:08:04.000Z",
-          "outcome": "active",
-          "status": "accepted",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-02T17:08:04.000Z",
               "eventType": "accepted",
@@ -19259,7 +18951,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-27T12:11:44.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -19276,7 +18968,7 @@
         },
         {
           "timestamp": "2026-12-01T18:03:40.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -19352,8 +19044,8 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "npj Regenerative Medicine",
+          "manuscriptNumber": "rs-11972878",
           "submittedDate": "2026-12-03T13:08:23.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -19372,18 +19064,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "npj Regenerative Medicine",
-          "manuscriptNumber": "rs-11972878",
-          "submittedDate": "2026-12-03T13:25:23.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-03T13:25:23.000Z",
               "eventType": "new_submission",
@@ -19427,7 +19108,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-03T13:08:23.000Z",
-          "journal": "Springer Nature",
+          "journal": "npj Regenerative Medicine",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -19518,12 +19199,12 @@
       "title": "Timing versus volume of journal self-citation: a peer-benchmarked test of Impact Factor window targeting in 36 orthopaedic and spine journals",
       "titleNormalized": "timing versus volume of journal self citation a peer benchmarked test of impact factor window targeting in 36 orthopaedic and spine journals",
       "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsReview": false,
+      "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -20614,8 +20295,8 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Arthritis Research & Therapy",
+          "manuscriptNumber": "rs-11972670",
           "submittedDate": "2026-12-03T13:04:23.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -20634,18 +20315,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Arthritis Research & Therapy",
-          "manuscriptNumber": "rs-11972670",
-          "submittedDate": "2026-12-03T13:12:00.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-03T13:12:00.000Z",
               "eventType": "new_submission",
@@ -20665,7 +20335,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-03T13:04:23.000Z",
-          "journal": "Springer Nature",
+          "journal": "Arthritis Research & Therapy",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -20741,11 +20411,11 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Globalization and Health",
+          "manuscriptNumber": "0fe437bd-fa54-4454-b05e-5528fa65a8f4",
           "submittedDate": "2026-10-07T12:20:13.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -20774,18 +20444,7 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Globalization and Health",
-          "manuscriptNumber": "0fe437bd-fa54-4454-b05e-5528fa65a8f4",
-          "submittedDate": "2026-10-08T22:55:24.000Z",
-          "outcome": "rejected",
-          "status": "rejected",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-10-08T22:55:24.000Z",
               "eventType": "rejected",
@@ -20805,7 +20464,7 @@
       "timeline": [
         {
           "timestamp": "2026-10-06T11:35:03.000Z",
-          "journal": "Springer Nature",
+          "journal": "Globalization and Health",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -20822,7 +20481,7 @@
         },
         {
           "timestamp": "2026-10-07T12:20:13.000Z",
-          "journal": "Springer Nature",
+          "journal": "Globalization and Health",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",

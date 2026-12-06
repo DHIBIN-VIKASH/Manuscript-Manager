@@ -5,7 +5,7 @@
  *   node scripts/check-registry.mjs
  */
 import { applyEvent, applyEdit, isPinned, titleSimilarity, baseManuscriptNumber,
-  isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS } from "./lib/registry.mjs";
+  isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS, foldPublisherSubmissions } from "./lib/registry.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
 const reg = { manuscripts: [] };
@@ -623,7 +623,10 @@ const sinceFor = (state) =>
   applyEvent(reg, ev({ title: "A Paper Springer Signed For", journal: "Springer Nature", eventType: "under_review", timestamp: "2026-09-01T00:00:00Z", source: { messageId: "p2" } }));
   const m = reg.manuscripts[0];
   check("a publisher does not overwrite the journal a paper is with", m.currentJournal === "European Spine Journal");
-  check("and the record says the name was wrong", m.needsReview === true && /publisher/i.test(m.reviewReason || ""));
+  // It used to be flagged for a person to fix, on every sync, on thirty cards.
+  // The update is about the open submission, so it now simply joins it.
+  check("and the update joins that journal's submission, unflagged",
+    !m.needsReview && m.submissions.length === 1 && m.submissions[0].journal === "European Spine Journal");
 }
 
 // --- the group forwarding to itself -----------------------------------------
@@ -677,6 +680,40 @@ const sinceFor = (state) =>
   let threw = false;
   try { applyEdit(r.manuscripts[1], { kind: "poem" }); } catch { threw = true; }
   check("an unknown kind is refused", threw && KINDS.length === 2);
+}
+
+// A publisher-signed ping ("Track the status of your manuscript") names no
+// journal. It must join the journal it is about, never raise a flag, and never
+// take a named journal away.
+{
+  const r = { manuscripts: [] };
+  const T = "Publisher Ping Folding Test Paper";
+  applyEvent(r, ev({ title: T, journal: "Springer Nature", eventType: "new_submission", timestamp: "2026-09-16T00:00:00Z", source: { messageId: "sp1" } }));
+  const m = r.manuscripts[0];
+  check("a lone publisher ping raises no review flag", !m.needsReview && !m.reviewReason);
+  check("and says the journal is not named yet", m.currentJournal === "Springer Nature (journal not named yet)");
+  applyEvent(r, ev({ title: T, journal: "European Spine Journal", eventType: "revision_requested", timestamp: "2026-11-07T00:00:00Z", source: { messageId: "esj1" } }));
+  check("the journal's own email absorbs the ping", m.submissions.length === 1 && m.submissions[0].journal === "European Spine Journal");
+  check("keeping its history", m.submissions[0].statusHistory.length === 2);
+  check("and the timeline names the journal", m.timeline.every((t) => t.journal === "European Spine Journal"));
+  check("and the card shows it", m.currentJournal === "European Spine Journal");
+
+  const r2 = { manuscripts: [] };
+  const T2 = "Publisher Ping After A Real Submission";
+  applyEvent(r2, ev({ title: T2, journal: "Biochemia Medica", eventType: "new_submission", timestamp: "2026-11-23T00:00:00Z", source: { messageId: "bm1" } }));
+  applyEvent(r2, ev({ title: T2, journal: "Springer Nature", eventType: "new_submission", timestamp: "2026-12-03T00:00:00Z", source: { messageId: "sp2" } }));
+  check("a later 'submitted' ping is a new submission, not the old journal's",
+    r2.manuscripts[0].submissions.some((s) => s.journal === "Springer Nature"));
+  check("and the named journal is not overwritten", r2.manuscripts[0].currentJournal === "Biochemia Medica");
+  check("and nothing is flagged", !r2.manuscripts[0].needsReview);
+
+  const r3 = { manuscripts: [] };
+  const T3 = "Publisher Update On An Open Submission";
+  applyEvent(r3, ev({ title: T3, journal: "Journal of Orthopaedic Surgery and Research", eventType: "new_submission", timestamp: "2026-11-26T00:00:00Z", source: { messageId: "j1" } }));
+  applyEvent(r3, ev({ title: T3, journal: "Springer Nature", eventType: "under_review", timestamp: "2026-11-27T00:00:00Z", source: { messageId: "sp3" } }));
+  check("a status update joins the open submission before it",
+    r3.manuscripts[0].submissions.length === 1 && r3.manuscripts[0].submissions[0].status === "under_review");
+  check("folding is idempotent", foldPublisherSubmissions(r3.manuscripts[0]).submissions.length === 1);
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

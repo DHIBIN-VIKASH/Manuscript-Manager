@@ -701,14 +701,8 @@ export function applyEvent(registry, event) {
        * Better to keep the last real journal and say the name is wrong than to
        * overwrite a true answer with a useless one.
        */
-      if (!isPinned(manuscript, "currentJournal")) {
-        if (isPublisherName(submission.journal)) {
-          manuscript.needsReview = true;
-          manuscript.reviewReason ||=
-            `"${submission.journal}" is a publisher, not a journal — set the journal this paper is actually with.`;
-        } else {
-          manuscript.currentJournal = submission.journal;
-        }
+      if (!isPinned(manuscript, "currentJournal") && !isPublisherName(submission.journal)) {
+        manuscript.currentJournal = submission.journal;
       }
       if (!isPinned(manuscript, "currentManuscriptNumber")) {
         manuscript.currentManuscriptNumber = submission.manuscriptNumber;
@@ -727,6 +721,108 @@ export function applyEvent(registry, event) {
   }
   manuscript.updatedAt = newest.timestamp;
 
+  foldPublisherSubmissions(manuscript);
+  return manuscript;
+}
+
+/** The review reason this module used to raise for a publisher-signed email. */
+const PUBLISHER_REASON = /is a publisher, not a journal/;
+// A journal's first own email can come weeks after the publisher's ping --
+// often not until its first decision -- so the look-ahead is generous. Looking
+// back is about status updates on a submission still open, so it is not.
+const AHEAD_MS = 90 * 86400000;
+const BEHIND_MS = 45 * 86400000;
+const firstSeen = (sub) =>
+  Math.min(...(sub.statusHistory || []).map((h) => new Date(h.timestamp).getTime()), new Date(sub.submittedDate).getTime());
+
+/**
+ * A publisher's email belongs to one of the paper's real submissions.
+ *
+ * Springer Nature (and Wolters Kluwer) send "Track the status of your
+ * manuscript" and "Your manuscript is submitted" from the publisher, without
+ * naming the journal. Filed as they read, each one became a "Springer Nature"
+ * submission and a review flag asking for the journal by hand -- on thirty
+ * cards, again after every sync. The journal is usually right there on the
+ * same card: these pings arrive as a submission is made, just before the
+ * journal's own emails start. So each publisher submission is folded into
+ *
+ *   1. the real submission first heard of within 90 days after it, or else
+ *   2. for a status update only, the newest open submission in the 45 days
+ *      before it, unless that journal has already rejected the paper.
+ *
+ * What fits neither is a submission to a journal no email has named yet. It
+ * stays as the publisher's, unflagged, and the next email from the journal
+ * folds it in. Runs after every event, so arrival order does not matter.
+ */
+export function foldPublisherSubmissions(manuscript) {
+  const subs = manuscript.submissions || [];
+  const real = () => subs.filter((s) => !isPublisherName(s.journal));
+  // Research Square takes in manuscripts for many journals; it is never the
+  // journal a ping is about.
+  const journalLike = (s) => !/^research square$/i.test(s.journal.trim());
+  const rejectedAt = (s) =>
+    subs.some((o) => o.journal.trim().toLowerCase() === s.journal.trim().toLowerCase() && o.outcome === "rejected");
+  for (const pub of subs.filter((s) => isPublisherName(s.journal))) {
+    const at = firstSeen(pub);
+    const after = real()
+      .filter((s) => journalLike(s) && firstSeen(s) >= at && firstSeen(s) - at <= AHEAD_MS)
+      .sort((a, b) => firstSeen(a) - firstSeen(b))[0];
+    // Only a status update ("while your manuscript is being reviewed") can be
+    // about an earlier submission. A "submitted" ping after the last journal
+    // heard from is a new submission somewhere not yet named.
+    const isUpdate = (pub.statusHistory || []).every((h) => h.eventType !== "new_submission");
+    const before = isUpdate
+      ? real()
+          .filter((s) => journalLike(s) && s.outcome === "active" && !rejectedAt(s) &&
+            firstSeen(s) <= at && at - firstSeen(s) <= BEHIND_MS)
+          .sort((a, b) => firstSeen(b) - firstSeen(a))[0]
+      : null;
+    const target = after || before;
+    if (!target) continue;
+
+    const ids = new Set();
+    for (const h of pub.statusHistory || []) {
+      if (h.source?.messageId) ids.add(h.source.messageId);
+      if (!target.statusHistory.some((t) => t.source?.messageId && t.source.messageId === h.source?.messageId)) {
+        target.statusHistory.push(h);
+      }
+    }
+    target.statusHistory.sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
+    if (new Date(pub.submittedDate) < new Date(target.submittedDate)) target.submittedDate = pub.submittedDate;
+    target.manuscriptNumber ||= pub.manuscriptNumber;
+    // A publisher ping only ever says "submitted" or "under review"; it must
+    // not reopen or overrule what the journal itself decided.
+    if (target.outcome === "active") {
+      const last = [...target.statusHistory].reverse().find((h) => h.eventType !== "other");
+      if (last) target.status = last.eventType;
+    }
+    for (const t of manuscript.timeline || []) {
+      if (ids.has(t.source?.messageId) && isPublisherName(t.journal)) t.journal = target.journal;
+    }
+    subs.splice(subs.indexOf(pub), 1);
+  }
+
+  // The flag this used to raise, raised by nothing now.
+  if (PUBLISHER_REASON.test(manuscript.reviewReason || "")) {
+    manuscript.reviewReason = null;
+    manuscript.needsReview = (manuscript.timeline || []).some((t) => t.needsReview);
+  }
+
+  // Only a blank or publisher-named journal is filled in here. A real one was
+  // set by the journal's own email and stands: a ping that names no journal is
+  // not grounds to take a named one away.
+  const cj = manuscript.currentJournal;
+  if (!isPinned(manuscript, "currentJournal") && (!cj || isPublisherName(cj) || /journal not named yet/.test(cj))) {
+    const byNewest = (list) => list.sort((a, b) => firstSeen(b) - firstSeen(a));
+    const named = real().filter(journalLike);
+    const newestReal = byNewest([...named])[0];
+    const open = byNewest(named.filter((s) => s.outcome === "active"))[0];
+    const unnamed = byNewest(subs.filter((s) => isPublisherName(s.journal) && s.outcome === "active"))[0];
+    manuscript.currentJournal =
+      unnamed && (!newestReal || firstSeen(unnamed) > firstSeen(newestReal))
+        ? `${unnamed.journal} (journal not named yet)`
+        : (open || newestReal)?.journal || null;
+  }
   return manuscript;
 }
 
