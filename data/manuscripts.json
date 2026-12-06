@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:55:36.832Z",
+  "generatedAt": "2026-12-06T11:58:11.518Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -16035,15 +16035,15 @@
       "id": "response-to-the-letter-to-the-editor-on-role-of-prophylactic-negative-",
       "title": "Response to the Letter to the Editor on \"Role of Prophylactic Negative Pressure Wound Therapy in Reducing Surgical-Site Infections in Spine Surgery – A Systematic Review and Meta-Analysis\"",
       "titleNormalized": "response to the letter to the editor on role of prophylactic negative pressure wound therapy in reducing surgical site infections in spine surgery a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Role of Prophylactic Negative Pressure Wound Therapy in reducing Surgical-Site Infections in Spine Surgery – A Systematic Review and Meta-analysis\" (0.95). Confirm these are different papers.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentManuscriptNumber": "GSJ-26-0449",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1177/21925682261436404",
@@ -16056,8 +16056,8 @@
           "journal": "Global Spine Journal",
           "manuscriptNumber": "GSJ-26-0449",
           "submittedDate": "2026-03-12T06:02:22.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "published",
+          "status": "published",
           "doi": "10.1177/21925682261436404",
           "publicationLink": null,
           "statusHistory": [
@@ -16098,6 +16098,35 @@
                 "messageId": "19ce0a391da2f8c9",
                 "subject": "Open access license chosen for your paper 10.1177/21925682261436404",
                 "from": "licensing-payment@sagepub.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-06T11:58:03.787Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "Published, marked by you on the dashboard.",
+              "manuscriptNumber": "GSJ-26-0449",
+              "source": {
+                "messageId": "manual-2026-12-06T11:58:03.787Z",
+                "manual": true,
+                "markedAt": "2026-12-06T11:58:03.787Z",
+                "action": "published",
+                "before": {
+                  "bucket": "in_review",
+                  "currentStatus": "Accepted (awaiting publication)",
+                  "currentJournal": "Global Spine Journal",
+                  "currentManuscriptNumber": null,
+                  "actionFlag": false,
+                  "actionLabel": null,
+                  "deadline": null,
+                  "deadlineSource": null,
+                  "needsActionReason": null,
+                  "doi": "10.1177/21925682261436404",
+                  "publicationLink": null,
+                  "updatedAt": "2026-03-12T06:02:22.000Z"
+                },
+                "subject": "Marked on the dashboard: Published",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -16154,10 +16183,43 @@
             "from": "licensing-payment@sagepub.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T11:58:03.787Z",
+          "journal": "Global Spine Journal",
+          "eventType": "published",
+          "manuscriptNumber": "GSJ-26-0449",
+          "label": "Published · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Published, marked by you on the dashboard.",
+          "source": {
+            "messageId": "manual-2026-12-06T11:58:03.787Z",
+            "manual": true,
+            "markedAt": "2026-12-06T11:58:03.787Z",
+            "action": "published",
+            "before": {
+              "bucket": "in_review",
+              "currentStatus": "Accepted (awaiting publication)",
+              "currentJournal": "Global Spine Journal",
+              "currentManuscriptNumber": null,
+              "actionFlag": false,
+              "actionLabel": null,
+              "deadline": null,
+              "deadlineSource": null,
+              "needsActionReason": null,
+              "doi": "10.1177/21925682261436404",
+              "publicationLink": null,
+              "updatedAt": "2026-03-12T06:02:22.000Z"
+            },
+            "subject": "Marked on the dashboard: Published",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-03-12T06:02:22.000Z",
-      "updatedAt": "2026-03-12T06:02:22.000Z",
+      "updatedAt": "2026-12-06T11:58:03.787Z",
       "overrides": {
         "kind": "letter"
       },
