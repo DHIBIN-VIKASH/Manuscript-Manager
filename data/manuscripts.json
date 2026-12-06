@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:48:12.805Z",
+  "generatedAt": "2026-12-06T11:55:36.832Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -823,17 +823,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-06T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": "rs-11971874",
+      "currentStatus": "Under review",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -845,7 +845,7 @@
           "manuscriptNumber": "rs-11971874",
           "submittedDate": "2026-12-03T11:52:04.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -886,6 +886,35 @@
                 "messageId": "1a241563c479e7fc",
                 "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e",
                 "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-05T06:30:00.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "Revision / amendment submitted, marked by you on the dashboard.",
+              "manuscriptNumber": "rs-11971874",
+              "source": {
+                "messageId": "manual-2026-12-06T11:55:27.878Z",
+                "manual": true,
+                "markedAt": "2026-12-06T11:55:27.878Z",
+                "action": "resubmitted",
+                "before": {
+                  "bucket": "needs_action",
+                  "currentStatus": "Sent back for edits",
+                  "currentJournal": "Patient Safety in Surgery",
+                  "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+                  "actionFlag": true,
+                  "actionLabel": "Amendments requested",
+                  "deadline": "2026-12-06T18:29:59.999Z",
+                  "deadlineSource": "stated",
+                  "needsActionReason": "pre_review_edits",
+                  "doi": null,
+                  "publicationLink": null,
+                  "updatedAt": "2026-12-04T13:54:52.000Z"
+                },
+                "subject": "Marked on the dashboard: Revision / amendment submitted",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -946,10 +975,43 @@
             "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-05T06:30:00.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "under_review",
+          "manuscriptNumber": "rs-11971874",
+          "label": "Under review · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Revision / amendment submitted, marked by you on the dashboard.",
+          "source": {
+            "messageId": "manual-2026-12-06T11:55:27.878Z",
+            "manual": true,
+            "markedAt": "2026-12-06T11:55:27.878Z",
+            "action": "resubmitted",
+            "before": {
+              "bucket": "needs_action",
+              "currentStatus": "Sent back for edits",
+              "currentJournal": "Patient Safety in Surgery",
+              "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "actionFlag": true,
+              "actionLabel": "Amendments requested",
+              "deadline": "2026-12-06T18:29:59.999Z",
+              "deadlineSource": "stated",
+              "needsActionReason": "pre_review_edits",
+              "doi": null,
+              "publicationLink": null,
+              "updatedAt": "2026-12-04T13:54:52.000Z"
+            },
+            "subject": "Marked on the dashboard: Revision / amendment submitted",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-04T13:54:52.000Z",
+      "updatedAt": "2026-12-06T11:55:27.878Z",
       "overrides": {
         "kind": "letter"
       },
