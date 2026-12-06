@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:36:12.927Z",
+  "generatedAt": "2026-12-06T03:39:31.243Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -6799,6 +6799,54 @@
       ],
       "submissions": [
         {
+          "journal": "Knee Surgery, Sports Traumatology, Arthroscopy",
+          "manuscriptNumber": "ksa.202600201",
+          "submittedDate": "2026-01-25T19:48:38.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-01-25T19:48:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the new submission titled \"How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis\".",
+              "manuscriptNumber": "ksa.202600201",
+              "source": {
+                "threadId": "19bf6b38172a4399",
+                "messageId": "19bf6b38172a4399",
+                "subject": "Submission Confirmation for How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis (ksa.202600201)",
+                "from": "KSSTA Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Journal of Experimental Orthopaedics",
+          "manuscriptNumber": "jeo.202600158",
+          "submittedDate": "2026-03-15T05:04:29.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-03-15T05:04:29.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Notification that a manuscript submission remains incomplete and requires completion within 24 hours.",
+              "manuscriptNumber": "jeo.202600158",
+              "source": {
+                "threadId": "19cefe1a6598f776",
+                "messageId": "19cefe1a6598f776",
+                "subject": "Action Needed // Your submission to Journal of Experimental Orthopaedics is incomplete - [EMID:3e8386439aa2079c]",
+                "from": "JEO Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "The Journal of Arthroplasty",
           "manuscriptNumber": "JOA-D-26-01135R2",
           "submittedDate": "2026-04-23T17:16:32.000Z",
@@ -6913,6 +6961,44 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-01-25T19:48:38.000Z",
+          "journal": "Knee Surgery, Sports Traumatology, Arthroscopy",
+          "eventType": "new_submission",
+          "manuscriptNumber": "ksa.202600201",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the new submission titled \"How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis\".",
+          "source": {
+            "threadId": "19bf6b38172a4399",
+            "messageId": "19bf6b38172a4399",
+            "subject": "Submission Confirmation for How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis (ksa.202600201)",
+            "from": "KSSTA Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-03-15T05:04:29.000Z",
+          "journal": "Journal of Experimental Orthopaedics",
+          "eventType": "sent_back",
+          "manuscriptNumber": "jeo.202600158",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-03-16T18:29:59.999Z",
+            "source": "stated",
+            "basis": "1 days from the email"
+          },
+          "note": "Notification that a manuscript submission remains incomplete and requires completion within 24 hours.",
+          "source": {
+            "threadId": "19cefe1a6598f776",
+            "messageId": "19cefe1a6598f776",
+            "subject": "Action Needed // Your submission to Journal of Experimental Orthopaedics is incomplete - [EMID:3e8386439aa2079c]",
+            "from": "JEO Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-04-23T17:16:32.000Z",
           "journal": "The Journal of Arthroplasty",
@@ -7045,7 +7131,7 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-04-23T17:16:32.000Z",
+      "createdAt": "2026-01-25T19:48:38.000Z",
       "updatedAt": "2026-11-19T05:26:12.000Z",
       "overrides": {
         "bucket": "published",
@@ -7091,11 +7177,24 @@
               "events": 2
             }
           ]
+        },
+        {
+          "at": "2026-12-06T03:39:31.243Z",
+          "by": "Claude, at Dhibin's request",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "how-do-large-language-models-perform-for-patient-based-queries-on-tota",
+              "to": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
+              "events": 2
+            }
+          ]
         }
       ],
       "editedAt": "2026-12-06T03:32:41.691Z",
       "titleAliases": [
-        "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score"
+        "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score",
+        "How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis"
       ]
     },
     {
@@ -8134,119 +8233,6 @@
         }
       ],
       "editedAt": "2026-12-06T03:32:41.691Z"
-    },
-    {
-      "id": "how-do-large-language-models-perform-for-patient-based-queries-on-tota",
-      "title": "How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis",
-      "titleNormalized": "how do large language models perform for patient based queries on total joint arthroplasty for knee osteoarthritis",
-      "bucket": "needs_action",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
-      "currentJournal": "Journal of Experimental Orthopaedics",
-      "currentManuscriptNumber": "jeo.202600158",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-03-16T18:29:59.999Z",
-      "deadlineSource": "stated",
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "Knee Surgery, Sports Traumatology, Arthroscopy",
-          "manuscriptNumber": "ksa.202600201",
-          "submittedDate": "2026-01-25T19:48:38.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-01-25T19:48:38.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "The journal confirmed receipt of the new submission titled \"How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis\".",
-              "manuscriptNumber": "ksa.202600201",
-              "source": {
-                "threadId": "19bf6b38172a4399",
-                "messageId": "19bf6b38172a4399",
-                "subject": "Submission Confirmation for How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis (ksa.202600201)",
-                "from": "KSSTA Editorial Office <em@editorialmanager.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Journal of Experimental Orthopaedics",
-          "manuscriptNumber": "jeo.202600158",
-          "submittedDate": "2026-03-15T05:04:29.000Z",
-          "outcome": "active",
-          "status": "sent_back",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-03-15T05:04:29.000Z",
-              "eventType": "sent_back",
-              "revisionRound": null,
-              "note": "Notification that a manuscript submission remains incomplete and requires completion within 24 hours.",
-              "manuscriptNumber": "jeo.202600158",
-              "source": {
-                "threadId": "19cefe1a6598f776",
-                "messageId": "19cefe1a6598f776",
-                "subject": "Action Needed // Your submission to Journal of Experimental Orthopaedics is incomplete - [EMID:3e8386439aa2079c]",
-                "from": "JEO Editorial Office <em@editorialmanager.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-01-25T19:48:38.000Z",
-          "journal": "Knee Surgery, Sports Traumatology, Arthroscopy",
-          "eventType": "new_submission",
-          "manuscriptNumber": "ksa.202600201",
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The journal confirmed receipt of the new submission titled \"How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis\".",
-          "source": {
-            "threadId": "19bf6b38172a4399",
-            "messageId": "19bf6b38172a4399",
-            "subject": "Submission Confirmation for How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis (ksa.202600201)",
-            "from": "KSSTA Editorial Office <em@editorialmanager.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-03-15T05:04:29.000Z",
-          "journal": "Journal of Experimental Orthopaedics",
-          "eventType": "sent_back",
-          "manuscriptNumber": "jeo.202600158",
-          "label": "Sent back for edits",
-          "revisionRound": null,
-          "deadline": {
-            "due": "2026-03-16T18:29:59.999Z",
-            "source": "stated",
-            "basis": "1 days from the email"
-          },
-          "note": "Notification that a manuscript submission remains incomplete and requires completion within 24 hours.",
-          "source": {
-            "threadId": "19cefe1a6598f776",
-            "messageId": "19cefe1a6598f776",
-            "subject": "Action Needed // Your submission to Journal of Experimental Orthopaedics is incomplete - [EMID:3e8386439aa2079c]",
-            "from": "JEO Editorial Office <em@editorialmanager.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-01-25T19:48:38.000Z",
-      "updatedAt": "2026-03-15T05:04:29.000Z"
     },
     {
       "id": "how-does-pelvic-fixation-fail-in-adult-spinal-deformity-a-construct-st",
