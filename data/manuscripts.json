@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:30:37.173Z",
+  "generatedAt": "2026-12-06T05:33:31.280Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -1303,15 +1303,15 @@
       "id": "air-normalised-vertebral-bone-quality-c-vbqair-score-a-reproducible-qu",
       "title": "Air-Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible, Quantitative Imaging Biomarker for Opportunistic Osteoporosis Screening on Cervical Spine MRI",
       "titleNormalized": "air normalised vertebral bone quality c vbqair score a reproducible quantitative imaging biomarker for opportunistic osteoporosis screening on cervical spine mri",
-      "bucket": "published",
+      "bucket": "needs_action",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment\" (0.84). Confirm these are different papers.",
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Meta-Radiology",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Published",
+      "currentManuscriptNumber": "METRAD-D-26-00215",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -1478,31 +1478,6 @@
               }
             }
           ]
-        },
-        {
-          "journal": "Meta-Radiology",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-06T05:30:38.171Z",
-          "outcome": "published",
-          "status": "published",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-12-06T05:30:38.171Z",
-              "eventType": "published",
-              "revisionRound": null,
-              "note": "Published, marked by you. Published per my website; exact date not known. The inbox holds only a Meta-Radiology rejection (METRAD-D-26-00215, 6 Oct 2026).",
-              "manuscriptNumber": null,
-              "source": {
-                "messageId": "manual-2026-12-06T05:30:38.171Z",
-                "manual": true,
-                "markedAt": "2026-12-06T05:30:38.171Z",
-                "subject": "Marked on the dashboard: Published",
-                "from": "You (dashboard)"
-              }
-            }
-          ]
         }
       ],
       "timeline": [
@@ -1641,28 +1616,10 @@
             "from": "Jun Liu <em@editorialmanager.com>"
           },
           "needsReview": false
-        },
-        {
-          "timestamp": "2026-12-06T05:30:38.171Z",
-          "journal": "Meta-Radiology",
-          "eventType": "published",
-          "manuscriptNumber": null,
-          "label": "Published · marked by you",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "Published, marked by you. Published per my website; exact date not known. The inbox holds only a Meta-Radiology rejection (METRAD-D-26-00215, 6 Oct 2026).",
-          "source": {
-            "messageId": "manual-2026-12-06T05:30:38.171Z",
-            "manual": true,
-            "markedAt": "2026-12-06T05:30:38.171Z",
-            "subject": "Marked on the dashboard: Published",
-            "from": "You (dashboard)"
-          },
-          "needsReview": false
         }
       ],
       "createdAt": "2025-10-16T15:10:34.000Z",
-      "updatedAt": "2026-12-06T05:30:38.171Z",
+      "updatedAt": "2026-10-06T15:16:32.000Z",
       "titleAliases": [
         "Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment",
         "Can the Signal Void Speak? Air‑Normalised Vertebral Bone Quality (C-VBQair) Score: A Reproducible Magnetic Resonance Imaging (MRI)‑Based Biomarker for Cervical Bone Quality Assessment"
@@ -5590,7 +5547,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Clinical Spine Surgery",
-      "currentManuscriptNumber": null,
+      "currentManuscriptNumber": "CSS-26-378R2",
       "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
@@ -5655,7 +5612,7 @@
           "manuscriptNumber": "CSS-26-378R2",
           "submittedDate": "2026-06-29T01:52:04.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -5761,6 +5718,20 @@
                 "messageId": "1a22953da2904a02",
                 "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:60cd114a02f02ecd]",
                 "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-04T12:00:00.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Accepted, marked by you. Acceptance listed on my website; the decision email did not reach this inbox.",
+              "manuscriptNumber": "CSS-26-378R2",
+              "source": {
+                "messageId": "manual-2026-12-06T05:33:31.277Z",
+                "manual": true,
+                "markedAt": "2026-12-06T05:33:31.277Z",
+                "subject": "Marked on the dashboard: Accepted",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -5961,12 +5932,29 @@
             "from": "Clinical Spine Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T12:00:00.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "CSS-26-378R2",
+          "label": "Accepted (awaiting publication) · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Accepted, marked by you. Acceptance listed on my website; the decision email did not reach this inbox.",
+          "source": {
+            "messageId": "manual-2026-12-06T05:33:31.277Z",
+            "manual": true,
+            "markedAt": "2026-12-06T05:33:31.277Z",
+            "subject": "Marked on the dashboard: Accepted",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-29T01:52:04.000Z",
-      "updatedAt": "2026-11-29T22:01:30.000Z",
+      "updatedAt": "2026-12-06T05:33:31.277Z",
       "overrides": {
-        "bucket": "in_review",
         "currentStatus": "Accepted (awaiting publication)"
       },
       "edits": [
@@ -13936,7 +13924,7 @@
           "manuscriptNumber": "JBJSOA-D-26-00213R2",
           "submittedDate": "2026-07-29T16:46:26.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -14042,6 +14030,20 @@
                 "messageId": "1a101e4a0d52a86e",
                 "subject": "Fwd: Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00213R2) - [EMID:b0a646920a80b4ee]",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-10-16T12:00:00.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Accepted, marked by you. Acceptance listed on my website; the decision email did not reach this inbox.",
+              "manuscriptNumber": "JBJSOA-D-26-00213R2",
+              "source": {
+                "messageId": "manual-2026-12-06T05:33:32.277Z",
+                "manual": true,
+                "markedAt": "2026-12-06T05:33:32.277Z",
+                "subject": "Marked on the dashboard: Accepted",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -14253,12 +14255,29 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-16T12:00:00.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "accepted",
+          "manuscriptNumber": "JBJSOA-D-26-00213R2",
+          "label": "Accepted (awaiting publication) · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Accepted, marked by you. Acceptance listed on my website; the decision email did not reach this inbox.",
+          "source": {
+            "messageId": "manual-2026-12-06T05:33:32.277Z",
+            "manual": true,
+            "markedAt": "2026-12-06T05:33:32.277Z",
+            "subject": "Marked on the dashboard: Accepted",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-07-29T16:46:26.000Z",
-      "updatedAt": "2026-10-03T13:11:22.000Z",
+      "updatedAt": "2026-12-06T05:33:32.277Z",
       "overrides": {
-        "bucket": "in_review",
         "currentStatus": "Accepted (awaiting publication)"
       },
       "edits": [
