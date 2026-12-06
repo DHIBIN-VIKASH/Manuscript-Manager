@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:46:44.833Z",
+  "generatedAt": "2026-12-06T04:32:17.595Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -1042,74 +1042,6 @@
       ],
       "createdAt": "2026-11-27T14:49:32.000Z",
       "updatedAt": "2026-11-27T14:49:32.000Z"
-    },
-    {
-      "id": "adopter-or-innovator-india-s-and-the-who-south-east-asia-region-s-cont",
-      "title": "Adopter or innovator? India’s and the WHO South-East Asia Region’s contribution to publications, registered trials and patents in spine surgical technologies, 1990–2026: a registry-linked bibliometric analysis",
-      "titleNormalized": "adopter or innovator india s and the who south east asia region s contribution to publications registered trials and patents in spine surgical technologies 1990 2026 a registry linked bibliometric analysis",
-      "bucket": "in_review",
-      "needsReview": true,
-      "reviewReason": "Title closely resembles \"Evidence generation for spine surgical technologies in India and the WHO South-East Asia Region: a cross-sectional bibliometric analysis of publications, trial registries and patents, 1990–2026\" (0.84). Confirm these are different papers.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "The Lancet Regional Health – Southeast Asia",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "The Lancet Regional Health – Southeast Asia",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-28T15:43:34.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-28T15:43:34.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Co-authorship and status tracking notification for a submitted paper.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a222d38d65802fe",
-                "messageId": "1a222d38d65802fe",
-                "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
-                "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-11-28T15:43:34.000Z",
-          "journal": "The Lancet Regional Health – Southeast Asia",
-          "eventType": "new_submission",
-          "manuscriptNumber": null,
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "Co-authorship and status tracking notification for a submitted paper.",
-          "source": {
-            "threadId": "1a222d38d65802fe",
-            "messageId": "1a222d38d65802fe",
-            "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
-            "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-11-28T15:43:34.000Z",
-      "updatedAt": "2026-11-28T15:43:34.000Z"
     },
     {
       "id": "aggressive-lesions-of-the-c2-vertebra-a-systematic-review-of-tumour-bi",
@@ -9049,6 +8981,30 @@
       ],
       "submissions": [
         {
+          "journal": "The Lancet Regional Health – Southeast Asia",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-28T15:43:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-28T15:43:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Co-authorship and status tracking notification for a submitted paper.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a222d38d65802fe",
+                "messageId": "1a222d38d65802fe",
+                "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
+                "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "BMJ Global Health",
           "manuscriptNumber": "bmjgh-2026-027600",
           "submittedDate": "2026-11-30T18:38:23.000Z",
@@ -9136,6 +9092,23 @@
       ],
       "timeline": [
         {
+          "timestamp": "2026-11-28T15:43:34.000Z",
+          "journal": "The Lancet Regional Health – Southeast Asia",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Co-authorship and status tracking notification for a submitted paper.",
+          "source": {
+            "threadId": "1a222d38d65802fe",
+            "messageId": "1a222d38d65802fe",
+            "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
+            "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-11-30T18:38:23.000Z",
           "journal": "BMJ Global Health",
           "eventType": "new_submission",
@@ -9221,11 +9194,12 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-11-30T18:38:23.000Z",
+      "createdAt": "2026-11-28T15:43:34.000Z",
       "updatedAt": "2026-12-03T08:13:06.000Z",
       "titleAliases": [
         "Evidence generation for spine surgical technologies in India and the WHO South-East Asia Region: a cross-sectional bibliometric analysis of publications, trial registries and patents, 1990–2026",
-        "Inequity in evidence generation for spine surgical technologies between..."
+        "Inequity in evidence generation for spine surgical technologies between...",
+        "Adopter or innovator? India’s and the WHO South-East Asia Region’s contribution to publications, registered trials and patents in spine surgical technologies, 1990–2026: a registry-linked bibliometric analysis"
       ],
       "edits": [
         {
@@ -9249,6 +9223,18 @@
               "from": "evidence-generation-for-spine-surgical-technologies-in-india-and-the-w",
               "to": "inequity-in-evidence-generation-for-spine-surgical-technologies-betwee",
               "events": 2
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T04:32:17.595Z",
+          "by": "Claude, at Dhibin's request (confirmed from submission emails: same four authors and scope)",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "adopter-or-innovator-india-s-and-the-who-south-east-asia-region-s-cont",
+              "to": "inequity-in-evidence-generation-for-spine-surgical-technologies-betwee",
+              "events": 1
             }
           ]
         }
