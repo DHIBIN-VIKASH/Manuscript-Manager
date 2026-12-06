@@ -4,7 +4,7 @@
  *
  *   node scripts/check-registry.mjs
  */
-import { applyEvent, applyEdit, applyManualUpdate, isPinned, titleSimilarity, baseManuscriptNumber,
+import { applyEvent, applyEdit, applyManualUpdate, undoManualUpdate, isPinned, titleSimilarity, baseManuscriptNumber,
   isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS, foldPublisherSubmissions } from "./lib/registry.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
@@ -766,6 +766,41 @@ const sinceFor = (state) =>
   threw = false;
   try { applyManualUpdate(r, { id: "no-such-card", action: "accepted" }); } catch { threw = true; }
   check("an unknown card is refused", threw);
+}
+
+// Undoing a dashboard mark.
+{
+  const r = { manuscripts: [] };
+  const T = "Undo A Wrong Button Press";
+  applyEvent(r, ev({ title: T, journal: "Journal U", manuscriptNumber: "U-1", eventType: "new_submission", timestamp: "2026-08-01T00:00:00Z", source: { messageId: "u1" } }));
+  applyEvent(r, ev({ title: T, journal: "Journal U", manuscriptNumber: "U-1", eventType: "rejected", timestamp: "2026-10-06T00:00:00Z", source: { messageId: "u2" } }));
+  const m = r.manuscripts[0];
+  const was = JSON.stringify({ b: m.bucket, s: m.currentStatus, j: m.currentJournal, subs: m.submissions.length, t: m.timeline.length, doi: m.doi });
+  applyManualUpdate(r, { id: m.id, action: "published", journal: "Journal U", at: "2026-12-06T05:00:00Z", doi: "10.9/u" });
+  const entry = m.timeline.find((t) => t.source.manual).source.messageId;
+  check("(set-up) the wrong mark moved the card", m.bucket === "published");
+  undoManualUpdate(r, { id: m.id, entry });
+  const now = JSON.stringify({ b: m.bucket, s: m.currentStatus, j: m.currentJournal, subs: m.submissions.length, t: m.timeline.length, doi: m.doi });
+  check("undo puts the card back exactly as it was", now === was);
+  check("and records that it was undone", m.undone.length === 1);
+  let threw = false;
+  try { undoManualUpdate(r, { id: m.id, entry: "u2" }); } catch { threw = true; }
+  check("an email cannot be undone", threw);
+
+  // A newer email after the mark: the card follows that email instead.
+  applyManualUpdate(r, { id: m.id, action: "submitted", journal: "Journal V", at: "2026-12-06T06:00:00Z" });
+  applyEvent(r, ev({ title: T, journal: "Journal W", manuscriptNumber: "W-1", eventType: "new_submission", timestamp: "2026-12-07T00:00:00Z", source: { messageId: "u3" } }));
+  const e2 = m.timeline.find((t) => t.source.manual).source.messageId;
+  undoManualUpdate(r, { id: m.id, entry: e2 });
+  check("after a newer email, undo leaves the card where that email put it",
+    m.bucket === "in_review" && m.currentJournal === "Journal W" && !m.submissions.some((s) => s.journal === "Journal V"));
+
+  // An old pinned section comes back with the undo.
+  m.overrides = { bucket: "needs_action" };
+  m.bucket = "needs_action";
+  applyManualUpdate(r, { id: m.id, action: "accepted", journal: "Journal W", at: "2026-12-08T00:00:00Z" });
+  undoManualUpdate(r, { id: m.id, entry: m.timeline.find((t) => t.source.manual).source.messageId });
+  check("a section pinned by hand is pinned again", m.overrides.bucket === "needs_action" && m.bucket === "needs_action");
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

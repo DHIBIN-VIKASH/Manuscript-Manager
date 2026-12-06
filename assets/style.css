@@ -572,9 +572,17 @@ body[data-view="letters"] .page-tab[data-page="letters"] .page-tab-count {
 }
 .mark-done a { color: inherit; font-weight: 600; }
 .tl-manual {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px;
   margin-top: 6px; font-size: .74rem; color: var(--brand);
   font-family: 'JetBrains Mono', monospace;
 }
+.tl-undo {
+  padding: 3px 11px; border-radius: 100px; border: 1px solid var(--line-strong);
+  background: var(--surface); color: var(--ink-soft);
+  font: inherit; font-family: 'Inter', system-ui, sans-serif; font-size: .74rem; font-weight: 600; cursor: pointer;
+}
+.tl-undo:hover { border-color: var(--needs); color: var(--needs); background: var(--needs-wash); }
+.tl-undo[disabled] { opacity: .6; cursor: progress; }
 
 /* --- the edit form --- */
 .edit-intro {

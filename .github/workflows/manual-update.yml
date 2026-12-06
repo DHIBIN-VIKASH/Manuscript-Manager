@@ -10,7 +10,7 @@ on:
         description: "Card id"
         required: true
       action:
-        description: "resubmitted | submitted | revision_requested | accepted | published | rejected"
+        description: "resubmitted | submitted | revision_requested | accepted | published | rejected | undo"
         required: true
       marked_at:
         description: "When the button was pressed (ISO time)"
@@ -30,6 +30,10 @@ on:
         required: false
         default: ""
       link:
+        required: false
+        default: ""
+      entry:
+        description: "For undo: the timeline id of the mark to take back"
         required: false
         default: ""
 
@@ -62,6 +66,7 @@ jobs:
           NOTE: ${{ inputs.note }}
           DOI: ${{ inputs.doi }}
           LINK: ${{ inputs.link }}
+          ENTRY: ${{ inputs.entry }}
         run: node scripts/manual-update.mjs
       - name: Commit
         # Inputs reach the shell through env, never pasted into the script.

@@ -5731,7 +5731,23 @@
                 "manual": true,
                 "markedAt": "2026-12-06T05:33:31.277Z",
                 "subject": "Marked on the dashboard: Accepted",
-                "from": "You (dashboard)"
+                "from": "You (dashboard)",
+                "action": "accepted",
+                "before": {
+                  "bucket": "in_review",
+                  "currentStatus": "Accepted (awaiting publication)",
+                  "currentJournal": "Clinical Spine Surgery",
+                  "currentManuscriptNumber": null,
+                  "actionFlag": false,
+                  "actionLabel": null,
+                  "deadline": null,
+                  "deadlineSource": null,
+                  "needsActionReason": null,
+                  "doi": null,
+                  "publicationLink": null,
+                  "updatedAt": "2026-11-29T22:01:30.000Z",
+                  "bucketPin": "in_review"
+                }
               }
             }
           ]
@@ -5947,7 +5963,23 @@
             "manual": true,
             "markedAt": "2026-12-06T05:33:31.277Z",
             "subject": "Marked on the dashboard: Accepted",
-            "from": "You (dashboard)"
+            "from": "You (dashboard)",
+            "action": "accepted",
+            "before": {
+              "bucket": "in_review",
+              "currentStatus": "Accepted (awaiting publication)",
+              "currentJournal": "Clinical Spine Surgery",
+              "currentManuscriptNumber": null,
+              "actionFlag": false,
+              "actionLabel": null,
+              "deadline": null,
+              "deadlineSource": null,
+              "needsActionReason": null,
+              "doi": null,
+              "publicationLink": null,
+              "updatedAt": "2026-11-29T22:01:30.000Z",
+              "bucketPin": "in_review"
+            }
           },
           "needsReview": false
         }
@@ -14043,7 +14075,23 @@
                 "manual": true,
                 "markedAt": "2026-12-06T05:33:32.277Z",
                 "subject": "Marked on the dashboard: Accepted",
-                "from": "You (dashboard)"
+                "from": "You (dashboard)",
+                "action": "accepted",
+                "before": {
+                  "bucket": "in_review",
+                  "currentStatus": "Accepted (awaiting publication)",
+                  "currentJournal": "JBJS Open Access",
+                  "currentManuscriptNumber": "JBJSOA-D-26-00213R2",
+                  "actionFlag": false,
+                  "actionLabel": null,
+                  "deadline": null,
+                  "deadlineSource": null,
+                  "needsActionReason": null,
+                  "doi": null,
+                  "publicationLink": null,
+                  "updatedAt": "2026-10-03T13:11:22.000Z",
+                  "bucketPin": "in_review"
+                }
               }
             }
           ]
@@ -14270,7 +14318,23 @@
             "manual": true,
             "markedAt": "2026-12-06T05:33:32.277Z",
             "subject": "Marked on the dashboard: Accepted",
-            "from": "You (dashboard)"
+            "from": "You (dashboard)",
+            "action": "accepted",
+            "before": {
+              "bucket": "in_review",
+              "currentStatus": "Accepted (awaiting publication)",
+              "currentJournal": "JBJS Open Access",
+              "currentManuscriptNumber": "JBJSOA-D-26-00213R2",
+              "actionFlag": false,
+              "actionLabel": null,
+              "deadline": null,
+              "deadlineSource": null,
+              "needsActionReason": null,
+              "doi": null,
+              "publicationLink": null,
+              "updatedAt": "2026-10-03T13:11:22.000Z",
+              "bucketPin": "in_review"
+            }
           },
           "needsReview": false
         }
@@ -17435,7 +17499,22 @@
                 "manual": true,
                 "markedAt": "2026-12-06T05:30:37.171Z",
                 "subject": "Marked on the dashboard: Revision / amendment submitted",
-                "from": "You (dashboard)"
+                "from": "You (dashboard)",
+                "action": "resubmitted",
+                "before": {
+                  "bucket": "revisions_pending",
+                  "currentStatus": "Revision requested",
+                  "currentJournal": "Topics in Spinal Cord Injury Rehabilitation",
+                  "currentManuscriptNumber": "SCIJOURNAL-D-26-00087",
+                  "actionFlag": true,
+                  "actionLabel": "Revision 1 requested",
+                  "deadline": "2026-09-30T18:29:59.999Z",
+                  "deadlineSource": "stated",
+                  "needsActionReason": null,
+                  "doi": null,
+                  "publicationLink": "https://submission.springernature.com/submission/1a1825d4-1e4e-47b3-9bec-731b77d96e00",
+                  "updatedAt": "2026-09-02T16:04:03.000Z"
+                }
               }
             }
           ]
@@ -17659,7 +17738,22 @@
             "manual": true,
             "markedAt": "2026-12-06T05:30:37.171Z",
             "subject": "Marked on the dashboard: Revision / amendment submitted",
-            "from": "You (dashboard)"
+            "from": "You (dashboard)",
+            "action": "resubmitted",
+            "before": {
+              "bucket": "revisions_pending",
+              "currentStatus": "Revision requested",
+              "currentJournal": "Topics in Spinal Cord Injury Rehabilitation",
+              "currentManuscriptNumber": "SCIJOURNAL-D-26-00087",
+              "actionFlag": true,
+              "actionLabel": "Revision 1 requested",
+              "deadline": "2026-09-30T18:29:59.999Z",
+              "deadlineSource": "stated",
+              "needsActionReason": null,
+              "doi": null,
+              "publicationLink": "https://submission.springernature.com/submission/1a1825d4-1e4e-47b3-9bec-731b77d96e00",
+              "updatedAt": "2026-09-02T16:04:03.000Z"
+            }
           },
           "needsReview": false
         }

@@ -9,19 +9,22 @@
  * the moment the button was pressed.
  *
  * Inputs come from the environment: MANUSCRIPT_ID, ACTION, MARKED_AT, and
- * optionally JOURNAL, HAPPENED_ON, NOTE, DOI, LINK.
+ * optionally JOURNAL, HAPPENED_ON, NOTE, DOI, LINK. ACTION "undo" takes back
+ * the mark whose timeline id is ENTRY instead.
  */
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { applyManualUpdate } from "./lib/registry.mjs";
+import { applyManualUpdate, undoManualUpdate } from "./lib/registry.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = path.join(ROOT, "data", "manuscripts.json");
 const env = (k) => (process.env[k] || "").trim() || undefined;
 
 const db = JSON.parse(await readFile(FILE, "utf8"));
-const m = applyManualUpdate(db, {
+const m = env("ACTION") === "undo"
+  ? undoManualUpdate(db, { id: env("MANUSCRIPT_ID"), entry: env("ENTRY") })
+  : applyManualUpdate(db, {
   id: env("MANUSCRIPT_ID"),
   action: env("ACTION"),
   journal: env("JOURNAL"),

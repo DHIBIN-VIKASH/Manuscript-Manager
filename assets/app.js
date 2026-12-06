@@ -773,7 +773,11 @@ function sourceMailHtml(e) {
   const src = e.source || {};
   // Marked on the dashboard: there is no email, only the moment it was said.
   if (src.manual) {
-    return `<div class="tl-manual">Marked by you on the dashboard · ${esc(fmtStamp(src.markedAt))}</div>`;
+    return `<div class="tl-manual">
+        <span>Marked by you on the dashboard · ${esc(fmtStamp(src.markedAt))}</span>
+        ${src.messageId ? `<button type="button" class="tl-undo" data-undo="${esc(src.messageId)}"
+           title="Take this back: the card returns to where it was before">Undo</button>` : ""}
+      </div>`;
   }
   if (!MAIL_EVENTS.has(e.eventType)) return "";
   const id = src.messageId || src.threadId;
@@ -1139,6 +1143,8 @@ function renderDrawer() {
       marking = { action: null, dirty: false };
       renderDrawer();
     });
+    $$(".tl-undo", $("#drawer-body")).forEach((btn) =>
+      btn.addEventListener("click", () => void submitUndo(m, btn.dataset.undo, btn)));
   }
 }
 
@@ -1282,7 +1288,7 @@ async function submitMark(m) {
   save.textContent = "Recording…";
   try {
     const { runUrl } = await dispatchManualUpdate(inputs);
-    applyMarkLocally(m, spec, inputs);
+    await applyMarkLocally(m, spec, inputs);
     marking = null;
     renderCounts();
     render();
@@ -1305,8 +1311,79 @@ async function submitMark(m) {
   }
 }
 
+/*
+ * The tracker's own rules, run in the browser so the card on screen changes
+ * the way the saved one will. Loaded on demand and allowed to fail: if the
+ * file cannot be had, the dashboard falls back to a simpler local guess rather
+ * than failing to start.
+ */
+let registryModule;
+const registry = () => (registryModule ||= import("../scripts/lib/registry.mjs").catch(() => null));
+
+/** Swap in a card changed locally, on this page and in the full list. */
+function replaceCard(next) {
+  const i = state.manuscripts.findIndex((x) => x.id === next.id);
+  if (i >= 0) state.manuscripts[i] = next;
+  const j = state.all.findIndex((x) => x.id === next.id);
+  if (j >= 0) state.all[j] = next;
+}
+
+async function submitUndo(m, entry, btn) {
+  const mark = (m.timeline || []).find((t) => t.source?.messageId === entry);
+  if (!mark) return;
+  if (!confirm(`Undo "${(mark.label || "").replace(/ · marked by you$/, "")}" at ${mark.journal}, marked ${fmtStamp(mark.source.markedAt)}?\n\n` +
+    "The entry leaves the timeline and the card goes back to where it was before.")) return;
+  btn.disabled = true;
+  btn.textContent = "Undoing…";
+  try {
+    const { runUrl } = await dispatchManualUpdate({
+      manuscript_id: m.id, action: "undo", marked_at: new Date().toISOString(), entry,
+    });
+    const lib = await registry();
+    if (lib?.undoManualUpdate) {
+      const copy = structuredClone(m);
+      lib.undoManualUpdate({ manuscripts: [copy] }, { id: m.id, entry });
+      replaceCard(copy);
+    } else {
+      m.timeline = m.timeline.filter((t) => t !== mark);
+      const before = mark.source.before;
+      if (before) for (const [k, v] of Object.entries(before)) if (k !== "bucketPin") m[k] = v;
+    }
+    renderCounts();
+    render();
+    renderDrawer();
+    const done = document.createElement("div");
+    done.className = "mark-done";
+    done.innerHTML = "Undone. Saved to the tracker in a minute or two" +
+      (runUrl ? ` — <a href="${esc(runUrl)}" target="_blank" rel="noopener">watch it</a>.` : ".");
+    $("#drawer-body").prepend(done);
+  } catch (err) {
+    btn.disabled = false;
+    btn.textContent = "Undo";
+    if (err.code === "auth") {
+      if (await askForToken({ forceToken: true })) void submitUndo(m, entry, btn);
+      return;
+    }
+    alert(err.message || "This could not be undone.");
+    console.error(err);
+  }
+}
+
 /** What the run will do, shown now rather than after the commit is served. */
-function applyMarkLocally(m, spec, inputs) {
+async function applyMarkLocally(m, spec, inputs) {
+  const lib = await registry();
+  if (lib?.applyManualUpdate) {
+    try {
+      const copy = structuredClone(m);
+      lib.applyManualUpdate({ manuscripts: [copy] }, {
+        id: m.id, action: inputs.action, journal: inputs.journal, at: inputs.marked_at,
+        happenedOn: inputs.happened_on || undefined, note: inputs.note || undefined,
+        doi: inputs.doi || undefined, publicationLink: inputs.link || undefined,
+      });
+      replaceCard(copy);
+      return;
+    } catch (err) { console.error(err); }
+  }
   const at = inputs.happened_on || inputs.marked_at;
   m.timeline = [...(m.timeline || []), {
     timestamp: at,

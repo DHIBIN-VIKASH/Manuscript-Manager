@@ -634,87 +634,7 @@ export function applyEvent(registry, event) {
   const newest = manuscript.timeline[manuscript.timeline.length - 1];
   const isNewest = new Date(now).getTime() >= new Date(newest.timestamp).getTime();
 
-  if (isNewest) {
-    const derived = bucketForEvent(event.eventType);
-    // A section chosen by hand outranks the one inferred from the email. The
-    // event still joins the timeline; it just does not get to move the card.
-    if (derived && !isPinned(manuscript, "bucket")) {
-      /*
-       * A rejection closes one submission, not the paper.
-       *
-       * A paper rejected by Archives of Orthopaedic and Trauma Surgery on 5
-       * September had already gone to JBJS Open Access on the 3rd -- and the
-       * rejection, being the newest event, moved the card to "needs action"
-       * as though a new home had to be found. It did not: the paper was with a
-       * journal the whole time, and the board said otherwise.
-       *
-       * So a rejection or a transfer only asks for action when nothing else is
-       * live. Anything else -- an amendment, a revision -- is work the author
-       * owes on a submission that is still open, and still belongs in front of
-       * them.
-       */
-      const closesOne = event.eventType === "rejected" || event.eventType === "transferred";
-      const stillSomewhere = (manuscript.submissions || []).some(
-        (sub) => sub.outcome === "active" && sub.journal.trim().toLowerCase() !== (event.journal || "").trim().toLowerCase()
-      );
-      if (closesOne && stillSomewhere) {
-        manuscript.bucket = "in_review";
-        manuscript.needsActionReason = null;
-      } else {
-        manuscript.bucket = derived.bucket;
-        manuscript.needsActionReason = derived.needsActionReason;
-      }
-    }
-    // What the person actually has to do something about. Amendments belong
-    // here as much as revisions do -- more, in fact, since they run on a clock
-    // of five to fourteen days and a missed one withdraws the submission. They
-    // were previously left unflagged, which is why some sat unnoticed.
-    const ACTION_NEEDED = { revision_requested: true, sent_back: true };
-    manuscript.actionFlag = Boolean(ACTION_NEEDED[event.eventType]);
-    manuscript.actionLabel =
-      event.eventType === "revision_requested"
-        ? `Revision ${event.revisionRound || ""} requested`.trim()
-        : event.eventType === "sent_back"
-        ? "Amendments requested"
-        : null;
-
-    // The deadline follows the event that set it, and is cleared by any event
-    // that ends the obligation -- the author has resubmitted, or the journal
-    // has moved on. Leaving a stale date behind would go on raising alarms
-    // about work that is already done.
-    // Held flat -- an ISO date and, separately, where it came from -- so that
-    // correcting one by hand is an ordinary text edit like any other field.
-    // A hand-set date is pinned, and a pinned date outranks anything an email
-    // says, so provenance is left alone as well.
-    if (!isPinned(manuscript, "deadline")) {
-      const set = ACTION_NEEDED[event.eventType] ? event.deadline : null;
-      manuscript.deadline = set ? set.due : null;
-      manuscript.deadlineSource = set ? set.source : null;
-    }
-
-    // "other" means the classifier could not place the email. bucketForEvent
-    // already refuses to move the bucket for it; current status follows the
-    // same principle, or a real "Rejected" gets overwritten with "Update".
-    if (submission && event.eventType !== "other") {
-      /*
-       * A publisher is not where the paper is.
-       *
-       * Springer signs its own mail, so the classifier reads "Springer Nature"
-       * and the card then claims to be at a company rather than a journal.
-       * Better to keep the last real journal and say the name is wrong than to
-       * overwrite a true answer with a useless one.
-       */
-      if (!isPinned(manuscript, "currentJournal") && !isPublisherName(submission.journal)) {
-        manuscript.currentJournal = submission.journal;
-      }
-      if (!isPinned(manuscript, "currentManuscriptNumber")) {
-        manuscript.currentManuscriptNumber = submission.manuscriptNumber;
-      }
-      if (!isPinned(manuscript, "currentStatus")) {
-        manuscript.currentStatus = STATUS_LABELS[event.eventType] || event.eventType;
-      }
-    }
-  }
+  if (isNewest) settleCurrent(manuscript, event, submission);
 
   // A DOI or article link is a fact about the manuscript, not a status, so it
   // is worth keeping whenever it turns up.
@@ -726,6 +646,96 @@ export function applyEvent(registry, event) {
 
   foldPublisherSubmissions(manuscript);
   return manuscript;
+}
+
+/**
+ * Where a card stands today, from the event that speaks for the present.
+ *
+ * `event` needs eventType, journal, revisionRound and deadline -- a timeline
+ * entry has all four -- and `submission` is the one it belongs to. Shared by
+ * applyEvent and by undoManualUpdate, which has to put a card back as its
+ * newest remaining event says.
+ */
+export function settleCurrent(manuscript, event, submission) {
+  const derived = bucketForEvent(event.eventType);
+  // A section chosen by hand outranks the one inferred from the email. The
+  // event still joins the timeline; it just does not get to move the card.
+  if (derived && !isPinned(manuscript, "bucket")) {
+    /*
+     * A rejection closes one submission, not the paper.
+     *
+     * A paper rejected by Archives of Orthopaedic and Trauma Surgery on 5
+     * September had already gone to JBJS Open Access on the 3rd -- and the
+     * rejection, being the newest event, moved the card to "needs action"
+     * as though a new home had to be found. It did not: the paper was with a
+     * journal the whole time, and the board said otherwise.
+     *
+     * So a rejection or a transfer only asks for action when nothing else is
+     * live. Anything else -- an amendment, a revision -- is work the author
+     * owes on a submission that is still open, and still belongs in front of
+     * them.
+     */
+    const closesOne = event.eventType === "rejected" || event.eventType === "transferred";
+    const stillSomewhere = (manuscript.submissions || []).some(
+      (sub) => sub.outcome === "active" && sub.journal.trim().toLowerCase() !== (event.journal || "").trim().toLowerCase()
+    );
+    if (closesOne && stillSomewhere) {
+      manuscript.bucket = "in_review";
+      manuscript.needsActionReason = null;
+    } else {
+      manuscript.bucket = derived.bucket;
+      manuscript.needsActionReason = derived.needsActionReason;
+    }
+  }
+  // What the person actually has to do something about. Amendments belong
+  // here as much as revisions do -- more, in fact, since they run on a clock
+  // of five to fourteen days and a missed one withdraws the submission. They
+  // were previously left unflagged, which is why some sat unnoticed.
+  const ACTION_NEEDED = { revision_requested: true, sent_back: true };
+  manuscript.actionFlag = Boolean(ACTION_NEEDED[event.eventType]);
+  manuscript.actionLabel =
+    event.eventType === "revision_requested"
+      ? `Revision ${event.revisionRound || ""} requested`.trim()
+      : event.eventType === "sent_back"
+      ? "Amendments requested"
+      : null;
+
+  // The deadline follows the event that set it, and is cleared by any event
+  // that ends the obligation -- the author has resubmitted, or the journal
+  // has moved on. Leaving a stale date behind would go on raising alarms
+  // about work that is already done.
+  // Held flat -- an ISO date and, separately, where it came from -- so that
+  // correcting one by hand is an ordinary text edit like any other field.
+  // A hand-set date is pinned, and a pinned date outranks anything an email
+  // says, so provenance is left alone as well.
+  if (!isPinned(manuscript, "deadline")) {
+    const set = ACTION_NEEDED[event.eventType] ? event.deadline : null;
+    manuscript.deadline = set ? set.due : null;
+    manuscript.deadlineSource = set ? set.source : null;
+  }
+
+  // "other" means the classifier could not place the email. bucketForEvent
+  // already refuses to move the bucket for it; current status follows the
+  // same principle, or a real "Rejected" gets overwritten with "Update".
+  if (submission && event.eventType !== "other") {
+    /*
+     * A publisher is not where the paper is.
+     *
+     * Springer signs its own mail, so the classifier reads "Springer Nature"
+     * and the card then claims to be at a company rather than a journal.
+     * Better to keep the last real journal and say the name is wrong than to
+     * overwrite a true answer with a useless one.
+     */
+    if (!isPinned(manuscript, "currentJournal") && !isPublisherName(submission.journal)) {
+      manuscript.currentJournal = submission.journal;
+    }
+    if (!isPinned(manuscript, "currentManuscriptNumber")) {
+      manuscript.currentManuscriptNumber = submission.manuscriptNumber;
+    }
+    if (!isPinned(manuscript, "currentStatus")) {
+      manuscript.currentStatus = STATUS_LABELS[event.eventType] || event.eventType;
+    }
+  }
 }
 
 /**
@@ -810,6 +820,11 @@ export function applyManualUpdate(registry, { id, action, journal, at, happenedO
   const target = (journal || manuscript.currentJournal || "").replace(/\s*\(journal not named yet\)$/, "").trim();
   if (!target) throw new Error("Say which journal this happened at.");
 
+  // What the card said before, so an undo can put it back exactly.
+  const before = {};
+  for (const f of UNDO_FIELDS) before[f] = manuscript[f] ?? null;
+  if (isPinned(manuscript, "bucket")) before.bucketPin = manuscript.overrides.bucket;
+
   // The person's newest word on where the paper is outranks an older hand
   // placement: a card pinned to "Needs action" must be able to leave it.
   if (manuscript.overrides) delete manuscript.overrides.bucket;
@@ -831,7 +846,7 @@ export function applyManualUpdate(registry, { id, action, journal, at, happenedO
     doi: doi || null,
     publicationLink: publicationLink || null,
     needsReview: false,
-    source: { messageId, manual: true, markedAt: clicked, subject: `Marked on the dashboard: ${spec.label}`, from: "You (dashboard)" },
+    source: { messageId, manual: true, markedAt: clicked, action, before, subject: `Marked on the dashboard: ${spec.label}`, from: "You (dashboard)" },
   });
   const entry = manuscript.timeline.find((t) => t.source?.messageId === messageId);
   if (entry) entry.label = `${STATUS_LABELS[spec.eventType] || spec.label} · marked by you`;
@@ -846,6 +861,75 @@ export function applyManualUpdate(registry, { id, action, journal, at, happenedO
     }
     manuscript.timeline.sort((x, y) => new Date(x.timestamp) - new Date(y.timestamp));
   }
+  foldPublisherSubmissions(manuscript);
+  return manuscript;
+}
+
+/** The fields a manual update can change, restored as they were by an undo. */
+const UNDO_FIELDS = [
+  "bucket", "currentStatus", "currentJournal", "currentManuscriptNumber", "actionFlag", "actionLabel",
+  "deadline", "deadlineSource", "needsActionReason", "doi", "publicationLink", "updatedAt",
+];
+
+/**
+ * Takes back an update marked on the dashboard.
+ *
+ * The entry leaves the timeline and its submission; a submission that only
+ * that entry had opened goes with it. Then the card is put back:
+ *
+ *   - exactly as it was before the mark, when nothing newer has arrived since
+ *     (the usual case: a wrong button, caught straight away);
+ *   - otherwise as its newest remaining event says, the way the sync would
+ *     have left it had the mark never been made.
+ *
+ * Only dashboard marks can be undone: an email is evidence, and taking one
+ * away is a delete, not an undo.
+ */
+export function undoManualUpdate(registry, { id, entry }) {
+  const manuscript = registry.manuscripts.find((m) => m.id === id);
+  if (!manuscript) throw new Error(`No manuscript with id "${id}".`);
+  const mark = (manuscript.timeline || []).find((t) => t.source?.messageId === entry);
+  if (!mark) throw new Error("That update is not on this card (already undone?).");
+  if (!mark.source.manual) throw new Error("Only updates marked on the dashboard can be undone.");
+
+  manuscript.timeline = manuscript.timeline.filter((t) => t !== mark);
+  manuscript.submissions = (manuscript.submissions || []).filter((sub) => {
+    const had = (sub.statusHistory || []).some((h) => h.source?.messageId === entry);
+    if (!had) return true;
+    sub.statusHistory = sub.statusHistory.filter((h) => h.source?.messageId !== entry);
+    if (!sub.statusHistory.length) return false;
+    settleSubmission(sub);
+    if (mark.source.action === "published" && sub.doi && sub.doi === manuscript.doi && !sub.statusHistory.some((h) => h.eventType === "published")) sub.doi = null;
+    return true;
+  });
+
+  const markedAt = new Date(mark.source.markedAt || mark.timestamp).getTime();
+  const newer = manuscript.timeline.some((t) => new Date(t.timestamp).getTime() > markedAt);
+  const before = mark.source.before;
+  if (before && !newer) {
+    for (const f of UNDO_FIELDS) if (f in before) manuscript[f] = before[f];
+    if ("bucketPin" in before) {
+      manuscript.overrides ||= {};
+      manuscript.overrides.bucket = before.bucketPin;
+    }
+  } else {
+    const newest = manuscript.timeline[manuscript.timeline.length - 1];
+    if (newest) {
+      const id2 = newest.source?.messageId;
+      const sub =
+        (manuscript.submissions || []).find((s) => (s.statusHistory || []).some((h) => id2 && h.source?.messageId === id2)) ||
+        [...(manuscript.submissions || [])].reverse().find((s) => s.journal.trim().toLowerCase() === (newest.journal || "").trim().toLowerCase()) ||
+        null;
+      settleCurrent(manuscript, newest, sub);
+      manuscript.updatedAt = newest.timestamp;
+    }
+    // A DOI only this mark supplied leaves with it.
+    if (mark.source.action === "published" && !isPinned(manuscript, "doi") &&
+        !(manuscript.submissions || []).some((s) => s.doi && s.doi === manuscript.doi)) {
+      manuscript.doi = null;
+    }
+  }
+  manuscript.undone = [...(manuscript.undone || []), { label: mark.label, journal: mark.journal, markedAt: mark.source.markedAt, undoneAt: new Date().toISOString() }];
   foldPublisherSubmissions(manuscript);
   return manuscript;
 }
