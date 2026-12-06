@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:11:19.493Z",
+  "generatedAt": "2026-12-06T17:16:11.091Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -5196,6 +5196,75 @@
         }
       ],
       "kind": "paper"
+    },
+    {
+      "id": "do-bibliometric-growth-curves-forecast-research-and-patenting-activity",
+      "title": "Do bibliometric growth curves forecast research and patenting activity in medical technology? A non-overlapping rolling-origin evaluation of 22 spine- technology series against a naive benchmark",
+      "titleNormalized": "do bibliometric growth curves forecast research and patenting activity in medical technology a non overlapping rolling origin evaluation of 22 spine technology series against a naive benchmark",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Can bibliometric growth curves forecast the uptake of medical technologies? Rolling-origin backtesting of 22 spine-technology series against a naive benchmark\" (0.84). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-06T14:11:00.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-06T14:11:00.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted to Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24bb19d4c77143",
+                "messageId": "1a24bb19d4c77143",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-06T14:11:00.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted to Springer Nature.",
+          "source": {
+            "threadId": "1a24bb19d4c77143",
+            "messageId": "1a24bb19d4c77143",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-06T14:11:00.000Z",
+      "updatedAt": "2026-12-06T14:11:00.000Z"
     },
     {
       "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
