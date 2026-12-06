@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:09:56.324Z",
+  "generatedAt": "2026-12-06T05:15:43.213Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -12816,7 +12816,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Sports Medicine-Open",
+      "currentJournal": "Sports Medicine - Open",
       "currentManuscriptNumber": "rs-11971011",
       "currentStatus": "Submitted",
       "deadline": null,
@@ -12861,18 +12861,7 @@
                 "subject": "Confirmation of your submission to Sports Medicine - Open - SMOA-D-26-01470",
                 "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
               }
-            }
-          ]
-        },
-        {
-          "journal": "Sports Medicine-Open",
-          "manuscriptNumber": "rs-11971011",
-          "submittedDate": "2026-12-03T11:08:26.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
+            },
             {
               "timestamp": "2026-12-03T11:08:26.000Z",
               "eventType": "new_submission",
@@ -12926,7 +12915,7 @@
         },
         {
           "timestamp": "2026-12-03T11:08:26.000Z",
-          "journal": "Sports Medicine-Open",
+          "journal": "Sports Medicine - Open",
           "eventType": "new_submission",
           "manuscriptNumber": "rs-11971011",
           "label": "Submitted",
@@ -13386,11 +13375,11 @@
       ],
       "submissions": [
         {
-          "journal": "The Journal of Orthopaedic Trauma",
+          "journal": "Journal of Orthopaedic Trauma",
           "manuscriptNumber": "JOT-26-1058",
           "submittedDate": "2026-11-16T18:00:37.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -13408,30 +13397,6 @@
               }
             },
             {
-              "timestamp": "2026-11-16T18:00:37.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "The Journal of Orthopaedic Trauma assigned manuscript number JOT-26-1058 to the author's submission.",
-              "manuscriptNumber": "JOT-26-1058",
-              "source": {
-                "threadId": "1a1e584c9bb4a101",
-                "messageId": "1a1e584c9bb4a101",
-                "subject": "A Manuscript Number Has Been Assigned",
-                "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
-              }
-            }
-          ]
-        },
-        {
-          "journal": "Journal of Orthopaedic Trauma",
-          "manuscriptNumber": "JOT-26-1058",
-          "submittedDate": "2026-11-30T21:00:32.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
               "timestamp": "2026-11-13T08:32:41.000Z",
               "eventType": "new_submission",
               "revisionRound": null,
@@ -13441,6 +13406,19 @@
                 "threadId": "1a1d5354cac98069",
                 "messageId": "1a1d5354cac98069",
                 "subject": "Verify your authorship and copyright for a submission to JOT",
+                "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-16T18:00:37.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The Journal of Orthopaedic Trauma assigned manuscript number JOT-26-1058 to the author's submission.",
+              "manuscriptNumber": "JOT-26-1058",
+              "source": {
+                "threadId": "1a1e584c9bb4a101",
+                "messageId": "1a1e584c9bb4a101",
+                "subject": "A Manuscript Number Has Been Assigned",
                 "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
               }
             },
@@ -13463,7 +13441,7 @@
       "timeline": [
         {
           "timestamp": "2026-11-13T08:32:40.000Z",
-          "journal": "The Journal of Orthopaedic Trauma",
+          "journal": "Journal of Orthopaedic Trauma",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -13497,7 +13475,7 @@
         },
         {
           "timestamp": "2026-11-16T18:00:37.000Z",
-          "journal": "The Journal of Orthopaedic Trauma",
+          "journal": "Journal of Orthopaedic Trauma",
           "eventType": "new_submission",
           "manuscriptNumber": "JOT-26-1058",
           "label": "Submitted",
@@ -13618,152 +13596,6 @@
       ],
       "createdAt": "2026-11-13T08:13:35.000Z",
       "updatedAt": "2026-11-13T08:13:35.000Z",
-      "overrides": {
-        "kind": "letter"
-      },
-      "edits": [
-        {
-          "at": "2026-12-06T04:41:38.933Z",
-          "by": "letters-sort",
-          "changes": [
-            {
-              "field": "kind",
-              "from": null,
-              "to": "letter"
-            }
-          ]
-        }
-      ],
-      "kind": "letter",
-      "editedAt": "2026-12-06T04:41:38.933Z"
-    },
-    {
-      "id": "low-dose-olanzapine-for-postoperative-nausea-a-comparator-below-guidel",
-      "title": "Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al.",
-      "titleNormalized": "low dose olanzapine for postoperative nausea a comparator below guideline prophylaxis and an endpoint altered by rescue treatment comment on prueksaritanond et al",
-      "bucket": "revisions_pending",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
-      "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Revision requested",
-      "deadline": null,
-      "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
-      "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
-      ],
-      "submissions": [
-        {
-          "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-25T12:32:17.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-24T13:04:58.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature confirmed the successful submission of the manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a20d6662dd030ef",
-                "messageId": "1a20da8dbaaeaf97",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            },
-            {
-              "timestamp": "2026-11-25T12:32:17.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "A manuscript has been successfully submitted.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a20d6662dd030ef",
-                "messageId": "1a212b149884c466",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            },
-            {
-              "timestamp": "2026-11-26T15:01:10.000Z",
-              "eventType": "revision_requested",
-              "revisionRound": null,
-              "note": "The corresponding author was asked to revise the manuscript on which the recipient is a co-author.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a2185ff2fcd669d",
-                "messageId": "1a2185ff2fcd669d",
-                "subject": "Patient Safety in Surgery: Decision on \"Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al\"",
-                "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        }
-      ],
-      "timeline": [
-        {
-          "timestamp": "2026-11-24T13:04:58.000Z",
-          "journal": "Patient Safety in Surgery",
-          "eventType": "new_submission",
-          "manuscriptNumber": null,
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "Springer Nature confirmed the successful submission of the manuscript.",
-          "source": {
-            "threadId": "1a20d6662dd030ef",
-            "messageId": "1a20da8dbaaeaf97",
-            "subject": "Track the status of your manuscript",
-            "from": "Springer Nature <do-not-reply@springernature.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-11-25T12:32:17.000Z",
-          "journal": "Patient Safety in Surgery",
-          "eventType": "new_submission",
-          "manuscriptNumber": null,
-          "label": "Submitted",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "A manuscript has been successfully submitted.",
-          "source": {
-            "threadId": "1a20d6662dd030ef",
-            "messageId": "1a212b149884c466",
-            "subject": "Track the status of your manuscript",
-            "from": "Springer Nature <do-not-reply@springernature.com>"
-          },
-          "needsReview": false
-        },
-        {
-          "timestamp": "2026-11-26T15:01:10.000Z",
-          "journal": "Patient Safety in Surgery",
-          "eventType": "revision_requested",
-          "manuscriptNumber": null,
-          "label": "Revision requested",
-          "revisionRound": null,
-          "deadline": null,
-          "note": "The corresponding author was asked to revise the manuscript on which the recipient is a co-author.",
-          "source": {
-            "threadId": "1a2185ff2fcd669d",
-            "messageId": "1a2185ff2fcd669d",
-            "subject": "Patient Safety in Surgery: Decision on \"Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al\"",
-            "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
-          },
-          "needsReview": false
-        }
-      ],
-      "createdAt": "2026-11-26T15:01:10.000Z",
-      "updatedAt": "2026-11-26T15:01:10.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -19105,12 +18937,51 @@
         {
           "journal": "Patient Safety in Surgery",
           "manuscriptNumber": null,
-          "submittedDate": "2026-11-27T12:11:44.000Z",
+          "submittedDate": "2026-11-25T12:32:17.000Z",
           "outcome": "active",
           "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-11-24T13:04:58.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the successful submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a20da8dbaaeaf97",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-25T12:32:17.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A manuscript has been successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a212b149884c466",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-26T15:01:10.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The corresponding author was asked to revise the manuscript on which the recipient is a co-author.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2185ff2fcd669d",
+                "messageId": "1a2185ff2fcd669d",
+                "subject": "Patient Safety in Surgery: Decision on \"Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al\"",
+                "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-11-27T12:11:44.000Z",
               "eventType": "new_submission",
@@ -19154,6 +19025,57 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-11-24T13:04:58.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed the successful submission of the manuscript.",
+          "source": {
+            "threadId": "1a20d6662dd030ef",
+            "messageId": "1a20da8dbaaeaf97",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-25T12:32:17.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A manuscript has been successfully submitted.",
+          "source": {
+            "threadId": "1a20d6662dd030ef",
+            "messageId": "1a212b149884c466",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-26T15:01:10.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The corresponding author was asked to revise the manuscript on which the recipient is a co-author.",
+          "source": {
+            "threadId": "1a2185ff2fcd669d",
+            "messageId": "1a2185ff2fcd669d",
+            "subject": "Patient Safety in Surgery: Decision on \"Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al\"",
+            "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-11-27T12:11:44.000Z",
           "journal": "Patient Safety in Surgery",
@@ -19206,7 +19128,7 @@
           "needsReview": false
         }
       ],
-      "createdAt": "2026-11-27T12:11:44.000Z",
+      "createdAt": "2026-11-26T15:01:10.000Z",
       "updatedAt": "2026-12-02T17:08:04.000Z",
       "overrides": {
         "kind": "letter"
@@ -19222,10 +19144,25 @@
               "to": "letter"
             }
           ]
+        },
+        {
+          "at": "2026-12-06T05:15:43.213Z",
+          "by": "Claude, at Dhibin's request (letters duplicate scan)",
+          "changes": [
+            {
+              "field": "merged",
+              "from": "low-dose-olanzapine-for-postoperative-nausea-a-comparator-below-guidel",
+              "to": "the-ongoing-controversy-around-low-dose-olanzapine-for-postoperative-n",
+              "events": 3
+            }
+          ]
         }
       ],
       "kind": "letter",
-      "editedAt": "2026-12-06T04:41:38.933Z"
+      "editedAt": "2026-12-06T04:41:38.933Z",
+      "titleAliases": [
+        "Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al."
+      ]
     },
     {
       "id": "three-biological-replicates-hundreds-of-cells-the-unit-of-analysis-in",
