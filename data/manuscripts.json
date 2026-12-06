@@ -423,7 +423,8 @@
       "editedAt": "2026-12-06T03:32:41.691Z",
       "titleAliases": [
         "A Locally Executed Agentic AI Framework for Deduplication, Screening, and Structured Data Extraction in Spine Surgery Systematic Reviews: A PRISMA‑trAIce Compliant Evaluation Running Title: Agentic AI in Systematic Reviews"
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "a-mechanism-based-approach-to-complex-proximal-radius-fractures-a-trea",
@@ -600,7 +601,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "a-patho-mechanical-classification-of-proximal-radius-fractures-predict",
@@ -762,7 +764,8 @@
         }
       ],
       "createdAt": "2026-08-31T19:45:31.000Z",
-      "updatedAt": "2026-09-10T16:44:35.000Z"
+      "updatedAt": "2026-09-10T16:44:35.000Z",
+      "kind": "paper"
     },
     {
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
@@ -905,7 +908,25 @@
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-04T13:54:52.000Z"
+      "updatedAt": "2026-12-04T13:54:52.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "aaos-lumbar-obesity-abstract",
@@ -973,7 +994,8 @@
         }
       ],
       "createdAt": "2026-06-28T21:52:14.000Z",
-      "updatedAt": "2026-06-28T21:52:14.000Z"
+      "updatedAt": "2026-06-28T21:52:14.000Z",
+      "kind": "paper"
     },
     {
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb",
@@ -1041,7 +1063,8 @@
         }
       ],
       "createdAt": "2026-11-27T14:49:32.000Z",
-      "updatedAt": "2026-11-27T14:49:32.000Z"
+      "updatedAt": "2026-11-27T14:49:32.000Z",
+      "kind": "paper"
     },
     {
       "id": "aggressive-lesions-of-the-c2-vertebra-a-systematic-review-of-tumour-bi",
@@ -1232,7 +1255,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "air-normalised-vertebral-bone-quality-c-vbqair-score-a-reproducible-qu",
@@ -1584,7 +1608,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "are-current-management-strategies-adequate-for-metastatic-sarcoma-of-t",
@@ -1652,7 +1677,8 @@
         }
       ],
       "createdAt": "2026-04-18T04:41:42.000Z",
-      "updatedAt": "2026-04-18T04:41:42.000Z"
+      "updatedAt": "2026-04-18T04:41:42.000Z",
+      "kind": "paper"
     },
     {
       "id": "are-health-inequalities-between-india-s-states-narrowing-a-robustness-",
@@ -1814,7 +1840,8 @@
         }
       ],
       "createdAt": "2026-07-31T20:17:33.000Z",
-      "updatedAt": "2026-08-09T21:10:41.000Z"
+      "updatedAt": "2026-08-09T21:10:41.000Z",
+      "kind": "paper"
     },
     {
       "id": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi",
@@ -1957,7 +1984,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "beyond-body-mass-index-obesity-and-adult-spinal-deformity-surgery-sepa",
@@ -2089,7 +2117,8 @@
         }
       ],
       "createdAt": "2026-07-31T02:11:22.000Z",
-      "updatedAt": "2026-08-30T18:33:32.000Z"
+      "updatedAt": "2026-08-30T18:33:32.000Z",
+      "kind": "paper"
     },
     {
       "id": "bridging-recovery-and-reintegration-predictors-of-return-to-work-follo",
@@ -2273,7 +2302,8 @@
         }
       ],
       "createdAt": "2025-10-19T20:09:27.000Z",
-      "updatedAt": "2026-05-11T06:50:50.000Z"
+      "updatedAt": "2026-05-11T06:50:50.000Z",
+      "kind": "paper"
     },
     {
       "id": "can-atlantoaxial-stability-be-restored-without-fusion-outcomes-of-temp",
@@ -2483,7 +2513,8 @@
         }
       ],
       "createdAt": "2026-02-19T14:49:18.000Z",
-      "updatedAt": "2026-11-30T00:40:45.000Z"
+      "updatedAt": "2026-11-30T00:40:45.000Z",
+      "kind": "paper"
     },
     {
       "id": "can-bibliometric-growth-curves-forecast-the-uptake-of-medical-technolo",
@@ -2626,7 +2657,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "can-glucagon-like-peptide-1-receptor-agonists-affect-outcomes-after-sp",
@@ -2926,7 +2958,8 @@
         }
       ],
       "createdAt": "2026-01-28T04:10:50.000Z",
-      "updatedAt": "2026-07-18T19:01:09.000Z"
+      "updatedAt": "2026-07-18T19:01:09.000Z",
+      "kind": "paper"
     },
     {
       "id": "cell-cycle-re-entry-and-senescence-in-degenerating-knee-and-interverte",
@@ -3035,7 +3068,8 @@
         }
       ],
       "createdAt": "2026-11-28T16:01:10.000Z",
-      "updatedAt": "2026-11-28T16:01:10.000Z"
+      "updatedAt": "2026-11-28T16:01:10.000Z",
+      "kind": "paper"
     },
     {
       "id": "chondral-or-osteochondral-defect-depth-animal-maturity-and-comparators",
@@ -3103,7 +3137,25 @@
         }
       ],
       "createdAt": "2026-11-24T14:36:47.000Z",
-      "updatedAt": "2026-11-24T14:36:47.000Z"
+      "updatedAt": "2026-11-24T14:36:47.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "clinical-and-radiographic-outcomes-of-c7-preserving-versus-conventiona",
@@ -3212,7 +3264,8 @@
         }
       ],
       "createdAt": "2026-09-21T09:09:13.000Z",
-      "updatedAt": "2026-09-21T09:09:13.000Z"
+      "updatedAt": "2026-09-21T09:09:13.000Z",
+      "kind": "paper"
     },
     {
       "id": "clustering-exposure-and-adherence-three-reasons-for-caution-in-dose-re",
@@ -3280,7 +3333,25 @@
         }
       ],
       "createdAt": "2026-11-26T12:10:32.000Z",
-      "updatedAt": "2026-11-26T12:10:32.000Z"
+      "updatedAt": "2026-11-26T12:10:32.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "comment-on-robotic-assisted-total-knee-arthroplasty-demonstrates-super",
@@ -3348,7 +3419,25 @@
         }
       ],
       "createdAt": "2026-11-23T13:38:54.000Z",
-      "updatedAt": "2026-11-23T13:38:54.000Z"
+      "updatedAt": "2026-11-23T13:38:54.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "comparative-clinical-reliability-of-large-language-models-in-patient-f",
@@ -3558,7 +3647,8 @@
       "editedAt": "2026-12-06T03:32:41.691Z",
       "titleAliases": [
         "Comparative Evaluation of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma Therapy for Knee Osteoarthritis Using the Composite Clinical Reliability Score"
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "comparative-ct-based-bone-density-of-traditional-pedicle-screw-traject-2",
@@ -3903,7 +3993,8 @@
       "editedAt": "2026-12-06T03:32:41.691Z",
       "titleAliases": [
         "Comparative CT-Based Bone Density of Traditional Pedicle Screw Trajectory, Cortical Bone Trajectory, and Modified Cortical Bone Trajectory — radiographic analysis of 3,500 simulated pedicle-screw trajectories in 1,750 lumbar vertebrae"
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "compartment-specific-joint-space-width-and-knee-osteoarthritis-outcome",
@@ -4001,7 +4092,25 @@
         }
       ],
       "createdAt": "2026-11-25T11:57:40.000Z",
-      "updatedAt": "2026-11-25T11:57:40.000Z"
+      "updatedAt": "2026-11-25T11:57:40.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "construct-design-and-the-prevention-of-rod-fracture-in-adult-spinal-de",
@@ -4069,7 +4178,8 @@
         }
       ],
       "createdAt": "2026-09-20T15:44:34.000Z",
-      "updatedAt": "2026-09-20T15:44:34.000Z"
+      "updatedAt": "2026-09-20T15:44:34.000Z",
+      "kind": "paper"
     },
     {
       "id": "convergence-and-divergence-in-osteoporosis-related-burden-across-the-s",
@@ -4137,7 +4247,8 @@
         }
       ],
       "createdAt": "2026-07-26T18:01:29.000Z",
-      "updatedAt": "2026-07-26T18:01:29.000Z"
+      "updatedAt": "2026-07-26T18:01:29.000Z",
+      "kind": "paper"
     },
     {
       "id": "cortical-breach-of-s2-alar-iliac-s2ai-screws-a-systematic-review-and",
@@ -4651,7 +4762,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "criterion-construct-and-known-groups-validation-with-multi-rater-relia",
@@ -4719,7 +4831,8 @@
         }
       ],
       "createdAt": "2026-11-07T07:19:46.000Z",
-      "updatedAt": "2026-11-07T07:19:46.000Z"
+      "updatedAt": "2026-11-07T07:19:46.000Z",
+      "kind": "paper"
     },
     {
       "id": "culture-serum-and-dosing-limit-claims-of-greater-potency-in-bioreactor",
@@ -4787,7 +4900,25 @@
         }
       ],
       "createdAt": "2026-12-01T09:26:32.000Z",
-      "updatedAt": "2026-12-01T09:26:32.000Z"
+      "updatedAt": "2026-12-01T09:26:32.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "diagnostic-accuracy-of-intraoperative-neurophysiological-monitoring-in",
@@ -4988,7 +5119,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
@@ -5116,7 +5248,8 @@
         }
       ],
       "createdAt": "2026-12-04T02:50:31.000Z",
-      "updatedAt": "2026-12-04T02:50:31.000Z"
+      "updatedAt": "2026-12-04T02:50:31.000Z",
+      "kind": "paper"
     },
     {
       "id": "does-it-matter-whether-c7-is-preserved-during-cervical-laminoplasty-a",
@@ -5314,7 +5447,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
@@ -5724,7 +5858,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "does-substance-use-shape-the-recovery-and-long-term-outcomes-after-spi",
@@ -5891,7 +6026,8 @@
         }
       ],
       "createdAt": "2025-12-03T11:53:40.000Z",
-      "updatedAt": "2026-06-23T06:42:24.000Z"
+      "updatedAt": "2026-06-23T06:42:24.000Z",
+      "kind": "paper"
     },
     {
       "id": "editorial-proximity-and-speed-of-acceptance-in-orthopaedic-and-spine-j",
@@ -6183,7 +6319,8 @@
         }
       ],
       "createdAt": "2026-11-30T15:37:14.000Z",
-      "updatedAt": "2026-11-30T15:37:14.000Z"
+      "updatedAt": "2026-11-30T15:37:14.000Z",
+      "kind": "paper"
     },
     {
       "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
@@ -6603,7 +6740,8 @@
       "titleAliases": [
         "Evaluating Large Language Models for Patient-Facing Total Knee Arthroplasty Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score",
         "How do Large Language Models perform for Patient-based Queries on Total Joint Arthroplasty for Knee Osteoarthritis"
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "extent-of-tumour-removal-vertebral-level-and-denosumab-use-in-giant-ce",
@@ -7070,7 +7208,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "failure-to-restore-native-roussouly-sagittal-alignment-and-risk-of-adj",
@@ -7241,7 +7380,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "fibular-intramedullary-nailing-versus-plate-fixation-for-ankle-fractur",
@@ -7309,7 +7449,8 @@
         }
       ],
       "createdAt": "2026-11-30T16:31:39.000Z",
-      "updatedAt": "2026-11-30T16:31:39.000Z"
+      "updatedAt": "2026-11-30T16:31:39.000Z",
+      "kind": "paper"
     },
     {
       "id": "hidden-clocks-a-census-of-manuscript-timeline-disclosure-in-5-188-medl",
@@ -7448,7 +7589,8 @@
         }
       ],
       "createdAt": "2026-10-27T13:06:25.000Z",
-      "updatedAt": "2026-10-27T13:06:25.000Z"
+      "updatedAt": "2026-10-27T13:06:25.000Z",
+      "kind": "paper"
     },
     {
       "id": "higher-risk-com",
@@ -7516,7 +7658,8 @@
         }
       ],
       "createdAt": "2026-11-30T00:42:43.000Z",
-      "updatedAt": "2026-11-30T00:42:43.000Z"
+      "updatedAt": "2026-11-30T00:42:43.000Z",
+      "kind": "paper"
     },
     {
       "id": "higher-risk-comparable-recovery-the-impact-of-obesity-on-outcomes-afte",
@@ -7584,7 +7727,8 @@
         }
       ],
       "createdAt": "2026-05-15T02:45:38.000Z",
-      "updatedAt": "2026-05-15T02:45:38.000Z"
+      "updatedAt": "2026-05-15T02:45:38.000Z",
+      "kind": "paper"
     },
     {
       "id": "how-common-is-dysphagia-after-anterior-cervical-spine-surgery-what-dri",
@@ -7931,7 +8075,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "how-does-pelvic-fixation-fail-in-adult-spinal-deformity-a-construct-st",
@@ -8040,7 +8185,8 @@
         }
       ],
       "createdAt": "2026-08-21T04:44:52.000Z",
-      "updatedAt": "2026-08-21T04:44:52.000Z"
+      "updatedAt": "2026-08-21T04:44:52.000Z",
+      "kind": "paper"
     },
     {
       "id": "how-often-does-pelvic-fixation-fail-after-adult-spinal-deformity-surge",
@@ -8149,7 +8295,8 @@
         }
       ],
       "createdAt": "2026-08-25T18:11:48.000Z",
-      "updatedAt": "2026-08-25T18:11:48.000Z"
+      "updatedAt": "2026-08-25T18:11:48.000Z",
+      "kind": "paper"
     },
     {
       "id": "identification-of-therapeutic-targets-and-gene-expression-profiling-to",
@@ -8382,7 +8529,8 @@
         }
       ],
       "createdAt": "2026-05-21T15:26:48.000Z",
-      "updatedAt": "2026-07-15T16:50:23.000Z"
+      "updatedAt": "2026-07-15T16:50:23.000Z",
+      "kind": "paper"
     },
     {
       "id": "incidence-and-recovery-of-sexual-dysfunction-in-cauda-equina-syndrome-",
@@ -8454,7 +8602,8 @@
         }
       ],
       "createdAt": "2026-04-21T23:35:43.000Z",
-      "updatedAt": "2026-04-21T23:35:43.000Z"
+      "updatedAt": "2026-04-21T23:35:43.000Z",
+      "kind": "paper"
     },
     {
       "id": "incidence-chronology-and-risk-factors-of-rod-fracture-following-adult-",
@@ -8634,7 +8783,8 @@
         }
       ],
       "createdAt": "2026-09-18T00:09:39.000Z",
-      "updatedAt": "2026-11-07T18:43:18.000Z"
+      "updatedAt": "2026-11-07T18:43:18.000Z",
+      "kind": "paper"
     },
     {
       "id": "industry-funding-and-outcome-reporting-in-single-level-cervical-disc-a",
@@ -8957,7 +9107,8 @@
         }
       ],
       "createdAt": "2026-08-15T05:31:48.000Z",
-      "updatedAt": "2026-12-05T05:38:43.000Z"
+      "updatedAt": "2026-12-05T05:38:43.000Z",
+      "kind": "paper"
     },
     {
       "id": "inequity-in-evidence-generation-for-spine-surgical-technologies-betwee",
@@ -9238,7 +9389,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "infrared-thermography-as-adjunctive-imaging-in-spine-surgery-evaluatin",
@@ -9397,7 +9549,8 @@
       "editedAt": "2026-12-06T03:32:41.691Z",
       "titleAliases": [
         "Infrared thermography as an adjunctive imaging tool in spine surgery: Can thermal asymmetry predict symptomatic level and postoperative recovery?"
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "instrumented-gait-analysis-in-degenerative-cervical-myelopathy-a-syste",
@@ -9525,7 +9678,8 @@
         }
       ],
       "createdAt": "2026-11-28T17:10:02.000Z",
-      "updatedAt": "2026-12-05T17:34:28.000Z"
+      "updatedAt": "2026-12-05T17:34:28.000Z",
+      "kind": "paper"
     },
     {
       "id": "intraoperative-neurophysiological-monitoring-and-new-neurological-defi",
@@ -9651,7 +9805,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "intraoperative-neurophysiological-monitoring-in-spine-surgery-an-evide",
@@ -9760,7 +9915,8 @@
         }
       ],
       "createdAt": "2026-11-08T19:21:57.000Z",
-      "updatedAt": "2026-11-08T19:21:57.000Z"
+      "updatedAt": "2026-11-08T19:21:57.000Z",
+      "kind": "paper"
     },
     {
       "id": "is-implant-removal-after-thoracolumbar-fracture-fixation-truly-necessa",
@@ -10013,7 +10169,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste",
@@ -11075,7 +11232,8 @@
         }
       ],
       "createdAt": "2026-08-31T14:48:39.000Z",
-      "updatedAt": "2026-11-19T16:31:36.000Z"
+      "updatedAt": "2026-11-19T16:31:36.000Z",
+      "kind": "paper"
     },
     {
       "id": "is-motion-preservation-with-three-level-hybrid-cervical-surgery-achiev",
@@ -11446,7 +11604,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "is-survival-in-primary-spinal-osteosarcoma-determined-by-surgical-marg",
@@ -11686,7 +11845,8 @@
         }
       ],
       "createdAt": "2026-03-09T11:38:57.000Z",
-      "updatedAt": "2026-07-23T11:01:32.000Z"
+      "updatedAt": "2026-07-23T11:01:32.000Z",
+      "kind": "paper"
     },
     {
       "id": "is-the-value-of-spine-surgery-in-patients-with-obesity-known-a-systema",
@@ -11950,7 +12110,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "is-three-level-hybrid-cervical-surgery-as-safe-as-three-level-acdf-a-s",
@@ -12383,7 +12544,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va-2",
@@ -12613,8 +12775,24 @@
               "events": 4
             }
           ]
+        },
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
         }
-      ]
+      ],
+      "overrides": {
+        "kind": "letter"
+      },
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "laminoplasty-versus-fusion-for-cervical-ossification-of-the-posterior-",
@@ -12682,7 +12860,8 @@
         }
       ],
       "createdAt": "2026-11-25T09:13:00.000Z",
-      "updatedAt": "2026-11-25T09:13:00.000Z"
+      "updatedAt": "2026-11-25T09:13:00.000Z",
+      "kind": "paper"
     },
     {
       "id": "late-statin-initiation-ldl-c-target-attainment-and-joint-replacement-r",
@@ -12780,7 +12959,25 @@
         }
       ],
       "createdAt": "2026-12-04T01:54:29.000Z",
-      "updatedAt": "2026-12-04T01:54:29.000Z"
+      "updatedAt": "2026-12-04T01:54:29.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "letter-to-the-editor-not-superior-is-not-the-same-as-no-difference-int",
@@ -12946,8 +13143,24 @@
               "events": 1
             }
           ]
+        },
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
         }
-      ]
+      ],
+      "overrides": {
+        "kind": "letter"
+      },
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "letter-to-the-editor-regarding-a-single-intra-articular-injection-of-a",
@@ -13053,7 +13266,25 @@
         }
       ],
       "createdAt": "2026-11-15T13:28:23.000Z",
-      "updatedAt": "2026-11-15T13:28:23.000Z"
+      "updatedAt": "2026-11-15T13:28:23.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "letter-to-the-editor-regarding-does-the-number-of-debridement-procedur",
@@ -13121,7 +13352,25 @@
         }
       ],
       "createdAt": "2026-11-13T11:33:31.000Z",
-      "updatedAt": "2026-11-13T11:33:31.000Z"
+      "updatedAt": "2026-11-13T11:33:31.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "letter-to-the-editor-regarding-early-spine-surgery-is-associated-with-",
@@ -13290,7 +13539,25 @@
         }
       ],
       "createdAt": "2026-11-27T11:57:37.000Z",
-      "updatedAt": "2026-11-27T11:57:37.000Z"
+      "updatedAt": "2026-11-27T11:57:37.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "letter-to-the-editor-regarding-is-the-use-of-porous-threaded-titanium-",
@@ -13459,7 +13726,25 @@
         }
       ],
       "createdAt": "2026-11-30T21:00:32.000Z",
-      "updatedAt": "2026-11-30T21:00:32.000Z"
+      "updatedAt": "2026-11-30T21:00:32.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "letter-to-the-editor-regarding-no-significant-differences-in-complicat",
@@ -13527,7 +13812,25 @@
         }
       ],
       "createdAt": "2026-11-13T08:13:35.000Z",
-      "updatedAt": "2026-11-13T08:13:35.000Z"
+      "updatedAt": "2026-11-13T08:13:35.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "low-dose-olanzapine-for-postoperative-nausea-a-comparator-below-guidel",
@@ -13666,7 +13969,25 @@
         }
       ],
       "createdAt": "2026-11-26T15:01:10.000Z",
-      "updatedAt": "2026-11-26T15:01:10.000Z"
+      "updatedAt": "2026-11-26T15:01:10.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "market-access-before-randomized-evidence-a-registered-life-cycle-analy",
@@ -13734,7 +14055,8 @@
         }
       ],
       "createdAt": "2026-11-21T09:19:33.000Z",
-      "updatedAt": "2026-11-21T09:19:33.000Z"
+      "updatedAt": "2026-11-21T09:19:33.000Z",
+      "kind": "paper"
     },
     {
       "id": "market-entry-before-randomised-evidence-time-from-us-regulatory-cleara",
@@ -13877,7 +14199,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "national-and-subnational-burden-of-low-back-pain-in-india-1990-2023-a-",
@@ -14291,7 +14614,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "obesity-and-outcomes-after-minimally-invasive-lumbar-spine-surgery-a-s",
@@ -14651,7 +14975,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "obstructive-sleep-apnea-and-spine-surgery-implications-for-spinal-path",
@@ -14882,7 +15207,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su-2",
@@ -15038,7 +15364,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "proximal-junctional-odontoid-fracture-after-cervical-fusion-a-distinct",
@@ -15323,7 +15650,8 @@
         }
       ],
       "createdAt": "2026-01-19T15:09:52.000Z",
-      "updatedAt": "2026-11-28T04:02:06.000Z"
+      "updatedAt": "2026-11-28T04:02:06.000Z",
+      "kind": "paper"
     },
     {
       "id": "reboa-and-mortality-in-traumatic-haemorrhagic-shock-confounding-overla",
@@ -15549,8 +15877,24 @@
               "events": 1
             }
           ]
+        },
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
         }
-      ]
+      ],
+      "overrides": {
+        "kind": "letter"
+      },
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o",
@@ -15618,7 +15962,8 @@
         }
       ],
       "createdAt": "2026-10-06T06:38:34.000Z",
-      "updatedAt": "2026-10-06T06:38:34.000Z"
+      "updatedAt": "2026-10-06T06:38:34.000Z",
+      "kind": "paper"
     },
     {
       "id": "regarding-primary-diagnosis-higher-preoperative-baseline-function-and-",
@@ -15686,7 +16031,25 @@
         }
       ],
       "createdAt": "2026-11-13T08:13:34.000Z",
-      "updatedAt": "2026-11-13T08:13:34.000Z"
+      "updatedAt": "2026-11-13T08:13:34.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid-2",
@@ -15846,7 +16209,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "response-to-the-letter-to-the-editor-on-role-of-prophylactic-negative-",
@@ -15974,7 +16338,25 @@
         }
       ],
       "createdAt": "2026-03-12T06:02:22.000Z",
-      "updatedAt": "2026-03-12T06:02:22.000Z"
+      "updatedAt": "2026-03-12T06:02:22.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "retracted-orthopaedic-clinical-studies-in-systematic-reviews-meta-anal",
@@ -16076,7 +16458,8 @@
         }
       ],
       "createdAt": "2026-12-03T14:14:05.000Z",
-      "updatedAt": "2026-12-03T14:14:05.000Z"
+      "updatedAt": "2026-12-03T14:14:05.000Z",
+      "kind": "paper"
     },
     {
       "id": "role-of-prophylactic-negative-pressure-wound-therapy-in-reducing-surgi",
@@ -16269,7 +16652,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "severe-heterotopic-ossification-abolishes-segmental-motion-after-cervi",
@@ -16554,7 +16938,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "should-spinal-ewing-s-sarcoma-be-managed-differently-from-extremity-di",
@@ -16948,7 +17333,8 @@
         }
       ],
       "createdAt": "2026-04-16T11:55:02.000Z",
-      "updatedAt": "2026-08-11T13:28:30.000Z"
+      "updatedAt": "2026-08-11T13:28:30.000Z",
+      "kind": "paper"
     },
     {
       "id": "single-tumours-a-unit-discrepancy-in-dose-scaling-and-a-threshold-that",
@@ -17121,7 +17507,25 @@
         }
       ],
       "createdAt": "2026-12-05T14:59:12.000Z",
-      "updatedAt": "2026-12-05T14:59:12.000Z"
+      "updatedAt": "2026-12-05T14:59:12.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "substance-use-as",
@@ -17189,7 +17593,8 @@
         }
       ],
       "createdAt": "2026-06-19T13:41:36.000Z",
-      "updatedAt": "2026-06-19T13:41:36.000Z"
+      "updatedAt": "2026-06-19T13:41:36.000Z",
+      "kind": "paper"
     },
     {
       "id": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
@@ -17434,7 +17839,8 @@
         }
       ],
       "createdAt": "2026-06-28T16:15:09.000Z",
-      "updatedAt": "2026-09-02T16:04:03.000Z"
+      "updatedAt": "2026-09-02T16:04:03.000Z",
+      "kind": "paper"
     },
     {
       "id": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
@@ -17502,7 +17908,8 @@
         }
       ],
       "createdAt": "2026-11-28T17:36:29.000Z",
-      "updatedAt": "2026-11-28T17:36:29.000Z"
+      "updatedAt": "2026-11-28T17:36:29.000Z",
+      "kind": "paper"
     },
     {
       "id": "surgery-versus-botulinum-toxin-for-poststroke-spasticity-a-selected-po",
@@ -17627,8 +18034,24 @@
               "events": 1
             }
           ]
+        },
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
         }
-      ]
+      ],
+      "overrides": {
+        "kind": "letter"
+      },
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "the-burden-of-fragility-and-fall-related-fractures-in-older-adults-in-",
@@ -17754,7 +18177,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "the-burden-of-knee-osteoarthritis-in-older-adults-in-india-and-south-a",
@@ -18087,7 +18511,8 @@
         }
       ],
       "createdAt": "2026-07-14T18:44:31.000Z",
-      "updatedAt": "2026-10-01T13:41:46.000Z"
+      "updatedAt": "2026-10-01T13:41:46.000Z",
+      "kind": "paper"
     },
     {
       "id": "the-burden-of-mental-disorders-in-india-and-its-states-1990-2023-and-t",
@@ -18439,7 +18864,8 @@
         }
       ],
       "createdAt": "2026-07-30T08:24:15.000Z",
-      "updatedAt": "2026-08-20T08:20:44.000Z"
+      "updatedAt": "2026-08-20T08:20:44.000Z",
+      "kind": "paper"
     },
     {
       "id": "the-enigma-of-culture-negative-spondylodiscitis-comparable-outcomes-de",
@@ -18744,7 +19170,8 @@
           ]
         }
       ],
-      "editedAt": "2026-12-06T03:32:41.691Z"
+      "editedAt": "2026-12-06T03:32:41.691Z",
+      "kind": "paper"
     },
     {
       "id": "the-ongoing-controversy-around-low-dose-olanzapine-for-postoperative-n",
@@ -18883,7 +19310,25 @@
         }
       ],
       "createdAt": "2026-11-27T12:11:44.000Z",
-      "updatedAt": "2026-12-02T17:08:04.000Z"
+      "updatedAt": "2026-12-02T17:08:04.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "three-biological-replicates-hundreds-of-cells-the-unit-of-analysis-in",
@@ -19049,8 +19494,24 @@
               "events": 2
             }
           ]
+        },
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
         }
-      ]
+      ],
+      "overrides": {
+        "kind": "letter"
+      },
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "timing-versus-volume-of-journal-self-citation-a-peer-benchmarked-test-",
@@ -19434,7 +19895,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "when-cervical-arthroplasty-ossifies-does-severe-heterotopic-ossificati",
@@ -19502,7 +19964,8 @@
         }
       ],
       "createdAt": "2026-11-21T15:12:04.000Z",
-      "updatedAt": "2026-11-21T15:12:04.000Z"
+      "updatedAt": "2026-11-21T15:12:04.000Z",
+      "kind": "paper"
     },
     {
       "id": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea-2",
@@ -20057,7 +20520,8 @@
             }
           ]
         }
-      ]
+      ],
+      "kind": "paper"
     },
     {
       "id": "where-are-spine-surgery-technologies-headed-a-registered-multi-signal-",
@@ -20125,7 +20589,8 @@
         }
       ],
       "createdAt": "2026-11-28T18:04:48.000Z",
-      "updatedAt": "2026-11-28T18:04:48.000Z"
+      "updatedAt": "2026-11-28T18:04:48.000Z",
+      "kind": "paper"
     },
     {
       "id": "where-does-the-excess-osteoarthritis-come-from-unspecified-codes-a-non",
@@ -20234,7 +20699,25 @@
         }
       ],
       "createdAt": "2026-12-03T13:12:00.000Z",
-      "updatedAt": "2026-12-03T13:12:00.000Z"
+      "updatedAt": "2026-12-03T13:12:00.000Z",
+      "overrides": {
+        "kind": "letter"
+      },
+      "edits": [
+        {
+          "at": "2026-12-06T04:41:38.933Z",
+          "by": "letters-sort",
+          "changes": [
+            {
+              "field": "kind",
+              "from": null,
+              "to": "letter"
+            }
+          ]
+        }
+      ],
+      "kind": "letter",
+      "editedAt": "2026-12-06T04:41:38.933Z"
     },
     {
       "id": "who-writes-and-who-decides-geographic-representation-of-authors-and-ed",
@@ -20373,7 +20856,8 @@
         }
       ],
       "createdAt": "2026-10-08T22:55:24.000Z",
-      "updatedAt": "2026-10-08T22:55:24.000Z"
+      "updatedAt": "2026-10-08T22:55:24.000Z",
+      "kind": "paper"
     }
   ]
 }

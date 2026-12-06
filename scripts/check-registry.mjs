@@ -5,7 +5,7 @@
  *   node scripts/check-registry.mjs
  */
 import { applyEvent, applyEdit, isPinned, titleSimilarity, baseManuscriptNumber,
-  isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName } from "./lib/registry.mjs";
+  isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS } from "./lib/registry.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
 const reg = { manuscripts: [] };
@@ -645,6 +645,38 @@ const sinceFor = (state) =>
   check("and a journal's own system files", !isFromOurselves("Global Spine Journal <onbehalfof@manuscriptcentral.com>", ours));
   check("a From with no address is not ours", !isFromOurselves("Editorial Office", ours));
   check("an address is read out of a display name", addressOf("Dr Colleague Muthu <drsathishmuthu@gmail.com>") === "drsathishmuthu@gmail.com");
+}
+
+// Letters to the editor get a page of their own. The detector must catch the
+// wordings correspondence uses and leave question-shaped research titles alone.
+{
+  const letters = [
+    "Letter to the Editor Regarding \"Does the number of debridement procedures impact risk of infection?\"",
+    "Response to the Letter to the Editor on \"Role of Prophylactic NPWT\"",
+    "REBOA and mortality: confounding and the limits of causal language. Comment on Jia et al.",
+    "Kinematic versus mechanical alignment: P values that cannot be reproduced. Matters arising from Neo et al.",
+    "Regarding \"Primary Diagnosis, Higher Preoperative Baseline Function\"",
+    "Comment on \"Robotic-assisted total knee arthroplasty demonstrates superior early outcomes\"",
+  ];
+  for (const t of letters) check(`a letter is recognised: ${t.slice(0, 40)}…`, looksLikeLetter(t));
+  const papers = [
+    "Does It Matter Whether C7 Is Preserved During Cervical Laminoplasty?",
+    "Behind the operating room door: what do we know about burnout among spine surgeons?",
+    "Diagnostic Accuracy of Intraoperative Neurophysiological Monitoring in Spine Surgery: An Umbrella Review",
+    "Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals",
+  ];
+  for (const t of papers) check(`a paper is not a letter: ${t.slice(0, 40)}…`, !looksLikeLetter(t));
+
+  const r = { manuscripts: [] };
+  applyEvent(r, ev({ title: letters[0], journal: "Injury", eventType: "new_submission", timestamp: "2026-11-01T00:00:00Z", source: { messageId: "l1" } }));
+  applyEvent(r, ev({ title: papers[0], journal: "Spine", eventType: "new_submission", timestamp: "2026-11-01T00:00:00Z", source: { messageId: "p1" } }));
+  check("a new letter is filed as a letter", r.manuscripts[0].kind === "letter");
+  check("a new paper is filed as a paper", r.manuscripts[1].kind === "paper");
+  applyEdit(r.manuscripts[1], { kind: "letter" });
+  check("kind can be set by hand, and is pinned", r.manuscripts[1].kind === "letter" && isPinned(r.manuscripts[1], "kind"));
+  let threw = false;
+  try { applyEdit(r.manuscripts[1], { kind: "poem" }); } catch { threw = true; }
+  check("an unknown kind is refused", threw && KINDS.length === 2);
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

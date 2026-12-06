@@ -86,7 +86,9 @@ const OVERRIDABLE = [
   "doi",
   "publicationLink",
   "notes",
+  "kind",
 ];
+const KINDS = ["paper", "letter"];
 const BUCKETS = ["submissions", "needs_action", "revisions_pending", "in_review", "published"];
 
 // In step with registry.mjs normalizeTitle, ampersand rule included: an
@@ -111,6 +113,9 @@ function applyEdit(manuscript, patch, at) {
     const value = typeof raw === "string" ? raw.trim() : raw;
     if (field === "bucket" && value && !BUCKETS.includes(value)) {
       throw new Error(`"${value}" is not a section.`);
+    }
+    if (field === "kind" && value && !KINDS.includes(value)) {
+      throw new Error(`"${value}" is not a kind of manuscript.`);
     }
     const before = manuscript[field] ?? null;
 

@@ -290,6 +290,34 @@ a { color: var(--brand); }
    read as another status -- somewhere a paper could be -- and people looked
    for their paper in it. A wide rail under its own heading cannot be misread
    that way. */
+/* Papers | Letters: two pages over one dataset. The current page's tab is
+   marked from <body data-view>, so the same markup serves both. */
+.page-switch {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 30px 0 0;
+  padding: 6px; border: 1px solid var(--line); border-radius: 16px;
+  background: var(--surface); width: fit-content; max-width: 100%;
+}
+.page-tab {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 16px; border-radius: 11px; text-decoration: none;
+  color: var(--ink-soft); font-weight: 600; font-size: .9rem;
+}
+.page-tab:hover { background: var(--surface-2); }
+.page-tab-count {
+  font-family: 'JetBrains Mono', monospace; font-size: .75rem; font-weight: 500;
+  padding: 2px 8px; border-radius: 100px; background: var(--surface-2); color: var(--muted);
+}
+body[data-view="papers"] .page-tab[data-page="papers"],
+body[data-view="letters"] .page-tab[data-page="letters"] {
+  background: var(--brand-wash); color: var(--brand);
+}
+body[data-view="papers"] .page-tab[data-page="papers"] .page-tab-count,
+body[data-view="letters"] .page-tab[data-page="letters"] .page-tab-count {
+  background: var(--brand); color: #fff;
+}
+.kind-picker { display: flex; flex-wrap: wrap; gap: 8px; }
+.kind-picker .kind-chip { padding-left: 15px; }
+
 .board-nav { margin: 36px 0 18px; display: flex; flex-direction: column; gap: 20px; }
 .nav-group-label {
   display: flex; align-items: center; gap: 12px;
@@ -551,14 +579,14 @@ a { color: var(--brand); }
 .edit-help { font-size: .76rem; color: var(--muted); line-height: 1.5; margin: 6px 0 0; }
 
 .section-picker { display: flex; flex-wrap: wrap; gap: 8px; }
-.section-chip {
+.section-chip, .kind-chip {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 9px 15px 9px 10px; border-radius: 100px;
   border: 1px solid var(--line-strong); background: var(--surface);
   color: var(--ink-soft); font: inherit; font-size: .85rem; font-weight: 500; cursor: pointer;
 }
-.section-chip:hover { border-color: var(--line-strong); background: var(--surface-2); }
-.section-chip.active {
+.section-chip:hover, .kind-chip:hover { border-color: var(--line-strong); background: var(--surface-2); }
+.section-chip.active, .kind-chip.active {
   border-color: var(--brand); background: var(--brand-wash);
   color: var(--brand); font-weight: 600;
 }

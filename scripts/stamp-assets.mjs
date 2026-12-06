@@ -23,6 +23,12 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PAGE = path.join(ROOT, "index.html");
+// The Letters page is index.html with one attribute changed; app.js reads it
+// and shows the letters instead of the papers. Generated, never hand-edited,
+// so the two pages cannot drift apart.
+const LETTERS = path.join(ROOT, "letters.html");
+const lettersFrom = (html) =>
+  html.replace('<body class="locked" data-view="papers">', '<body class="locked" data-view="letters">');
 
 const ASSETS = [
   { file: "assets/style.css", attr: "href" },
@@ -44,8 +50,18 @@ export async function stamp(html) {
 
 const html = await fs.readFile(PAGE, "utf8");
 const stamped = await stamp(html);
+const letters = lettersFrom(stamped);
+const lettersNow = await fs.readFile(LETTERS, "utf8").catch(() => "");
 
 if (process.argv.includes("--check")) {
+  if (letters === stamped) {
+    console.error('index.html lost its <body class="locked" data-view="papers"> tag, so letters.html cannot be built from it.');
+    process.exit(1);
+  }
+  if (letters !== lettersNow) {
+    console.error("letters.html is out of date with index.html. Fix with: npm run stamp");
+    process.exit(1);
+  }
   if (stamped === html) {
     console.log("· asset stamps are current");
     process.exit(0);
@@ -63,4 +79,8 @@ if (stamped === html) {
 } else {
   await fs.writeFile(PAGE, stamped);
   console.log("· index.html restamped");
+}
+if (letters !== lettersNow) {
+  await fs.writeFile(LETTERS, letters);
+  console.log("· letters.html rebuilt");
 }

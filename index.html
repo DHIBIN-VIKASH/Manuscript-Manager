@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/style.css?v=bef2cf66" />
+<link rel="stylesheet" href="assets/style.css?v=dd34b49e" />
 </head>
-<body class="locked">
+<body class="locked" data-view="papers">
 
 <!-- Sits above everything until unlocked. Hidden by default so a viewer with a
      valid session never sees it flash. -->
@@ -82,6 +82,17 @@
 </section>
 
 <main class="wrap">
+  <!-- Papers and letters are two pages over the same data (see VIEW in
+       assets/app.js). letters.html is generated from this file by
+       scripts/stamp-assets.mjs: edit this one only. -->
+  <nav class="page-switch" aria-label="Papers or letters">
+    <a class="page-tab" data-page="papers" href="index.html">
+      <span class="page-tab-name">Research papers</span><span class="page-tab-count" data-count="papers">0</span>
+    </a>
+    <a class="page-tab" data-page="letters" href="letters.html">
+      <span class="page-tab-name">Letters to the Editor &amp; replies</span><span class="page-tab-count" data-count="letters">0</span>
+    </a>
+  </nav>
   <!--
     Two different kinds of control, so two different shapes.
 
@@ -232,6 +243,6 @@
   </form>
 </div>
 
-<script type="module" src="assets/app.js?v=618146f4"></script>
+<script type="module" src="assets/app.js?v=1fbcd7b2"></script>
 </body>
 </html>

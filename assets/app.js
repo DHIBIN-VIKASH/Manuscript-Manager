@@ -1,7 +1,7 @@
 import { requireUnlock, signOut } from "./auth.js";
 import { runSync, waitForFreshData, hasToken, hasOwnToken, setToken, usingProxy, rememberPassphrase } from "./sync.js";
 import { loadConfig } from "./config.js";
-import { FIELDS, SECTIONS, isPinned, editingAvailable, saveEdit, deleteManuscript, mergeManuscripts, diff } from "./edit.js";
+import { FIELDS, SECTIONS, KINDS, isPinned, editingAvailable, saveEdit, deleteManuscript, mergeManuscripts, diff } from "./edit.js";
 
 "use strict";
 
@@ -70,7 +70,36 @@ const EVENT_LABELS = {
 // `review` holds the entries the classifier declined to guess at. Some
 // correspond to a filed manuscript (flagged on its card); the rest were never
 // filable at all and would otherwise be invisible.
-let state = { manuscripts: [], review: [], bucket: "all", query: "", generatedAt: null, journal: null };
+let state = { manuscripts: [], all: [], review: [], bucket: "all", query: "", generatedAt: null, journal: null };
+
+/*
+ * Two pages, one script. index.html shows research papers; letters.html (built
+ * from index.html by scripts/stamp-assets.mjs) shows letters to the editor,
+ * comments, matters arising and replies. They are kept apart because they live
+ * on different clocks -- a letter is decided in days, a paper in months -- and
+ * mixed together the letters crowded the papers out of every section.
+ * Everything else (sections, search, journals, editing, merging) is the same
+ * code on the same records, only filtered.
+ */
+const VIEW = document.body.dataset.view === "letters" ? "letter" : "paper";
+const kindOf = (m) => (m.kind === "letter" ? "letter" : "paper");
+const VIEW_TEXT = {
+  paper: { noun: "Manuscripts", all: "All manuscripts" },
+  letter: { noun: "Letters", all: "All letters" },
+}[VIEW];
+
+function applyViewText() {
+  if (VIEW !== "letter") return;
+  document.title = "Letters · My Manuscript Manager · Dr. Dhibin Vikash K P";
+  const set = (sel, html) => { const el = document.querySelector(sel); if (el) el.innerHTML = html; };
+  set(".hero-eyebrow", "Letters to the Editor · Comments · Replies");
+  set(".hero-title", 'My <span class="grad">Letters</span><br />to the Editor');
+  set(".hero-expand", "Every letter to the editor, comment, matters-arising piece and reply to a letter, " +
+    "kept apart from the research papers so a two-week correspondence clock never hides behind a six-month review.");
+  set(".hero-stat:first-child span", VIEW_TEXT.noun);
+  set('[data-bucket="all"] .bucket-name', VIEW_TEXT.all);
+  set(".journal-switch-sub", "Every journal I have written to, and where each letter stands with it");
+}
 
 /**
  * How long is left on an amendment. Counted in whole calendar days in the
@@ -247,7 +276,8 @@ async function load() {
   try {
     const res = await fetch("data/manuscripts.json?_=" + Date.now());
     const data = await res.json();
-    state.manuscripts = data.manuscripts || [];
+    state.all = data.manuscripts || [];
+    state.manuscripts = state.all.filter((m) => kindOf(m) === VIEW);
     state.generatedAt = data.generatedAt || null;
     renderSyncStatus(data.generatedAt);
     startSyncTicker(data.generatedAt);
@@ -284,6 +314,8 @@ function selectBucket(bucket) {
 
 /** Review items that never became a manuscript, so have no card of their own. */
 function unfiledReview() {
+  // Never filed, so never sorted into papers or letters: shown with the papers.
+  if (VIEW === "letter") return [];
   return state.review.filter((r) => r.relevant !== true);
 }
 
@@ -308,6 +340,8 @@ function counts() {
   for (const m of state.manuscripts) if (c[m.bucket] !== undefined) c[m.bucket]++;
   c.review = state.manuscripts.filter((m) => m.needsReview).length + unfiledReview().length;
   c.journals = journalGroups().length;
+  c.papers = state.all.filter((m) => kindOf(m) === "paper").length;
+  c.letters = state.all.filter((m) => kindOf(m) === "letter").length;
   return c;
 }
 
@@ -974,6 +1008,18 @@ function editFormHtml(m) {
         <div class="section-picker">${sections}</div>
       </div>
 
+      <div class="edit-field" data-field="kind">
+        <div class="edit-label-row">
+          <label>Kind</label>
+          ${isPinned(m, "kind") ? `<span class="pin-mark" title="${PIN_TITLE}">set by hand</span>` : ""}
+        </div>
+        <div class="kind-picker">${KINDS.map((k) => `
+          <button type="button" class="kind-chip ${kindOf(m) === k.kind ? "active" : ""}"
+                  data-kind="${k.kind}" aria-pressed="${kindOf(m) === k.kind}">${esc(k.label)}</button>`).join("")}
+        </div>
+        <p class="edit-help">Letters to the editor, comments and replies live on the Letters page; everything else on Papers.</p>
+      </div>
+
       ${fields}
 
       <p id="edit-error" class="lock-error" hidden role="alert"></p>
@@ -1072,6 +1118,17 @@ function renderDrawer() {
 
 function wireEditForm(m) {
   const form = $("#edit-form");
+
+  form.querySelector(".kind-picker").addEventListener("click", (e) => {
+    const chip = e.target.closest(".kind-chip");
+    if (!chip) return;
+    form.querySelectorAll(".kind-chip").forEach((c) => {
+      const on = c === chip;
+      c.classList.toggle("active", on);
+      c.setAttribute("aria-pressed", String(on));
+    });
+    editing.dirty = true;
+  });
 
   form.querySelector(".section-picker").addEventListener("click", (e) => {
     const chip = e.target.closest(".section-chip");
@@ -1217,7 +1274,10 @@ async function submitEdit(m) {
   const error = $("#edit-error");
   const save = $("#edit-save");
 
-  const values = { bucket: form.querySelector(".section-chip.active")?.dataset.bucket || m.bucket };
+  const values = {
+    bucket: form.querySelector(".section-chip.active")?.dataset.bucket || m.bucket,
+    kind: form.querySelector(".kind-chip.active")?.dataset.kind || kindOf(m),
+  };
   for (const f of FIELDS) {
     const typed = form.querySelector(`[name="${f.field}"]`).value;
     // A deadline is a day you have until the end of, so a date picked here
@@ -1239,6 +1299,17 @@ async function submitEdit(m) {
     if (result.manuscript) {
       const i = state.manuscripts.findIndex((x) => x.id === m.id);
       if (i >= 0) state.manuscripts[i] = result.manuscript;
+      const j = state.all.findIndex((x) => x.id === m.id);
+      if (j >= 0) state.all[j] = result.manuscript;
+      // Moved to the other page: it no longer belongs on this one.
+      if (kindOf(result.manuscript) !== VIEW) {
+        state.manuscripts = state.manuscripts.filter((x) => x.id !== m.id);
+        editing = null;
+        renderCounts();
+        render();
+        closeDrawer();
+        return;
+      }
     }
     editing = null;
     // A move changes what each section holds, so the counts and the current
@@ -1507,6 +1578,7 @@ function wireSync() {
 // password was accepted. It reads nothing but localStorage, so there is no
 // reason for it to wait on either.
 initTheme();
+applyViewText();
 
 // Nothing renders, and no data is fetched, until the gate is passed.
 // Config first: whether a sync proxy is in use decides what the sync button

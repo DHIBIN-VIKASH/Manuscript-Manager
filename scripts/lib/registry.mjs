@@ -101,7 +101,43 @@ export const OVERRIDABLE = [
   "doi",
   "publicationLink",
   "notes",
+  "kind",
 ];
+
+/**
+ * What sort of piece a manuscript is. "letter" covers letters to the editor,
+ * comments, matters arising and replies to letters -- correspondence about
+ * someone else's published paper (or about a letter on one's own). They run
+ * on a different clock from research papers (days, not months), so the
+ * dashboard keeps them on a page of their own. Anything else is a "paper".
+ */
+export const KINDS = ["paper", "letter"];
+
+/*
+ * Title wording that only correspondence uses. Deliberately narrow: a
+ * research title phrased as a question ("Does X matter?") is not a letter,
+ * and a paper wrongly filed under Letters is harder to notice than a letter
+ * left among papers. Anything this misses can be moved by hand (kind is
+ * pinnable like any other field).
+ */
+const LETTER_PATTERNS = [
+  /\bletter to the editor\b/i,
+  /\bresponse to (the )?letter\b/i,
+  /\breply to (the )?(letter|comment|correspondence)\b/i,
+  /\bin reply\b/i,
+  /\bcomment on\s+(["“']|[A-Z][\p{L}'’-]+(\s+and\s+[A-Z][\p{L}'’-]+)?\s+et al)/iu,
+  /\bmatters arising\b/i,
+  /^\s*(re|regarding)\s*[:“"]/i,
+  /^\s*regarding\s/i,
+  /\bcorrespondence\b\s*[:–-]/i,
+  /\bcritical commentary\b/i,
+];
+
+/** True when the title itself says this is correspondence, not a research paper. */
+export function looksLikeLetter(title) {
+  const t = String(title || "");
+  return LETTER_PATTERNS.some((re) => re.test(t));
+}
 
 /** True when a person has pinned this field, so an event must leave it alone. */
 export function isPinned(manuscript, field) {
@@ -475,6 +511,7 @@ export function applyEvent(registry, event) {
       doi: null,
       publicationLink: null,
       authorAccounts: [],
+      kind: looksLikeLetter(event.title) ? "letter" : "paper",
       submissions: [],
       timeline: [],
       createdAt: now,
@@ -719,6 +756,9 @@ export function applyEdit(manuscript, patch, { at = new Date().toISOString(), by
       throw new Error(`"${field}" is not an editable field.`);
     }
     const value = typeof raw === "string" ? raw.trim() : raw;
+    if (field === "kind" && value && !KINDS.includes(value)) {
+      throw new Error(`"${value}" is not a kind of manuscript.`);
+    }
     const before = manuscript[field] ?? null;
 
     // Null, or an emptied text box, releases the field back to automation.

@@ -51,6 +51,12 @@ export const FIELDS = [
   },
 ];
 
+/** Which page a card lives on. Mirrors KINDS in scripts/lib/registry.mjs. */
+export const KINDS = [
+  { kind: "paper", label: "Research paper" },
+  { kind: "letter", label: "Letter / comment / reply" },
+];
+
 export const SECTIONS = [
   // "Submissions" and "In review" were one thing wearing two names: not every
   // journal acknowledges a submission, and none announces that a paper has
@@ -193,6 +199,11 @@ export function diff(manuscript, values, released = new Set()) {
     if (isPinned(manuscript, "bucket")) patch.bucket = "";
   } else if (values.bucket && (values.bucket !== manuscript.bucket || !isPinned(manuscript, "bucket"))) {
     patch.bucket = values.bucket;
+  }
+
+  // A missing kind reads as "paper", so only a real change is sent.
+  if (values.kind && values.kind !== (manuscript.kind === "letter" ? "letter" : "paper")) {
+    patch.kind = values.kind;
   }
 
   return patch;
