@@ -1779,5 +1779,10 @@
       "failedAttempts": {},
       "holding": false
     }
+  },
+  "searches": {
+    "drsathishmuthu@gmail.com": {
+      "seenIds": []
+    }
   }
 }

@@ -5,7 +5,9 @@
  * only, so a revision he submitted, or an amendment he answered, never reaches
  * this tracker -- and the card sits in "Needs action" for work already done.
  *
- * His inbox is already read and classified by a sister tracker (the
+ * The first source is his inbox itself, searched card by card
+ * (scripts/lib/inbox-search.mjs) when his Gmail token is set. This is the
+ * second, and the backup: his inbox is also read and classified by a sister tracker (the
  * ORG-Karur-DataCenter fork of this app), which publishes its results as a
  * data file. So rather than hold a second set of his Gmail credentials and pay
  * to classify his mail twice, this reads that file -- but only for the cards
@@ -17,14 +19,19 @@ import {
   applyEvent, normalizeTitle, titleSimilarity, baseManuscriptNumber, isPlausibleManuscriptNumber,
 } from "./registry.mjs";
 
-/** Waiting on us: what this check is for. */
+/** Waiting on us: looked at first. */
 export function isPending(m) {
   return m.bucket === "needs_action" || m.bucket === "revisions_pending" || Boolean(m.actionFlag) || Boolean(m.needsReview);
 }
 
+/** Still in play: anything not yet published. */
+export function isActive(m) {
+  return m.bucket !== "published";
+}
+
 const SAME_TITLE = 0.9;
 
-function numbersOf(m) {
+export function numbersOf(m) {
   const all = [
     m.currentManuscriptNumber,
     ...(m.submissions || []).map((s) => s.manuscriptNumber),
@@ -75,24 +82,52 @@ const SLACK_MS = 86400000;
 // The co-author's copy of a notice this card already has -- "Submitted to
 // IJO" in his inbox on the 22nd, in this one on the 23rd -- is not news.
 const ECHO_MS = 3 * 86400000;
-const isEcho = (m, t) =>
+export const isEcho = (m, t) =>
   (m.timeline || []).some((x) =>
     x.eventType === t.eventType &&
     (x.journal || "").trim().toLowerCase() === (t.journal || "").trim().toLowerCase() &&
     Math.abs(new Date(x.timestamp) - new Date(t.timestamp)) <= ECHO_MS);
 
+const bareSubject = (x) => (x || "").replace(/^(?:\s*(?:re|fw|fwd)\s*:\s*)+/i, "").replace(/\s+/g, " ").trim().toLowerCase();
+
+/** The same email in his inbox and this one, whatever each tracker made of it. */
+export const isSameEmail = (m, t) => {
+  const subject = bareSubject(t.source?.subject);
+  return Boolean(subject) && (m.timeline || []).some((x) =>
+    bareSubject(x.source?.subject) === subject && Math.abs(new Date(x.timestamp) - new Date(t.timestamp)) <= ECHO_MS);
+};
+
+/*
+ * His tracker is a second opinion, not the inbox itself, and it misreads:
+ * "Thank you - [EMID:...]" (thanks for approving the submission PDF) filed as
+ * an acceptance a day after submission; "Thank you for placing your order"
+ * (the open-access fee) filed as publication. A decision moves a card a long
+ * way, so one from that tracker is filed only when the email's subject line
+ * says it is one. Anything else is still filed if it is ordinary news.
+ */
+const DECISION_SUBJECT = {
+  accepted: /accept|decision|next steps for your article|congratulat|your submission\b/i,
+  rejected: /decision|reject|declin|regret|outcome|your submission\b|unable to (?:accept|publish)/i,
+  published: /published|online first|now (?:available|online|live)|is live|in (?:an |the )?issue|article .*(?:available|online)/i,
+};
+export const subjectSupports = (t) => {
+  const need = DECISION_SUBJECT[t.eventType];
+  return !need || need.test(t.source?.subject || "");
+};
+
 /**
  * Files into `registry` what the linked tracker knows and this one does not,
  * for the waiting cards only. Returns one line per card looked at.
  */
-export function crossCheck(registry, linked, { label, checkedAt = new Date().toISOString(), onlyPending = true } = {}) {
+export function crossCheck(registry, linked, { label, checkedAt = new Date().toISOString(), scope = "active" } = {}) {
   const others = linked.manuscripts || [];
   const report = [];
   for (const m of registry.manuscripts) {
-    if (onlyPending && !isPending(m)) continue;
+    if (!(scope === "pending" ? isPending(m) : isActive(m) || isPending(m))) continue;
     const found = findTwins(m, others);
     const since = pendingSince(m) - SLACK_MS;
     const added = [];
+    const skipped = [];
     if (found) {
       const have = new Set((m.timeline || []).map((t) => t.source?.messageId).filter(Boolean));
       const seen = new Set();
@@ -102,7 +137,11 @@ export function crossCheck(registry, linked, { label, checkedAt = new Date().toI
         .filter((t) => !t.source?.manual && !(t.source?.messageId && have.has(t.source.messageId)))
         .sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
       for (const t of fresh) {
-        if (isEcho(m, t)) continue;
+        if (isEcho(m, t) || isSameEmail(m, t)) continue;
+        if (!subjectSupports(t)) {
+          skipped.push(`${t.timestamp.slice(0, 10)} ${t.eventType}? "${(t.source?.subject || "").slice(0, 60)}"`);
+          continue;
+        }
         const before = m.timeline.length;
         applyEvent(registry, {
           manuscriptId: m.id,
@@ -137,7 +176,7 @@ export function crossCheck(registry, linked, { label, checkedAt = new Date().toI
       found: added.length,
       lastFoundAt: added.length ? checkedAt : m.linkedCheck?.lastFoundAt || null,
     };
-    report.push({ id: m.id, title: m.title, matched: found?.by || null, added, bucket: m.bucket, status: m.currentStatus });
+    report.push({ id: m.id, title: m.title, matched: found?.by || null, added, skipped, bucket: m.bucket, status: m.currentStatus });
   }
   return report;
 }

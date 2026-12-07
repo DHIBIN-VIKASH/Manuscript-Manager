@@ -816,15 +816,20 @@ function sourceMailHtml(e) {
  * newer" rather than "nobody looked".
  */
 function linkedCheckHtml(m) {
-  const c = m.linkedCheck;
-  if (!c) return "";
-  const who = `${esc((c.inbox || "Co-author").split(" ")[0])}'s inbox`;
-  const what = c.found
-    ? `<b>${c.found} update${c.found === 1 ? "" : "s"} found</b> and added to the timeline`
-    : c.matched
-    ? `nothing newer since ${esc(fmtDate(c.since))}`
-    : "this paper is not in his tracker, so it could not be checked";
-  return `<dt>${who}</dt><dd>${what}<span class="d-estimated">Checked ${esc(fmtStamp(c.checkedAt))}, after every sync.</span></dd>`;
+  const s = m.linkedSearch; // his Gmail, searched directly
+  const c = m.linkedCheck; // his tracker's reading of it
+  if (!s && !c) return "";
+  const who = `${esc(((s || c).inbox || "Co-author").split(" ")[0])}'s inbox`;
+  const found = (s?.found || 0) + (c?.found || 0);
+  const lines = [];
+  if (s) lines.push(`Searched directly ${esc(fmtStamp(s.checkedAt))}`);
+  if (c) lines.push(c.matched ? `his tracker read ${esc(fmtStamp(c.checkedAt))}` : "not in his tracker");
+  const what = found
+    ? `<b>${found} update${found === 1 ? "" : "s"} found</b> and added to the timeline`
+    : s || c?.matched
+    ? `nothing newer since ${esc(fmtDate((s || c).since))}`
+    : "this paper is not in his tracker, and his inbox is not searched yet";
+  return `<dt>${who}</dt><dd>${what}<span class="d-estimated">${lines.join(" · ")}. Checked after every sync.</span></dd>`;
 }
 
 function drawerHtml(m) {

@@ -1,9 +1,11 @@
 {
-  "_comment": "Other trackers whose inboxes this one does not read, checked for news on the cards that are waiting on us (Needs action, Revisions pending, amendments due, or flagged Check). Each publishes its classified results as a data file; nothing here needs a password. See scripts/lib/linked.mjs.",
+  "_comment": "Co-authors whose inboxes this tracker does not poll, checked for news on every active card (anything not yet published). Two sources, in order: (1) their Gmail itself, searched card by card for the card's manuscript numbers or title since its last event -- needs a read-only refresh token in the GitHub secret named by refreshTokenEnv (mint it with `npm run get-refresh-token`, signed in as them); (2) the sister tracker that already reads their inbox, via its published data file (url), as a backup. See scripts/linked-check.mjs.",
   "trackers": [
     {
       "label": "Sathish Muthu",
-      "inbox": "drsathishmuthu@gmail.com",
+      "email": "drsathishmuthu@gmail.com",
+      "provider": "gmail",
+      "refreshTokenEnv": "GMAIL_REFRESH_TOKEN_SATHISH",
       "url": "https://raw.githubusercontent.com/ORG-Karur-DataCenter/manuscript-manager/main/data/manuscripts.json"
     }
   ]

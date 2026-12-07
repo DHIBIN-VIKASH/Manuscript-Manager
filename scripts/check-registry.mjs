@@ -6,7 +6,8 @@
  */
 import { applyEvent, applyEdit, applyManualUpdate, undoManualUpdate, settleResemblanceFlags, isPinned, titleSimilarity, baseManuscriptNumber,
   isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS, foldPublisherSubmissions } from "./lib/registry.mjs";
-import { crossCheck } from "./lib/linked.mjs";
+import { crossCheck, subjectSupports, isSameEmail } from "./lib/linked.mjs";
+import { searchInbox, queryFor } from "./lib/inbox-search.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
 const reg = { manuscripts: [] };
@@ -836,14 +837,58 @@ const sinceFor = (state) =>
   applyEvent(theirs, ev({ title: "An Older Title Of The Same Paper", journal: "Spine J", manuscriptNumber: "SPJ-26-0042R1", eventType: "under_review", timestamp: "2026-10-05T00:00:00Z", source: { messageId: "t3" } }));
   const m = ours.manuscripts.find((x) => x.title === T);
   const report = crossCheck(ours, theirs, { label: "Sathish Muthu", checkedAt: "2026-12-07T00:00:00Z" });
-  check("only waiting cards are looked at", report.length === 1 && report[0].id === m.id);
+  check("every active card is looked at, waiting or not", report.length === 2 && report.some((x) => x.id === m.id));
   check("the co-author's resubmission moves the card out of Needs action", m.bucket === "in_review" && !m.actionFlag);
   check("news from before the card started waiting is not filed", !m.timeline.some((t) => t.source?.messageId === "t1"));
   check("his copy of a notice the card already has is not filed twice", !m.timeline.some((t) => t.source?.messageId === "t2"));
   check("what was filed says whose inbox it came from", m.timeline.find((t) => t.source?.messageId === "t3")?.source.linked === "Sathish Muthu");
   check("the card records the check", m.linkedCheck.found === 1 && m.linkedCheck.matched === "manuscript number");
   const again = crossCheck(ours, theirs, { label: "Sathish Muthu" });
-  check("running it again files nothing new", again.length === 0 || again.every((r) => !r.added.length));
+  check("running it again files nothing new", again.every((r) => !r.added.length));
+}
+
+// Searching the co-author's Gmail directly, card by card.
+{
+  const r = { manuscripts: [] };
+  const T = "Obesity and Outcomes After Minimally Invasive Lumbar Fusion";
+  applyEvent(r, ev({ title: T, journal: "Spine J", manuscriptNumber: "SPJ-26-0777", eventType: "revision_requested", timestamp: "2026-10-01T00:00:00Z", source: { messageId: "d1" } }));
+  const m = r.manuscripts[0];
+  const q = queryFor(m, Date.parse("2026-12-07T00:00:00Z"));
+  check("the search names the card's number and title, from its last event", /"spj-26-0777"/.test(q.q) && /"Obesity and Outcomes After Minimally Invasive"/.test(q.q) && /after:2026\/09\/30/.test(q.q));
+  const mail = [
+    { id: "g1", threadId: "g1", subject: "Revised manuscript received SPJ-26-0777R1", from: "Spine J <em@editorialmanager.com>", date: "", internalDate: "2026-10-20T00:00:00.000Z", text: "Your revised manuscript has been received. Manuscript number SPJ-26-0777R1." },
+    { id: "g2", threadId: "g2", subject: "Decision on manuscript", from: "Other J <em@editorialmanager.com>", date: "", internalDate: "2026-10-21T00:00:00.000Z", text: "Your manuscript submission was rejected. Obesity and outcomes in cervical myelopathy." },
+    { id: "g3", threadId: "g3", subject: "Fwd: revised manuscript", from: "Dhibin <dhibinvikash1@gmail.com>", date: "", internalDate: "2026-10-22T00:00:00.000Z", text: "manuscript revision submitted" },
+  ];
+  const asked = [];
+  const classify = async (emails) => emails.map((e) => {
+    asked.push(e.subject);
+    return /SPJ/.test(e.subject)
+      ? { relevant: true, event_type: "under_review", title: T, journal: "Spine J", manuscript_number: "SPJ-26-0777R1", summary: "Revision received." }
+      : { relevant: true, event_type: "rejected", title: "Obesity and Outcomes in Cervical Myelopathy", journal: "Other J", manuscript_number: "OJ-1" };
+  });
+  const state = { seenIds: [] };
+  await searchInbox(r, { account: { email: "co@x.org" }, state, ours: new Set(["dhibinvikash1@gmail.com"]), policy: {}, label: "Sathish Muthu",
+    fetch: async ({ seenIds }) => mail.filter((x) => !seenIds.has(x.id)), classify, checkedAt: "2026-12-07T00:00:00Z", log: () => {} });
+  check("his resubmission, found by search, moves the card", m.bucket === "in_review" && !m.actionFlag);
+  check("another paper's decision that the search also hit is not filed here", !m.timeline.some((t) => t.source?.messageId === "g2"));
+  check("our own forward is not even classified", !asked.some((s) => /^Fwd/.test(s)));
+  check("the card records the search", m.linkedSearch?.found === 1);
+  const n = asked.length;
+  await searchInbox(r, { account: { email: "co@x.org" }, state, ours: new Set(), policy: {}, label: "Sathish Muthu",
+    fetch: async ({ seenIds }) => mail.filter((x) => !seenIds.has(x.id)), classify, log: () => {} });
+  check("nothing is classified twice", asked.length === n);
+}
+
+// His tracker is a second opinion: decisions need a subject that says so.
+{
+  check("a 'Thank you' email is not taken as an acceptance", !subjectSupports({ eventType: "accepted", source: { subject: "Thank you - [EMID:c6f1]" } }));
+  check("a fee order is not taken as publication", !subjectSupports({ eventType: "published", source: { subject: "Thank you for placing your order." } }));
+  check("a decision letter is", subjectSupports({ eventType: "rejected", source: { subject: "Editor's decision on SDEF-D-26-00741" } }));
+  check("ordinary news needs no such proof", subjectSupports({ eventType: "new_submission", source: { subject: "Track the status of your manuscript" } }));
+  const m = { timeline: [{ timestamp: "2026-12-05T10:00:00Z", eventType: "accepted", source: { subject: "License chosen for your article in GSJ" } }] };
+  check("his copy of an email the card has is the same email, however it was read",
+    isSameEmail(m, { timestamp: "2026-12-05T11:00:00Z", eventType: "published", source: { subject: "RE: License chosen for your article in GSJ" } }));
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

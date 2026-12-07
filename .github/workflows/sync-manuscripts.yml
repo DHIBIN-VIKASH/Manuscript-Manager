@@ -110,12 +110,26 @@ jobs:
         run: npm run sync
 
       # Mail for papers submitted from Dr Sathish's account goes only to him,
-      # so a card can sit in "Needs action" for work already done. His inbox
-      # is read by the sister tracker; this files what it found on the cards
-      # that are waiting. Before the reminders, so nobody is nagged about work
-      # that is finished. Never allowed to fail the run.
-      - name: Check co-authors' inboxes for the waiting cards
+      # so a card can sit in "Needs action" for work already done. This
+      # searches his inbox for each active card (once his token is set) and
+      # reads the sister tracker's copy of it as a backup. Before the
+      # reminders, so nobody is nagged about work that is finished. Never
+      # allowed to fail the run.
+      - name: Check co-authors' inboxes for every active card
         continue-on-error: true
+        env:
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          # A read-only token for his account. Until it is set, only his
+          # tracker's published data is used.
+          GMAIL_REFRESH_TOKEN_SATHISH: ${{ secrets.GMAIL_REFRESH_TOKEN_SATHISH }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash
+          CLASSIFIER_PROVIDERS: gemini-3.7-flash,gemini-2.5-flash,gemini-2.5-flash-lite,groq
+          CLASSIFY_BATCH_SIZE: "12"
+          GMAIL_PACING_MS: "400"
+          GMAIL_MAX_ATTEMPTS: "9"
         run: npm run linked-check
 
       # After the sync, so a letter that lands at nine is a message on a phone
