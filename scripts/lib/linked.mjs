@@ -109,6 +109,8 @@ const DECISION_SUBJECT = {
   accepted: /accept|decision|next steps for your article|congratulat|your submission\b/i,
   rejected: /decision|reject|declin|regret|outcome|your submission\b|unable to (?:accept|publish)/i,
   published: /published|online first|now (?:available|online|live)|is live|in (?:an |the )?issue|article .*(?:available|online)/i,
+  // "Need 2nd proof" was read as a revision request.
+  revision_requested: /revis|decision|major|minor|comment|resubmi|modif|amend|correct|review/i,
 };
 export const subjectSupports = (t) => {
   const need = DECISION_SUBJECT[t.eventType];
@@ -194,8 +196,15 @@ export function applySearchResults(registry, published, { label } = {}) {
     if (!m) continue;
     const have = new Set((m.timeline || []).map((t) => t.source?.messageId).filter(Boolean));
     const added = [];
+    const skipped = [];
     for (const t of [...(card.events || [])].sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp))) {
       if (!t.source?.messageId || have.has(t.source.messageId) || isEcho(m, t) || isSameEmail(m, t)) continue;
+      // The search's own reading is no surer than the tracker's: "Promotion
+      // Tips" came back as published.
+      if (!subjectSupports(t)) {
+        skipped.push(`${t.timestamp.slice(0, 10)} ${t.eventType}? "${(t.source?.subject || "").slice(0, 60)}"`);
+        continue;
+      }
       const before = m.timeline.length;
       applyEvent(registry, {
         manuscriptId: m.id,
@@ -216,7 +225,7 @@ export function applySearchResults(registry, published, { label } = {}) {
       if (m.timeline.length > before) added.push(`${t.timestamp.slice(0, 10)} ${t.eventType} · ${t.journal}`);
     }
     if (card.search) m.linkedSearch = { ...card.search, found: added.length || card.search.found || 0 };
-    if (added.length) report.push({ id, title: m.title, added, bucket: m.bucket, status: m.currentStatus });
+    if (added.length || skipped.length) report.push({ id, title: m.title, added, skipped, bucket: m.bucket, status: m.currentStatus });
   }
   return report;
 }

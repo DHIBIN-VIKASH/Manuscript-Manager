@@ -48,6 +48,9 @@ const show = (label, rows) => {
   for (const r of rows.filter((x) => x.added.length)) {
     console.log(`  ${r.title.slice(0, 70)} -> ${r.bucket} (${r.status})\n    + ${r.added.join("\n    + ")}`);
   }
+  for (const r of rows.filter((x) => x.skipped?.length)) {
+    console.log(`  ${r.title.slice(0, 70)}: not filed, subject does not say so\n    ? ${r.skipped.join("\n    ? ")}`);
+  }
 };
 
 const fetchJson = async (url) => {
@@ -62,7 +65,7 @@ for (const tracker of trackers) {
     try {
       const published = process.env.SEARCH_FILE ? JSON.parse(await readFile(process.env.SEARCH_FILE, "utf8")) : await fetchJson(tracker.searchUrl);
       const report = applySearchResults(db, published, { label: tracker.label });
-      changed += report.length;
+      changed += report.filter((r) => r.added.length).length;
       console.log(`[${tracker.label}] inbox search (run by the sister tracker, ${published.generatedAt}): ${report.length} card(s) had news.`);
       show(tracker.label, report);
     } catch (err) {

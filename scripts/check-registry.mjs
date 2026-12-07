@@ -888,6 +888,9 @@ const sinceFor = (state) =>
   check("a 'Thank you' email is not taken as an acceptance", !subjectSupports({ eventType: "accepted", source: { subject: "Thank you - [EMID:c6f1]" } }));
   check("a fee order is not taken as publication", !subjectSupports({ eventType: "published", source: { subject: "Thank you for placing your order." } }));
   check("a decision letter is", subjectSupports({ eventType: "rejected", source: { subject: "Editor's decision on SDEF-D-26-00741" } }));
+  check("a proof request is not taken as a revision request", !subjectSupports({ eventType: "revision_requested", source: { subject: "Need 2nd proof [cimb-4664892]" } }));
+  check("a promotion email is not taken as publication", !subjectSupports({ eventType: "published", source: { subject: "Promotion Tips" } }));
+  check("a revision decision is a revision request", subjectSupports({ eventType: "revision_requested", source: { subject: "Decision on Manuscript ID SPJ-26-0042 - Major Revision" } }));
   check("ordinary news needs no such proof", subjectSupports({ eventType: "new_submission", source: { subject: "Track the status of your manuscript" } }));
   const m = { timeline: [{ timestamp: "2026-12-05T10:00:00Z", eventType: "accepted", source: { subject: "License chosen for your article in GSJ" } }] };
   check("his copy of an email the card has is the same email, however it was read",
