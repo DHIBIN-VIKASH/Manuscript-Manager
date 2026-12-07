@@ -6,6 +6,7 @@
  */
 import { applyEvent, applyEdit, applyManualUpdate, undoManualUpdate, settleResemblanceFlags, isPinned, titleSimilarity, baseManuscriptNumber,
   isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS, foldPublisherSubmissions } from "./lib/registry.mjs";
+import { crossCheck } from "./lib/linked.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
 const reg = { manuscripts: [] };
@@ -820,6 +821,29 @@ const sinceFor = (state) =>
   const n = settleResemblanceFlags({ manuscripts: [self, live, twin] });
   check("a flag naming no other card (merged away) is cleared", !self.needsReview && n === 1);
   check("a flag whose other card still exists is kept", live.needsReview);
+}
+
+// News from a co-author's inbox, via the sister tracker.
+{
+  const T = "Paper Resubmitted From The Co-author Account";
+  const ours = { manuscripts: [] };
+  applyEvent(ours, ev({ title: T, journal: "Spine J", manuscriptNumber: "SPJ-26-0042", eventType: "sent_back", timestamp: "2026-10-01T00:00:00Z", source: { messageId: "o1" } }));
+  applyEvent(ours, ev({ title: "Some Other Paper Entirely", journal: "Spine J", eventType: "new_submission", timestamp: "2026-10-01T00:00:00Z", source: { messageId: "o2" } }));
+  const theirs = { manuscripts: [] };
+  // Their copy is under an older title, as a duplicate pair; the number ties it.
+  applyEvent(theirs, ev({ title: "An Older Title Of The Same Paper", journal: "Spine J", manuscriptNumber: "SPJ-26-0042", eventType: "new_submission", timestamp: "2026-09-01T00:00:00Z", source: { messageId: "t1" } }));
+  applyEvent(theirs, ev({ title: "An Older Title Of The Same Paper", journal: "Spine J", manuscriptNumber: "SPJ-26-0042", eventType: "sent_back", timestamp: "2026-10-02T00:00:00Z", source: { messageId: "t2" } }));
+  applyEvent(theirs, ev({ title: "An Older Title Of The Same Paper", journal: "Spine J", manuscriptNumber: "SPJ-26-0042R1", eventType: "under_review", timestamp: "2026-10-05T00:00:00Z", source: { messageId: "t3" } }));
+  const m = ours.manuscripts.find((x) => x.title === T);
+  const report = crossCheck(ours, theirs, { label: "Sathish Muthu", checkedAt: "2026-12-07T00:00:00Z" });
+  check("only waiting cards are looked at", report.length === 1 && report[0].id === m.id);
+  check("the co-author's resubmission moves the card out of Needs action", m.bucket === "in_review" && !m.actionFlag);
+  check("news from before the card started waiting is not filed", !m.timeline.some((t) => t.source?.messageId === "t1"));
+  check("his copy of a notice the card already has is not filed twice", !m.timeline.some((t) => t.source?.messageId === "t2"));
+  check("what was filed says whose inbox it came from", m.timeline.find((t) => t.source?.messageId === "t3")?.source.linked === "Sathish Muthu");
+  check("the card records the check", m.linkedCheck.found === 1 && m.linkedCheck.matched === "manuscript number");
+  const again = crossCheck(ours, theirs, { label: "Sathish Muthu" });
+  check("running it again files nothing new", again.length === 0 || again.every((r) => !r.added.length));
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

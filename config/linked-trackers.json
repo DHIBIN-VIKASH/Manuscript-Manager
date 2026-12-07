@@ -1,0 +1,10 @@
+{
+  "_comment": "Other trackers whose inboxes this one does not read, checked for news on the cards that are waiting on us (Needs action, Revisions pending, amendments due, or flagged Check). Each publishes its classified results as a data file; nothing here needs a password. See scripts/lib/linked.mjs.",
+  "trackers": [
+    {
+      "label": "Sathish Muthu",
+      "inbox": "drsathishmuthu@gmail.com",
+      "url": "https://raw.githubusercontent.com/ORG-Karur-DataCenter/manuscript-manager/main/data/manuscripts.json"
+    }
+  ]
+}

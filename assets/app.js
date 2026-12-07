@@ -779,6 +779,14 @@ function sourceMailHtml(e) {
            title="Take this back: the card returns to where it was before">Undo</button>` : ""}
       </div>`;
   }
+  // Found in a co-author's inbox: the message is in their mailbox, not this
+  // one, so a Gmail link here would open nothing. Say where it came from.
+  if (src.linked) {
+    return `<div class="tl-linked">
+        <span class="tl-linked-tag">From ${esc(src.linked)}'s inbox</span>
+        ${src.subject ? `<span class="tl-mail-subject" title="${esc(src.subject)}">${esc(src.subject)}</span>` : ""}
+      </div>`;
+  }
   if (!MAIL_EVENTS.has(e.eventType)) return "";
   const id = src.messageId || src.threadId;
   const subject = src.subject || "";
@@ -800,6 +808,23 @@ function sourceMailHtml(e) {
              title="Use this if the link above says the message cannot be found — it searches the signed-in account by subject instead">search by subject</a>` : ""}
         </div>
       </div>`;
+}
+
+/*
+ * The co-author inbox check (scripts/linked-check.mjs), shown on the cards it
+ * looks at, so "Needs action" can be read as "and his inbox has nothing
+ * newer" rather than "nobody looked".
+ */
+function linkedCheckHtml(m) {
+  const c = m.linkedCheck;
+  if (!c) return "";
+  const who = `${esc((c.inbox || "Co-author").split(" ")[0])}'s inbox`;
+  const what = c.found
+    ? `<b>${c.found} update${c.found === 1 ? "" : "s"} found</b> and added to the timeline`
+    : c.matched
+    ? `nothing newer since ${esc(fmtDate(c.since))}`
+    : "this paper is not in his tracker, so it could not be checked";
+  return `<dt>${who}</dt><dd>${what}<span class="d-estimated">Checked ${esc(fmtStamp(c.checkedAt))}, after every sync.</span></dd>`;
 }
 
 function drawerHtml(m) {
@@ -885,6 +910,7 @@ function drawerHtml(m) {
       <dt>First tracked</dt><dd>${esc(fmtDate(m.createdAt))}</dd>
       <dt>Last update</dt><dd>${esc(fmtDate(m.updatedAt))}</dd>
       ${lastEdit ? `<dt>Edited by hand</dt><dd>${esc(fmtDate(lastEdit.at))}</dd>` : ""}
+      ${linkedCheckHtml(m)}
     </dl>
 
     <div class="d-section-label">Submission thread (${(m.submissions || []).length})</div>

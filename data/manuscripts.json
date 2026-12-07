@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:29:53.106Z",
+  "generatedAt": "2026-12-07T14:06:20.413Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -817,7 +817,15 @@
       ],
       "createdAt": "2026-08-31T19:45:31.000Z",
       "updatedAt": "2026-09-10T16:44:35.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": null,
+        "since": "2026-09-09T16:44:35.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
@@ -1063,7 +1071,15 @@
         }
       ],
       "kind": "letter",
-      "editedAt": "2026-12-06T04:41:38.933Z"
+      "editedAt": "2026-12-06T04:41:38.933Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-12-06T05:09:25.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "aaos-lumbar-obesity-abstract",
@@ -1746,7 +1762,15 @@
           ]
         }
       ],
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-10-05T15:16:32.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "are-current-management-strategies-adequate-for-metastatic-sarcoma-of-t",
@@ -1827,15 +1851,16 @@
       "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "The International Journal of Health Planning and Management",
-      "currentManuscriptNumber": "6288522",
+      "currentJournal": "SSM - Population Health",
+      "currentManuscriptNumber": null,
       "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -1897,6 +1922,31 @@
                 "messageId": "19fe85d11298665f",
                 "subject": "Decision on manuscript: 6288522",
                 "from": "The International Journal of Health Planning and Management <hpm@wiley.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "SSM - Population Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-08-18T14:57:46.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-08-18T14:57:46.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "Rejected by SSM - Population Health; Elsevier recommended transfer journals.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a01560e5a319926",
+                "messageId": "1a01560e5a319926",
+                "subject": "Reminder: A recommendation for Convergence and divergence of disease burden across the states of India, 1990–2023: a robustness-tested analysis of ten conditions spanning the epidemiological transition",
+                "from": "Elsevier transfer your manuscript service <no-reply@submissions.elsevier.com>",
+                "linked": "Sathish Muthu"
               }
             }
           ]
@@ -1974,11 +2024,37 @@
             "from": "The International Journal of Health Planning and Management <hpm@wiley.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-08-18T14:57:46.000Z",
+          "journal": "SSM - Population Health",
+          "eventType": "rejected",
+          "manuscriptNumber": null,
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Rejected by SSM - Population Health; Elsevier recommended transfer journals.",
+          "source": {
+            "threadId": "1a01560e5a319926",
+            "messageId": "1a01560e5a319926",
+            "subject": "Reminder: A recommendation for Convergence and divergence of disease burden across the states of India, 1990–2023: a robustness-tested analysis of ten conditions spanning the epidemiological transition",
+            "from": "Elsevier transfer your manuscript service <no-reply@submissions.elsevier.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-07-31T20:17:33.000Z",
-      "updatedAt": "2026-08-09T21:10:41.000Z",
-      "kind": "paper"
+      "updatedAt": "2026-08-18T14:57:46.000Z",
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "title",
+        "since": "2026-08-08T21:10:41.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-07T14:06:20.343Z"
+      }
     },
     {
       "id": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi",
@@ -2442,7 +2518,15 @@
       ],
       "createdAt": "2025-10-19T20:09:27.000Z",
       "updatedAt": "2026-05-11T06:50:50.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": null,
+        "since": "2026-05-10T06:50:50.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "can-atlantoaxial-stability-be-restored-without-fusion-outcomes-of-temp",
@@ -5001,7 +5085,15 @@
         }
       ],
       "kind": "letter",
-      "editedAt": "2026-12-06T04:41:38.933Z"
+      "editedAt": "2026-12-06T04:41:38.933Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-11-30T09:26:32.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "diagnostic-accuracy-of-intraoperative-neurophysiological-monitoring-in",
@@ -5241,7 +5333,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentJournal": "BMC Medical Informatics and Decision Making",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -5249,12 +5341,13 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "kind": "paper",
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "BMC Medical Informatics and Decision Making",
           "manuscriptNumber": null,
           "submittedDate": "2026-12-06T14:11:00.000Z",
           "outcome": "active",
@@ -5274,6 +5367,20 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-06T14:24:54.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author's manuscript was received and a tracking dashboard was provided for monitoring its progress.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24bbe5991cab67",
+                "messageId": "1a24bbe5991cab67",
+                "subject": "Track the status of your submission to BMC Medical Informatics and Decision Making",
+                "from": "info@researchsquare.com",
+                "linked": "Sathish Muthu"
+              }
             }
           ]
         }
@@ -5281,7 +5388,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-06T14:11:00.000Z",
-          "journal": "Springer Nature",
+          "journal": "BMC Medical Informatics and Decision Making",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -5295,10 +5402,36 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T14:24:54.000Z",
+          "journal": "BMC Medical Informatics and Decision Making",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript was received and a tracking dashboard was provided for monitoring its progress.",
+          "source": {
+            "threadId": "1a24bbe5991cab67",
+            "messageId": "1a24bbe5991cab67",
+            "subject": "Track the status of your submission to BMC Medical Informatics and Decision Making",
+            "from": "info@researchsquare.com",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-06T14:11:00.000Z",
-      "updatedAt": "2026-12-06T14:11:00.000Z"
+      "updatedAt": "2026-12-06T14:24:54.000Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "title",
+        "since": "2026-12-05T14:11:00.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-07T14:06:20.343Z"
+      }
     },
     {
       "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
@@ -5729,7 +5862,15 @@
           ]
         }
       ],
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-12-05T06:57:53.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
@@ -6515,7 +6656,15 @@
       ],
       "createdAt": "2026-11-30T15:37:14.000Z",
       "updatedAt": "2026-11-30T15:37:14.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-11-29T15:37:14.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
@@ -7462,27 +7611,36 @@
           ]
         }
       ],
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-12-06T07:40:52.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "failure-to-restore-native-roussouly-sagittal-alignment-and-risk-of-adj",
       "title": "Failure to Restore Native Roussouly Sagittal Alignment and Risk of Adjacent Segment Degeneration after L4–L5 Lumbar Fusion",
       "titleNormalized": "failure to restore native roussouly sagittal alignment and risk of adjacent segment degeneration after l4 l5 lumbar fusion",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Indian Spine Journal",
       "currentManuscriptNumber": "isj_133_26",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-09-10T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Under review",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -7538,10 +7696,24 @@
           "manuscriptNumber": "isj_133_26",
           "submittedDate": "2026-09-03T07:50:00.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-09-02T23:15:05.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the manuscript and asked the author to complete a copyright agreement within a week.",
+              "manuscriptNumber": "isj_133_26",
+              "source": {
+                "threadId": "1a06467994de87f2",
+                "messageId": "1a06467994de87f2",
+                "subject": "isj Author New Submission Acknowledgement letter: isj_133_26",
+                "from": "Indian Spine Journal <editor@isjonline.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
             {
               "timestamp": "2026-09-03T07:50:00.000Z",
               "eventType": "sent_back",
@@ -7553,6 +7725,48 @@
                 "messageId": "1a0663f600bb0791",
                 "subject": "Fwd: isj Article not as per instructions: isj_133_26",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-09-10T18:39:04.000Z",
+              "eventType": "new_submission",
+              "revisionRound": 1,
+              "note": "The journal acknowledges receipt of the revised manuscript.",
+              "manuscriptNumber": "isj_133_26",
+              "source": {
+                "threadId": "1a08c9dc437b99ce",
+                "messageId": "1a08c9dc437b99ce",
+                "subject": "isj Author Resubmission Acknowledgement letter: isj_133_26",
+                "from": "Indian Spine Journal <editor@isjonline.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-25T03:27:05.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The journal requested a revision of the manuscript and gave a four‑week deadline.",
+              "manuscriptNumber": "isj_133_26",
+              "source": {
+                "threadId": "1a17118ffe857ee1",
+                "messageId": "1a17118ffe857ee1",
+                "subject": "isj Manuscript for revision: isj_133_26",
+                "from": "Indian Spine Journal <editor@isjonline.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-28T05:40:04.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The revised manuscript was received and will be re-evaluated for a final decision.",
+              "manuscriptNumber": "isj_133_26",
+              "source": {
+                "threadId": "1a18105d2a8430f3",
+                "messageId": "1a18105d2a8430f3",
+                "subject": "isj Manuscript Revision Completed Acknowledgement letter: isj_133_26",
+                "from": "Indian Spine Journal <editor@isjonline.com>",
+                "linked": "Sathish Muthu"
               }
             }
           ]
@@ -7594,6 +7808,24 @@
           "needsReview": false
         },
         {
+          "timestamp": "2026-09-02T23:15:05.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "isj_133_26",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the manuscript and asked the author to complete a copyright agreement within a week.",
+          "source": {
+            "threadId": "1a06467994de87f2",
+            "messageId": "1a06467994de87f2",
+            "subject": "isj Author New Submission Acknowledgement letter: isj_133_26",
+            "from": "Indian Spine Journal <editor@isjonline.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-09-03T07:50:00.000Z",
           "journal": "Indian Spine Journal",
           "eventType": "sent_back",
@@ -7613,10 +7845,68 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-10T18:39:04.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "isj_133_26",
+          "label": "Submitted",
+          "revisionRound": 1,
+          "deadline": null,
+          "note": "The journal acknowledges receipt of the revised manuscript.",
+          "source": {
+            "threadId": "1a08c9dc437b99ce",
+            "messageId": "1a08c9dc437b99ce",
+            "subject": "isj Author Resubmission Acknowledgement letter: isj_133_26",
+            "from": "Indian Spine Journal <editor@isjonline.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-25T03:27:05.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "isj_133_26",
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-11-22T18:29:59.999Z",
+            "source": "stated",
+            "basis": "28 days from the email"
+          },
+          "note": "The journal requested a revision of the manuscript and gave a four‑week deadline.",
+          "source": {
+            "threadId": "1a17118ffe857ee1",
+            "messageId": "1a17118ffe857ee1",
+            "subject": "isj Manuscript for revision: isj_133_26",
+            "from": "Indian Spine Journal <editor@isjonline.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-28T05:40:04.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "under_review",
+          "manuscriptNumber": "isj_133_26",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The revised manuscript was received and will be re-evaluated for a final decision.",
+          "source": {
+            "threadId": "1a18105d2a8430f3",
+            "messageId": "1a18105d2a8430f3",
+            "subject": "isj Manuscript Revision Completed Acknowledgement letter: isj_133_26",
+            "from": "Indian Spine Journal <editor@isjonline.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-05-02T13:25:43.000Z",
-      "updatedAt": "2026-09-03T07:50:00.000Z",
+      "updatedAt": "2026-10-28T05:40:04.000Z",
       "titleAliases": [
         "Does Failure to restore Native Roussouly Alignment Increase the Risk of Adjacent Segment Degeneration (ASD) after Lumbar Fusion? Analysis of Relationship between Sagittal Morphotype Discordance and ASD"
       ],
@@ -7634,7 +7924,15 @@
           ]
         }
       ],
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-09-02T07:50:00.000Z",
+        "found": 4,
+        "lastFoundAt": "2026-12-07T14:06:20.343Z"
+      }
     },
     {
       "id": "fibular-intramedullary-nailing-versus-plate-fixation-for-ankle-fractur",
@@ -8406,7 +8704,15 @@
       ],
       "createdAt": "2026-08-21T04:44:52.000Z",
       "updatedAt": "2026-08-21T04:44:52.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-08-20T04:44:52.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "how-often-does-pelvic-fixation-fail-after-adult-spinal-deformity-surge",
@@ -8526,17 +8832,18 @@
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
-      "currentJournal": "Cell and Tissue Research",
-      "currentManuscriptNumber": "8cfc1bbf-5789-4116-a24e-0da07ed5063d v1.0",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "CIMB",
+      "currentManuscriptNumber": "cimb-4664892",
       "currentStatus": "Sent back for edits",
-      "deadline": "2026-07-17T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -8567,7 +8874,7 @@
           "journal": "Stem Cell Research & Therapy",
           "manuscriptNumber": "53799032-3cfe-48d8-96f7-965c3e93bc5b",
           "submittedDate": "2026-05-21T15:26:48.000Z",
-          "outcome": "active",
+          "outcome": "transferred",
           "status": "sent_back",
           "doi": null,
           "publicationLink": null,
@@ -8628,7 +8935,7 @@
           "journal": "Cell and Tissue Research",
           "manuscriptNumber": "8cfc1bbf-5789-4116-a24e-0da07ed5063d v1.0",
           "submittedDate": "2026-07-15T16:50:23.000Z",
-          "outcome": "active",
+          "outcome": "transferred",
           "status": "sent_back",
           "doi": null,
           "publicationLink": null,
@@ -8644,6 +8951,346 @@
                 "messageId": "19f66afc4d83b9bf",
                 "subject": "Fwd: Cell and Tissue Research-Amendment required",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Cartilage",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-07-22T17:30:17.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-07-22T17:30:17.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submission acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f8ae0d76e4e1d2",
+                "messageId": "19f8ae0d76e4e1d2",
+                "subject": "Cartilage  CART-26-0147",
+                "from": "Cartilage <onbehalfof@manuscriptcentral.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-07-23T07:16:14.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "Rejected as not suitable for Cartilage.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19f8dd505295c1ff",
+                "messageId": "19f8dd505295c1ff",
+                "subject": "Cartilage - Decision on Manuscript ID CART-26-0147",
+                "from": "Cartilage <onbehalfof@manuscriptcentral.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Stem Cell Reviews and Reports",
+          "manuscriptNumber": "8e0d8ea5-5f2c-4928-9139-3f47ff062b25",
+          "submittedDate": "2026-08-31T19:04:25.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-08-31T19:04:25.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication in Stem Cell Reviews and Reports.",
+              "manuscriptNumber": "8e0d8ea5-5f2c-4928-9139-3f47ff062b25",
+              "source": {
+                "threadId": "1a0593564ef96e8e",
+                "messageId": "1a0593564ef96e8e",
+                "subject": "Decision on your submission to Stem Cell Reviews and Reports",
+                "from": "Stem Cell Reviews and Reports <eloisa.magnaye@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Molecular Biology Reports",
+          "manuscriptNumber": "1ba209ac-28cd-47b2-a9e8-5be2a9fcb135",
+          "submittedDate": "2026-09-16T07:50:37.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-09-16T07:50:37.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a0a93240993b18b",
+                "messageId": "1a0a93240993b18b",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-09-17T15:03:20.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected as out of scope, with an offer to transfer to another journal.",
+              "manuscriptNumber": "1ba209ac-28cd-47b2-a9e8-5be2a9fcb135",
+              "source": {
+                "threadId": "1a0af923e3d1b713",
+                "messageId": "1a0afe4c8e0382aa",
+                "subject": "Decision on your submission to Molecular Biology Reports",
+                "from": "Molecular Biology Reports <ranjith.ayyapan@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Mammalian Genome",
+          "manuscriptNumber": "6ad56bbd-37ee-4d53-b6a9-8340ec4cb1f0",
+          "submittedDate": "2026-09-17T15:42:01.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-09-17T15:42:01.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and the submission is acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a0b001a0c0a6501",
+                "messageId": "1a0b008309b60774",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-09-20T14:35:44.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by Mammalian Genome.",
+              "manuscriptNumber": "6ad56bbd-37ee-4d53-b6a9-8340ec4cb1f0",
+              "source": {
+                "threadId": "1a0bf3e978c857fc",
+                "messageId": "1a0bf3e978c857fc",
+                "subject": "Decision on your submission to Mammalian Genome",
+                "from": "Mammalian Genome <abinaya.manivel@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Scientific Reports",
+          "manuscriptNumber": "4822d080-3270-4a4f-9a84-b15ddef329ec",
+          "submittedDate": "2026-09-23T07:09:19.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-09-23T07:09:19.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and the submission is now being tracked.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a0cd18f4d3a6588",
+                "messageId": "1a0cd18f4d3a6588",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-09-29T13:04:47.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected after editorial assessment.",
+              "manuscriptNumber": "4822d080-3270-4a4f-9a84-b15ddef329ec",
+              "source": {
+                "threadId": "1a0ed448f7d392f3",
+                "messageId": "1a0ed448f7d392f3",
+                "subject": "Decision on your submission to Scientific Reports",
+                "from": "Scientific Reports <srep@nature.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Cells",
+          "manuscriptNumber": "cells-4664892",
+          "submittedDate": "2026-09-27T14:02:08.000Z",
+          "outcome": "transferred",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-09-27T14:02:08.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a0e32c5a650a194",
+                "messageId": "1a0e32c5a650a194",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-16T07:57:09.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and the journal acknowledges receipt.",
+              "manuscriptNumber": "cells-4664892",
+              "source": {
+                "threadId": "1a143b705b6094f3",
+                "messageId": "1a143b705b6094f3",
+                "subject": "[Cells] Manuscript ID: cells-4664892 - Submission Received",
+                "from": "Editorial Office <cells@mdpi.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-17T07:41:47.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The editor asks the authors to add in vitro cell experiments because the manuscript lacks experimental validation.",
+              "manuscriptNumber": "cells-4664892",
+              "source": {
+                "threadId": "1a148cf4cccf71fd",
+                "messageId": "1a148cf4cccf71fd",
+                "subject": "[Cells] Manuscript ID: cells-4664892 - Additional Experiment Required",
+                "from": "Cells Editorial Office <cells@mdpi.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "CIMB",
+          "manuscriptNumber": "cimb-4664892",
+          "submittedDate": "2026-10-27T01:44:36.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-10-27T01:44:36.000Z",
+              "eventType": "transferred",
+              "revisionRound": null,
+              "note": "Your manuscript was transferred from Cells to CIMB and will be processed by the CIMB editorial team.",
+              "manuscriptNumber": "cimb-4664892",
+              "source": {
+                "threadId": "1a17b07e4df46acc",
+                "messageId": "1a17b07e4df46acc",
+                "subject": "Successful Transfer of Your Manuscript cells-4664892 to CIMB cimb-4664892",
+                "from": "cells@mdpi.com",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-27T03:01:01.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The manuscript was transferred to a Special Issue, with no change to its handling or review timeline.",
+              "manuscriptNumber": "cimb-4664892",
+              "source": {
+                "threadId": "1a17b4dd8ca16b7b",
+                "messageId": "1a17b4dd8ca16b7b",
+                "subject": "[CIMB] Manuscript ID: cimb-4664892 - Will Process Your Manuscript in Special Issue",
+                "from": "CIMB Editorial Office <cimb@mdpi.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-27T06:23:28.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The editor requests revisions to the submitted manuscript before it can continue in the review process.",
+              "manuscriptNumber": "cimb-4664892",
+              "source": {
+                "threadId": "1a17c07b3124ba8a",
+                "messageId": "1a17c07b3124ba8a",
+                "subject": "Need Your Attention-cimb-4664892-Please modify in the attachment",
+                "from": "\"qingru.cheng\" <qingru.cheng@mdpi.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-28T08:20:15.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned for correction before review, with a request to submit a revised version promptly.",
+              "manuscriptNumber": "cimb-4664892",
+              "source": {
+                "threadId": "1a181a93e12c98bd",
+                "messageId": "1a181a93e12c98bd",
+                "subject": "Urgent Attention-cimb-4664892-Please modify in the attachment（please reply as soon as possible）",
+                "from": "\"qingru.cheng\" <qingru.cheng@mdpi.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Current Issues in Molecular Biology",
+          "manuscriptNumber": "cimb-4664892",
+          "submittedDate": "2026-10-27T02:56:54.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-10-27T02:56:54.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of a new manuscript and requested the co-author to confirm authorship.",
+              "manuscriptNumber": "cimb-4664892",
+              "source": {
+                "threadId": "1a17b4a1790c0aed",
+                "messageId": "1a17b4a1790c0aed",
+                "subject": "[CIMB] Manuscript ID: cimb-4664892 - Co-Authorship Confirmation",
+                "from": "CIMB Editorial Office <cimb@mdpi.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-28T08:30:09.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The manuscript has been assigned to an assistant editor for further processing.",
+              "manuscriptNumber": "cimb-4664892",
+              "source": {
+                "threadId": "1a181a18bc00b574",
+                "messageId": "1a181a18bc00b574",
+                "subject": "[CIMB] Manuscript ID: cimb-4664892 - Assistant Editor Assigned",
+                "from": "Qingru Cheng <qingru.cheng@mdpi.com>",
+                "linked": "Sathish Muthu"
               }
             }
           ]
@@ -8746,11 +9393,355 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-22T17:30:17.000Z",
+          "journal": "Cartilage",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submission acknowledged.",
+          "source": {
+            "threadId": "19f8ae0d76e4e1d2",
+            "messageId": "19f8ae0d76e4e1d2",
+            "subject": "Cartilage  CART-26-0147",
+            "from": "Cartilage <onbehalfof@manuscriptcentral.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-23T07:16:14.000Z",
+          "journal": "Cartilage",
+          "eventType": "rejected",
+          "manuscriptNumber": null,
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Rejected as not suitable for Cartilage.",
+          "source": {
+            "threadId": "19f8dd505295c1ff",
+            "messageId": "19f8dd505295c1ff",
+            "subject": "Cartilage - Decision on Manuscript ID CART-26-0147",
+            "from": "Cartilage <onbehalfof@manuscriptcentral.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-08-31T19:04:25.000Z",
+          "journal": "Stem Cell Reviews and Reports",
+          "eventType": "rejected",
+          "manuscriptNumber": "8e0d8ea5-5f2c-4928-9139-3f47ff062b25",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication in Stem Cell Reviews and Reports.",
+          "source": {
+            "threadId": "1a0593564ef96e8e",
+            "messageId": "1a0593564ef96e8e",
+            "subject": "Decision on your submission to Stem Cell Reviews and Reports",
+            "from": "Stem Cell Reviews and Reports <eloisa.magnaye@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-16T07:50:37.000Z",
+          "journal": "Molecular Biology Reports",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a0a93240993b18b",
+            "messageId": "1a0a93240993b18b",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-17T15:03:20.000Z",
+          "journal": "Molecular Biology Reports",
+          "eventType": "rejected",
+          "manuscriptNumber": "1ba209ac-28cd-47b2-a9e8-5be2a9fcb135",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected as out of scope, with an offer to transfer to another journal.",
+          "source": {
+            "threadId": "1a0af923e3d1b713",
+            "messageId": "1a0afe4c8e0382aa",
+            "subject": "Decision on your submission to Molecular Biology Reports",
+            "from": "Molecular Biology Reports <ranjith.ayyapan@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-17T15:42:01.000Z",
+          "journal": "Mammalian Genome",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and the submission is acknowledged.",
+          "source": {
+            "threadId": "1a0b001a0c0a6501",
+            "messageId": "1a0b008309b60774",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-20T14:35:44.000Z",
+          "journal": "Mammalian Genome",
+          "eventType": "rejected",
+          "manuscriptNumber": "6ad56bbd-37ee-4d53-b6a9-8340ec4cb1f0",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by Mammalian Genome.",
+          "source": {
+            "threadId": "1a0bf3e978c857fc",
+            "messageId": "1a0bf3e978c857fc",
+            "subject": "Decision on your submission to Mammalian Genome",
+            "from": "Mammalian Genome <abinaya.manivel@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-23T07:09:19.000Z",
+          "journal": "Scientific Reports",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and the submission is now being tracked.",
+          "source": {
+            "threadId": "1a0cd18f4d3a6588",
+            "messageId": "1a0cd18f4d3a6588",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-27T14:02:08.000Z",
+          "journal": "Cells",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a0e32c5a650a194",
+            "messageId": "1a0e32c5a650a194",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-09-29T13:04:47.000Z",
+          "journal": "Scientific Reports",
+          "eventType": "rejected",
+          "manuscriptNumber": "4822d080-3270-4a4f-9a84-b15ddef329ec",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected after editorial assessment.",
+          "source": {
+            "threadId": "1a0ed448f7d392f3",
+            "messageId": "1a0ed448f7d392f3",
+            "subject": "Decision on your submission to Scientific Reports",
+            "from": "Scientific Reports <srep@nature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-16T07:57:09.000Z",
+          "journal": "Cells",
+          "eventType": "new_submission",
+          "manuscriptNumber": "cells-4664892",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and the journal acknowledges receipt.",
+          "source": {
+            "threadId": "1a143b705b6094f3",
+            "messageId": "1a143b705b6094f3",
+            "subject": "[Cells] Manuscript ID: cells-4664892 - Submission Received",
+            "from": "Editorial Office <cells@mdpi.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-17T07:41:47.000Z",
+          "journal": "Cells",
+          "eventType": "sent_back",
+          "manuscriptNumber": "cells-4664892",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-10-27T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "10 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The editor asks the authors to add in vitro cell experiments because the manuscript lacks experimental validation.",
+          "source": {
+            "threadId": "1a148cf4cccf71fd",
+            "messageId": "1a148cf4cccf71fd",
+            "subject": "[Cells] Manuscript ID: cells-4664892 - Additional Experiment Required",
+            "from": "Cells Editorial Office <cells@mdpi.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-27T01:44:36.000Z",
+          "journal": "CIMB",
+          "eventType": "transferred",
+          "manuscriptNumber": "cimb-4664892",
+          "label": "Transferred to another journal",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Your manuscript was transferred from Cells to CIMB and will be processed by the CIMB editorial team.",
+          "source": {
+            "threadId": "1a17b07e4df46acc",
+            "messageId": "1a17b07e4df46acc",
+            "subject": "Successful Transfer of Your Manuscript cells-4664892 to CIMB cimb-4664892",
+            "from": "cells@mdpi.com",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-27T02:56:54.000Z",
+          "journal": "Current Issues in Molecular Biology",
+          "eventType": "new_submission",
+          "manuscriptNumber": "cimb-4664892",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of a new manuscript and requested the co-author to confirm authorship.",
+          "source": {
+            "threadId": "1a17b4a1790c0aed",
+            "messageId": "1a17b4a1790c0aed",
+            "subject": "[CIMB] Manuscript ID: cimb-4664892 - Co-Authorship Confirmation",
+            "from": "CIMB Editorial Office <cimb@mdpi.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-27T03:01:01.000Z",
+          "journal": "CIMB",
+          "eventType": "other",
+          "manuscriptNumber": "cimb-4664892",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was transferred to a Special Issue, with no change to its handling or review timeline.",
+          "source": {
+            "threadId": "1a17b4dd8ca16b7b",
+            "messageId": "1a17b4dd8ca16b7b",
+            "subject": "[CIMB] Manuscript ID: cimb-4664892 - Will Process Your Manuscript in Special Issue",
+            "from": "CIMB Editorial Office <cimb@mdpi.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-27T06:23:28.000Z",
+          "journal": "CIMB",
+          "eventType": "sent_back",
+          "manuscriptNumber": "cimb-4664892",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-11-03T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The editor requests revisions to the submitted manuscript before it can continue in the review process.",
+          "source": {
+            "threadId": "1a17c07b3124ba8a",
+            "messageId": "1a17c07b3124ba8a",
+            "subject": "Need Your Attention-cimb-4664892-Please modify in the attachment",
+            "from": "\"qingru.cheng\" <qingru.cheng@mdpi.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-28T08:20:15.000Z",
+          "journal": "CIMB",
+          "eventType": "sent_back",
+          "manuscriptNumber": "cimb-4664892",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-11-04T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned for correction before review, with a request to submit a revised version promptly.",
+          "source": {
+            "threadId": "1a181a93e12c98bd",
+            "messageId": "1a181a93e12c98bd",
+            "subject": "Urgent Attention-cimb-4664892-Please modify in the attachment（please reply as soon as possible）",
+            "from": "\"qingru.cheng\" <qingru.cheng@mdpi.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-28T08:30:09.000Z",
+          "journal": "Current Issues in Molecular Biology",
+          "eventType": "other",
+          "manuscriptNumber": "cimb-4664892",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been assigned to an assistant editor for further processing.",
+          "source": {
+            "threadId": "1a181a18bc00b574",
+            "messageId": "1a181a18bc00b574",
+            "subject": "[CIMB] Manuscript ID: cimb-4664892 - Assistant Editor Assigned",
+            "from": "Qingru Cheng <qingru.cheng@mdpi.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-05-21T15:26:48.000Z",
-      "updatedAt": "2026-07-15T16:50:23.000Z",
-      "kind": "paper"
+      "updatedAt": "2026-10-28T08:30:09.000Z",
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "title",
+        "since": "2026-07-14T16:50:23.000Z",
+        "found": 18,
+        "lastFoundAt": "2026-12-07T14:06:20.343Z"
+      }
     },
     {
       "id": "incidence-and-recovery-of-sexual-dysfunction-in-cauda-equina-syndrome-",
@@ -8761,21 +9752,22 @@
       "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": true,
-      "actionLabel": "Revision 1 requested",
+      "actionLabel": "Revision 3 requested",
       "currentJournal": "Indian Journal of Orthopaedics",
-      "currentManuscriptNumber": "JOIO-D-25-00513R1",
+      "currentManuscriptNumber": "JOIO-D-25-00513R3",
       "currentStatus": "Revision requested",
-      "deadline": "2026-05-15T18:29:59.999Z",
+      "deadline": "2026-11-25T18:29:59.999Z",
       "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
           "journal": "Indian Journal of Orthopaedics",
-          "manuscriptNumber": "JOIO-D-25-00513R1",
+          "manuscriptNumber": "JOIO-D-25-00513R3",
           "submittedDate": "2026-04-21T23:35:43.000Z",
           "outcome": "active",
           "status": "revision_requested",
@@ -8793,6 +9785,48 @@
                 "messageId": "19db266506351c19",
                 "subject": "Fwd: Major Revisions requested JOIO-D-25-00513R1",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-04-22T14:39:37.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submission acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19db5a1e0e93284d",
+                "messageId": "19db5a1e0e93284d",
+                "subject": "Submission Confirmation",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-04-26T05:18:33.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 3,
+              "note": "Revision requested.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "19dc839a2a88e687",
+                "messageId": "19dc839a2a88e687",
+                "subject": "Major Revisions requested JOIO-D-25-00513R2",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>",
+                "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-10-30T16:37:33.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 3,
+              "note": "The editor requested major revisions and asked the author to submit a revised manuscript by 25 Nov 2026.",
+              "manuscriptNumber": "JOIO-D-25-00513R3",
+              "source": {
+                "threadId": "1a18dac7b8a88ada",
+                "messageId": "1a18dac7b8a88ada",
+                "subject": "Major Revisions requested JOIO-D-25-00513R3",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>",
+                "linked": "Sathish Muthu"
               }
             }
           ]
@@ -8819,11 +9853,77 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-22T14:39:37.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submission acknowledged.",
+          "source": {
+            "threadId": "19db5a1e0e93284d",
+            "messageId": "19db5a1e0e93284d",
+            "subject": "Submission Confirmation",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-04-26T05:18:33.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": 3,
+          "deadline": null,
+          "note": "Revision requested.",
+          "source": {
+            "threadId": "19dc839a2a88e687",
+            "messageId": "19dc839a2a88e687",
+            "subject": "Major Revisions requested JOIO-D-25-00513R2",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-10-30T16:37:33.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "JOIO-D-25-00513R3",
+          "label": "Revision requested",
+          "revisionRound": 3,
+          "deadline": {
+            "due": "2026-11-25T18:29:59.999Z",
+            "source": "stated",
+            "basis": "25 Nov 2026"
+          },
+          "note": "The editor requested major revisions and asked the author to submit a revised manuscript by 25 Nov 2026.",
+          "source": {
+            "threadId": "1a18dac7b8a88ada",
+            "messageId": "1a18dac7b8a88ada",
+            "subject": "Major Revisions requested JOIO-D-25-00513R3",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-04-21T23:35:43.000Z",
-      "updatedAt": "2026-04-21T23:35:43.000Z",
-      "kind": "paper"
+      "updatedAt": "2026-10-30T16:37:33.000Z",
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-04-20T23:35:43.000Z",
+        "found": 3,
+        "lastFoundAt": "2026-12-07T14:06:20.343Z"
+      }
     },
     {
       "id": "incidence-chronology-and-risk-factors-of-rod-fracture-following-adult-",
@@ -8993,7 +10093,15 @@
       ],
       "createdAt": "2026-09-18T00:09:39.000Z",
       "updatedAt": "2026-11-07T18:43:18.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-11-06T18:43:18.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "industry-funding-and-outcome-reporting-in-single-level-cervical-disc-a",
@@ -11433,7 +12541,15 @@
       ],
       "createdAt": "2026-08-31T14:48:39.000Z",
       "updatedAt": "2026-11-19T16:31:36.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-11-18T16:31:36.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "is-motion-preservation-with-three-level-hybrid-cervical-surgery-achiev",
@@ -13407,7 +14523,15 @@
         }
       ],
       "kind": "letter",
-      "editedAt": "2026-12-06T04:41:38.933Z"
+      "editedAt": "2026-12-06T04:41:38.933Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": null,
+        "since": "2026-11-14T13:28:23.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "letter-to-the-editor-regarding-does-the-number-of-debridement-procedur",
@@ -15641,7 +16765,7 @@
       "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "World Journal of Emergency Surgery",
+      "currentJournal": "Springer Nature (journal not named yet)",
       "currentManuscriptNumber": "cc8d3af6-3f6a-466f-89d7-85f0db671b2d",
       "currentStatus": "Rejected",
       "deadline": null,
@@ -15649,7 +16773,8 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -15738,6 +16863,31 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-26T12:05:18.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-26T12:05:18.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and the submission is being tracked",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a217bef179cdc20",
+                "messageId": "1a217bef179cdc20",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>",
+                "linked": "Sathish Muthu"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -15810,6 +16960,24 @@
           "needsReview": false
         },
         {
+          "timestamp": "2026-11-26T12:05:18.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and the submission is being tracked",
+          "source": {
+            "threadId": "1a217bef179cdc20",
+            "messageId": "1a217bef179cdc20",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu"
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-11-27T06:09:24.000Z",
           "journal": "World Journal of Emergency Surgery",
           "eventType": "rejected",
@@ -15861,7 +17029,15 @@
         "kind": "letter"
       },
       "kind": "letter",
-      "editedAt": "2026-12-06T04:41:38.933Z"
+      "editedAt": "2026-12-06T04:41:38.933Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-11-26T06:09:24.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-07T14:06:20.343Z"
+      }
     },
     {
       "id": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o",
@@ -18169,7 +19345,15 @@
             }
           ]
         }
-      ]
+      ],
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-12-05T05:30:37.171Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
@@ -21292,7 +22476,15 @@
       ],
       "createdAt": "2026-10-08T22:55:24.000Z",
       "updatedAt": "2026-10-08T22:55:24.000Z",
-      "kind": "paper"
+      "kind": "paper",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-07T14:06:20.343Z",
+        "matched": "manuscript number",
+        "since": "2026-10-07T22:55:24.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     }
   ]
 }

@@ -20,7 +20,8 @@
     "check-notify": "node scripts/check-notify.mjs",
     "check-whatsapp-sender": "node scripts/check-whatsapp-sender.mjs",
     "stamp": "node scripts/stamp-assets.mjs",
-    "check-stamp": "node scripts/stamp-assets.mjs --check"
+    "check-stamp": "node scripts/stamp-assets.mjs --check",
+    "linked-check": "node scripts/linked-check.mjs"
   },
   "dependencies": {
     "googleapis": "^144.0.0"

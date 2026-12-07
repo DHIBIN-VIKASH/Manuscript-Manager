@@ -109,6 +109,15 @@ jobs:
           MAX_MESSAGES_PER_RUN: ${{ inputs.max_messages || (inputs.sync_since && '400') || '150' }}
         run: npm run sync
 
+      # Mail for papers submitted from Dr Sathish's account goes only to him,
+      # so a card can sit in "Needs action" for work already done. His inbox
+      # is read by the sister tracker; this files what it found on the cards
+      # that are waiting. Before the reminders, so nobody is nagged about work
+      # that is finished. Never allowed to fail the run.
+      - name: Check co-authors' inboxes for the waiting cards
+        continue-on-error: true
+        run: npm run linked-check
+
       # After the sync, so a letter that lands at nine is a message on a phone
       # within the hour. Deliberately not `needs`-gated on anything: a reminder
       # service failing must never cost a run's classification work.
