@@ -103,7 +103,7 @@ export async function searchInbox(registry, { account, state, ours, policy, labe
   }
   const seen = new Set(state.seenIds || []);
   const cards = registry.manuscripts
-    .filter((m) => isActive(m) || isPending(m))
+    .filter(isPending)
     .sort((a, b) => (isPending(b) - isPending(a)) ||
       (new Date(a.linkedSearch?.checkedAt || 0) - new Date(b.linkedSearch?.checkedAt || 0)));
 

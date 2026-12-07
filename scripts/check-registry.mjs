@@ -840,7 +840,7 @@ const sinceFor = (state) =>
   applyEvent(theirs, ev({ title: "An Older Title Of The Same Paper", journal: "Spine J", manuscriptNumber: "SPJ-26-0042R1", eventType: "under_review", timestamp: "2026-10-05T00:00:00Z", source: { messageId: "t3" } }));
   const m = ours.manuscripts.find((x) => x.title === T);
   const report = crossCheck(ours, theirs, { label: "Sathish Muthu", checkedAt: "2026-12-07T00:00:00Z" });
-  check("every active card is looked at, waiting or not", report.length === 2 && report.some((x) => x.id === m.id));
+  check("only cards waiting on us are looked at", report.length === 1 && report[0].id === m.id);
   check("the co-author's resubmission moves the card out of Needs action", m.bucket === "in_review" && !m.actionFlag);
   check("news from before the card started waiting is not filed", !m.timeline.some((t) => t.source?.messageId === "t1"));
   check("his copy of a notice the card already has is not filed twice", !m.timeline.some((t) => t.source?.messageId === "t2"));

@@ -115,7 +115,7 @@ jobs:
       # reads the sister tracker's copy of it as a backup. Before the
       # reminders, so nobody is nagged about work that is finished. Never
       # allowed to fail the run.
-      - name: Check co-authors' inboxes for every active card
+      - name: Check co-authors' inboxes for cards that need something from us
         continue-on-error: true
         env:
           GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}

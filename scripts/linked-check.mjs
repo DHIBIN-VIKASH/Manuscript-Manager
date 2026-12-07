@@ -1,5 +1,5 @@
 /**
- * Looks in co-authors' inboxes for news on every active card.
+ * Looks in co-authors' inboxes for news on cards waiting on us (Needs action, Revisions pending, Check).
  *
  * Runs after every sync. For each co-author in config/linked-trackers.json,
  * three sources, most reliable first:

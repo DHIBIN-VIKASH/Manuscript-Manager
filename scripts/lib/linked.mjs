@@ -119,7 +119,7 @@ export const subjectSupports = (t) => {
  * Files into `registry` what the linked tracker knows and this one does not,
  * for the waiting cards only. Returns one line per card looked at.
  */
-export function crossCheck(registry, linked, { label, checkedAt = new Date().toISOString(), scope = "active" } = {}) {
+export function crossCheck(registry, linked, { label, checkedAt = new Date().toISOString(), scope = "pending" } = {}) {
   const others = linked.manuscripts || [];
   const report = [];
   for (const m of registry.manuscripts) {
