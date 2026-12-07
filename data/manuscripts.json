@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:08:57.784Z",
+  "generatedAt": "2026-12-07T22:10:28.309Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -839,17 +839,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-14T18:29:59.999Z",
-      "deadlineSource": "assumed",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -944,6 +944,30 @@
                 "messageId": "1a24ee83fdcf5314",
                 "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e-A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
                 "from": "\"Sneha.anand\" <sneha.anand@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-07T13:28:20.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-07T13:28:20.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a250b0ed582ae45",
+                "messageId": "1a250b0ed582ae45",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -1058,10 +1082,27 @@
             "from": "\"Sneha.anand\" <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T13:28:20.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed submission of the manuscript.",
+          "source": {
+            "threadId": "1a250b0ed582ae45",
+            "messageId": "1a250b0ed582ae45",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-07T05:09:25.000Z",
+      "updatedAt": "2026-12-07T13:28:20.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -5921,6 +5962,19 @@
                 "from": "info@researchsquare.com",
                 "linked": "Sathish Muthu"
               }
+            },
+            {
+              "timestamp": "2026-12-07T10:11:16.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "BMC Medical Informatics and Decision Making acknowledged submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24ffc7b6789fd2",
+                "messageId": "1a24ffc7b6789fd2",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
             }
           ]
         }
@@ -5960,10 +6014,27 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T10:11:16.000Z",
+          "journal": "BMC Medical Informatics and Decision Making",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMC Medical Informatics and Decision Making acknowledged submission of the manuscript.",
+          "source": {
+            "threadId": "1a24ffc7b6789fd2",
+            "messageId": "1a24ffc7b6789fd2",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-06T14:11:00.000Z",
-      "updatedAt": "2026-12-06T14:24:54.000Z",
+      "updatedAt": "2026-12-07T10:11:16.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-07T14:31:32.270Z",
@@ -11160,7 +11231,7 @@
       "actionLabel": null,
       "currentJournal": "BMJ Open",
       "currentManuscriptNumber": null,
-      "currentStatus": "Transferred to another journal",
+      "currentStatus": "Under review",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -11300,7 +11371,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-12-03T08:47:23.000Z",
           "outcome": "active",
-          "status": "transferred",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -11316,6 +11387,19 @@
                 "subject": "Complete the transfer of your manuscript to BMJ Open",
                 "from": "BMJ Open <onbehalfof@manuscriptcentral.com>",
                 "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T10:11:36.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "Springer Nature updated the author that the manuscript is entering the editorial assessment stage.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24ffbb909caaef",
+                "messageId": "1a24ffccd0b3965c",
+                "subject": "A quick update while your manuscript is being reviewed",
+                "from": "Springer Nature <springernature@research.springernature.com>"
               }
             }
           ]
@@ -11463,10 +11547,27 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T10:11:36.000Z",
+          "journal": "BMJ Open",
+          "eventType": "under_review",
+          "manuscriptNumber": null,
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature updated the author that the manuscript is entering the editorial assessment stage.",
+          "source": {
+            "threadId": "1a24ffbb909caaef",
+            "messageId": "1a24ffccd0b3965c",
+            "subject": "A quick update while your manuscript is being reviewed",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T15:43:34.000Z",
-      "updatedAt": "2026-12-03T08:47:23.000Z",
+      "updatedAt": "2026-12-07T10:11:36.000Z",
       "titleAliases": [
         "Evidence generation for spine surgical technologies in India and the WHO South-East Asia Region: a cross-sectional bibliometric analysis of publications, trial registries and patents, 1990–2026",
         "Inequity in evidence generation for spine surgical technologies between...",
@@ -11828,7 +11929,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Orthopaedics and Traumatology",
-      "currentManuscriptNumber": "d0bc7604-1f85-4666-b6e1-86550762886b",
+      "currentManuscriptNumber": null,
       "currentStatus": "Under review",
       "deadline": null,
       "deadlineSource": null,
@@ -11887,6 +11988,19 @@
                 "from": "\"Vaishnavi.k\" <vaishnavi.k@springernature.com>",
                 "linked": "Sathish Muthu"
               }
+            },
+            {
+              "timestamp": "2026-12-07T10:10:22.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "Springer Nature informed the author that the manuscript is entering editorial assessment.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24ffbb909caaef",
+                "messageId": "1a24ffbb909caaef",
+                "subject": "A quick update while your manuscript is being reviewed",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
             }
           ]
         }
@@ -11943,10 +12057,27 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T10:10:22.000Z",
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "eventType": "under_review",
+          "manuscriptNumber": null,
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature informed the author that the manuscript is entering editorial assessment.",
+          "source": {
+            "threadId": "1a24ffbb909caaef",
+            "messageId": "1a24ffbb909caaef",
+            "subject": "A quick update while your manuscript is being reviewed",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-13T19:09:11.000Z",
-      "updatedAt": "2026-12-07T09:57:26.000Z",
+      "updatedAt": "2026-12-07T10:10:22.000Z",
       "titleAliases": [
         "Intraoperative neurophysiological monitoring and new neurological deficit..."
       ],
@@ -15190,7 +15321,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Sports Medicine - Open",
-      "currentManuscriptNumber": "rs-11971011",
+      "currentManuscriptNumber": "SMOA-D-26-01470",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -15205,7 +15336,7 @@
           "manuscriptNumber": "SMOA-D-26-01470",
           "submittedDate": "2026-12-03T09:40:33.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -15246,6 +15377,32 @@
                 "messageId": "1a23b976e57a62a5",
                 "subject": "Track the status of your submission to Sports Medicine-Open",
                 "from": "info@researchsquare.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T09:56:33.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The submission was sent back to the author to fix corresponding author email details.",
+              "manuscriptNumber": "SMOA-D-26-01470",
+              "source": {
+                "threadId": "1a24fef0e18a0914",
+                "messageId": "1a24fef0e18a0914",
+                "subject": "SMOA-D-26-01470 - Manuscript Sent Back",
+                "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T12:59:44.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged receipt and approval of the submission, moving it into peer review.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25096b741be369",
+                "messageId": "1a25096b741be369",
+                "subject": "Thank you for approving your submission to  Sports Medicine - Open",
+                "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
               }
             }
           ]
@@ -15302,10 +15459,48 @@
             "from": "info@researchsquare.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T09:56:33.000Z",
+          "journal": "Sports Medicine - Open",
+          "eventType": "sent_back",
+          "manuscriptNumber": "SMOA-D-26-01470",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-14T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The submission was sent back to the author to fix corresponding author email details.",
+          "source": {
+            "threadId": "1a24fef0e18a0914",
+            "messageId": "1a24fef0e18a0914",
+            "subject": "SMOA-D-26-01470 - Manuscript Sent Back",
+            "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T12:59:44.000Z",
+          "journal": "Sports Medicine - Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt and approval of the submission, moving it into peer review.",
+          "source": {
+            "threadId": "1a25096b741be369",
+            "messageId": "1a25096b741be369",
+            "subject": "Thank you for approving your submission to  Sports Medicine - Open",
+            "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T09:40:33.000Z",
-      "updatedAt": "2026-12-03T11:08:26.000Z",
+      "updatedAt": "2026-12-07T12:59:44.000Z",
       "titleAliases": [
         "Not superior is not the same as no difference: interpreting the radiofrequency microtenotomy versus heavy-slow resistance trial in refractory plantar fasciopathy"
       ],
@@ -22520,8 +22715,8 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Scientometrics",
-      "currentManuscriptNumber": "846daecd-e5ed-42a6-a932-0be6839f4fe8",
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Under review",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -22708,7 +22903,7 @@
           "manuscriptNumber": "846daecd-e5ed-42a6-a932-0be6839f4fe8",
           "submittedDate": "2026-12-03T11:14:04.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -22737,6 +22932,19 @@
                 "subject": "Preprint opt-in confirmation for Scientometrics",
                 "from": "noreply@springernature.com",
                 "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T10:11:09.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "Springer Nature informed the author that the manuscript has entered the editorial assessment stage.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24ffbb909caaef",
+                "messageId": "1a24ffc62ffa402f",
+                "subject": "A quick update while your manuscript is being reviewed",
+                "from": "Springer Nature <springernature@research.springernature.com>"
               }
             }
           ]
@@ -22930,10 +23138,27 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T10:11:09.000Z",
+          "journal": "Scientometrics",
+          "eventType": "under_review",
+          "manuscriptNumber": null,
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature informed the author that the manuscript has entered the editorial assessment stage.",
+          "source": {
+            "threadId": "1a24ffbb909caaef",
+            "messageId": "1a24ffc62ffa402f",
+            "subject": "A quick update while your manuscript is being reviewed",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-10-30T00:17:07.000Z",
-      "updatedAt": "2026-12-03T11:26:30.000Z",
+      "updatedAt": "2026-12-07T10:11:09.000Z",
       "titleAliases": [
         "Journal self-citation and the two-year Impact Factor window in orthopaedic and spine journals: a cross-sectional analysis of 790,827 references in 36 journals",
         "Journal self-citation and the two-year Impact Factor window in 36 orthopaedic...",
