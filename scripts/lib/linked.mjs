@@ -180,3 +180,43 @@ export function crossCheck(registry, linked, { label, checkedAt = new Date().toI
   }
   return report;
 }
+
+/**
+ * Files the results of the inbox search the sister tracker runs for us
+ * (scripts/search-for-linked.mjs). These come from his Gmail read in full by
+ * this tracker's own classifier, so they are trusted as this inbox's own mail
+ * would be: no subject test. The same email already on the card is skipped.
+ */
+export function applySearchResults(registry, published, { label } = {}) {
+  const report = [];
+  for (const [id, card] of Object.entries(published?.cards || {})) {
+    const m = registry.manuscripts.find((x) => x.id === id);
+    if (!m) continue;
+    const have = new Set((m.timeline || []).map((t) => t.source?.messageId).filter(Boolean));
+    const added = [];
+    for (const t of [...(card.events || [])].sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp))) {
+      if (!t.source?.messageId || have.has(t.source.messageId) || isEcho(m, t) || isSameEmail(m, t)) continue;
+      const before = m.timeline.length;
+      applyEvent(registry, {
+        manuscriptId: m.id,
+        title: m.title,
+        journal: t.journal,
+        manuscriptNumber: t.manuscriptNumber || null,
+        eventType: t.eventType,
+        revisionRound: t.revisionRound || null,
+        deadline: t.deadline || null,
+        doi: t.source.doi || null,
+        publicationLink: t.source.publicationLink || null,
+        summary: t.note || "",
+        timestamp: t.timestamp,
+        authorAccount: label,
+        needsReview: Boolean(t.needsReview),
+        source: { ...t.source, linked: label, searched: true },
+      });
+      if (m.timeline.length > before) added.push(`${t.timestamp.slice(0, 10)} ${t.eventType} · ${t.journal}`);
+    }
+    if (card.search) m.linkedSearch = { ...card.search, found: added.length || card.search.found || 0 };
+    if (added.length) report.push({ id, title: m.title, added, bucket: m.bucket, status: m.currentStatus });
+  }
+  return report;
+}

@@ -6,8 +6,8 @@
  */
 import { applyEvent, applyEdit, applyManualUpdate, undoManualUpdate, settleResemblanceFlags, isPinned, titleSimilarity, baseManuscriptNumber,
   isPlausibleManuscriptNumber, tombstoneFor, silence, isPublisherName, looksLikeLetter, KINDS, foldPublisherSubmissions } from "./lib/registry.mjs";
-import { crossCheck, subjectSupports, isSameEmail } from "./lib/linked.mjs";
-import { searchInbox, queryFor } from "./lib/inbox-search.mjs";
+import { crossCheck, subjectSupports, isSameEmail, applySearchResults } from "./lib/linked.mjs";
+import { searchInbox, queryFor, collectSearchResults } from "./lib/inbox-search.mjs";
 import { ourAddresses, isFromOurselves, addressOf } from "./lib/ourselves.mjs";
 
 const reg = { manuscripts: [] };
@@ -419,7 +419,10 @@ const sinceFor = (state) =>
 
   const acc = { manuscripts: [] };
   applyEvent(acc, ev({ title: "Accepted Paper", journal: "Journal T", eventType: "accepted", timestamp: "2026-08-10T00:00:00Z", source: { messageId: "ac1" } }));
-  check("accepted is still in review", acc.manuscripts[0].bucket === "in_review");
+  check("accepted counts as published", acc.manuscripts[0].bucket === "published");
+  // Production paperwork after acceptance keeps it there; a rejection does not.
+  applyEvent(acc, ev({ title: "Accepted Paper", journal: "Journal T", eventType: "sent_back", timestamp: "2026-08-20T00:00:00Z", source: { messageId: "ac2" } }));
+  check("a post-acceptance form does not pull it out of Published", acc.manuscripts[0].bucket === "published");
 
   const back = { manuscripts: [] };
   applyEvent(back, ev({ title: "Sent Back Paper", journal: "Journal U", eventType: "sent_back", timestamp: "2026-08-10T00:00:00Z", source: { messageId: "sb1" } }));
@@ -889,6 +892,33 @@ const sinceFor = (state) =>
   const m = { timeline: [{ timestamp: "2026-12-05T10:00:00Z", eventType: "accepted", source: { subject: "License chosen for your article in GSJ" } }] };
   check("his copy of an email the card has is the same email, however it was read",
     isSameEmail(m, { timestamp: "2026-12-05T11:00:00Z", eventType: "published", source: { subject: "RE: License chosen for your article in GSJ" } }));
+}
+
+// The search run by the sister tracker, carried back here through its file.
+{
+  const T = "Cervical Paper Revised From His Account";
+  const mk = () => {
+    const r = { manuscripts: [] };
+    applyEvent(r, ev({ title: T, journal: "Spine J", manuscriptNumber: "SPJ-26-0909", eventType: "revision_requested", timestamp: "2026-10-01T00:00:00Z", source: { messageId: "h1" } }));
+    return r;
+  };
+  const main = mk();
+  const theirs = structuredClone(main); // what the sister tracker checks out
+  const known = new Set(theirs.manuscripts.flatMap((m) => m.timeline.map((t) => t.source.messageId)));
+  const mail = [{ id: "s1", threadId: "s1", subject: "Revised submission SPJ-26-0909R1 received", from: "Spine J <em@editorialmanager.com>", date: "", internalDate: "2026-10-15T00:00:00.000Z", text: "SPJ-26-0909R1 received" }];
+  const state = { seenIds: [] };
+  await searchInbox(theirs, { account: { email: "co@x.org" }, state, ours: new Set(), policy: {}, label: "Sathish Muthu", log: () => {},
+    fetch: async ({ seenIds }) => mail.filter((x) => !seenIds.has(x.id)),
+    classify: async (es) => es.map(() => ({ relevant: true, event_type: "under_review", title: T, journal: "Spine J", manuscript_number: "SPJ-26-0909R1" })) });
+  const file = JSON.parse(JSON.stringify(collectSearchResults(theirs, { known, account: { email: "co@x.org", label: "Sathish Muthu" }, seenIds: state.seenIds })));
+  check("the published file carries the find and the ids read", file.cards[theirs.manuscripts[0].id].events.length === 1 && file.seenIds.includes("s1"));
+  applySearchResults(main, file, { label: "Sathish Muthu" });
+  const m = main.manuscripts[0];
+  check("read back here, it moves the card", m.bucket === "in_review" && m.timeline.some((t) => t.source.messageId === "s1"));
+  check("and the card shows it was searched", Boolean(m.linkedSearch?.checkedAt));
+  const n = m.timeline.length;
+  applySearchResults(main, file, { label: "Sathish Muthu" });
+  check("reading the same file again changes nothing", m.timeline.length === n);
 }
 
 console.log(failures ? `\n${failures} registry check(s) failed.` : "\nAll registry checks passed.");

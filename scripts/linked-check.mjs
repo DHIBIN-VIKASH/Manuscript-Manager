@@ -1,15 +1,19 @@
 /**
  * Looks in co-authors' inboxes for news on every active card.
  *
- * Runs after every sync. For each co-author in config/linked-trackers.json:
+ * Runs after every sync. For each co-author in config/linked-trackers.json,
+ * three sources, most reliable first:
  *
- *   1. their Gmail itself, searched card by card (scripts/lib/inbox-search.mjs)
- *      when their token is set -- the reliable source;
- *   2. the sister tracker that already reads their inbox, via its published
- *      data file (scripts/lib/linked.mjs) -- the backup, and the only source
- *      until the token is set. The same email from both is filed once.
+ *   1. their Gmail, searched card by card by the sister tracker FOR us
+ *      (scripts/search-for-linked.mjs, run there with the token it holds),
+ *      read back from the file it publishes ("searchUrl");
+ *   2. their Gmail searched from here, if this repository has their token;
+ *   3. the sister tracker's own reading of their inbox ("url"), as a backup,
+ *      with safeguards against its misreadings.
  *
- * Either source failing is reported and skipped: this check must never cost
+ * The same email from more than one source is filed once.
+ *
+ * Any source failing is reported and skipped: this check must never cost
  * a sync its own work.
  *
  * LINKED_FILE=<path> reads a local copy of the tracker data (for testing).
@@ -17,7 +21,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { crossCheck } from "./lib/linked.mjs";
+import { crossCheck, applySearchResults } from "./lib/linked.mjs";
 import { searchInbox } from "./lib/inbox-search.mjs";
 import { settleResemblanceFlags } from "./lib/registry.mjs";
 import { ourAddresses } from "./lib/ourselves.mjs";
@@ -46,8 +50,27 @@ const show = (label, rows) => {
   }
 };
 
+const fetchJson = async (url) => {
+  const res = await fetch(`${url}?_=${Date.now()}`, { headers: { "Cache-Control": "no-cache" } });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+};
+
 for (const tracker of trackers) {
-  // 1. Their inbox itself.
+  // 1. Their inbox, searched card by card by the sister tracker for us.
+  if (tracker.searchUrl) {
+    try {
+      const published = process.env.SEARCH_FILE ? JSON.parse(await readFile(process.env.SEARCH_FILE, "utf8")) : await fetchJson(tracker.searchUrl);
+      const report = applySearchResults(db, published, { label: tracker.label });
+      changed += report.length;
+      console.log(`[${tracker.label}] inbox search (run by the sister tracker, ${published.generatedAt}): ${report.length} card(s) had news.`);
+      show(tracker.label, report);
+    } catch (err) {
+      console.error(`[${tracker.label}] no inbox search results at ${tracker.searchUrl}: ${err.message}.`);
+    }
+  }
+
+  // 2. Their inbox searched from here, if this repository holds the token.
   try {
     syncState.searches ||= {};
     const state = (syncState.searches[tracker.email] ||= { seenIds: [] });
@@ -62,16 +85,11 @@ for (const tracker of trackers) {
     console.error(`[${tracker.label}] direct search failed: ${err.message}. Falling back to the tracker alone.`);
   }
 
-  // 2. The sister tracker's reading of it.
+  // 3. The sister tracker's own reading of their inbox: the backup.
   if (!tracker.url) continue;
   let linked;
   try {
-    if (process.env.LINKED_FILE) linked = JSON.parse(await readFile(process.env.LINKED_FILE, "utf8"));
-    else {
-      const res = await fetch(`${tracker.url}?_=${Date.now()}`, { headers: { "Cache-Control": "no-cache" } });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      linked = await res.json();
-    }
+    linked = process.env.LINKED_FILE ? JSON.parse(await readFile(process.env.LINKED_FILE, "utf8")) : await fetchJson(tracker.url);
   } catch (err) {
     console.error(`[${tracker.label}] could not read ${tracker.url}: ${err.message}. Skipped.`);
     continue;

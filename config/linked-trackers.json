@@ -1,12 +1,13 @@
 {
-  "_comment": "Co-authors whose inboxes this tracker does not poll, checked for news on every active card (anything not yet published). Two sources, in order: (1) their Gmail itself, searched card by card for the card's manuscript numbers or title since its last event -- needs a read-only refresh token in the GitHub secret named by refreshTokenEnv (mint it with `npm run get-refresh-token`, signed in as them); (2) the sister tracker that already reads their inbox, via its published data file (url), as a backup. See scripts/linked-check.mjs.",
+  "_comment": "Co-authors whose inboxes this tracker does not poll, checked for news on every active card (anything not yet published). Three sources, all optional: (1) searchUrl -- the card-by-card search of their Gmail that the sister tracker runs for us with the token it already holds (scripts/search-for-linked.mjs, run there by .github/workflows/search-for-main-tracker.yml); (2) their Gmail searched from here, if this repo has the token named by refreshTokenEnv; (3) url -- the sister tracker's own reading of their inbox, as a backup with safeguards. See scripts/linked-check.mjs.",
   "trackers": [
     {
       "label": "Sathish Muthu",
       "email": "drsathishmuthu@gmail.com",
       "provider": "gmail",
       "refreshTokenEnv": "GMAIL_REFRESH_TOKEN_SATHISH",
-      "url": "https://raw.githubusercontent.com/ORG-Karur-DataCenter/manuscript-manager/main/data/manuscripts.json"
+      "url": "https://raw.githubusercontent.com/ORG-Karur-DataCenter/manuscript-manager/main/data/manuscripts.json",
+      "searchUrl": "https://raw.githubusercontent.com/ORG-Karur-DataCenter/manuscript-manager/main/data/linked-search.json"
     }
   ]
 }

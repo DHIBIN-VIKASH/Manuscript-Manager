@@ -44,7 +44,7 @@ const BUCKET_HINTS = {
 
   needs_action: "Needs you: rejected papers to resubmit elsewhere, or manuscripts returned for edits before peer review.",
   revisions_pending: "Reviewed, and coming back to you: the journal has asked for revisions and is waiting on the revised manuscript.",
-  in_review: "With the journal — submitted, under peer review, or accepted and awaiting publication. Submissions and review are one section: not every journal acknowledges a submission, and none writes to say a paper reached an editor, so separating them sorted papers by their journal's mail habits rather than by where they stood.",
+  in_review: "With the journal — submitted or under peer review. Accepted papers count as published and live in Published. Submissions and review are one section: not every journal acknowledges a submission, and none writes to say a paper reached an editor, so separating them sorted papers by their journal's mail habits rather than by where they stood.",
   published: "Published, with DOI and article link where available.",
   review: "Emails the classifier would not guess at. Nothing here has been filed on a guess — check each one and correct the record.",
   journals: "Every journal I have submitted to, and what happened at each. Open one to see its papers and where each stands with that journal — not where the paper is now, which may be somewhere else entirely.",
@@ -1192,7 +1192,7 @@ function renderDrawer() {
 const MARK_ACTIONS = [
   { action: "resubmitted", label: "Revision / amendment submitted", bucket: "in_review", status: "Under review", eventType: "under_review" },
   { action: "submitted", label: "Submitted to a journal", bucket: "in_review", status: "Submitted", eventType: "new_submission" },
-  { action: "accepted", label: "Accepted", bucket: "in_review", status: "Accepted (awaiting publication)", eventType: "accepted" },
+  { action: "accepted", label: "Accepted", bucket: "published", status: "Accepted (awaiting publication)", eventType: "accepted" },
   { action: "published", label: "Published", bucket: "published", status: "Published", eventType: "published" },
   { action: "revision_requested", label: "Revision requested", bucket: "revisions_pending", status: "Revision requested", eventType: "revision_requested" },
   { action: "rejected", label: "Rejected", bucket: "needs_action", status: "Rejected", eventType: "rejected" },

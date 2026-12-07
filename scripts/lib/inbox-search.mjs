@@ -167,7 +167,8 @@ export async function searchInbox(registry, { account, state, ours, policy, labe
           timestamp: msg.internalDate,
           authorAccount: label,
           needsReview: Boolean(r.needsReview || disagree),
-          source: { threadId: msg.threadId, messageId: msg.id, subject: msg.subject, from: msg.from, linked: label, searched: true },
+          source: { threadId: msg.threadId, messageId: msg.id, subject: msg.subject, from: msg.from, linked: label, searched: true,
+            doi: r.doi || null, publicationLink: r.publication_link || null },
         });
         if (m.timeline.length > before) added.push(`${msg.internalDate.slice(0, 10)} ${r.event_type} · ${journal}`);
       });
@@ -184,4 +185,27 @@ export async function searchInbox(registry, { account, state, ours, policy, labe
   if (stopped) log(`[${label}] classifier unavailable, stopped early: ${String(stopped).slice(0, 200)}`);
   log(`[${label}] searched ${report.length} card(s); read ${fetched} email(s), classified ${classified}.`);
   return { ran: true, report };
+}
+
+const KEEP_MS = 120 * 86400000;
+
+/**
+ * What a search run found, as the file the sister tracker publishes: each
+ * card's search record and the events it filed that the main tracker did not
+ * already have (`known` ids), kept for 120 days on top of `prev`.
+ */
+export function collectSearchResults(db, { known, prev = { cards: {} }, account, seenIds = [], now = Date.now() }) {
+  const out = { generatedAt: new Date(now).toISOString(), inbox: account.email, label: account.label, seenIds, cards: prev.cards || {} };
+  for (const m of db.manuscripts) {
+    if (!m.linkedSearch && !out.cards[m.id]) continue;
+    const card = (out.cards[m.id] ||= { events: [] });
+    if (m.linkedSearch) card.search = m.linkedSearch;
+    const have = new Set(card.events.map((e) => e.source?.messageId));
+    for (const t of m.timeline || []) {
+      const id = t.source?.messageId;
+      if (t.source?.searched && id && !known.has(id) && !have.has(id)) card.events.push(t);
+    }
+    card.events = card.events.filter((e) => now - new Date(e.timestamp) < KEEP_MS);
+  }
+  return out;
 }

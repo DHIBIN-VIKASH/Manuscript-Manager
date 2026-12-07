@@ -307,7 +307,11 @@ function findActiveSubmission(manuscript, journal) {
 
 function bucketForEvent(eventType) {
   switch (eventType) {
+    // Accepted is as good as published: the owner counts a paper from the
+    // moment a journal takes it, and proofs, licences and fee orders are
+    // only the journal's paperwork after that.
     case "published":
+    case "accepted":
       return { bucket: "published", needsActionReason: null };
     case "rejected":
       return { bucket: "needs_action", needsActionReason: "rejected_needs_resubmission" };
@@ -329,7 +333,6 @@ function bucketForEvent(eventType) {
       // request means YOU are, and the two were sitting in one pile.
       return { bucket: "revisions_pending", needsActionReason: null };
     case "under_review":
-    case "accepted":
     case "transferred":
       return { bucket: "in_review", needsActionReason: null };
     default:
@@ -664,7 +667,12 @@ export function applyEvent(registry, event) {
  * newest remaining event says.
  */
 export function settleCurrent(manuscript, event, submission) {
-  const derived = bucketForEvent(event.eventType);
+  let derived = bucketForEvent(event.eventType);
+  // Once a journal has accepted the paper, everything after -- proofs, an
+  // authorship form "pending acceptance", a corrected galley -- is the
+  // production of a published paper. Only a rejection takes it back out.
+  const takenHere = (submission?.statusHistory || []).some((h) => h.eventType === "accepted" || h.eventType === "published");
+  if (derived && takenHere && event.eventType !== "rejected") derived = { bucket: "published", needsActionReason: null };
   // A section chosen by hand outranks the one inferred from the email. The
   // event still joins the timeline; it just does not get to move the card.
   if (derived && !isPinned(manuscript, "bucket")) {
@@ -805,7 +813,7 @@ export const MANUAL_ACTIONS = {
   resubmitted: { eventType: "under_review", label: "Revision / amendment submitted", section: "With the journal" },
   submitted: { eventType: "new_submission", label: "Submitted to a journal", section: "With the journal" },
   revision_requested: { eventType: "revision_requested", label: "Revision requested", section: "Revisions pending" },
-  accepted: { eventType: "accepted", label: "Accepted", section: "With the journal" },
+  accepted: { eventType: "accepted", label: "Accepted", section: "Published" },
   published: { eventType: "published", label: "Published", section: "Published" },
   rejected: { eventType: "rejected", label: "Rejected", section: "Needs action" },
 };

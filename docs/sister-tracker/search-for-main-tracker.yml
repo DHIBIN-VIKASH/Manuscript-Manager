@@ -1,0 +1,76 @@
+# Copy of the workflow the sister tracker (ORG-Karur-DataCenter/manuscript-manager)
+# runs as .github/workflows/search-for-main-tracker.yml. Kept here so the two
+# sides are read together; editing this copy changes nothing there.
+#
+# What it does: Dr Sathish's Gmail token lives in that repository only. Every
+# hour this checks out the main tracker (DHIBIN-VIKASH/Manuscript-Manager),
+# runs ITS card-by-card search of his inbox (scripts/search-for-linked.mjs) with
+# that token, and commits the findings to data/linked-search.json here. The
+# main tracker reads that file after each of its own syncs. The token never
+# leaves this repository's Actions secrets; nothing is pushed to the main
+# tracker from here.
+name: Search Sathish's inbox for the main tracker
+
+on:
+  schedule:
+    # At :47, half an hour after both trackers' :17 syncs, so the main
+    # tracker's next sync picks the findings up.
+    - cron: "47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Same group as this repository's sync: both commit to this branch.
+concurrency:
+  group: sync-manuscripts
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      # The main tracker: its cards, and the search code. Public; read-only.
+      - uses: actions/checkout@v4
+        with:
+          repository: DHIBIN-VIKASH/Manuscript-Manager
+          ref: claude/manuscript-tracking-app-jhj4p7
+          path: main-tracker
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - run: npm install --omit=dev
+        working-directory: main-tracker
+
+      - name: Search his inbox for the main tracker's active cards
+        env:
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN_SATHISH: ${{ secrets.GMAIL_REFRESH_TOKEN_SATHISH }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLASSIFIER_PROVIDERS: groq,gemini-3.7-flash
+          GMAIL_PACING_MS: "400"
+          GMAIL_MAX_ATTEMPTS: "9"
+        run: node main-tracker/scripts/search-for-linked.mjs data/linked-search.json
+
+      - name: Commit the findings
+        run: |
+          git config user.name "manuscript-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/linked-search.json
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Inbox search for the main tracker $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME" || exit 1
+            sleep $((attempt * 3))
+          done
+          exit 1
