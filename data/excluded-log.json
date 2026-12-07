@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-07T06:00:17.000Z",
+      "reason": "unrelated",
+      "subject": "Ready-to-use promotional tools for your published article",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-06T08:10:01.000Z",
       "reason": "unrelated",
       "subject": "Anna Founding Builder Program",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Make your research go further—publish it as a book",
       "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-23T14:38:15.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "📈📈 Google boosts capex again on AI push",
-      "from": "ET AI <newsletter@economictimesnews.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

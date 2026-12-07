@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:28:04.455Z",
+  "generatedAt": "2026-12-07T08:29:53.106Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -823,17 +823,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": "rs-11971874",
-      "currentStatus": "Under review",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-14T18:29:59.999Z",
+      "deadlineSource": "assumed",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -842,10 +842,10 @@
       "submissions": [
         {
           "journal": "Patient Safety in Surgery",
-          "manuscriptNumber": "rs-11971874",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
           "submittedDate": "2026-12-03T11:52:04.000Z",
           "outcome": "active",
-          "status": "under_review",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -915,6 +915,19 @@
                 },
                 "subject": "Marked on the dashboard: Revision / amendment submitted",
                 "from": "You (dashboard)"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T05:09:25.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The journal editorial office returned the manuscript to the authors requesting technical amendments regarding table citations.",
+              "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "source": {
+                "threadId": "1a24ee83fdcf5314",
+                "messageId": "1a24ee83fdcf5314",
+                "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e-A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
+                "from": "\"Sneha.anand\" <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -1008,10 +1021,31 @@
             "from": "You (dashboard)"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T05:09:25.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-14T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The journal editorial office returned the manuscript to the authors requesting technical amendments regarding table citations.",
+          "source": {
+            "threadId": "1a24ee83fdcf5314",
+            "messageId": "1a24ee83fdcf5314",
+            "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e-A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
+            "from": "\"Sneha.anand\" <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-06T11:55:27.878Z",
+      "updatedAt": "2026-12-07T05:09:25.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -6908,15 +6942,15 @@
       "id": "extent-of-tumour-removal-vertebral-level-and-denosumab-use-in-giant-ce",
       "title": "Extent of tumour removal, vertebral level and denosumab use in giant cell tumour of the cervical spine: a systematic review with individual patient data synthesis",
       "titleNormalized": "extent of tumour removal vertebral level and denosumab use in giant cell tumour of the cervical spine a systematic review with individual patient data synthesis",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Orthopaedics and Traumatology",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "7eac1910-5eab-413f-8d90-76b164cb9750",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -7090,10 +7124,10 @@
         },
         {
           "journal": "Journal of Orthopaedics and Traumatology",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "7eac1910-5eab-413f-8d90-76b164cb9750",
           "submittedDate": "2026-08-29T16:18:06.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -7134,6 +7168,19 @@
                 "messageId": "1a20773b26e9b8a3",
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T07:40:52.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication in Journal of Orthopaedics and Traumatology.",
+              "manuscriptNumber": "7eac1910-5eab-413f-8d90-76b164cb9750",
+              "source": {
+                "threadId": "1a24f72cfeb86f61",
+                "messageId": "1a24f72cfeb86f61",
+                "subject": "Decision on your submission to Journal of Orthopaedics and Traumatology",
+                "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
               }
             }
           ]
@@ -7364,10 +7411,27 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T07:40:52.000Z",
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "eventType": "rejected",
+          "manuscriptNumber": "7eac1910-5eab-413f-8d90-76b164cb9750",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication in Journal of Orthopaedics and Traumatology.",
+          "source": {
+            "threadId": "1a24f72cfeb86f61",
+            "messageId": "1a24f72cfeb86f61",
+            "subject": "Decision on your submission to Journal of Orthopaedics and Traumatology",
+            "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-28T04:10:25.000Z",
-      "updatedAt": "2026-11-23T08:09:12.000Z",
+      "updatedAt": "2026-12-07T07:40:52.000Z",
       "titleAliases": [
         "Extent of tumour removal, vertebral level and denosumab use in giant cell...",
         "Does Anatomy Outweigh Biology in Cervical Spine Giant Cell Tumours? A Systematic Review and Meta-analysis"
