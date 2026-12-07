@@ -8,7 +8,7 @@
     "revisions as well as pre-review amendments.",
     "remindAt: days remaining at which to send. null means 'when first seen'."
   ],
-  "eventTypes": ["sent_back"],
+  "eventTypes": ["sent_back", "revision_requested"],
   "remindAt": [null, 3, 1],
   "remindWhenOverdue": true,
   "ignoreOlderThanDays": 30,
