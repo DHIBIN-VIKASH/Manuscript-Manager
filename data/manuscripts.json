@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:53:02.308Z",
+  "generatedAt": "2026-12-08T21:26:43.206Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -867,7 +867,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -875,9 +875,9 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
-        "since": "2026-09-09T16:44:35.000Z",
-        "found": 1,
+        "checkedAt": "2026-12-08T15:59:39.129Z",
+        "since": "2026-11-17T02:05:29.000Z",
+        "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
       }
     },
@@ -1876,7 +1876,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -1884,7 +1884,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2219,7 +2219,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -2227,7 +2227,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -3265,7 +3265,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -3273,7 +3273,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -4985,7 +4985,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -4993,7 +4993,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -5804,7 +5804,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -5812,7 +5812,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6247,18 +6247,18 @@
       "updatedAt": "2026-12-08T09:20:35.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "title",
-        "since": "2026-12-07T08:12:41.000Z",
+        "since": "2026-12-07T09:20:35.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-07T14:06:20.343Z"
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
-        "since": "2026-12-06T10:11:16.000Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
+        "since": "2026-12-07T08:12:41.000Z",
         "found": 1,
-        "lastFoundAt": "2026-12-08T04:39:05.837Z"
+        "lastFoundAt": "2026-12-08T15:59:39.129Z"
       }
     },
     {
@@ -6749,7 +6749,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -6757,7 +6757,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -7558,7 +7558,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
@@ -7566,7 +7566,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8569,7 +8569,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-12-06T07:40:52.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8991,7 +8991,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -8999,7 +8999,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -9769,7 +9769,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-08-20T04:44:52.000Z",
         "found": 0,
@@ -9777,7 +9777,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-08-20T04:44:52.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -14043,7 +14043,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -14051,7 +14051,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T04:39:05.837Z",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -16059,26 +16059,27 @@
       "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "The American Journal of Sports Medicine",
       "currentManuscriptNumber": "AJSM-26-2417",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-11-22T18:29:59.999Z",
-      "deadlineSource": "assumed",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
           "journal": "The American Journal of Sports Medicine",
           "manuscriptNumber": "AJSM-26-2417",
           "submittedDate": "2026-11-15T13:28:23.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -16106,6 +16107,40 @@
                 "messageId": "1a1df653cacf40f4",
                 "subject": "Fwd: The American Journal of Sports Medicine - AJSM-26-2417 has been unsubmitted",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-16T10:15:24.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript submission was successfully acknowledged by the journal.",
+              "manuscriptNumber": "AJSM-26-2417",
+              "source": {
+                "threadId": "1a1e3dab832d4afc",
+                "messageId": "1a1e3dab832d4afc",
+                "subject": "The American Journal of Sports Medicine - Manuscript ID AJSM-26-2417",
+                "from": "The American Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
+              }
+            },
+            {
+              "timestamp": "2026-11-21T19:07:14.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The journal notified the author that their submitted letter to the editor was not accepted for publication.",
+              "manuscriptNumber": "AJSM-26-2417",
+              "source": {
+                "threadId": "1a1ff816d575a201",
+                "messageId": "1a1ff816d575a201",
+                "subject": "The American Journal of Sports Medicine - Decision on Manuscript ID AJSM-26-2417",
+                "from": "The American Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
               }
             }
           ]
@@ -16153,10 +16188,52 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-16T10:15:24.000Z",
+          "journal": "The American Journal of Sports Medicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": "AJSM-26-2417",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript submission was successfully acknowledged by the journal.",
+          "source": {
+            "threadId": "1a1e3dab832d4afc",
+            "messageId": "1a1e3dab832d4afc",
+            "subject": "The American Journal of Sports Medicine - Manuscript ID AJSM-26-2417",
+            "from": "The American Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-11-21T19:07:14.000Z",
+          "journal": "The American Journal of Sports Medicine",
+          "eventType": "rejected",
+          "manuscriptNumber": "AJSM-26-2417",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal notified the author that their submitted letter to the editor was not accepted for publication.",
+          "source": {
+            "threadId": "1a1ff816d575a201",
+            "messageId": "1a1ff816d575a201",
+            "subject": "The American Journal of Sports Medicine - Decision on Manuscript ID AJSM-26-2417",
+            "from": "The American Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-15T13:28:23.000Z",
-      "updatedAt": "2026-11-15T13:28:23.000Z",
+      "updatedAt": "2026-11-21T19:07:14.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -16177,11 +16254,18 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": null,
-        "since": "2026-11-14T13:28:23.000Z",
+        "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": null
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
+        "since": "2026-11-14T13:28:23.000Z",
+        "found": 2,
+        "lastFoundAt": "2026-12-08T15:59:39.129Z"
       }
     },
     {
@@ -18605,6 +18689,34 @@
         {
           "journal": "World Journal of Emergency Surgery",
           "manuscriptNumber": "cc8d3af6-3f6a-466f-89d7-85f0db671b2d",
+          "submittedDate": "2026-11-26T01:30:30.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-26T01:30:30.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned following technical check to correct author name discrepancies within 2 days.",
+              "manuscriptNumber": "cc8d3af6-3f6a-466f-89d7-85f0db671b2d",
+              "source": {
+                "threadId": "1a210f425e9c8625",
+                "messageId": "1a21579c654f568b",
+                "subject": "Re: World Journal of Emergency Surgery-Amendment required",
+                "from": "Springer Nature Submissions <sanderphilip.libangyaneza@springernature.com>",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
+              }
+            }
+          ]
+        },
+        {
+          "journal": "World Journal of Emergency Surgery",
+          "manuscriptNumber": "cc8d3af6-3f6a-466f-89d7-85f0db671b2d",
           "submittedDate": "2026-11-26T12:05:14.000Z",
           "outcome": "rejected",
           "status": "rejected",
@@ -18744,6 +18856,31 @@
           "needsReview": false
         },
         {
+          "timestamp": "2026-11-26T01:30:30.000Z",
+          "journal": "World Journal of Emergency Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": "cc8d3af6-3f6a-466f-89d7-85f0db671b2d",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-11-28T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned following technical check to correct author name discrepancies within 2 days.",
+          "source": {
+            "threadId": "1a210f425e9c8625",
+            "messageId": "1a21579c654f568b",
+            "subject": "Re: World Journal of Emergency Surgery-Amendment required",
+            "from": "Springer Nature Submissions <sanderphilip.libangyaneza@springernature.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-11-26T12:05:14.000Z",
           "journal": "World Journal of Emergency Surgery",
           "eventType": "new_submission",
@@ -18833,11 +18970,18 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-07T14:06:20.343Z"
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
+        "since": "2026-11-26T06:09:24.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-08T15:59:39.129Z"
       }
     },
     {
@@ -18943,11 +19087,18 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-10-20T18:06:31.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-07T14:18:17.973Z"
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
+        "since": "2026-10-20T18:06:31.000Z",
+        "found": 0,
+        "lastFoundAt": null
       }
     },
     {
@@ -21271,8 +21422,15 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
+        "since": "2026-12-05T05:30:37.171Z",
+        "found": 0,
+        "lastFoundAt": null
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -23893,6 +24051,13 @@
         "since": "2026-12-06T10:01:15.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-07T14:18:17.973Z"
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
+        "since": "2026-12-06T10:01:15.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-08T15:59:39.129Z"
       }
     },
     {
@@ -24709,9 +24874,9 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-07T14:31:32.270Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "title",
-        "since": "2026-12-02T13:12:00.000Z",
+        "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
       }
@@ -24734,9 +24899,38 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
+        {
+          "journal": "Globalization and Health",
+          "manuscriptNumber": "0fe437bd-fa54-4454-b05e-5528fa65a8f4",
+          "submittedDate": "2026-10-07T12:00:41.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-10-07T12:00:41.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned during technical check requesting missing ethics declaration within 2 days.",
+              "manuscriptNumber": "0fe437bd-fa54-4454-b05e-5528fa65a8f4",
+              "source": {
+                "threadId": "1a1163cfbfc55bfd",
+                "messageId": "1a1163cfbfc55bfd",
+                "subject": "Re: Globalization and Health-Amendment required",
+                "from": "Springer Nature Submissions <surendar.ananthasayanan@springernature.com>",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
+              }
+            }
+          ]
+        },
         {
           "journal": "Globalization and Health",
           "manuscriptNumber": "0fe437bd-fa54-4454-b05e-5528fa65a8f4",
@@ -24807,6 +25001,31 @@
           "needsReview": false
         },
         {
+          "timestamp": "2026-10-07T12:00:41.000Z",
+          "journal": "Globalization and Health",
+          "eventType": "sent_back",
+          "manuscriptNumber": "0fe437bd-fa54-4454-b05e-5528fa65a8f4",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-10-09T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned during technical check requesting missing ethics declaration within 2 days.",
+          "source": {
+            "threadId": "1a1163cfbfc55bfd",
+            "messageId": "1a1163cfbfc55bfd",
+            "subject": "Re: Globalization and Health-Amendment required",
+            "from": "Springer Nature Submissions <surendar.ananthasayanan@springernature.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-10-07T12:20:13.000Z",
           "journal": "Globalization and Health",
           "eventType": "new_submission",
@@ -24846,11 +25065,18 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T08:18:07.783Z",
+        "checkedAt": "2026-12-08T21:26:43.143Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": null
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-08T15:59:39.129Z",
+        "since": "2026-10-07T22:55:24.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-08T15:59:39.129Z"
       }
     }
   ]
