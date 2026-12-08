@@ -1,6 +1,48 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-08T10:13:59.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T11:07:29.000Z",
+      "reason": "unrelated",
+      "subject": "Following up: What matters to journal article authors?",
+      "from": "Rebekah Shaw <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T13:09:44.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Your open access article has been published in Patient Safety in Surgery",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T15:06:39.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What’s Trending in Neurology – December 2026",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T15:06:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What’s Trending in Neurology – December 2026",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T18:41:27.000Z",
+      "reason": "unrelated",
+      "subject": "Journal recommendations for Where does the excess osteoarthritis come from? Unspecified codes, a non- immune exposure and an untested surveillance explanation in the UK Biobank immune-mediated disease analysis",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-07T12:57:41.000Z",
       "reason": "unrelated",
       "subject": "Email Changed for Editorial Manager Account - [EMID:5afd009ae7d41893]",
@@ -2056,48 +2098,6 @@
       "reason": "editorial_role_for_other_manuscript",
       "subject": "Copyright agreement & co-author account activation",
       "from": "Indian Spine Journal <editor@isjonline.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-22T06:34:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Energy Contents: Volume 11 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-22T06:40:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Clinical Oncology Contents: Volume 23 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-22T14:01:35.000Z",
-      "reason": "unrelated",
-      "subject": "Password Reset",
-      "from": "Zotero <do-not-reply@zotero.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-22T16:31:34.000Z",
-      "reason": "unrelated",
-      "subject": "Fwd: Cartilage - ScholarOne Manuscripts Password Request",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-22T22:03:47.000Z",
-      "reason": "unrelated",
-      "subject": "Decision on manuscript: 7144305",
-      "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-23T08:31:04.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Your personal space to enhance your Springer Nature author experience",
-      "from": "Springer Nature <springernature@research.springernature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

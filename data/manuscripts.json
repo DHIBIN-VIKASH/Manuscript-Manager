@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:52:35.716Z",
+  "generatedAt": "2026-12-08T20:53:02.308Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -6058,15 +6058,15 @@
       "id": "do-bibliometric-growth-curves-forecast-research-and-patenting-activity",
       "title": "Do bibliometric growth curves forecast research and patenting activity in medical technology? A non-overlapping rolling-origin evaluation of 22 spine- technology series against a naive benchmark",
       "titleNormalized": "do bibliometric growth curves forecast research and patenting activity in medical technology a non overlapping rolling origin evaluation of 22 spine technology series against a naive benchmark",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Can bibliometric growth curves forecast the uptake of medical technologies? Rolling-origin backtesting of 22 spine-technology series against a naive benchmark\" (0.84). Confirm these are different papers.",
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "BMC Medical Informatics and Decision Making",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Under review",
+      "currentManuscriptNumber": "fa50b3a6-3c91-41db-8792-9e456f26705f",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -6079,10 +6079,10 @@
       "submissions": [
         {
           "journal": "BMC Medical Informatics and Decision Making",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "fa50b3a6-3c91-41db-8792-9e456f26705f",
           "submittedDate": "2026-12-06T14:11:00.000Z",
-          "outcome": "active",
-          "status": "under_review",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -6137,6 +6137,19 @@
                 "messageId": "1a254b649885cf45",
                 "subject": "A quick update while your manuscript is being reviewed",
                 "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-08T09:20:35.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by BMC Medical Informatics and Decision Making.",
+              "manuscriptNumber": "fa50b3a6-3c91-41db-8792-9e456f26705f",
+              "source": {
+                "threadId": "1a254f47363e21df",
+                "messageId": "1a254f47363e21df",
+                "subject": "Decision on your submission to BMC Medical Informatics and Decision Making",
+                "from": "BMC Medical Informatics and Decision Making <bmcmedicalinformaticsanddecisionmaking@biomedcentral.com>"
               }
             }
           ]
@@ -6211,10 +6224,27 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-08T09:20:35.000Z",
+          "journal": "BMC Medical Informatics and Decision Making",
+          "eventType": "rejected",
+          "manuscriptNumber": "fa50b3a6-3c91-41db-8792-9e456f26705f",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by BMC Medical Informatics and Decision Making.",
+          "source": {
+            "threadId": "1a254f47363e21df",
+            "messageId": "1a254f47363e21df",
+            "subject": "Decision on your submission to BMC Medical Informatics and Decision Making",
+            "from": "BMC Medical Informatics and Decision Making <bmcmedicalinformaticsanddecisionmaking@biomedcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-06T14:11:00.000Z",
-      "updatedAt": "2026-12-08T08:12:41.000Z",
+      "updatedAt": "2026-12-08T09:20:35.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-08T08:18:07.783Z",
@@ -7967,15 +7997,15 @@
       "id": "extent-of-tumour-removal-vertebral-level-and-denosumab-use-in-giant-ce",
       "title": "Extent of tumour removal, vertebral level and denosumab use in giant cell tumour of the cervical spine: a systematic review with individual patient data synthesis",
       "titleNormalized": "extent of tumour removal vertebral level and denosumab use in giant cell tumour of the cervical spine a systematic review with individual patient data synthesis",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Journal of Orthopaedics and Traumatology",
-      "currentManuscriptNumber": "7eac1910-5eab-413f-8d90-76b164cb9750",
-      "currentStatus": "Rejected",
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -8206,6 +8236,30 @@
                 "messageId": "1a24f72cfeb86f61",
                 "subject": "Decision on your submission to Journal of Orthopaedics and Traumatology",
                 "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-08T13:31:55.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-08T13:31:55.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Acknowledges receipt of a new submission and provides a submission tracking link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a255da8cb968f4a",
+                "messageId": "1a255da8cb968f4a",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -8453,10 +8507,27 @@
             "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-08T13:31:55.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Acknowledges receipt of a new submission and provides a submission tracking link.",
+          "source": {
+            "threadId": "1a255da8cb968f4a",
+            "messageId": "1a255da8cb968f4a",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-28T04:10:25.000Z",
-      "updatedAt": "2026-12-07T07:40:52.000Z",
+      "updatedAt": "2026-12-08T13:31:55.000Z",
       "titleAliases": [
         "Extent of tumour removal, vertebral level and denosumab use in giant cell...",
         "Does Anatomy Outweigh Biology in Cervical Spine Giant Cell Tumours? A Systematic Review and Meta-analysis"
@@ -22693,11 +22764,11 @@
       "actionLabel": null,
       "currentJournal": "Patient Safety in Surgery",
       "currentManuscriptNumber": null,
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
-      "publicationLink": null,
+      "doi": "10.1186/s13037-026-00524-9",
+      "publicationLink": "https://rdcu.be/ivE5GZNkbAha",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy",
         "Sathish Muthu"
@@ -22707,10 +22778,10 @@
           "journal": "Patient Safety in Surgery",
           "manuscriptNumber": null,
           "submittedDate": "2026-11-25T12:32:17.000Z",
-          "outcome": "active",
-          "status": "accepted",
-          "doi": null,
-          "publicationLink": null,
+          "outcome": "published",
+          "status": "published",
+          "doi": "10.1186/s13037-026-00524-9",
+          "publicationLink": "https://rdcu.be/ivE5GZNkbAha",
           "statusHistory": [
             {
               "timestamp": "2026-11-24T13:04:58.000Z",
@@ -22802,6 +22873,19 @@
                 "subject": "Confirmation mail for Article 10.1186/s13037-026-00524-9",
                 "from": "proofeditor@springernature.com",
                 "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-12-08T13:05:04.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The author's article has been published open access in Patient Safety in Surgery.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a255c1f7a5fa64d",
+                "messageId": "1a255c1f7a5fa64d",
+                "subject": "Your open access article has been published in Patient Safety in Surgery",
+                "from": "Springer Nature <alerts@springernature.com>"
               }
             }
           ]
@@ -22927,10 +23011,27 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-08T13:05:04.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's article has been published open access in Patient Safety in Surgery.",
+          "source": {
+            "threadId": "1a255c1f7a5fa64d",
+            "messageId": "1a255c1f7a5fa64d",
+            "subject": "Your open access article has been published in Patient Safety in Surgery",
+            "from": "Springer Nature <alerts@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-26T15:01:10.000Z",
-      "updatedAt": "2026-12-05T15:27:27.000Z",
+      "updatedAt": "2026-12-08T13:05:04.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -23654,17 +23755,17 @@
       "id": "when-cervical-arthroplasty-ossifies-does-severe-heterotopic-ossificati",
       "title": "When Cervical Arthroplasty Ossifies: Does Severe Heterotopic Ossification Compromise Clinical Outcomes? A Systematic Review and Meta-analysis",
       "titleNormalized": "when cervical arthroplasty ossifies does severe heterotopic ossification compromise clinical outcomes a systematic review and meta analysis",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Indian Spine Journal",
       "currentManuscriptNumber": "isj_170_26",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-14T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -23677,7 +23778,7 @@
           "manuscriptNumber": "isj_170_26",
           "submittedDate": "2026-11-21T15:12:04.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -23706,6 +23807,19 @@
                 "subject": "isj Article not as per instructions: isj_170_26",
                 "from": "Indian Spine Journal <editor@isjonline.com>",
                 "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-12-08T13:18:16.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Notifies the author of co-authorship on a new submission and requests signature of the copyright agreement.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a255ce0e39d71dc",
+                "messageId": "1a255ce0e39d71dc",
+                "subject": "Copyright agreement",
+                "from": "Indian Spine Journal <editor@isjonline.com>"
               }
             }
           ]
@@ -23750,10 +23864,27 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-08T13:18:16.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Notifies the author of co-authorship on a new submission and requests signature of the copyright agreement.",
+          "source": {
+            "threadId": "1a255ce0e39d71dc",
+            "messageId": "1a255ce0e39d71dc",
+            "subject": "Copyright agreement",
+            "from": "Indian Spine Journal <editor@isjonline.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-21T15:12:04.000Z",
-      "updatedAt": "2026-12-07T10:01:15.000Z",
+      "updatedAt": "2026-12-08T13:18:16.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
@@ -24435,15 +24566,15 @@
       "id": "where-does-the-excess-osteoarthritis-come-from-unspecified-codes-a-non",
       "title": "Where does the excess osteoarthritis come from? Unspecified codes, a non- immune exposure and an untested surveillance explanation in the UK Biobank immune-mediated disease analysis",
       "titleNormalized": "where does the excess osteoarthritis come from unspecified codes a non immune exposure and an untested surveillance explanation in the uk biobank immune mediated disease analysis",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Arthritis Research & Therapy",
-      "currentManuscriptNumber": "rs-11972670",
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "b4f8397e-c9b1-400e-b78b-89477a8c7c76",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -24454,10 +24585,10 @@
       "submissions": [
         {
           "journal": "Arthritis Research & Therapy",
-          "manuscriptNumber": "rs-11972670",
+          "manuscriptNumber": "b4f8397e-c9b1-400e-b78b-89477a8c7c76",
           "submittedDate": "2026-12-03T13:04:23.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -24485,6 +24616,19 @@
                 "messageId": "1a23c088547e2221",
                 "subject": "Track the status of your submission to Arthritis Research & Therapy",
                 "from": "info@researchsquare.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-08T18:39:33.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication in Arthritis Research & Therapy.",
+              "manuscriptNumber": "b4f8397e-c9b1-400e-b78b-89477a8c7c76",
+              "source": {
+                "threadId": "1a256f4320d817c2",
+                "messageId": "1a256f4320d817c2",
+                "subject": "Decision on your submission to Arthritis Research & Therapy",
+                "from": "\"Arthritis Research & Therapy\" <arlene.pura@springernature.com>"
               }
             }
           ]
@@ -24524,10 +24668,27 @@
             "from": "info@researchsquare.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-08T18:39:33.000Z",
+          "journal": "Arthritis Research & Therapy",
+          "eventType": "rejected",
+          "manuscriptNumber": "b4f8397e-c9b1-400e-b78b-89477a8c7c76",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication in Arthritis Research & Therapy.",
+          "source": {
+            "threadId": "1a256f4320d817c2",
+            "messageId": "1a256f4320d817c2",
+            "subject": "Decision on your submission to Arthritis Research & Therapy",
+            "from": "\"Arthritis Research & Therapy\" <arlene.pura@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T13:12:00.000Z",
-      "updatedAt": "2026-12-03T13:12:00.000Z",
+      "updatedAt": "2026-12-08T18:39:33.000Z",
       "overrides": {
         "kind": "letter"
       },
