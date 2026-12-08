@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:50:19.654Z",
+  "generatedAt": "2026-12-08T08:50:42.484Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -10836,17 +10836,17 @@
       "id": "incidence-and-recovery-of-sexual-dysfunction-in-cauda-equina-syndrome-",
       "title": "Incidence & Recovery of Sexual Dysfunction in Cauda Equina Syndrome following Surgical Decompression: A Systematic Review and Meta-analysis",
       "titleNormalized": "incidence and recovery of sexual dysfunction in cauda equina syndrome following surgical decompression a systematic review and meta analysis",
-      "bucket": "revisions_pending",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision 3 requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Indian Journal of Orthopaedics",
       "currentManuscriptNumber": "JOIO-D-25-00513R3",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-11-25T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Under review",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -10859,7 +10859,7 @@
           "manuscriptNumber": "JOIO-D-25-00513R3",
           "submittedDate": "2026-04-21T23:35:43.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -10916,6 +10916,35 @@
                 "subject": "Major Revisions requested JOIO-D-25-00513R3",
                 "from": "JOIO Editorial Office <em@editorialmanager.com>",
                 "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-12-08T08:50:35.198Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "Revision / amendment submitted, marked by you on the dashboard.",
+              "manuscriptNumber": "JOIO-D-25-00513R3",
+              "source": {
+                "messageId": "manual-2026-12-08T08:50:35.198Z",
+                "manual": true,
+                "markedAt": "2026-12-08T08:50:35.198Z",
+                "action": "resubmitted",
+                "before": {
+                  "bucket": "revisions_pending",
+                  "currentStatus": "Revision requested",
+                  "currentJournal": "Indian Journal of Orthopaedics",
+                  "currentManuscriptNumber": "JOIO-D-25-00513R3",
+                  "actionFlag": true,
+                  "actionLabel": "Revision 3 requested",
+                  "deadline": "2026-11-25T18:29:59.999Z",
+                  "deadlineSource": "stated",
+                  "needsActionReason": null,
+                  "doi": null,
+                  "publicationLink": null,
+                  "updatedAt": "2026-10-30T16:37:33.000Z"
+                },
+                "subject": "Marked on the dashboard: Revision / amendment submitted",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -11000,10 +11029,43 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-08T08:50:35.198Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "under_review",
+          "manuscriptNumber": "JOIO-D-25-00513R3",
+          "label": "Under review · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Revision / amendment submitted, marked by you on the dashboard.",
+          "source": {
+            "messageId": "manual-2026-12-08T08:50:35.198Z",
+            "manual": true,
+            "markedAt": "2026-12-08T08:50:35.198Z",
+            "action": "resubmitted",
+            "before": {
+              "bucket": "revisions_pending",
+              "currentStatus": "Revision requested",
+              "currentJournal": "Indian Journal of Orthopaedics",
+              "currentManuscriptNumber": "JOIO-D-25-00513R3",
+              "actionFlag": true,
+              "actionLabel": "Revision 3 requested",
+              "deadline": "2026-11-25T18:29:59.999Z",
+              "deadlineSource": "stated",
+              "needsActionReason": null,
+              "doi": null,
+              "publicationLink": null,
+              "updatedAt": "2026-10-30T16:37:33.000Z"
+            },
+            "subject": "Marked on the dashboard: Revision / amendment submitted",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-04-21T23:35:43.000Z",
-      "updatedAt": "2026-10-30T16:37:33.000Z",
+      "updatedAt": "2026-12-08T08:50:35.198Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
