@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:18:07.855Z",
+  "generatedAt": "2026-12-08T08:50:19.654Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -2565,17 +2565,17 @@
       "id": "bridging-recovery-and-reintegration-predictors-of-return-to-work-follo",
       "title": "Bridging Recovery and Reintegration: Predictors of Return to Work following Spinal Cord Injury - A Systematic Review with Meta-analysis",
       "titleNormalized": "bridging recovery and reintegration predictors of return to work following spinal cord injury a systematic review with meta analysis",
-      "bucket": "revisions_pending",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision 1 requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Asian Spine Journal",
       "currentManuscriptNumber": "ASJ-2026-0174",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-06-09T00:00:00.000Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -2648,7 +2648,7 @@
           "manuscriptNumber": "ASJ-2026-0174",
           "submittedDate": "2026-05-11T06:50:50.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -2663,6 +2663,35 @@
                 "messageId": "19e15cd819e15144",
                 "subject": "Fwd: Asian Spine Journal - Decision on Manuscript ID ASJ-2026-0174",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-07-23T06:30:00.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Accepted, marked by you on the dashboard.",
+              "manuscriptNumber": "ASJ-2026-0174",
+              "source": {
+                "messageId": "manual-2026-12-08T08:50:11.168Z",
+                "manual": true,
+                "markedAt": "2026-12-08T08:50:11.168Z",
+                "action": "accepted",
+                "before": {
+                  "bucket": "revisions_pending",
+                  "currentStatus": "Revision requested",
+                  "currentJournal": "Asian Spine Journal",
+                  "currentManuscriptNumber": "ASJ-2026-0174",
+                  "actionFlag": true,
+                  "actionLabel": "Revision 1 requested",
+                  "deadline": "2026-06-09T00:00:00.000Z",
+                  "deadlineSource": "stated",
+                  "needsActionReason": null,
+                  "doi": null,
+                  "publicationLink": null,
+                  "updatedAt": "2026-05-11T06:50:50.000Z"
+                },
+                "subject": "Marked on the dashboard: Accepted",
+                "from": "You (dashboard)"
               }
             }
           ]
@@ -2740,10 +2769,43 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-07-23T06:30:00.000Z",
+          "journal": "Asian Spine Journal",
+          "eventType": "accepted",
+          "manuscriptNumber": "ASJ-2026-0174",
+          "label": "Accepted (awaiting publication) · marked by you",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Accepted, marked by you on the dashboard.",
+          "source": {
+            "messageId": "manual-2026-12-08T08:50:11.168Z",
+            "manual": true,
+            "markedAt": "2026-12-08T08:50:11.168Z",
+            "action": "accepted",
+            "before": {
+              "bucket": "revisions_pending",
+              "currentStatus": "Revision requested",
+              "currentJournal": "Asian Spine Journal",
+              "currentManuscriptNumber": "ASJ-2026-0174",
+              "actionFlag": true,
+              "actionLabel": "Revision 1 requested",
+              "deadline": "2026-06-09T00:00:00.000Z",
+              "deadlineSource": "stated",
+              "needsActionReason": null,
+              "doi": null,
+              "publicationLink": null,
+              "updatedAt": "2026-05-11T06:50:50.000Z"
+            },
+            "subject": "Marked on the dashboard: Accepted",
+            "from": "You (dashboard)"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2025-10-19T20:09:27.000Z",
-      "updatedAt": "2026-05-11T06:50:50.000Z",
+      "updatedAt": "2026-12-08T08:50:11.168Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
