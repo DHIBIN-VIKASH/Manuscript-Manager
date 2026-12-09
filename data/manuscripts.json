@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:48:57.245Z",
+  "generatedAt": "2026-12-09T22:33:24.498Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -867,7 +867,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -875,7 +875,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
@@ -885,17 +885,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-12-23T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -907,7 +907,7 @@
           "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
           "submittedDate": "2026-12-03T11:52:04.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -990,6 +990,19 @@
                 "messageId": "1a24ee83fdcf5314",
                 "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e-A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
                 "from": "\"Sneha.anand\" <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-09T20:20:28.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The editor accepted the correspondence letter pending minor modifications, requesting a revision within 14 days or by 23 Dec 2026.",
+              "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "source": {
+                "threadId": "1a25c76f562c9c1b",
+                "messageId": "1a25c76f562c9c1b",
+                "subject": "Patient Safety in Surgery: Decision on your manuscript",
+                "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -1145,10 +1158,31 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T20:20:28.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-23T18:29:59.999Z",
+            "source": "stated",
+            "basis": "23 Dec 2026"
+          },
+          "note": "The editor accepted the correspondence letter pending minor modifications, requesting a revision within 14 days or by 23 Dec 2026.",
+          "source": {
+            "threadId": "1a25c76f562c9c1b",
+            "messageId": "1a25c76f562c9c1b",
+            "subject": "Patient Safety in Surgery: Decision on your manuscript",
+            "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-07T13:28:20.000Z",
+      "updatedAt": "2026-12-09T20:20:28.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -1169,9 +1203,9 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-07T14:31:32.270Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
-        "since": "2026-12-06T05:09:25.000Z",
+        "since": "2026-12-08T20:20:28.000Z",
         "found": 0,
         "lastFoundAt": null
       }
@@ -1876,7 +1910,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -1884,11 +1918,80 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
       }
+    },
+    {
+      "id": "alcohol-attributable-injury-burden-across-indian-states-1990-2023-a-su",
+      "title": "Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "titleNormalized": "alcohol attributable injury burden across indian states 1990 2023 a subnational analysis from the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-09T15:26:09.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-09T15:26:09.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Confirmation that the manuscript was successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25b098de0c42e8",
+                "messageId": "1a25b697e73db8fb",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-09T15:26:09.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Confirmation that the manuscript was successfully submitted.",
+          "source": {
+            "threadId": "1a25b098de0c42e8",
+            "messageId": "1a25b697e73db8fb",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-09T15:26:09.000Z",
+      "updatedAt": "2026-12-09T15:26:09.000Z"
     },
     {
       "id": "are-current-management-strategies-adequate-for-metastatic-sarcoma-of-t",
@@ -2219,7 +2322,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -2227,7 +2330,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2237,15 +2340,15 @@
       "id": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi",
       "title": "Behind the operating room door: what do we know about burnout among spine surgeons? A systematic review and meta-analysis",
       "titleNormalized": "behind the operating room door what do we know about burnout among spine surgeons a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Human Resources for Health",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Under review",
+      "currentManuscriptNumber": "44e62e89-7f80-4fcb-9883-311cd1bed9bc",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2256,10 +2359,10 @@
       "submissions": [
         {
           "journal": "Human Resources for Health",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "44e62e89-7f80-4fcb-9883-311cd1bed9bc",
           "submittedDate": "2026-11-18T03:09:30.000Z",
-          "outcome": "active",
-          "status": "under_review",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -2300,6 +2403,19 @@
                 "messageId": "1a1f8008cc78c6eb",
                 "subject": "A quick update while your manuscript is being reviewed",
                 "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-09T13:01:34.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication.",
+              "manuscriptNumber": "44e62e89-7f80-4fcb-9883-311cd1bed9bc",
+              "source": {
+                "threadId": "1a25ae539bdfd307",
+                "messageId": "1a25ae539bdfd307",
+                "subject": "Decision on your submission to Human Resources for Health",
+                "from": "Human Resources for Health <pia.sustal@springernature.com>"
               }
             }
           ]
@@ -2356,10 +2472,27 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T13:01:34.000Z",
+          "journal": "Human Resources for Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "44e62e89-7f80-4fcb-9883-311cd1bed9bc",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication.",
+          "source": {
+            "threadId": "1a25ae539bdfd307",
+            "messageId": "1a25ae539bdfd307",
+            "subject": "Decision on your submission to Human Resources for Health",
+            "from": "Human Resources for Health <pia.sustal@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-18T03:09:30.000Z",
-      "updatedAt": "2026-11-20T08:09:01.000Z",
+      "updatedAt": "2026-12-09T13:01:34.000Z",
       "titleAliases": [
         "Behind the operating room door: what do we know about burnout among spine..."
       ],
@@ -2380,9 +2513,9 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-07T14:31:32.270Z",
-        "matched": null,
-        "since": "2026-11-19T08:09:01.000Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
+        "matched": "manuscript number",
+        "since": "2026-12-08T13:01:34.000Z",
         "found": 0,
         "lastFoundAt": null
       }
@@ -3265,7 +3398,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -3273,7 +3406,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -4985,7 +5118,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -4993,7 +5126,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -5804,7 +5937,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -5812,7 +5945,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6247,7 +6380,7 @@
       "updatedAt": "2026-12-08T09:20:35.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-12-07T09:20:35.000Z",
         "found": 0,
@@ -6255,7 +6388,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-12-07T09:20:35.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -6749,7 +6882,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -6757,7 +6890,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -7558,7 +7691,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
@@ -7566,7 +7699,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8003,7 +8136,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentJournal": "Journal of Orthopaedic Surgery and Research",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -8241,7 +8374,7 @@
           ]
         },
         {
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedic Surgery and Research",
           "manuscriptNumber": null,
           "submittedDate": "2026-12-08T13:31:55.000Z",
           "outcome": "active",
@@ -8260,6 +8393,19 @@
                 "messageId": "1a255da8cb968f4a",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-09T08:10:38.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Confirmation that the manuscript was submitted to the journal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a259dac01397643",
+                "messageId": "1a259dac01397643",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
               }
             }
           ]
@@ -8510,7 +8656,7 @@
         },
         {
           "timestamp": "2026-12-08T13:31:55.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedic Surgery and Research",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -8524,10 +8670,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T08:10:38.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Confirmation that the manuscript was submitted to the journal.",
+          "source": {
+            "threadId": "1a259dac01397643",
+            "messageId": "1a259dac01397643",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-28T04:10:25.000Z",
-      "updatedAt": "2026-12-08T13:31:55.000Z",
+      "updatedAt": "2026-12-09T08:10:38.000Z",
       "titleAliases": [
         "Extent of tumour removal, vertebral level and denosumab use in giant cell...",
         "Does Anatomy Outweigh Biology in Cervical Spine Giant Cell Tumours? A Systematic Review and Meta-analysis"
@@ -8991,7 +9154,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -8999,7 +9162,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -9769,7 +9932,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-08-20T04:44:52.000Z",
         "found": 0,
@@ -9777,7 +9940,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-08-20T04:44:52.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -11731,9 +11894,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMJ Open",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Under review",
+      "currentJournal": "International Journal for Equity in Health",
+      "currentManuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -11905,6 +12068,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "International Journal for Equity in Health",
+          "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
+          "submittedDate": "2026-12-09T17:16:45.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-09T17:16:45.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the journal.",
+              "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
+              "source": {
+                "threadId": "1a25bcec5b369350",
+                "messageId": "1a25bcec5b369350",
+                "subject": "Decision on your submission to International Journal for Equity in Health",
+                "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -12066,10 +12253,27 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T17:16:45.000Z",
+          "journal": "International Journal for Equity in Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the journal.",
+          "source": {
+            "threadId": "1a25bcec5b369350",
+            "messageId": "1a25bcec5b369350",
+            "subject": "Decision on your submission to International Journal for Equity in Health",
+            "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T15:43:34.000Z",
-      "updatedAt": "2026-12-07T10:11:36.000Z",
+      "updatedAt": "2026-12-09T17:16:45.000Z",
       "titleAliases": [
         "Evidence generation for spine surgical technologies in India and the WHO South-East Asia Region: a cross-sectional bibliometric analysis of publications, trial registries and patents, 1990–2026",
         "Inequity in evidence generation for spine surgical technologies between...",
@@ -14043,7 +14247,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -14051,7 +14255,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -15397,7 +15601,7 @@
       "actionLabel": null,
       "currentJournal": "Knee Surgery & Related Research",
       "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentStatus": "Under review",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -15411,7 +15615,7 @@
           "manuscriptNumber": "rs-11971715",
           "submittedDate": "2026-12-04T02:50:41.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -15477,6 +15681,19 @@
                 "threadId": "1a240524a457670d",
                 "messageId": "1a2405261ce1d25a",
                 "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-09T08:09:34.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript is entering the editorial assessment and review stage.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a259d9c73647fb6",
+                "messageId": "1a259d9c73647fb6",
+                "subject": "A quick update while your manuscript is being reviewed",
                 "from": "Springer Nature <springernature@research.springernature.com>"
               }
             }
@@ -15572,10 +15789,27 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T08:09:34.000Z",
+          "journal": "Knee Surgery & Related Research",
+          "eventType": "under_review",
+          "manuscriptNumber": null,
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript is entering the editorial assessment and review stage.",
+          "source": {
+            "threadId": "1a259d9c73647fb6",
+            "messageId": "1a259d9c73647fb6",
+            "subject": "A quick update while your manuscript is being reviewed",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T03:26:24.000Z",
-      "updatedAt": "2026-12-04T09:11:09.000Z",
+      "updatedAt": "2026-12-09T08:09:34.000Z",
       "titleAliases": [
         "Kinematic versus mechanical alignment in an Asian cohort: reported P values..."
       ],
@@ -15842,8 +16076,15 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
+        "since": "2026-12-08T05:35:44.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -16284,7 +16525,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -16292,7 +16533,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -16615,8 +16856,8 @@
     },
     {
       "id": "letter-to-the-editor-regarding-is-the-use-of-porous-threaded-titanium-",
-      "title": "Letter to the Editor Regarding \"Is the Use of Porous Threaded Titanium Implants Associated with Lower Rates of Implant Migration in Elderly Pelvic Ring Injuries?\"",
-      "titleNormalized": "letter to the editor regarding is the use of porous threaded titanium implants associated with lower rates of implant migration in elderly pelvic ring injuries",
+      "title": "Letter to the Editor Regarding \"Is the Use of Porous Threaded Titanium Implants Associated with Lower Rates of Implant Migration in Elderly Pelvic Ring Injuries?\" by Dr Muthu Sathish",
+      "titleNormalized": "letter to the editor regarding is the use of porous threaded titanium implants associated with lower rates of implant migration in elderly pelvic ring injuries by dr muthu sathish",
       "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
@@ -16625,7 +16866,7 @@
       "actionLabel": null,
       "currentJournal": "Journal of Orthopaedic Trauma",
       "currentManuscriptNumber": "JOT-26-1058",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -16639,7 +16880,7 @@
           "manuscriptNumber": "JOT-26-1058",
           "submittedDate": "2026-11-16T18:00:37.000Z",
           "outcome": "active",
-          "status": "accepted",
+          "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -16692,6 +16933,19 @@
                 "threadId": "1a22e79b536b34b3",
                 "messageId": "1a22e79b536b34b3",
                 "subject": "Accept - Letter to Editor",
+                "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-09T08:07:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requested authorship and copyright verification for a newly submitted letter to the editor.",
+              "manuscriptNumber": "JOT-26-1058",
+              "source": {
+                "threadId": "1a259d8048ecd41d",
+                "messageId": "1a259d8048ecd41d",
+                "subject": "Verify your authorship and copyright for a submission to JOT",
                 "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
               }
             }
@@ -16766,10 +17020,27 @@
             "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T08:07:33.000Z",
+          "journal": "Journal of Orthopaedic Trauma",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOT-26-1058",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requested authorship and copyright verification for a newly submitted letter to the editor.",
+          "source": {
+            "threadId": "1a259d8048ecd41d",
+            "messageId": "1a259d8048ecd41d",
+            "subject": "Verify your authorship and copyright for a submission to JOT",
+            "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-30T21:00:32.000Z",
-      "updatedAt": "2026-11-30T21:00:32.000Z",
+      "updatedAt": "2026-12-09T08:07:33.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -19000,7 +19271,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -19008,7 +19279,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -19117,7 +19388,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-10-20T18:06:31.000Z",
         "found": 0,
@@ -19125,7 +19396,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-10-20T18:06:31.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -19822,6 +20093,75 @@
         "found": 0,
         "lastFoundAt": "2026-12-07T14:18:17.973Z"
       }
+    },
+    {
+      "id": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul",
+      "title": "Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies",
+      "titleNormalized": "revision surgery after suture button fixation of the distal tibiofibular syndesmosis a systematic review and meta analysis of 67 studies",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-09T13:41:21.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-09T13:41:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Confirmation that the manuscript was successfully submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25b098de0c42e8",
+                "messageId": "1a25b098de0c42e8",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-09T13:41:21.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Confirmation that the manuscript was successfully submitted.",
+          "source": {
+            "threadId": "1a25b098de0c42e8",
+            "messageId": "1a25b098de0c42e8",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-09T13:41:21.000Z",
+      "updatedAt": "2026-12-09T13:41:21.000Z"
     },
     {
       "id": "role-of-prophylactic-negative-pressure-wound-therapy-in-reducing-surgi",
@@ -21452,7 +21792,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -21460,7 +21800,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -24094,15 +24434,15 @@
       "id": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea-2",
       "title": "When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates outperform naïve baselines? An out-of-sample evaluation across four conditions, 31 Indian states and three forecast origins",
       "titleNormalized": "when do bayesian age period cohort forecasts of global burden of disease estimates outperform naive baselines an out of sample evaluation across four conditions 31 indian states and three forecast origins",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Evaluation in Clinical Practice",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "4623523",
+      "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -24190,7 +24530,7 @@
           "manuscriptNumber": "4623523",
           "submittedDate": "2026-07-16T18:01:57.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -24231,6 +24571,19 @@
                 "messageId": "1a0c917edc3b1c29",
                 "subject": "Fwd: Major revision requested: 4623523",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-09T10:14:16.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript was accepted for publication.",
+              "manuscriptNumber": "4623523",
+              "source": {
+                "threadId": "1a25a4c07b57c933",
+                "messageId": "1a25a4c07b57c933",
+                "subject": "Your manuscript has been accepted for publication: 4623523",
+                "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
               }
             }
           ]
@@ -24636,10 +24989,27 @@
             "from": "Journal of Evaluation in Clinical Practice <no-reply@researchexchange.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T10:14:16.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "accepted",
+          "manuscriptNumber": "4623523",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was accepted for publication.",
+          "source": {
+            "threadId": "1a25a4c07b57c933",
+            "messageId": "1a25a4c07b57c933",
+            "subject": "Your manuscript has been accepted for publication: 4623523",
+            "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-07-14T16:18:38.000Z",
-      "updatedAt": "2026-11-22T15:38:25.000Z",
+      "updatedAt": "2026-12-09T10:14:16.000Z",
       "titleAliases": [
         "When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates help, and when do they harm? An out-of-sample evaluation across four conditions and 31 Indian states",
         "Naïve baselines outperform Bayesian age–period–cohort forecasts of Global Burden of Disease estimates: an out-of-sample evaluation of low back pain in India"
@@ -24904,7 +25274,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -24912,7 +25282,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -25102,7 +25472,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T06:48:58.205Z",
+        "checkedAt": "2026-12-09T22:33:25.483Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
@@ -25110,7 +25480,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-09T02:10:22.874Z",
+        "checkedAt": "2026-12-09T15:33:23.435Z",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"

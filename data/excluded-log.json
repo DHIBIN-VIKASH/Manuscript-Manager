@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-09T08:10:56.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-09T18:10:45.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Submit your paper | Make an impact in your field",
+      "from": "Journal of Computer Security <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-09T18:11:26.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Submit your paper | Make an impact in your field",
+      "from": "Journal of Ambient Intelligence and Smart Environments <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-09T04:17:01.000Z",
       "reason": "unrelated",
       "subject": "Syndesmosis SRMA - JOSR submission - reg",
@@ -2077,27 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "OpenAI Dev News: OpenAI Build Week, GPT-5.6, ChatGPT Work",
       "from": "OpenAI <noreply@email.openai.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-18T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Astronomy Contents: Volume 10 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-20T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Nephrology Contents: Volume 22 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-20T07:04:48.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Explore featured research on surgery",
-      "from": "Journal of International Medical Research <info@email.sagepub.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
