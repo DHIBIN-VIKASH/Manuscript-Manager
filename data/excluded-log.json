@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-11T02:24:57.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - India's enterprise voice AI market to reach Rs 7,000 crore by 2030: Study",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-10T11:33:06.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Out now: Nature Outlook on Parkinson's Disease",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Why should you publish a book?",
       "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-15T13:20:52.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Discover the impact our journal is making",
-      "from": "\"Ear, Nose & Throat Journal\" <info@email.sagepub.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
