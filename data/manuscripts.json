@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:57:28.967Z",
+  "generatedAt": "2026-12-11T23:43:17.620Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -867,7 +867,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -875,7 +875,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
@@ -885,17 +885,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-13T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -907,7 +907,7 @@
           "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
           "submittedDate": "2026-12-03T11:52:04.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1003,6 +1003,19 @@
                 "messageId": "1a25c76f562c9c1b",
                 "subject": "Patient Safety in Surgery: Decision on your manuscript",
                 "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-11T17:34:06.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned during technical check for title correction, due within 2 days.",
+              "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "source": {
+                "threadId": "1a2662b7b59cf456",
+                "messageId": "1a2662b7b59cf456",
+                "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e",
+                "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -1209,10 +1222,31 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T17:34:06.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-13T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned during technical check for title correction, due within 2 days.",
+          "source": {
+            "threadId": "1a2662b7b59cf456",
+            "messageId": "1a2662b7b59cf456",
+            "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e",
+            "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-10T13:32:40.000Z",
+      "updatedAt": "2026-12-11T17:34:06.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -1233,9 +1267,9 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T11:21:28.955Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
-        "since": "2026-12-08T20:20:28.000Z",
+        "since": "2026-12-10T17:34:06.000Z",
         "found": 0,
         "lastFoundAt": null
       },
@@ -1947,7 +1981,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -1955,7 +1989,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -1986,6 +2020,30 @@
         {
           "journal": "Springer Nature",
           "manuscriptNumber": null,
+          "submittedDate": "2026-12-11T13:25:21.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T13:25:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a26547a169d7326",
+                "messageId": "1a26547a169d7326",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": null,
           "submittedDate": "2026-12-09T15:26:09.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -2004,6 +2062,19 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-11T07:13:19.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "BMC Global and Public Health acknowledged submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a263f3014c46fcc",
+                "messageId": "1a263f3014c46fcc",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
             }
           ]
         }
@@ -2011,7 +2082,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-09T15:26:09.000Z",
-          "journal": "Springer Nature",
+          "journal": "BMC Global and Public Health",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -2025,10 +2096,44 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T07:13:19.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMC Global and Public Health acknowledged submission of the manuscript.",
+          "source": {
+            "threadId": "1a263f3014c46fcc",
+            "messageId": "1a263f3014c46fcc",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T13:25:21.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed submission of the manuscript.",
+          "source": {
+            "threadId": "1a26547a169d7326",
+            "messageId": "1a26547a169d7326",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T15:26:09.000Z",
-      "updatedAt": "2026-12-09T15:26:09.000Z"
+      "updatedAt": "2026-12-11T13:25:21.000Z"
     },
     {
       "id": "are-current-management-strategies-adequate-for-metastatic-sarcoma-of-t",
@@ -2359,7 +2464,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -2367,7 +2472,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2550,7 +2655,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-08T13:01:34.000Z",
         "found": 0,
@@ -2558,7 +2663,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-08T13:01:34.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -3442,7 +3547,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -3450,7 +3555,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -5162,7 +5267,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -5170,7 +5275,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -5981,7 +6086,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -5989,7 +6094,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6424,7 +6529,7 @@
       "updatedAt": "2026-12-08T09:20:35.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-07T09:20:35.000Z",
         "found": 0,
@@ -6432,7 +6537,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-07T09:20:35.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -6926,7 +7031,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -6934,7 +7039,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -7735,7 +7840,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
@@ -7743,7 +7848,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8798,7 +8903,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-09T10:23:38.000Z",
         "found": 0,
@@ -8806,7 +8911,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-09T10:23:38.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -9228,7 +9333,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -9236,7 +9341,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -10006,7 +10111,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-08-20T04:44:52.000Z",
         "found": 0,
@@ -10014,7 +10119,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-08-20T04:44:52.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -14321,7 +14426,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -14329,7 +14434,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -16150,7 +16255,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
@@ -16158,7 +16263,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -16599,7 +16704,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -16607,7 +16712,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -19345,7 +19450,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -19353,7 +19458,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -19462,7 +19567,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-10-20T18:06:31.000Z",
         "found": 0,
@@ -19470,7 +19575,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-10-20T18:06:31.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -20178,7 +20283,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentJournal": "Journal of Orthopaedic Surgery and Research",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -20191,7 +20296,7 @@
       "kind": "paper",
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedic Surgery and Research",
           "manuscriptNumber": null,
           "submittedDate": "2026-12-09T13:41:21.000Z",
           "outcome": "active",
@@ -20211,6 +20316,19 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-11T07:13:22.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Journal of Orthopaedic Surgery and Research acknowledged submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a263f3014c46fcc",
+                "messageId": "1a263f30e784fcae",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
             }
           ]
         }
@@ -20218,7 +20336,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-09T13:41:21.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of Orthopaedic Surgery and Research",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -20232,10 +20350,96 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T07:13:22.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Journal of Orthopaedic Surgery and Research acknowledged submission of the manuscript.",
+          "source": {
+            "threadId": "1a263f3014c46fcc",
+            "messageId": "1a263f30e784fcae",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:41:21.000Z",
-      "updatedAt": "2026-12-09T13:41:21.000Z"
+      "updatedAt": "2026-12-11T07:13:22.000Z"
+    },
+    {
+      "id": "risk-calculator-for-hip-fracture-surgery-in-frail-patients-a-critical-",
+      "title": "Risk calculator for hip fracture surgery in frail patients: a critical appraisal",
+      "titleNormalized": "risk calculator for hip fracture surgery in frail patients a critical appraisal",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-11T17:46:22.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T17:46:22.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a26547a169d7326",
+                "messageId": "1a2663697b4aa54c",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-11T17:46:22.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed submission of the manuscript.",
+          "source": {
+            "threadId": "1a26547a169d7326",
+            "messageId": "1a2663697b4aa54c",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-11T17:46:22.000Z",
+      "updatedAt": "2026-12-11T17:46:22.000Z"
     },
     {
       "id": "role-of-prophylactic-negative-pressure-wound-therapy-in-reducing-surgi",
@@ -21866,7 +22070,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -21874,7 +22078,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -25378,7 +25582,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -25386,7 +25590,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -25576,7 +25780,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-11T05:57:30.117Z",
+        "checkedAt": "2026-12-11T23:43:18.535Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
@@ -25584,7 +25788,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "checkedAt": "2026-12-11T12:21:21.859Z",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"

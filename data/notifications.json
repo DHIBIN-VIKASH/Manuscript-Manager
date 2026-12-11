@@ -1,4 +1,29 @@
 {
-  "sent": [],
+  "sent": [
+    {
+      "key": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-|2026-12-13T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
+      "at": "2026-12-11T23:43:20.508Z"
+    },
+    {
+      "key": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-|2026-12-13T18:29:59.999Z|t-1",
+      "kind": "superseded",
+      "manuscriptId": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
+      "at": "2026-12-11T23:43:20.508Z"
+    },
+    {
+      "key": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-|2026-12-13T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
+      "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
+      "due": "2026-12-13T18:29:59.999Z",
+      "at": "2026-12-11T23:43:20.508Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
+    }
+  ],
   "issues": {}
 }

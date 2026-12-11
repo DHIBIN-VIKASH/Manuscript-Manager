@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-11T10:34:51.000Z",
+      "reason": "unrelated",
+      "subject": "SMOA-D-26-01470 - Information about Springer Nature’s APC discount or waiver policies",
+      "from": "do-not-reply@springernature.com",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-11T02:24:57.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - India's enterprise voice AI market to reach Rs 7,000 crore by 2030: Study",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature Reviews Microbiology Contents: Volume 24 Number 8",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-15T09:00:25.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Why should you publish a book?",
-      "from": "Springer Nature <springernature@research.springernature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
