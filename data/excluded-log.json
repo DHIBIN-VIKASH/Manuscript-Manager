@@ -1,6 +1,41 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-10T11:33:06.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Out now: Nature Outlook on Parkinson's Disease",
+      "from": "Nature Portfolio <nature-portfolio@comms.nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-10T13:44:57.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "LTE Dec Batch I – 2 rejections, next steps",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-10T14:00:30.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Memory, Caches, and the Limits of Agents",
+      "from": "Towards Data Science <newsletter@email.towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-10T14:13:37.000Z",
+      "reason": "unrelated",
+      "subject": "Re: LTE Dec Batch I – 2 rejections, next steps",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-10T14:35:42.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch I – 2 rejections, next steps",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-10T08:10:32.000Z",
       "reason": "unrelated",
       "subject": "Your research may still be a strong fit",
@@ -2063,41 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Discover the impact our journal is making",
       "from": "\"Ear, Nose & Throat Journal\" <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-16T06:36:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Structural & Molecular Biology Contents: Volume 33 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-16T12:06:27.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Follow-Up: Article Submission: JIDTM",
-      "from": "\"infections@medwinresearch.com\" <infections@medwinresearch.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-16T17:09:07.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Submit your manuscript",
-      "from": "Canadian Association of Radiologists Journal <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-16T18:01:52.000Z",
-      "reason": "unrelated",
-      "subject": "Action Recommended:  Connect your ORCID iD to your submission to Journal of Evaluation in Clinical Practice",
-      "from": "Journal of Evaluation in Clinical Practice <no-reply@researchexchange.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-17T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Aging Contents: Volume 6 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

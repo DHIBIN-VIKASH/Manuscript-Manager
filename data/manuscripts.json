@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:01:05.893Z",
+  "generatedAt": "2026-12-11T02:01:26.417Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -885,17 +885,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "revisions_pending",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-12-23T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -1025,6 +1025,19 @@
               "source": {
                 "threadId": "1a250b0ed582ae45",
                 "messageId": "1a250b0ed582ae45",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T13:32:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed receipt and submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a26027f4544b54a",
+                "messageId": "1a26027f4544b54a",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
@@ -1179,10 +1192,27 @@
             "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T13:32:40.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed receipt and submission of the manuscript.",
+          "source": {
+            "threadId": "1a26027f4544b54a",
+            "messageId": "1a26027f4544b54a",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-09T20:20:28.000Z",
+      "updatedAt": "2026-12-10T13:32:40.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -24485,11 +24515,11 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Evaluation in Clinical Practice",
-      "currentManuscriptNumber": "4623523",
+      "currentManuscriptNumber": "JEP70824",
       "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
+      "doi": "10.1111/jep.70824",
       "publicationLink": null,
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
@@ -24571,11 +24601,11 @@
         },
         {
           "journal": "Journal of Evaluation in Clinical Practice",
-          "manuscriptNumber": "4623523",
+          "manuscriptNumber": "JEP70824",
           "submittedDate": "2026-07-16T18:01:57.000Z",
           "outcome": "active",
           "status": "accepted",
-          "doi": null,
+          "doi": "10.1111/jep.70824",
           "publicationLink": null,
           "statusHistory": [
             {
@@ -24628,6 +24658,19 @@
                 "messageId": "1a25a4c07b57c933",
                 "subject": "Your manuscript has been accepted for publication: 4623523",
                 "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T11:28:29.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript was accepted for publication in Journal of Evaluation in Clinical Practice and moved to production.",
+              "manuscriptNumber": "JEP70824",
+              "source": {
+                "threadId": "1a25fb66779fb33a",
+                "messageId": "1a25fb66779fb33a",
+                "subject": "In Production: Your article accepted in Journal of Evaluation in Clinical Practice",
+                "from": "cs-author@wiley.com"
               }
             }
           ]
@@ -25050,10 +25093,27 @@
             "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T11:28:29.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "accepted",
+          "manuscriptNumber": "JEP70824",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was accepted for publication in Journal of Evaluation in Clinical Practice and moved to production.",
+          "source": {
+            "threadId": "1a25fb66779fb33a",
+            "messageId": "1a25fb66779fb33a",
+            "subject": "In Production: Your article accepted in Journal of Evaluation in Clinical Practice",
+            "from": "cs-author@wiley.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-07-14T16:18:38.000Z",
-      "updatedAt": "2026-12-09T10:14:16.000Z",
+      "updatedAt": "2026-12-10T11:28:29.000Z",
       "titleAliases": [
         "When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates help, and when do they harm? An out-of-sample evaluation across four conditions and 31 Indian states",
         "Naïve baselines outperform Bayesian age–period–cohort forecasts of Global Burden of Disease estimates: an out-of-sample evaluation of low back pain in India"
