@@ -1,6 +1,69 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-12T06:23:13.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Pelvic fixation MS2 (construct-stratified failure) to Journal of Orthopaedics and Traumatology",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T06:27:10.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Pelvic fixation MS2 (construct-stratified failure) to Journal of Orthopaedics and Traumatology",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T07:10:15.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T07:10:15.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T07:39:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Intelligence-Based Medicine: Alert 12 December",
+      "from": "ScienceDirect Message Center <sciencedirect@notification.elsevier.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T08:51:25.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Ghost reference audit to Science and Engineering Ethics",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T09:00:58.000Z",
+      "reason": "unrelated",
+      "subject": "Six GBD 2023 papers shared with you for review (not yet submitted)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T11:59:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - OpenAI missed its Q4 product revenue goal by 42%: WSJ report",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-12T12:50:28.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Six GBD 2023 papers shared with you for review (not yet submitted)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-11T10:34:51.000Z",
       "reason": "unrelated",
       "subject": "SMOA-D-26-01470 - Information about Springer Nature’s APC discount or waiver policies",
@@ -2035,69 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature alert for 09th July 2026",
       "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-09T13:11:23.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "The Either/Or Decisions Shaping Your AI Stack",
-      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-10T12:44:53.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Editor spotlight: Dechao Feng, MD, PhD, Zhejiang Provincial People's Hospital, China",
-      "from": "Sage Open Medicine <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-10T19:15:38.000Z",
-      "reason": "unrelated",
-      "subject": "Editorial Manager Registration for Archives of Gerontology and Geriatrics",
-      "from": "Archives of Gerontology and Geriatrics <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-11T06:34:01.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Heredity Contents: Volume 135 Number 6",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-11T16:21:36.000Z",
-      "reason": "unrelated",
-      "subject": "Fwd: Decision on your submission to European Spine Journal",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-13T00:32:32.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Assistive and therapeutic robotics for clinical applications | Ready to publish?",
-      "from": "\"Rachel Jones, Publishing Editor\" <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-13T06:26:37.000Z",
-      "reason": "unrelated",
-      "subject": "Reminder: Complete your transfer to BMJ Connections Mental Health",
-      "from": "BMJ Connections Mental Health <onbehalfof@manuscriptcentral.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-14T18:11:33.000Z",
-      "reason": "unrelated",
-      "subject": "Editorial Manager Registration for Public Health",
-      "from": "Public Health <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-15T06:38:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Microbiology Contents: Volume 24 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
