@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-13T11:59:39.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - AI could unlock USD 12 trillion by 2035, innovation to drive bulk of gains: Report",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-13T18:26:59.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "IJP submission – password reset needed",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-13T04:35:24.000Z",
       "reason": "unrelated",
       "subject": "Submission: Rod fracture MS2&3 (supplemental rods and salvage) to Neurosurgical Review",
@@ -2084,20 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Your work deserves expert recognition",
       "from": "Global Spine Journal <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-04T08:34:22.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Your work deserves expert recognition",
-      "from": "\"Journal of Orthopaedics, Trauma and Rehabilitation\" <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-06T02:27:38.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI: Investors rush to fund solutions for India's AI power crunch",
-      "from": "ET AI <newsletter@economictimesnews.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
