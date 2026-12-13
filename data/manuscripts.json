@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:34:06.786Z",
+  "generatedAt": "2026-12-13T06:00:53.822Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -867,7 +867,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -875,7 +875,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
@@ -1267,7 +1267,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-10T17:34:06.000Z",
         "found": 0,
@@ -1275,7 +1275,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-10T17:34:06.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-10T23:35:55.976Z"
@@ -1981,7 +1981,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -1989,7 +1989,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2464,7 +2464,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -2472,7 +2472,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2496,7 +2496,8 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "kind": "paper",
       "submissions": [
@@ -2533,6 +2534,23 @@
                 "messageId": "1a26aa46ee7bd4a4",
                 "subject": "Your manuscript has been opted in to In Review",
                 "from": "noreply@springernature.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-12T14:24:50.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "Preprint opt-in confirmation received for the recipient's manuscript submission.",
+              "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+              "source": {
+                "threadId": "1a26aa46ec821d90",
+                "messageId": "1a26aa46ec821d90",
+                "subject": "Preprint opt-in confirmation for International Journal for Equity in Health",
+                "from": "noreply@springernature.com",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
               }
             }
           ]
@@ -2572,17 +2590,45 @@
             "from": "noreply@springernature.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-12T14:24:50.000Z",
+          "journal": "International Journal for Equity in Health",
+          "eventType": "other",
+          "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Preprint opt-in confirmation received for the recipient's manuscript submission.",
+          "source": {
+            "threadId": "1a26aa46ec821d90",
+            "messageId": "1a26aa46ec821d90",
+            "subject": "Preprint opt-in confirmation for International Journal for Equity in Health",
+            "from": "noreply@springernature.com",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:24:50.000Z",
       "updatedAt": "2026-12-12T14:24:50.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "similar title (0.95)",
         "since": "2026-12-11T14:24:50.000Z",
         "found": 0,
         "lastFoundAt": null
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
+        "since": "2026-12-11T14:24:50.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-12T22:46:01.715Z"
       }
     },
     {
@@ -2831,7 +2877,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-08T13:01:34.000Z",
         "found": 0,
@@ -2839,7 +2885,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-08T13:01:34.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -3723,7 +3769,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -3731,7 +3777,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -4292,7 +4338,15 @@
         }
       ],
       "createdAt": "2026-12-12T17:27:32.000Z",
-      "updatedAt": "2026-12-12T17:27:32.000Z"
+      "updatedAt": "2026-12-12T17:27:32.000Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
+        "matched": null,
+        "since": "2026-12-11T17:27:32.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "chondral-or-osteochondral-defect-depth-animal-maturity-and-comparators",
@@ -5581,7 +5635,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -5589,7 +5643,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6400,7 +6454,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -6408,7 +6462,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6654,15 +6708,15 @@
       "id": "do-bibliometric-growth-curves-forecast-research-and-patenting-activity",
       "title": "Do bibliometric growth curves forecast research and patenting activity in medical technology? A non-overlapping rolling-origin evaluation of 22 spine- technology series against a naive benchmark",
       "titleNormalized": "do bibliometric growth curves forecast research and patenting activity in medical technology a non overlapping rolling origin evaluation of 22 spine technology series against a naive benchmark",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Can bibliometric growth curves forecast the uptake of medical technologies? Rolling-origin backtesting of 22 spine-technology series against a naive benchmark\" (0.84). Confirm these are different papers.",
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMC Medical Informatics and Decision Making",
-      "currentManuscriptNumber": "fa50b3a6-3c91-41db-8792-9e456f26705f",
-      "currentStatus": "Rejected",
+      "currentJournal": "Humanities and Social Sciences Communications",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -6746,6 +6800,34 @@
                 "messageId": "1a254f47363e21df",
                 "subject": "Decision on your submission to BMC Medical Informatics and Decision Making",
                 "from": "BMC Medical Informatics and Decision Making <bmcmedicalinformaticsanddecisionmaking@biomedcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Humanities and Social Sciences Communications",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-12T14:19:08.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-12T14:19:08.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed receipt of the submitted manuscript and provided a tracking link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2694082314da7a",
+                "messageId": "1a26a9f373ef6306",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
               }
             }
           ]
@@ -6837,24 +6919,45 @@
             "from": "BMC Medical Informatics and Decision Making <bmcmedicalinformaticsanddecisionmaking@biomedcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-12T14:19:08.000Z",
+          "journal": "Humanities and Social Sciences Communications",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed receipt of the submitted manuscript and provided a tracking link.",
+          "source": {
+            "threadId": "1a2694082314da7a",
+            "messageId": "1a26a9f373ef6306",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-06T14:11:00.000Z",
-      "updatedAt": "2026-12-08T09:20:35.000Z",
+      "updatedAt": "2026-12-12T14:19:08.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
-        "since": "2026-12-07T09:20:35.000Z",
+        "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-07T14:06:20.343Z"
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-07T09:20:35.000Z",
-        "found": 0,
-        "lastFoundAt": "2026-12-08T15:59:39.129Z"
+        "found": 1,
+        "lastFoundAt": "2026-12-12T22:46:01.715Z"
       }
     },
     {
@@ -7345,7 +7448,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -7353,7 +7456,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8154,7 +8257,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
@@ -8162,7 +8265,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8593,15 +8696,15 @@
       "id": "extent-of-tumour-removal-vertebral-level-and-denosumab-use-in-giant-ce",
       "title": "Extent of tumour removal, vertebral level and denosumab use in giant cell tumour of the cervical spine: a systematic review with individual patient data synthesis",
       "titleNormalized": "extent of tumour removal vertebral level and denosumab use in giant cell tumour of the cervical spine a systematic review with individual patient data synthesis",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Journal of Orthopaedic Surgery and Research",
-      "currentManuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
-      "currentStatus": "Rejected",
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -8882,6 +8985,30 @@
                 "messageId": "1a25f7ae5e719423",
                 "subject": "Decision on your submission to Journal of Orthopaedic Surgery and Research",
                 "from": "Journal of Orthopaedic Surgery and Research <jonlauren.rendon@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-13T05:04:55.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-13T05:04:55.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature acknowledged the receipt and submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a26940821424de1",
+                "messageId": "1a26dca2ee620357",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -9180,10 +9307,27 @@
             "from": "Journal of Orthopaedic Surgery and Research <jonlauren.rendon@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-13T05:04:55.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature acknowledged the receipt and submission of the manuscript.",
+          "source": {
+            "threadId": "1a26940821424de1",
+            "messageId": "1a26dca2ee620357",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-01-28T04:10:25.000Z",
-      "updatedAt": "2026-12-10T10:23:38.000Z",
+      "updatedAt": "2026-12-13T05:04:55.000Z",
       "titleAliases": [
         "Extent of tumour removal, vertebral level and denosumab use in giant cell...",
         "Does Anatomy Outweigh Biology in Cervical Spine Giant Cell Tumours? A Systematic Review and Meta-analysis"
@@ -9225,7 +9369,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-09T10:23:38.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -9647,7 +9791,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -9655,7 +9799,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -14850,7 +14994,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -14858,7 +15002,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -16679,7 +16823,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
@@ -16687,7 +16831,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -17128,7 +17272,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -17136,7 +17280,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -19943,7 +20087,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -19951,7 +20095,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -20985,21 +21129,22 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
-      "currentManuscriptNumber": null,
+      "currentJournal": "BMC Global and Public Health",
+      "currentManuscriptNumber": "rs-12085779",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "kind": "paper",
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": "rs-12085779",
           "submittedDate": "2026-12-12T14:19:07.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -21018,6 +21163,23 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-12T14:26:05.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Research Square confirmed receipt of the submission and provided a tracking link for the manuscript.",
+              "manuscriptNumber": "rs-12085779",
+              "source": {
+                "threadId": "1a26aa596b4fcc82",
+                "messageId": "1a26aa596b4fcc82",
+                "subject": "Track the status of your submission to BMC Global and Public Health",
+                "from": "info@researchsquare.com",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
+              }
             }
           ]
         }
@@ -21025,7 +21187,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-12T14:19:07.000Z",
-          "journal": "Springer Nature",
+          "journal": "BMC Global and Public Health",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -21039,17 +21201,45 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-12T14:26:05.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "rs-12085779",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Research Square confirmed receipt of the submission and provided a tracking link for the manuscript.",
+          "source": {
+            "threadId": "1a26aa596b4fcc82",
+            "messageId": "1a26aa596b4fcc82",
+            "subject": "Track the status of your submission to BMC Global and Public Health",
+            "from": "info@researchsquare.com",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:19:07.000Z",
-      "updatedAt": "2026-12-12T14:19:07.000Z",
+      "updatedAt": "2026-12-12T14:26:05.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": null,
-        "since": "2026-12-11T14:19:07.000Z",
+        "since": "2026-12-11T14:26:05.000Z",
         "found": 0,
         "lastFoundAt": null
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
+        "since": "2026-12-11T14:19:07.000Z",
+        "found": 1,
+        "lastFoundAt": "2026-12-12T22:46:01.715Z"
       }
     },
     {
@@ -22681,7 +22871,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -22689,7 +22879,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -23536,7 +23726,15 @@
         }
       ],
       "createdAt": "2026-12-12T17:08:34.000Z",
-      "updatedAt": "2026-12-12T17:08:34.000Z"
+      "updatedAt": "2026-12-12T17:08:34.000Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
+        "matched": null,
+        "since": "2026-12-11T17:08:34.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "the-burden-of-mental-disorders-in-india-and-its-states-1990-2023-and-t",
@@ -26262,7 +26460,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -26270,7 +26468,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -26460,7 +26658,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T14:56:48.752Z",
+        "checkedAt": "2026-12-13T06:00:53.749Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
@@ -26468,7 +26666,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-12T06:11:23.114Z",
+        "checkedAt": "2026-12-12T22:46:01.715Z",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"

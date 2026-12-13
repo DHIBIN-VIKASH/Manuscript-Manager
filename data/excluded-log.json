@@ -1,6 +1,41 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-13T04:35:24.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Rod fracture MS2&3 (supplemental rods and salvage) to Neurosurgical Review",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-13T04:35:32.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Spine surgeon burnout review to BJS Open",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-13T04:35:39.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Spine-tech evidence inequity (India/SEAR) to Globalization and Health",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-13T04:35:45.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Mental disorders across Indian states (GBD 2023) to Indian Journal of Psychiatry",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-13T05:51:13.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Six GBD 2023 papers shared with you for review (not yet submitted)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-12T21:16:09.000Z",
       "reason": "unrelated",
       "subject": "View Siddharth Umathe at IIT Madras’ post and your next steps",
@@ -2063,41 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "ET AI: Investors rush to fund solutions for India's AI power crunch",
       "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-06T08:02:25.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Top 5 News In Digital Health And Healthcare AI This Week",
-      "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-07T06:36:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Neuroscience Contents: Volume 29 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-08T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Physics Contents: Volume 8 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-08T06:40:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Death & Differentiation Contents: Volume 33 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-08T12:12:43.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "📝 Updates in Marrow to reflect the new NEET-PG pattern",
-      "from": "Team Marrow <noreply@marrowmed.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
