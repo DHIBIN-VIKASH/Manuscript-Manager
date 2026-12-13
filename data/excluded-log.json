@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-12T21:16:09.000Z",
+      "reason": "unrelated",
+      "subject": "View Siddharth Umathe at IIT Madras’ post and your next steps",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-12T06:23:13.000Z",
       "reason": "unrelated",
       "subject": "Submission: Pelvic fixation MS2 (construct-stratified failure) to Journal of Orthopaedics and Traumatology",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "📝 Updates in Marrow to reflect the new NEET-PG pattern",
       "from": "Team Marrow <noreply@marrowmed.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-09T09:30:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 09th July 2026",
-      "from": "Nature <alerts@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
