@@ -35,6 +35,54 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "armed-conflict-as-a-cause-of-spinal-cord-injury-in-204-countries-and-t|2026-12-16T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "armed-conflict-as-a-cause-of-spinal-cord-injury-in-204-countries-and-t",
+      "at": "2026-12-14T10:02:46.381Z"
+    },
+    {
+      "key": "armed-conflict-as-a-cause-of-spinal-cord-injury-in-204-countries-and-t|2026-12-16T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "armed-conflict-as-a-cause-of-spinal-cord-injury-in-204-countries-and-t",
+      "title": "Armed conflict as a cause of spinal cord injury in 204 countries and territories, 1990–2023: an analysis of the Global Burden of Disease Study 2023",
+      "due": "2026-12-16T18:29:59.999Z",
+      "at": "2026-12-14T10:02:46.381Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
+    },
+    {
+      "key": "health-workforce-capacity-and-the-growing-burden-of-cervical-spinal-co|2026-12-16T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "health-workforce-capacity-and-the-growing-burden-of-cervical-spinal-co",
+      "at": "2026-12-14T10:02:46.791Z"
+    },
+    {
+      "key": "health-workforce-capacity-and-the-growing-burden-of-cervical-spinal-co|2026-12-16T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "health-workforce-capacity-and-the-growing-burden-of-cervical-spinal-co",
+      "title": "Health workforce capacity and the growing burden of cervical spinal cord injury: an analysis of 202 countries and territories using the Global Burden of Disease Study 2023",
+      "due": "2026-12-16T18:29:59.999Z",
+      "at": "2026-12-14T10:02:46.791Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
+    },
+    {
+      "key": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o|2026-12-21T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o",
+      "title": "References that do not exist: an audit of 1.1 million citations in 36 orthopaedic and spine journals, 2024–2026",
+      "due": "2026-12-21T18:29:59.999Z",
+      "at": "2026-12-14T10:02:47.114Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
     }
   ],
   "issues": {}

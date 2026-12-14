@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-14T07:19:21.000Z",
+      "reason": "unrelated",
+      "subject": "Re: IJP submission – password reset needed",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-14T08:25:28.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "All about OA Fundamentals - Springer Nature OA Agreements Webinar",
+      "from": "Springer Nature <springernature@comms.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-14T09:49:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Following up: What matters to journal article authors?",
+      "from": "Rebekah Shaw <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-13T11:59:39.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - AI could unlock USD 12 trillion by 2035, innovation to drive bulk of gains: Report",
@@ -2077,27 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature Photonics Contents: Volume 20 Number 7",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-03T12:53:36.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Discover articles on cervical cancer and HPV",
-      "from": "Cancer Control <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-04T06:33:18.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Access our most recent publications",
-      "from": "Cephalalgia Reports <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-04T06:37:21.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Your work deserves expert recognition",
-      "from": "Global Spine Journal <info@email.sagepub.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
