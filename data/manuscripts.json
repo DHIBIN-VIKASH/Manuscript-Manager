@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:41:15.216Z",
+  "generatedAt": "2026-12-15T05:43:45.047Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -885,17 +885,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "needs_action",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Patient Safety in Surgery",
       "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-13T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -907,7 +907,7 @@
           "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
           "submittedDate": "2026-12-03T11:52:04.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1016,6 +1016,19 @@
                 "messageId": "1a2662b7b59cf456",
                 "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e",
                 "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-14T13:19:42.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript was accepted for publication in Patient Safety in Surgery, with proof corrections requested within two working days.",
+              "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "source": {
+                "threadId": "1a274b583a3e7b15",
+                "messageId": "1a274b583a3e7b15",
+                "subject": "Patient Safety in Surgery: Decision on your manuscript",
+                "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -1243,10 +1256,27 @@
             "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-14T13:19:42.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was accepted for publication in Patient Safety in Surgery, with proof corrections requested within two working days.",
+          "source": {
+            "threadId": "1a274b583a3e7b15",
+            "messageId": "1a274b583a3e7b15",
+            "subject": "Patient Safety in Surgery: Decision on your manuscript",
+            "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-11T17:34:06.000Z",
+      "updatedAt": "2026-12-14T13:19:42.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -2075,8 +2105,8 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Springer Nature (journal not named yet)",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2087,35 +2117,11 @@
       "kind": "paper",
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-11T13:25:21.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-12-11T13:25:21.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature confirmed submission of the manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a26547a169d7326",
-                "messageId": "1a26547a169d7326",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
           "journal": "BMC Global and Public Health",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
           "submittedDate": "2026-12-09T15:26:09.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -2143,6 +2149,43 @@
                 "messageId": "1a263f3014c46fcc",
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-14T12:58:49.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by BMC Global and Public Health.",
+              "manuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
+              "source": {
+                "threadId": "1a274a267b991e7f",
+                "messageId": "1a274a267b991e7f",
+                "subject": "Decision on your submission to BMC Global and Public Health",
+                "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-11T13:25:21.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T13:25:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a26547a169d7326",
+                "messageId": "1a26547a169d7326",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -2199,10 +2242,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-14T12:58:49.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by BMC Global and Public Health.",
+          "source": {
+            "threadId": "1a274a267b991e7f",
+            "messageId": "1a274a267b991e7f",
+            "subject": "Decision on your submission to BMC Global and Public Health",
+            "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T15:26:09.000Z",
-      "updatedAt": "2026-12-11T13:25:21.000Z"
+      "updatedAt": "2026-12-14T12:58:49.000Z"
     },
     {
       "id": "are-current-management-strategies-adequate-for-metastatic-sarcoma-of-t",
@@ -2704,17 +2764,17 @@
       "id": "armed-conflict-as-a-cause-of-spinal-cord-injury-in-204-countries-and-t",
       "title": "Armed conflict as a cause of spinal cord injury in 204 countries and territories, 1990–2023: an analysis of the Global Burden of Disease Study 2023",
       "titleNormalized": "armed conflict as a cause of spinal cord injury in 204 countries and territories 1990 2023 an analysis of the global burden of disease study 2023",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Conflict and Health",
-      "currentManuscriptNumber": "0df75c6e-c0fb-43b2-8c12-bd68edade017",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-16T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -2758,6 +2818,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-14T10:28:06.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-14T10:28:06.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submission acknowledgement confirming receipt of a new manuscript by Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2741841bb939df",
+                "messageId": "1a274186d1b141cb",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -2798,10 +2882,27 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-14T10:28:06.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submission acknowledgement confirming receipt of a new manuscript by Springer Nature.",
+          "source": {
+            "threadId": "1a2741841bb939df",
+            "messageId": "1a274186d1b141cb",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:20:04.000Z",
-      "updatedAt": "2026-12-14T09:19:10.000Z",
+      "updatedAt": "2026-12-14T10:28:06.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-14T10:02:43.992Z",
@@ -10065,17 +10166,17 @@
       "id": "health-workforce-capacity-and-the-growing-burden-of-cervical-spinal-co",
       "title": "Health workforce capacity and the growing burden of cervical spinal cord injury: an analysis of 202 countries and territories using the Global Burden of Disease Study 2023",
       "titleNormalized": "health workforce capacity and the growing burden of cervical spinal cord injury an analysis of 202 countries and territories using the global burden of disease study 2023",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Human Resources for Health",
-      "currentManuscriptNumber": "5f989119-3755-4558-acc9-2719fe8f5ec2",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-16T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -10119,6 +10220,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-14T10:27:55.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-14T10:27:55.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submission acknowledgement confirming receipt of a new manuscript by Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2741841bb939df",
+                "messageId": "1a2741841bb939df",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -10159,10 +10284,27 @@
             "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-14T10:27:55.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submission acknowledgement confirming receipt of a new manuscript by Springer Nature.",
+          "source": {
+            "threadId": "1a2741841bb939df",
+            "messageId": "1a2741841bb939df",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:19:56.000Z",
-      "updatedAt": "2026-12-14T08:56:28.000Z",
+      "updatedAt": "2026-12-14T10:27:55.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-14T10:02:43.992Z",
@@ -10176,15 +10318,15 @@
       "id": "hidden-clocks-a-census-of-manuscript-timeline-disclosure-in-5-188-medl",
       "title": "Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals",
       "titleNormalized": "hidden clocks a census of manuscript timeline disclosure in 5 188 medline journals and an audit of advertised review times in 36 orthopaedic journals",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
       "currentJournal": "Humanities and Social Sciences Communications",
       "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentStatus": "Revision requested",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -10249,7 +10391,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-10-27T13:10:51.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -10265,6 +10407,19 @@
                 "subject": "Track the status of your submission to Humanities and Social Sciences Communications",
                 "from": "info@researchsquare.com",
                 "linked": "Sathish Muthu"
+              }
+            },
+            {
+              "timestamp": "2026-12-15T05:33:36.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The journal notified the co-author that the corresponding author was asked to revise the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2783138cbf4bdb",
+                "messageId": "1a2783138cbf4bdb",
+                "subject": "Humanities and Social Sciences Communications: Decision on \"Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals\"",
+                "from": "Humanities and Social Sciences Communications <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -10339,10 +10494,27 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T05:33:36.000Z",
+          "journal": "Humanities and Social Sciences Communications",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal notified the co-author that the corresponding author was asked to revise the manuscript.",
+          "source": {
+            "threadId": "1a2783138cbf4bdb",
+            "messageId": "1a2783138cbf4bdb",
+            "subject": "Humanities and Social Sciences Communications: Decision on \"Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals\"",
+            "from": "Humanities and Social Sciences Communications <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-10-27T13:06:25.000Z",
-      "updatedAt": "2026-10-27T13:10:51.000Z",
+      "updatedAt": "2026-12-15T05:33:36.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
@@ -17208,15 +17380,15 @@
       "id": "letter-to-the-editor-not-superior-is-not-the-same-as-no-difference-int",
       "title": "Letter to the Editor – \"Not superior is not the same as no difference: interpreting the radiofrequency microtenotomy versus heavy-slow resistance trial in refractory plantar fasciopathy\"",
       "titleNormalized": "letter to the editor not superior is not the same as no difference interpreting the radiofrequency microtenotomy versus heavy slow resistance trial in refractory plantar fasciopathy",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Sports Medicine - Open",
       "currentManuscriptNumber": "SMOA-D-26-01470",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -17229,8 +17401,8 @@
           "journal": "Sports Medicine - Open",
           "manuscriptNumber": "SMOA-D-26-01470",
           "submittedDate": "2026-12-03T09:40:33.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -17296,6 +17468,19 @@
                 "threadId": "1a25096b741be369",
                 "messageId": "1a25096b741be369",
                 "subject": "Thank you for approving your submission to  Sports Medicine - Open",
+                "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-15T00:29:29.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The editor rejected the co-authored submission.",
+              "manuscriptNumber": "SMOA-D-26-01470",
+              "source": {
+                "threadId": "1a2771abb5102951",
+                "messageId": "1a2771abb5102951",
+                "subject": "Decision on your submission to Sports Medicine - Open - SMOA-D-26-01470 - [EMID:cbe092633569eee1]",
                 "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
               }
             }
@@ -17391,10 +17576,27 @@
             "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T00:29:29.000Z",
+          "journal": "Sports Medicine - Open",
+          "eventType": "rejected",
+          "manuscriptNumber": "SMOA-D-26-01470",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The editor rejected the co-authored submission.",
+          "source": {
+            "threadId": "1a2771abb5102951",
+            "messageId": "1a2771abb5102951",
+            "subject": "Decision on your submission to Sports Medicine - Open - SMOA-D-26-01470 - [EMID:cbe092633569eee1]",
+            "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T09:40:33.000Z",
-      "updatedAt": "2026-12-07T12:59:44.000Z",
+      "updatedAt": "2026-12-15T00:29:29.000Z",
       "titleAliases": [
         "Not superior is not the same as no difference: interpreting the radiofrequency microtenotomy versus heavy-slow resistance trial in refractory plantar fasciopathy"
       ],
@@ -18183,6 +18385,79 @@
       }
     },
     {
+      "id": "letter-to-the-editor-regarding-is-the-use-of-porous-threaded-titanium--2",
+      "title": "Letter to the Editor Regarding \"Is the Use of Porous Threaded Titanium Implants Associated with Lower Rates of Implant Migration in Elderly Pelvic Ring Injuries?\"",
+      "titleNormalized": "letter to the editor regarding is the use of porous threaded titanium implants associated with lower rates of implant migration in elderly pelvic ring injuries",
+      "bucket": "needs_action",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Letter to the Editor Regarding \"Is the Use of Porous Threaded Titanium Implants Associated with Lower Rates of Implant Migration in Elderly Pelvic Ring Injuries?\" by Dr Muthu Sathish\" (0.94). Confirm these are different papers.",
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "The Journal of Orthopaedic Trauma",
+      "currentManuscriptNumber": "JOT-26-1058",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-21T18:29:59.999Z",
+      "deadlineSource": "assumed",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "letter",
+      "submissions": [
+        {
+          "journal": "The Journal of Orthopaedic Trauma",
+          "manuscriptNumber": "JOT-26-1058",
+          "submittedDate": "2026-12-14T18:01:34.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-14T18:01:34.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The journal requested the author to verify authorship and complete disclosure disclosures.",
+              "manuscriptNumber": "JOT-26-1058",
+              "source": {
+                "threadId": "1a275b7acd9ded2a",
+                "messageId": "1a275b7acd9ded2a",
+                "subject": "Verify your authorship and copyright for a submission to JOT",
+                "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-14T18:01:34.000Z",
+          "journal": "The Journal of Orthopaedic Trauma",
+          "eventType": "sent_back",
+          "manuscriptNumber": "JOT-26-1058",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-21T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The journal requested the author to verify authorship and complete disclosure disclosures.",
+          "source": {
+            "threadId": "1a275b7acd9ded2a",
+            "messageId": "1a275b7acd9ded2a",
+            "subject": "Verify your authorship and copyright for a submission to JOT",
+            "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-14T18:01:34.000Z",
+      "updatedAt": "2026-12-14T18:01:34.000Z"
+    },
+    {
       "id": "letter-to-the-editor-regarding-no-significant-differences-in-complicat",
       "title": "Letter to the Editor Regarding \"No significant differences in complication and graft failure rates by type of surgery or osteotomy level after slope-reducing osteotomy with ACL reconstruction: A systematic review and meta-analysis\"",
       "titleNormalized": "letter to the editor regarding no significant differences in complication and graft failure rates by type of surgery or osteotomy level after slope reducing osteotomy with acl reconstruction a systematic review and meta analysis",
@@ -18349,15 +18624,15 @@
       "id": "low-back-pain-attributable-to-occupational-ergonomic-factors-across-in",
       "title": "Low back pain attributable to occupational ergonomic factors across Indian states, 1990–2023: estimates and uncertainty from the Global Burden of Disease Study 2023",
       "titleNormalized": "low back pain attributable to occupational ergonomic factors across indian states 1990 2023 estimates and uncertainty from the global burden of disease study 2023",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "RMD Open",
       "currentManuscriptNumber": "rmdopen-2026-008029",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -18371,8 +18646,8 @@
           "journal": "RMD Open",
           "manuscriptNumber": "rmdopen-2026-008029",
           "submittedDate": "2026-12-13T16:50:33.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -18386,6 +18661,19 @@
                 "threadId": "1a270503288b5b49",
                 "messageId": "1a270503288b5b49",
                 "subject": "rmdopen-2026-008029 - Manuscript",
+                "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-14T14:05:48.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by RMD Open with an option to transfer to alternative journals. Currently, it remains rejected.",
+              "manuscriptNumber": "rmdopen-2026-008029",
+              "source": {
+                "threadId": "1a274dfbeef16b47",
+                "messageId": "1a274dfbeef16b47",
+                "subject": "rmdopen-2026-008029 Manuscript decision Original research",
                 "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -18409,10 +18697,27 @@
             "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-14T14:05:48.000Z",
+          "journal": "RMD Open",
+          "eventType": "rejected",
+          "manuscriptNumber": "rmdopen-2026-008029",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by RMD Open with an option to transfer to alternative journals. Currently, it remains rejected.",
+          "source": {
+            "threadId": "1a274dfbeef16b47",
+            "messageId": "1a274dfbeef16b47",
+            "subject": "rmdopen-2026-008029 Manuscript decision Original research",
+            "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-13T16:50:33.000Z",
-      "updatedAt": "2026-12-13T16:50:33.000Z"
+      "updatedAt": "2026-12-14T14:05:48.000Z"
     },
     {
       "id": "market-access-before-randomized-evidence-a-registered-life-cycle-analy",

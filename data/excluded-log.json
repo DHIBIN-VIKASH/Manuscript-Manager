@@ -1,6 +1,55 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-14T11:16:11.000Z",
+      "reason": "unrelated",
+      "subject": "View GUNA PRATHEEP at Vadamalayan Hospitals Pvt Ltd’s post and your next steps",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-14T12:02:43.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - ElevenLabs opens Bengaluru office, signs second MoU with Karnataka",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-14T14:03:25.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Human connection in the age of AI",
+      "from": "Stanford Report <noreply@stanford.edu>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-14T14:49:00.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "2026 Research metrics delivered to your inbox",
+      "from": "Sage <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-14T16:24:57.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "CEP Jes Olesen Award Winners 2026",
+      "from": "Cephalalgia <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-14T16:24:43.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "CEP Jes Olesen Award Winners 2026",
+      "from": "Cephalalgia <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-15T02:10:35.000Z",
+      "reason": "unrelated",
+      "subject": "Welcome to Editorial Manager for The Journal of Nutrition, Health and Aging",
+      "from": "\"The Journal of Nutrition, Health & Aging\" <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-14T07:19:21.000Z",
       "reason": "unrelated",
       "subject": "Re: IJP submission – password reset needed",
@@ -2049,55 +2098,6 @@
       "reason": "unrelated",
       "subject": "Editorial Manager Registration",
       "from": "Journal of Clinical Epidemiology <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-30T16:55:04.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "No time to write a book?",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-01T15:28:54.000Z",
-      "reason": "unrelated",
-      "subject": "Head, Electrical Engineering IIT Kanpur recently posted",
-      "from": "LinkedIn <updates-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-01T16:07:45.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Submit your manuscript",
-      "from": "\"American Orthopaedic Society for Sports Medicine (AOSSM)\" <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-02T10:44:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 02nd July 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-02T15:15:01.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Explore the June Issue of HSS",
-      "from": "HSS Journal on behalf of Arthrex <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-03T06:28:22.000Z",
-      "reason": "unrelated",
-      "subject": "Reminder: Complete your transfer to BMJ Connections Mental Health",
-      "from": "BMJ Connections Mental Health <onbehalfof@manuscriptcentral.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-07-03T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Photonics Contents: Volume 20 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
