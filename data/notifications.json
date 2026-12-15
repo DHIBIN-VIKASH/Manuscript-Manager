@@ -95,6 +95,42 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "are-health-inequalities-between-india-s-states-narrowing-a-theory-guid|2026-12-16T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "are-health-inequalities-between-india-s-states-narrowing-a-theory-guid",
+      "at": "2026-12-15T07:46:03.798Z"
+    },
+    {
+      "key": "are-health-inequalities-between-india-s-states-narrowing-a-theory-guid|2026-12-16T18:29:59.999Z|t-1",
+      "kind": "superseded",
+      "manuscriptId": "are-health-inequalities-between-india-s-states-narrowing-a-theory-guid",
+      "at": "2026-12-15T07:46:03.798Z"
+    },
+    {
+      "key": "are-health-inequalities-between-india-s-states-narrowing-a-theory-guid|2026-12-16T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "are-health-inequalities-between-india-s-states-narrowing-a-theory-guid",
+      "title": "Are health inequalities between India's states narrowing? A theory-guided, robustness-tested analysis of ten conditions, 1990–2023",
+      "due": "2026-12-16T18:29:59.999Z",
+      "at": "2026-12-15T07:46:03.798Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
+    },
+    {
+      "key": "hidden-clocks-a-census-of-manuscript-timeline-disclosure-in-5-188-medl|2026-12-22T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "hidden-clocks-a-census-of-manuscript-timeline-disclosure-in-5-188-medl",
+      "title": "Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals",
+      "due": "2026-12-22T18:29:59.999Z",
+      "at": "2026-12-15T07:46:04.386Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
     }
   ],
   "issues": {}

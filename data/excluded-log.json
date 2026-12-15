@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-15T06:34:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Cell Death & Differentiation Contents: Volume 33 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-15T07:08:09.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-14T11:16:11.000Z",
       "reason": "unrelated",
       "subject": "View GUNA PRATHEEP at Vadamalayan Hospitals Pvt Ltd’s post and your next steps",
@@ -2084,20 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Important Update: Upcoming Migration of Your Journal to the Upgraded Scriptor Zone",
       "from": "Jaypee Journals <donotreply@jaypeejournals.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-30T12:50:33.000Z",
-      "reason": "unrelated",
-      "subject": "Editorial Manager Registration",
-      "from": "Journal of Clinical Epidemiology <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-30T12:50:33.000Z",
-      "reason": "unrelated",
-      "subject": "Editorial Manager Registration",
-      "from": "Journal of Clinical Epidemiology <em@editorialmanager.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
