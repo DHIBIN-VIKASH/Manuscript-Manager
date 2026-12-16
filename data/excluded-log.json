@@ -1,6 +1,41 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-15T15:05:38.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Social media posters for our 4 accepted papers",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-15T15:18:13.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "December 2026 – What’s Trending in Neurology",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-15T15:18:30.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "December 2026 – What’s Trending in Neurology",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-15T15:48:40.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Social media posters for our 4 accepted papers",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-15T17:05:02.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Social media posters for our 4 accepted papers",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-15T06:34:03.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Cell Death & Differentiation Contents: Volume 33 Number 12",
@@ -2063,41 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature alert for 27th August 2026",
       "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-27T10:28:17.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Resources to support your research",
-      "from": "Sage Author Support <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-27T11:43:19.000Z",
-      "reason": "unrelated",
-      "subject": "🚨🚨 OpenAI launches ChatGPT ads in India",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-27T15:34:39.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "New therapies in neurology  | Ready to publish?",
-      "from": "Therapeutic Advances in Neurological Disorders <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-27T17:06:47.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Explore featured research on orthopedics",
-      "from": "Journal of International Medical Research <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-29T16:00:29.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Important Update: Upcoming Migration of Your Journal to the Upgraded Scriptor Zone",
-      "from": "Jaypee Journals <donotreply@jaypeejournals.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
