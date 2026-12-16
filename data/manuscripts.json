@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:08:57.579Z",
+  "generatedAt": "2026-12-16T19:09:47.827Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -22167,17 +22167,17 @@
       "id": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul",
       "title": "Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies",
       "titleNormalized": "revision surgery after suture button fixation of the distal tibiofibular syndesmosis a systematic review and meta analysis of 67 studies",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "Journal of Orthopaedic Surgery and Research",
       "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-19T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -22190,7 +22190,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-12-09T13:41:21.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -22218,6 +22218,19 @@
                 "messageId": "1a263f30e784fcae",
                 "subject": "Your manuscript is submitted. Here's what happens next.",
                 "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-16T15:31:00.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Springer Nature sent a final reminder for the author to complete required amendments to their submission within 3 days before it is removed.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a27f7a7d60693c1",
+                "messageId": "1a27f7a7d60693c1",
+                "subject": "Re: Final reminder about your submission, \"Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies\"",
+                "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
               }
             }
           ]
@@ -22257,10 +22270,31 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-16T15:31:00.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": null,
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-19T18:29:59.999Z",
+            "source": "stated",
+            "basis": "3 days from the email"
+          },
+          "note": "Springer Nature sent a final reminder for the author to complete required amendments to their submission within 3 days before it is removed.",
+          "source": {
+            "threadId": "1a27f7a7d60693c1",
+            "messageId": "1a27f7a7d60693c1",
+            "subject": "Re: Final reminder about your submission, \"Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies\"",
+            "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:41:21.000Z",
-      "updatedAt": "2026-12-11T07:13:22.000Z"
+      "updatedAt": "2026-12-16T15:31:00.000Z"
     },
     {
       "id": "risk-calculator-for-hip-fracture-surgery-in-frail-patients-a-critical-",
