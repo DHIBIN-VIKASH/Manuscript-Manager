@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:57:48.122Z",
+  "generatedAt": "2026-12-16T15:29:04.993Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -867,7 +867,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -875,7 +875,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
@@ -2080,7 +2080,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -2088,7 +2088,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2593,7 +2593,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -2601,7 +2601,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2829,7 +2829,7 @@
       "updatedAt": "2026-12-15T12:31:46.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "similar title (0.95)",
         "since": "2026-12-14T12:31:46.000Z",
         "found": 0,
@@ -2837,8 +2837,8 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
-        "since": "2026-12-13T15:55:06.000Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
+        "since": "2026-12-14T12:31:46.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-14T18:00:30.820Z"
       }
@@ -4112,7 +4112,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -4120,7 +4120,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -4684,7 +4684,7 @@
       "updatedAt": "2026-12-12T17:27:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "title",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
@@ -4692,7 +4692,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -5985,7 +5985,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -5993,7 +5993,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6804,7 +6804,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -6812,7 +6812,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -7296,7 +7296,7 @@
       "updatedAt": "2026-12-12T14:19:08.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
@@ -7304,7 +7304,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-12T22:46:01.715Z"
@@ -7867,7 +7867,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -7875,7 +7875,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8676,7 +8676,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
@@ -8684,7 +8684,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -9154,6 +9154,19 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-16T12:33:06.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed submission of the manuscript Exposome and Musculoskeletal Health: Environmental Determinants, Biological Mechanisms, and Implications for Precision Musculoskeletal Medicine. A Scoping Review.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a27ed7931cf0148",
+                "messageId": "1a27ed7931cf0148",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
             }
           ]
         }
@@ -9175,10 +9188,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-16T12:33:06.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed submission of the manuscript Exposome and Musculoskeletal Health: Environmental Determinants, Biological Mechanisms, and Implications for Precision Musculoskeletal Medicine. A Scoping Review.",
+          "source": {
+            "threadId": "1a27ed7931cf0148",
+            "messageId": "1a27ed7931cf0148",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-15T05:45:17.000Z",
-      "updatedAt": "2026-12-15T05:45:17.000Z"
+      "updatedAt": "2026-12-16T12:33:06.000Z"
     },
     {
       "id": "extent-of-tumour-removal-vertebral-level-and-denosumab-use-in-giant-ce",
@@ -10348,7 +10378,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -10356,7 +10386,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -15830,7 +15860,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -15838,7 +15868,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -17659,7 +17689,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
@@ -17667,7 +17697,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -17929,7 +17959,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
@@ -17937,7 +17967,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -18145,7 +18175,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -18153,7 +18183,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -18762,7 +18792,7 @@
       "updatedAt": "2026-12-14T18:01:34.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
@@ -18770,7 +18800,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -19069,7 +19099,7 @@
       "updatedAt": "2026-12-14T14:05:48.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": null,
         "since": "2026-12-13T14:05:48.000Z",
         "found": 0,
@@ -19077,7 +19107,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-13T14:05:48.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -21192,7 +21222,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -21200,7 +21230,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -22305,17 +22335,17 @@
       "id": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ",
       "title": "Road users and cervical spinal cord injury in 204 countries and territories, 1990–2023: the rising burden among motorcyclists in the Global Burden of Disease Study 2023",
       "titleNormalized": "road users and cervical spinal cord injury in 204 countries and territories 1990 2023 the rising burden among motorcyclists in the global burden of disease study 2023",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Armed conflict as a cause of spinal cord injury in 204 countries and territories, 1990–2023: an analysis of the Global Burden of Disease Study 2023\" (0.83). Confirm these are different papers.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "BMC Global and Public Health",
-      "currentManuscriptNumber": "rs-12085779",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-17T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -22326,10 +22356,10 @@
       "submissions": [
         {
           "journal": "BMC Global and Public Health",
-          "manuscriptNumber": "rs-12085779",
+          "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
           "submittedDate": "2026-12-12T14:19:07.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -22357,6 +22387,23 @@
                 "messageId": "1a26aa596b4fcc82",
                 "subject": "Track the status of your submission to BMC Global and Public Health",
                 "from": "info@researchsquare.com",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
+              }
+            },
+            {
+              "timestamp": "2026-12-15T17:30:28.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned following technical check, requiring author details and affiliation amendments within 2 days.",
+              "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+              "source": {
+                "threadId": "1a27ac179af604b8",
+                "messageId": "1a27ac179af604b8",
+                "subject": "Re: BMC Global and Public Health-Amendment required | MSID : a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+                "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>",
                 "linked": "Sathish Muthu",
                 "searched": true,
                 "doi": null,
@@ -22404,24 +22451,49 @@
             "publicationLink": null
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T17:30:28.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "sent_back",
+          "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-17T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned following technical check, requiring author details and affiliation amendments within 2 days.",
+          "source": {
+            "threadId": "1a27ac179af604b8",
+            "messageId": "1a27ac179af604b8",
+            "subject": "Re: BMC Global and Public Health-Amendment required | MSID : a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+            "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:19:07.000Z",
-      "updatedAt": "2026-12-12T14:26:05.000Z",
+      "updatedAt": "2026-12-15T17:30:28.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": null,
-        "since": "2026-12-11T14:26:05.000Z",
+        "since": "2026-12-14T17:30:28.000Z",
         "found": 0,
         "lastFoundAt": null
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-11T14:26:05.000Z",
-        "found": 0,
-        "lastFoundAt": "2026-12-12T22:46:01.715Z"
+        "found": 1,
+        "lastFoundAt": "2026-12-16T07:12:51.144Z"
       }
     },
     {
@@ -23629,7 +23701,7 @@
       "updatedAt": "2026-12-14T20:05:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-13T20:05:32.000Z",
         "found": 0,
@@ -23637,9 +23709,9 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
-        "since": "2026-12-12T16:52:34.000Z",
-        "found": 1,
+        "checkedAt": "2026-12-16T07:12:51.144Z",
+        "since": "2026-12-13T20:05:32.000Z",
+        "found": 0,
         "lastFoundAt": "2026-12-15T14:28:17.340Z"
       }
     },
@@ -24176,7 +24248,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -24184,7 +24256,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -25152,7 +25224,7 @@
       "updatedAt": "2026-12-15T12:56:12.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": null,
         "since": "2026-12-14T12:56:12.000Z",
         "found": 0,
@@ -25160,9 +25232,9 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
-        "since": "2026-12-11T23:10:30.000Z",
-        "found": 1,
+        "checkedAt": "2026-12-16T07:12:51.144Z",
+        "since": "2026-12-14T12:56:12.000Z",
+        "found": 0,
         "lastFoundAt": "2026-12-15T14:28:17.340Z"
       }
     },
@@ -27890,7 +27962,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -27898,7 +27970,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -28088,7 +28160,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-16T03:48:10.966Z",
+        "checkedAt": "2026-12-16T15:29:04.921Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
@@ -28096,7 +28168,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-15T14:28:17.340Z",
+        "checkedAt": "2026-12-16T07:12:51.144Z",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"

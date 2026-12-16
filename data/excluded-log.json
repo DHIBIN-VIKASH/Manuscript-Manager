@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-16T05:30:59.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Social media posters for our 4 accepted papers",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-16T06:32:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature Reviews Nephrology Contents: Volume 23 Number 1",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-16T07:07:45.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Introducing Aging Across Scales: From Biology to Population Health",
+      "from": "Nature Portfolio <nature-portfolio@comms.nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-16T13:16:08.000Z",
+      "reason": "unrelated",
+      "subject": "View GUNA PRATHEEP at Vadamalayan Hospitals Pvt Ltd’s post and your next steps",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-15T15:05:38.000Z",
       "reason": "forwarded_between_us",
       "subject": "Social media posters for our 4 accepted papers",
@@ -2070,34 +2098,6 @@
       "reason": "editorial_role_for_other_manuscript",
       "subject": "Global Spine Journal - Account Created in ScholarOne Manuscripts",
       "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-26T04:23:07.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Follow-up on IEC Approval (Karur) – SurgWeek 2 Study",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-26T09:27:49.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Share Your Next Manuscript with CRIJ",
-      "from": "<radiology@medwinresearch.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-27T03:58:57.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Follow-up on IEC Approval (Karur) – SurgWeek 2 Study",
-      "from": "GLOBSURG <globsurg@cmcvellore.ac.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-27T09:20:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 27th August 2026",
-      "from": "Nature <alerts@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

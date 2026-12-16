@@ -131,6 +131,30 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ|2026-12-17T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ",
+      "at": "2026-12-16T15:29:06.265Z"
+    },
+    {
+      "key": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ|2026-12-17T18:29:59.999Z|t-1",
+      "kind": "superseded",
+      "manuscriptId": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ",
+      "at": "2026-12-16T15:29:06.265Z"
+    },
+    {
+      "key": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ|2026-12-17T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ",
+      "title": "Road users and cervical spinal cord injury in 204 countries and territories, 1990–2023: the rising burden among motorcyclists in the Global Burden of Disease Study 2023",
+      "due": "2026-12-17T18:29:59.999Z",
+      "at": "2026-12-16T15:29:06.265Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
     }
   ],
   "issues": {}
