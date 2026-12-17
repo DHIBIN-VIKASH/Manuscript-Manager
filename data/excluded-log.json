@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-17T17:10:29.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Submit your manuscript",
+      "from": "Sage Journals <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-17T11:36:03.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Nature alert for 17th December 2026",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Important Update: Upgrade to Jaypee’s Scriptor Zone",
       "from": "Jaypee Journals <donotreply@jaypeejournals.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-24T19:16:27.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Last Chance: Seeing the Whole Picture: 3D X-ray Imaging of Engineering Materials, Micro to Macro",
-      "from": "Physics Today Webinars <physicstoday@aipcomm.org>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
