@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-17T11:36:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Nature alert for 17th December 2026",
+      "from": "Nature <alerts@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-17T12:05:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "SurgWeek-2: data submission deadline extended to 17 January 2027 – final deadline",
+      "from": "SurgWeek-2 Study Team <noreply@surgweek2.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-17T12:20:19.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Regional blocks after lumbar spine surgery (network meta-analysis) to eClinicalMedicine",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-17T15:17:16.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Supporters' eNews December 2026",
+      "from": "Cochrane <no-reply@cochrane.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-16T05:30:59.000Z",
       "reason": "unrelated",
       "subject": "Re: Social media posters for our 4 accepted papers",
@@ -2070,34 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Last Chance: Seeing the Whole Picture: 3D X-ray Imaging of Engineering Materials, Micro to Macro",
       "from": "Physics Today Webinars <physicstoday@aipcomm.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-25T04:11:33.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Hi Dr. Ponnusamy Dhibin Vikash Kolarpatti-- We Value Your Expertise!! \n\n",
-      "from": "\"Adv. Materials Science 2027\" <adv.materialsscience@researchroadway.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-25T14:08:46.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Dear Kolarpatti Ponnusamy D.V.: You Are Invited to Submit Your Article/Abstract",
-      "from": "no.welc@intjmb.com",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-25T17:38:49.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Call for Paper: Surgery",
-      "from": "Mary Cynthia <contact@surgeryglobalhub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-25T18:11:45.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Global Spine Journal - Account Created in ScholarOne Manuscripts",
-      "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

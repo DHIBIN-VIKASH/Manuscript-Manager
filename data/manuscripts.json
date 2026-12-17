@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:23:10.038Z",
+  "generatedAt": "2026-12-17T15:23:39.977Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -449,9 +449,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "European Journal of Orthopaedic Surgery & Traumatology",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Under review",
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": "bf3e1669-b7c4-45b6-89d0-bc707dc234f4",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -461,48 +461,11 @@
       ],
       "submissions": [
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-24T11:59:26.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-24T11:59:26.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature confirmed the successful submission of the manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a20d6662dd030ef",
-                "messageId": "1a20d6cd7d9ceabd",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            },
-            {
-              "timestamp": "2026-11-25T12:32:03.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature acknowledged the new submission of the author's manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a20d6662dd030ef",
-                "messageId": "1a212b113cafb180",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
           "journal": "European Journal of Orthopaedic Surgery & Traumatology",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "bf3e1669-b7c4-45b6-89d0-bc707dc234f4",
           "submittedDate": "2026-11-23T11:33:38.000Z",
-          "outcome": "active",
-          "status": "under_review",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -543,6 +506,56 @@
                 "messageId": "1a21c449b7977ce4",
                 "subject": "A quick update while your manuscript is being reviewed",
                 "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-17T14:14:54.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the European Journal of Orthopaedic Surgery & Traumatology.",
+              "manuscriptNumber": "bf3e1669-b7c4-45b6-89d0-bc707dc234f4",
+              "source": {
+                "threadId": "1a2845b3ccc8b23f",
+                "messageId": "1a2845b3ccc8b23f",
+                "subject": "Decision on your submission to European Journal of Orthopaedic Surgery & Traumatology",
+                "from": "\"European Journal of Orthopaedic Surgery & Traumatology\" <masroorahmed.sharfudeen@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-24T11:59:26.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-24T11:59:26.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the successful submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a20d6cd7d9ceabd",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-11-25T12:32:03.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature acknowledged the new submission of the author's manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a212b113cafb180",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -633,10 +646,27 @@
             "from": "Springer Nature <springernature@research.springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T14:14:54.000Z",
+          "journal": "European Journal of Orthopaedic Surgery & Traumatology",
+          "eventType": "rejected",
+          "manuscriptNumber": "bf3e1669-b7c4-45b6-89d0-bc707dc234f4",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the European Journal of Orthopaedic Surgery & Traumatology.",
+          "source": {
+            "threadId": "1a2845b3ccc8b23f",
+            "messageId": "1a2845b3ccc8b23f",
+            "subject": "Decision on your submission to European Journal of Orthopaedic Surgery & Traumatology",
+            "from": "\"European Journal of Orthopaedic Surgery & Traumatology\" <masroorahmed.sharfudeen@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-25T12:32:03.000Z",
-      "updatedAt": "2026-11-27T09:09:47.000Z",
+      "updatedAt": "2026-12-17T14:14:54.000Z",
       "titleAliases": [
         "A Mechanism-based Approach to Complex Proximal Radius Fractures: A Treatment..."
       ],
@@ -896,7 +926,7 @@
       "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
+      "doi": "10.1186/s13037-026-00525-8",
       "publicationLink": null,
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
@@ -908,7 +938,7 @@
           "submittedDate": "2026-12-03T11:52:04.000Z",
           "outcome": "active",
           "status": "accepted",
-          "doi": null,
+          "doi": "10.1186/s13037-026-00525-8",
           "publicationLink": null,
           "statusHistory": [
             {
@@ -1029,6 +1059,19 @@
                 "messageId": "1a274b583a3e7b15",
                 "subject": "Patient Safety in Surgery: Decision on your manuscript",
                 "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-17T12:45:10.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Page proofs are available for review and correction within 2 working days for an accepted article.",
+              "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "source": {
+                "threadId": "1a28408fddaa6da2",
+                "messageId": "1a28408fddaa6da2",
+                "subject": "Proofs for your article in Patient Safety in Surgery (10.1186/s13037-026-00525-8)",
+                "from": "proofeditor@springernature.com"
               }
             }
           ]
@@ -1273,10 +1316,27 @@
             "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T12:45:10.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Page proofs are available for review and correction within 2 working days for an accepted article.",
+          "source": {
+            "threadId": "1a28408fddaa6da2",
+            "messageId": "1a28408fddaa6da2",
+            "subject": "Proofs for your article in Patient Safety in Surgery (10.1186/s13037-026-00525-8)",
+            "from": "proofeditor@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-14T13:19:42.000Z",
+      "updatedAt": "2026-12-17T12:45:10.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -10502,6 +10562,19 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-17T13:53:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and received by Springer Nature.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28276e23d6b58c",
+                "messageId": "1a284479d525f5d5",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
             }
           ]
         }
@@ -10561,10 +10634,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T13:53:34.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and received by Springer Nature.",
+          "source": {
+            "threadId": "1a28276e23d6b58c",
+            "messageId": "1a284479d525f5d5",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:19:56.000Z",
-      "updatedAt": "2026-12-14T10:27:55.000Z",
+      "updatedAt": "2026-12-17T13:53:34.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-14T10:02:43.992Z",
@@ -22345,15 +22435,15 @@
       "id": "risk-calculator-for-hip-fracture-surgery-in-frail-patients-a-critical-",
       "title": "Risk calculator for hip fracture surgery in frail patients: a critical appraisal",
       "titleNormalized": "risk calculator for hip fracture surgery in frail patients a critical appraisal",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentJournal": "Patient Safety in Surgery",
       "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -22364,11 +22454,11 @@
       "kind": "paper",
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "manuscriptNumber": null,
           "submittedDate": "2026-12-11T17:46:22.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -22384,6 +22474,19 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-17T12:46:04.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The article was accepted for publication in Patient Safety in Surgery.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28409ce2b65a4c",
+                "messageId": "1a28409ce2b65a4c",
+                "subject": "Patient Safety in Surgery: Next steps for publishing your article",
+                "from": "do-not-reply@springernature.com"
+              }
             }
           ]
         }
@@ -22391,7 +22494,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-11T17:46:22.000Z",
-          "journal": "Springer Nature",
+          "journal": "Patient Safety in Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -22405,10 +22508,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T12:46:04.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The article was accepted for publication in Patient Safety in Surgery.",
+          "source": {
+            "threadId": "1a28409ce2b65a4c",
+            "messageId": "1a28409ce2b65a4c",
+            "subject": "Patient Safety in Surgery: Next steps for publishing your article",
+            "from": "do-not-reply@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-11T17:46:22.000Z",
-      "updatedAt": "2026-12-11T17:46:22.000Z"
+      "updatedAt": "2026-12-17T12:46:04.000Z"
     },
     {
       "id": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ",
@@ -23528,17 +23648,17 @@
       "id": "single-tumours-a-unit-discrepancy-in-dose-scaling-and-a-threshold-that",
       "title": "Single tumours, a unit discrepancy in dose scaling and a threshold that the data cannot define: matters arising from Liu et al",
       "titleNormalized": "single tumours a unit discrepancy in dose scaling and a threshold that the data cannot define matters arising from liu et al",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
       "currentJournal": "Stem Cell Research & Therapy",
-      "currentManuscriptNumber": "8d6039b9-92ac-4a59-8609-a106dcdef895",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "929fba83-4b77-4321-86d0-10eec80381c9",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-12-31T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -23547,10 +23667,10 @@
       "submissions": [
         {
           "journal": "Stem Cell Research & Therapy",
-          "manuscriptNumber": "rs-11972797",
+          "manuscriptNumber": "929fba83-4b77-4321-86d0-10eec80381c9",
           "submittedDate": "2026-12-04T17:07:42.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -23604,6 +23724,19 @@
                 "messageId": "1a246b76220960a2",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-17T11:26:36.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "Stem Cell Research & Therapy invited the author to revise the manuscript by 31 Dec 2026.",
+              "manuscriptNumber": "929fba83-4b77-4321-86d0-10eec80381c9",
+              "source": {
+                "threadId": "1a283c10ca3210cb",
+                "messageId": "1a283c10ca3210cb",
+                "subject": "Stem Cell Research & Therapy: Decision on your manuscript",
+                "from": "\"Stem Cell Research & Therapy\" <monisha.sivakumar@springernature.com>"
               }
             }
           ]
@@ -23681,10 +23814,31 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T11:26:36.000Z",
+          "journal": "Stem Cell Research & Therapy",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "929fba83-4b77-4321-86d0-10eec80381c9",
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-31T18:29:59.999Z",
+            "source": "stated",
+            "basis": "31 Dec 2026"
+          },
+          "note": "Stem Cell Research & Therapy invited the author to revise the manuscript by 31 Dec 2026.",
+          "source": {
+            "threadId": "1a283c10ca3210cb",
+            "messageId": "1a283c10ca3210cb",
+            "subject": "Stem Cell Research & Therapy: Decision on your manuscript",
+            "from": "\"Stem Cell Research & Therapy\" <monisha.sivakumar@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-05T14:59:12.000Z",
-      "updatedAt": "2026-12-05T14:59:12.000Z",
+      "updatedAt": "2026-12-17T11:26:36.000Z",
       "overrides": {
         "kind": "letter"
       },
