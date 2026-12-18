@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-18T06:34:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Heredity Contents: Volume 135 Number 12",
+      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-18T08:16:35.000Z",
+      "reason": "unrelated",
+      "subject": "Payment updates on ONOS APC Application form #1699 submitted byDHIBIN VIKASH KOLARPATTI PONNUSAMY",
+      "from": "ONOS NoReply <noreply@onos.gov.in>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-18T08:18:33.000Z",
+      "reason": "unrelated",
+      "subject": "Payment updates on ONOS APC Application form #1699 submitted byDHIBIN VIKASH KOLARPATTI PONNUSAMY",
+      "from": "ONOS NoReply <noreply@onos.gov.in>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-18T01:08:52.000Z",
       "reason": "unrelated",
       "subject": "Your research may still be a strong fit",
@@ -2077,27 +2098,6 @@
       "reason": "editorial_role_for_other_manuscript",
       "subject": "RE: Follow-up on Manuscript Status – CSS-26-300",
       "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-24T03:15:20.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "EUROPEAN SPINE JOURNAL: What researchers love—and where they struggle with journals like yours",
-      "from": "Peeref <info@peerefmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-24T05:02:14.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Invitation to Submit Your Dermatology Research",
-      "from": "<dermatology@medwinjournal.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-24T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Research Contents: Volume 36 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
