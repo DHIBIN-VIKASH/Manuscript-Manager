@@ -197,6 +197,54 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul|2026-12-20T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul",
+      "at": "2026-12-18T15:25:18.602Z"
+    },
+    {
+      "key": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul|2026-12-20T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul",
+      "title": "Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies",
+      "due": "2026-12-20T18:29:59.999Z",
+      "at": "2026-12-18T15:25:18.602Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
+    },
+    {
+      "key": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af|2026-12-20T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
+      "at": "2026-12-18T15:25:18.934Z"
+    },
+    {
+      "key": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af|2026-12-20T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
+      "title": "Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta- Analysis",
+      "due": "2026-12-20T18:29:59.999Z",
+      "at": "2026-12-18T15:25:18.934Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
+    },
+    {
+      "key": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o|2026-12-25T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o",
+      "title": "References that do not exist: an audit of 1.1 million citations in 36 orthopaedic and spine journals, 2024–2026",
+      "due": "2026-12-25T18:29:59.999Z",
+      "at": "2026-12-18T15:25:19.278Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
     }
   ],
   "issues": {}
