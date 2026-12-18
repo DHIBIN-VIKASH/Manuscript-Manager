@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-18T15:57:25.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Recently published and unmissable insights from Therapeutic Advances in Neurological Disorders",
+      "from": "Therapeutic Advances in Neurological Disorders <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-18T15:57:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Recently published and unmissable insights from CARTILAGE",
+      "from": "CARTILAGE <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:35.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Confirm co-authorship of submission to SSM - Population Health",
+      "from": "SSM - Population Health <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-18T20:11:30.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Track your recent Co-Authored submission to The Lancet Healthy Longevity",
+      "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-18T12:36:24.000Z",
       "reason": "unrelated",
       "subject": "Fwd: Submission: Smoking-attributable musculoskeletal burden (GBD 2023) to Global Health Research and Policy",
@@ -2070,34 +2098,6 @@
       "reason": "unrelated",
       "subject": "Reminder: Springer Nature reprint offer for your article",
       "from": "no-reply@email.copyright.com",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-19T06:34:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Human Behaviour Contents: Volume 10 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-19T06:38:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Energy Contents: Volume 11 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-19T06:42:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Clinical Oncology Contents: Volume 23 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-19T13:38:03.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Manuscript Consideration for Physiotherapy",
-      "from": "Nancy Miller <contact@physiotherapyoccupational.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

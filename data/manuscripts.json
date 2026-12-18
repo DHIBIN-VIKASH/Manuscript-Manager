@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:49:41.348Z",
+  "generatedAt": "2026-12-18T21:03:16.566Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -897,7 +897,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -905,7 +905,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
@@ -2211,7 +2211,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -2219,7 +2219,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2235,9 +2235,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
-      "currentManuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
-      "currentStatus": "Rejected",
+      "currentJournal": "Drug and Alcohol Dependence Reports",
+      "currentManuscriptNumber": "DADR-D-26-00320",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2298,8 +2298,8 @@
           ]
         },
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Drug and Alcohol Dependence Reports",
+          "manuscriptNumber": "DADR-D-26-00320",
           "submittedDate": "2026-12-11T13:25:21.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -2317,6 +2317,19 @@
                 "messageId": "1a26547a169d7326",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T19:15:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Co-authorship verification requested for a newly submitted manuscript.",
+              "manuscriptNumber": "DADR-D-26-00320",
+              "source": {
+                "threadId": "1a28a94b3ba6a33c",
+                "messageId": "1a28a94b3ba6a33c",
+                "subject": "Please verify your contribution to Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+                "from": "Drug and Alcohol Dependence Reports <em@editorialmanager.com>"
               }
             }
           ]
@@ -2359,7 +2372,7 @@
         },
         {
           "timestamp": "2026-12-11T13:25:21.000Z",
-          "journal": "Springer Nature",
+          "journal": "Drug and Alcohol Dependence Reports",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -2390,10 +2403,27 @@
             "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T19:15:30.000Z",
+          "journal": "Drug and Alcohol Dependence Reports",
+          "eventType": "new_submission",
+          "manuscriptNumber": "DADR-D-26-00320",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Co-authorship verification requested for a newly submitted manuscript.",
+          "source": {
+            "threadId": "1a28a94b3ba6a33c",
+            "messageId": "1a28a94b3ba6a33c",
+            "subject": "Please verify your contribution to Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+            "from": "Drug and Alcohol Dependence Reports <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T15:26:09.000Z",
-      "updatedAt": "2026-12-14T12:58:49.000Z"
+      "updatedAt": "2026-12-18T19:15:30.000Z"
     },
     {
       "id": "are-current-management-strategies-adequate-for-metastatic-sarcoma-of-t",
@@ -2724,7 +2754,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -2732,7 +2762,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -2748,9 +2778,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "International Journal for Equity in Health",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2765,8 +2795,8 @@
           "journal": "International Journal for Equity in Health",
           "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
           "submittedDate": "2026-12-12T14:19:03.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -2828,6 +2858,19 @@
                 "searched": true,
                 "doi": null,
                 "publicationLink": null
+              }
+            },
+            {
+              "timestamp": "2026-12-18T18:18:59.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the journal because it is not within their scope.",
+              "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+              "source": {
+                "threadId": "1a28a610b97fdfe8",
+                "messageId": "1a28a610b97fdfe8",
+                "subject": "Decision on your submission to International Journal for Equity in Health",
+                "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
               }
             }
           ]
@@ -2954,24 +2997,41 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T18:18:59.000Z",
+          "journal": "International Journal for Equity in Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the journal because it is not within their scope.",
+          "source": {
+            "threadId": "1a28a610b97fdfe8",
+            "messageId": "1a28a610b97fdfe8",
+            "subject": "Decision on your submission to International Journal for Equity in Health",
+            "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:24:50.000Z",
-      "updatedAt": "2026-12-15T12:31:46.000Z",
+      "updatedAt": "2026-12-18T18:18:59.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "similar title (0.95)",
-        "since": "2026-12-14T12:31:46.000Z",
+        "since": "2026-12-17T18:18:59.000Z",
         "found": 0,
         "lastFoundAt": null
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-14T12:31:46.000Z",
-        "found": 0,
-        "lastFoundAt": "2026-12-14T18:00:30.820Z"
+        "found": 1,
+        "lastFoundAt": "2026-12-18T20:50:43.310Z"
       }
     },
     {
@@ -4243,7 +4303,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -4251,7 +4311,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -4746,6 +4806,83 @@
       "updatedAt": "2026-12-12T17:28:29.000Z"
     },
     {
+      "id": "cervical-spinal-cord-injury-across-the-states-of-india-1990-2023-falli-2",
+      "title": "Cervical spinal cord injury across the states of India, 1990–2023: falling rates, rising cases and a shifting cause mix in a subnational analysis of the Global Burden of Disease Study 2023",
+      "titleNormalized": "cervical spinal cord injury across the states of india 1990 2023 falling rates rising cases and a shifting cause mix in a subnational analysis of the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Cervical spinal cord injury across the states of India, 1990–2023: falling rates, rising cases and a shifting cause mix in the Global Burden of Disease Study 2023\" (0.97). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BMJ Global Health",
+      "currentManuscriptNumber": "bmjgh-2026-027823",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "BMJ Global Health",
+          "manuscriptNumber": "bmjgh-2026-027823",
+          "submittedDate": "2026-12-18T18:13:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T18:13:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is under consideration.",
+              "manuscriptNumber": "bmjgh-2026-027823",
+              "source": {
+                "threadId": "1a28a5c00cd05ddc",
+                "messageId": "1a28a5c00cd05ddc",
+                "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027823",
+                "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T18:13:34.000Z",
+          "journal": "BMJ Global Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "bmjgh-2026-027823",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is under consideration.",
+          "source": {
+            "threadId": "1a28a5c00cd05ddc",
+            "messageId": "1a28a5c00cd05ddc",
+            "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027823",
+            "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T18:13:34.000Z",
+      "updatedAt": "2026-12-18T18:13:34.000Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
+        "matched": "similar title (0.97)",
+        "since": "2026-12-17T18:13:34.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
+    },
+    {
       "id": "cervical-spinal-cord-injury-by-external-cause-in-204-countries-and-ter",
       "title": "Cervical spinal cord injury by external cause in 204 countries and territories, 1990–2023: a decomposition and projection analysis for the Global Burden of Disease Study 2023.",
       "titleNormalized": "cervical spinal cord injury by external cause in 204 countries and territories 1990 2023 a decomposition and projection analysis for the global burden of disease study 2023",
@@ -4815,7 +4952,7 @@
       "updatedAt": "2026-12-12T17:27:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "title",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
@@ -4823,7 +4960,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6116,7 +6253,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -6124,7 +6261,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -6935,7 +7072,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -6943,7 +7080,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -7427,7 +7564,7 @@
       "updatedAt": "2026-12-12T14:19:08.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
@@ -7435,7 +7572,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-12T22:46:01.715Z"
@@ -7998,7 +8135,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -8006,7 +8143,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -8807,7 +8944,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
@@ -8815,7 +8952,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -10509,7 +10646,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -10517,7 +10654,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -16021,7 +16158,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -16029,7 +16166,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -17850,7 +17987,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
@@ -17858,7 +17995,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -18120,7 +18257,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
@@ -18128,7 +18265,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -18336,7 +18473,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -18344,7 +18481,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -18953,7 +19090,7 @@
       "updatedAt": "2026-12-14T18:01:34.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
@@ -18961,7 +19098,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -19164,15 +19301,15 @@
       "id": "low-back-pain-attributable-to-occupational-ergonomic-factors-across-in",
       "title": "Low back pain attributable to occupational ergonomic factors across Indian states, 1990–2023: estimates and uncertainty from the Global Burden of Disease Study 2023",
       "titleNormalized": "low back pain attributable to occupational ergonomic factors across indian states 1990 2023 estimates and uncertainty from the global burden of disease study 2023",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "RMD Open",
-      "currentManuscriptNumber": "rmdopen-2026-008029",
-      "currentStatus": "Rejected",
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-26-2691",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -19218,6 +19355,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-2691",
+          "submittedDate": "2026-12-18T18:39:54.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T18:39:54.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submission acknowledgement confirming manuscript GSJ-26-2691 was successfully submitted to Global Spine Journal.",
+              "manuscriptNumber": "GSJ-26-2691",
+              "source": {
+                "threadId": "1a28a742ffb134cf",
+                "messageId": "1a28a742ffb134cf",
+                "subject": "Global Spine Journal  GSJ-26-2691",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -19254,10 +19415,27 @@
             "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T18:39:54.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-2691",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submission acknowledgement confirming manuscript GSJ-26-2691 was successfully submitted to Global Spine Journal.",
+          "source": {
+            "threadId": "1a28a742ffb134cf",
+            "messageId": "1a28a742ffb134cf",
+            "subject": "Global Spine Journal  GSJ-26-2691",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-13T16:50:33.000Z",
-      "updatedAt": "2026-12-14T14:05:48.000Z",
+      "updatedAt": "2026-12-18T18:39:54.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-18T15:49:42.445Z",
@@ -19268,10 +19446,10 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-13T14:05:48.000Z",
-        "found": 0,
-        "lastFoundAt": null
+        "found": 1,
+        "lastFoundAt": "2026-12-18T20:50:43.310Z"
       }
     },
     {
@@ -21383,7 +21561,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -21391,7 +21569,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -21652,7 +21830,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-17T12:36:39.000Z",
         "found": 0,
@@ -21660,8 +21838,8 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-14T18:00:30.820Z",
-        "since": "2026-12-13T05:54:01.000Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
+        "since": "2026-12-17T12:36:39.000Z",
         "found": 0,
         "lastFoundAt": null
       }
@@ -21759,6 +21937,75 @@
         "found": 0,
         "lastFoundAt": null
       }
+    },
+    {
+      "id": "regional-plane-blocks-and-local-infiltration-for-analgesia-after-lumba",
+      "title": "Regional plane blocks and local infiltration for analgesia after lumbar spine surgery: a systematic review and network meta-analysis of 118 randomised trials",
+      "titleNormalized": "regional plane blocks and local infiltration for analgesia after lumbar spine surgery a systematic review and network meta analysis of 118 randomised trials",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "eClinicalMedicine",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "eClinicalMedicine",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-18T17:41:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T17:41:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal notified a co-author of a newly submitted manuscript and provided an option to track its status.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28a3eb49967163",
+                "messageId": "1a28a3eb49967163",
+                "subject": "Track your recent Co-Authored submission to eClinicalMedicine",
+                "from": "eClinicalMedicine Team <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T17:41:34.000Z",
+          "journal": "eClinicalMedicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal notified a co-author of a newly submitted manuscript and provided an option to track its status.",
+          "source": {
+            "threadId": "1a28a3eb49967163",
+            "messageId": "1a28a3eb49967163",
+            "subject": "Track your recent Co-Authored submission to eClinicalMedicine",
+            "from": "eClinicalMedicine Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T17:41:34.000Z",
+      "updatedAt": "2026-12-18T17:41:34.000Z"
     },
     {
       "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid-2",
@@ -22526,7 +22773,7 @@
       "updatedAt": "2026-12-18T13:14:01.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "title",
         "since": "2026-12-17T13:14:01.000Z",
         "found": 0,
@@ -22534,8 +22781,8 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
-        "since": "2026-12-15T15:31:00.000Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
+        "since": "2026-12-17T13:14:01.000Z",
         "found": 0,
         "lastFoundAt": null
       }
@@ -22861,7 +23108,7 @@
       "updatedAt": "2026-12-18T10:47:49.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": null,
         "since": "2026-12-17T10:47:49.000Z",
         "found": 0,
@@ -22869,8 +23116,8 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
-        "since": "2026-12-16T05:25:58.000Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
+        "since": "2026-12-17T10:47:49.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-17T06:40:49.801Z"
       }
@@ -23998,7 +24245,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-16T11:26:36.000Z",
         "found": 0,
@@ -24006,7 +24253,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-16T11:26:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -24121,7 +24368,7 @@
       "updatedAt": "2026-12-14T20:05:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-13T20:05:32.000Z",
         "found": 0,
@@ -24129,7 +24376,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-13T20:05:32.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-15T14:28:17.340Z"
@@ -24668,7 +24915,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -24676,7 +24923,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -24700,7 +24947,8 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -24732,10 +24980,27 @@
           "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.1",
           "submittedDate": "2026-12-18T14:06:51.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-12-17T05:49:47.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed receipt of the manuscript submission and provided a tracking link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28276d3e2aef15",
+                "messageId": "1a2828cb309a2112",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>",
+                "linked": "Sathish Muthu",
+                "searched": true,
+                "doi": null,
+                "publicationLink": null
+              }
+            },
             {
               "timestamp": "2026-12-18T14:06:51.000Z",
               "eventType": "sent_back",
@@ -24771,6 +25036,27 @@
           "needsReview": false
         },
         {
+          "timestamp": "2026-12-17T05:49:47.000Z",
+          "journal": "Neurosurgical Review",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed receipt of the manuscript submission and provided a tracking link.",
+          "source": {
+            "threadId": "1a28276d3e2aef15",
+            "messageId": "1a2828cb309a2112",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        },
+        {
           "timestamp": "2026-12-18T14:06:51.000Z",
           "journal": "Neurosurgical Review",
           "eventType": "sent_back",
@@ -24797,10 +25083,17 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "title",
         "since": "2026-12-17T14:06:51.000Z",
         "found": 0,
+        "lastFoundAt": null
+      },
+      "linkedSearch": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
+        "since": "2026-12-17T14:06:51.000Z",
+        "found": 1,
         "lastFoundAt": null
       }
     },
@@ -25689,7 +25982,7 @@
       "updatedAt": "2026-12-15T12:56:12.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": null,
         "since": "2026-12-14T12:56:12.000Z",
         "found": 0,
@@ -25697,7 +25990,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-14T12:56:12.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-15T14:28:17.340Z"
@@ -28427,7 +28720,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -28435,7 +28728,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -28625,7 +28918,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T15:49:42.445Z",
+        "checkedAt": "2026-12-18T21:03:16.477Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
@@ -28633,7 +28926,7 @@
       },
       "linkedSearch": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-18T08:53:56.259Z",
+        "checkedAt": "2026-12-18T20:50:43.310Z",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
