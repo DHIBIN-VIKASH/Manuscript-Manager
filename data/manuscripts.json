@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:20:54.208Z",
+  "generatedAt": "2026-12-18T15:25:15.604Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -1536,8 +1536,8 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Springer Nature (journal not named yet)",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -1550,9 +1550,33 @@
         {
           "journal": "Springer Nature",
           "manuscriptNumber": null,
-          "submittedDate": "2026-12-13T17:05:55.000Z",
+          "submittedDate": "2026-12-17T05:53:55.000Z",
           "outcome": "active",
           "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-17T05:53:55.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed receipt of the submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28276e23d6b58c",
+                "messageId": "1a28290770748fd6",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+          "submittedDate": "2026-12-13T17:05:55.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1570,16 +1594,16 @@
               }
             },
             {
-              "timestamp": "2026-12-17T05:53:55.000Z",
-              "eventType": "new_submission",
+              "timestamp": "2026-12-18T10:51:51.000Z",
+              "eventType": "rejected",
               "revisionRound": null,
-              "note": "Springer Nature confirmed receipt of the submitted manuscript.",
-              "manuscriptNumber": null,
+              "note": "BMC Global and Public Health rejected the submitted manuscript.",
+              "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
               "source": {
-                "threadId": "1a28276e23d6b58c",
-                "messageId": "1a28290770748fd6",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
+                "threadId": "1a288c3e8f84dc02",
+                "messageId": "1a288c799b4579b6",
+                "subject": "Decision on your submission to BMC Global and Public Health",
+                "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
               }
             }
           ]
@@ -1588,7 +1612,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-13T17:05:55.000Z",
-          "journal": "Springer Nature",
+          "journal": "BMC Global and Public Health",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -1619,10 +1643,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T10:51:51.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMC Global and Public Health rejected the submitted manuscript.",
+          "source": {
+            "threadId": "1a288c3e8f84dc02",
+            "messageId": "1a288c799b4579b6",
+            "subject": "Decision on your submission to BMC Global and Public Health",
+            "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-13T17:05:55.000Z",
-      "updatedAt": "2026-12-17T05:53:55.000Z"
+      "updatedAt": "2026-12-18T10:51:51.000Z"
     },
     {
       "id": "aggressive-lesions-of-the-c2-vertebra-a-systematic-review-of-tumour-bi",
@@ -21360,17 +21401,17 @@
       "id": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o",
       "title": "References that do not exist: an audit of 1.1 million citations in 36 orthopaedic and spine journals, 2024–2026",
       "titleNormalized": "references that do not exist an audit of 1 1 million citations in 36 orthopaedic and spine journals 2024 2026",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Science and Engineering Ethics (SAEE)",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Science and Engineering Ethics",
+      "currentManuscriptNumber": "SAEE-D-26-00594",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-25T18:29:59.999Z",
+      "deadlineSource": "assumed",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -21447,6 +21488,19 @@
               "source": {
                 "threadId": "1a2731dadda9c0df",
                 "messageId": "1a2731dadda9c0df",
+                "subject": "Fwd: SAEE-D-26-00594 - Manuscript Sent Back",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T12:36:39.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The journal returned the submission to the author to remove author details from the supplementary file.",
+              "manuscriptNumber": "SAEE-D-26-00594",
+              "source": {
+                "threadId": "1a2731dadda9c0df",
+                "messageId": "1a289278bc77c460",
                 "subject": "Fwd: SAEE-D-26-00594 - Manuscript Sent Back",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
@@ -21570,10 +21624,31 @@
             "linked": "Sathish Muthu"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T12:36:39.000Z",
+          "journal": "Science and Engineering Ethics",
+          "eventType": "sent_back",
+          "manuscriptNumber": "SAEE-D-26-00594",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-25T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The journal returned the submission to the author to remove author details from the supplementary file.",
+          "source": {
+            "threadId": "1a2731dadda9c0df",
+            "messageId": "1a289278bc77c460",
+            "subject": "Fwd: SAEE-D-26-00594 - Manuscript Sent Back",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-10-06T06:38:34.000Z",
-      "updatedAt": "2026-12-14T10:04:34.000Z",
+      "updatedAt": "2026-12-18T12:36:39.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
@@ -22294,9 +22369,9 @@
       "actionFlag": true,
       "actionLabel": "Amendments requested",
       "currentJournal": "Journal of Orthopaedic Surgery and Research",
-      "currentManuscriptNumber": null,
+      "currentManuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a v1.0",
       "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-19T18:29:59.999Z",
+      "deadline": "2026-12-20T18:29:59.999Z",
       "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
@@ -22307,7 +22382,7 @@
       "submissions": [
         {
           "journal": "Journal of Orthopaedic Surgery and Research",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a v1.0",
           "submittedDate": "2026-12-09T13:41:21.000Z",
           "outcome": "active",
           "status": "sent_back",
@@ -22351,6 +22426,19 @@
                 "messageId": "1a27f7a7d60693c1",
                 "subject": "Re: Final reminder about your submission, \"Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies\"",
                 "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T13:14:01.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author after technical check to add author affiliations and details on the first page within 2 days.",
+              "manuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a v1.0",
+              "source": {
+                "threadId": "1a28949c282e49d5",
+                "messageId": "1a28949c282e49d5",
+                "subject": "Fwd: Re: Journal of Orthopaedic Surgery and Research-Amendment required | MSID : f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             }
           ]
@@ -22411,10 +22499,31 @@
             "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T13:14:01.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a v1.0",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-20T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned to the author after technical check to add author affiliations and details on the first page within 2 days.",
+          "source": {
+            "threadId": "1a28949c282e49d5",
+            "messageId": "1a28949c282e49d5",
+            "subject": "Fwd: Re: Journal of Orthopaedic Surgery and Research-Amendment required | MSID : f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:41:21.000Z",
-      "updatedAt": "2026-12-16T15:31:00.000Z",
+      "updatedAt": "2026-12-18T13:14:01.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-18T08:28:22.350Z",
@@ -22540,9 +22649,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMC Global and Public Health",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -22557,8 +22666,8 @@
           "journal": "BMC Global and Public Health",
           "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
           "submittedDate": "2026-12-12T14:19:07.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -22607,6 +22716,19 @@
                 "searched": true,
                 "doi": null,
                 "publicationLink": null
+              }
+            },
+            {
+              "timestamp": "2026-12-18T10:47:49.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "BMC Global and Public Health rejected the submitted manuscript.",
+              "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+              "source": {
+                "threadId": "1a288c3e8f84dc02",
+                "messageId": "1a288c3e8f84dc02",
+                "subject": "Decision on your submission to BMC Global and Public Health",
+                "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
               }
             }
           ]
@@ -22716,10 +22838,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T10:47:49.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMC Global and Public Health rejected the submitted manuscript.",
+          "source": {
+            "threadId": "1a288c3e8f84dc02",
+            "messageId": "1a288c3e8f84dc02",
+            "subject": "Decision on your submission to BMC Global and Public Health",
+            "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:19:07.000Z",
-      "updatedAt": "2026-12-17T05:25:58.000Z",
+      "updatedAt": "2026-12-18T10:47:49.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-18T08:28:22.350Z",
@@ -24545,19 +24684,19 @@
     },
     {
       "id": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
-      "title": "Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis",
+      "title": "Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta- Analysis",
       "titleNormalized": "supplemental rods clinical consequences and salvage of rod fracture after adult spinal deformity surgery a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Journal of Orthopaedic Translation",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Neurosurgical Review",
+      "currentManuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.1",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-20T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -24587,6 +24726,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Neurosurgical Review",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.1",
+          "submittedDate": "2026-12-18T14:06:51.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T14:06:51.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was sent back following technical check to address author order and clinical trial details within 2 days.",
+              "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.1",
+              "source": {
+                "threadId": "1a2897aa9dc21bce",
+                "messageId": "1a2897aa9dc21bce",
+                "subject": "Fwd: Neurosurgical Review-Amendment required",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -24606,10 +24769,31 @@
             "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T14:06:51.000Z",
+          "journal": "Neurosurgical Review",
+          "eventType": "sent_back",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.1",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-20T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was sent back following technical check to address author order and clinical trial details within 2 days.",
+          "source": {
+            "threadId": "1a2897aa9dc21bce",
+            "messageId": "1a2897aa9dc21bce",
+            "subject": "Fwd: Neurosurgical Review-Amendment required",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:36:29.000Z",
-      "updatedAt": "2026-11-28T17:36:29.000Z",
+      "updatedAt": "2026-12-18T14:06:51.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
