@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-19T17:27:34.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Confirm co-authorship of submission to Global Health Research and Policy",
+      "from": "Global Health Research and Policy <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-19T08:20:07.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Why should you publish a book?",
@@ -2084,13 +2091,6 @@
       "reason": "unrelated",
       "subject": "Verify your email address",
       "from": "Identity <no-reply@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-16T13:06:34.000Z",
-      "reason": "unrelated",
-      "subject": "Editorial Manager Registration",
-      "from": "Asian Journal of Psychiatry <em@editorialmanager.com>",
       "account": "dhibinvikash1@gmail.com"
     },
     {
