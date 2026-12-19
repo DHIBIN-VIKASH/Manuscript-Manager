@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-19T08:20:07.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Why should you publish a book?",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-19T01:09:15.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Your manuscript is submitted. Here's what happens next.",
@@ -2091,13 +2098,6 @@
       "reason": "unrelated",
       "subject": "Editorial Manager Registration",
       "from": "Asian Journal of Psychiatry <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-16T16:10:47.000Z",
-      "reason": "unrelated",
-      "subject": "Fwd: A recommendation for The burden of mental disorders in India and its states, 1990–2023, and the mental health system response: a subnational analysis from the Global Burden of Disease Study 2023",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
