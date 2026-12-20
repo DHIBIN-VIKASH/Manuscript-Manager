@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-20T17:20:50.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fusion NMA: full-text status - 740 of 966 downloaded, 226 not obtainable on our access",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-20T18:29:06.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fusion NMA: full texts - 828 of 966 downloaded, 138 remaining (list attached)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-20T07:48:46.000Z",
       "reason": "unrelated",
       "subject": "Please cross-check submissions and upload the submission PDFs",
@@ -2084,20 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Seeing the Whole Picture: 3D X-ray Imaging of Engineering Materials, Micro to Macro",
       "from": "Physics Today Webinars <physicstoday@aipcomm.org>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-12T02:04:57.000Z",
-      "reason": "unrelated",
-      "subject": "Springer Nature reprint offer for your article",
-      "from": "no-reply@email.copyright.com",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-12T17:06:54.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Looking to publish your research?",
-      "from": "Journal of Ambient Intelligence and Smart Environments <info@email.sagepub.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
