@@ -281,6 +281,18 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o|2027-01-03T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o",
+      "title": "References that do not exist: an audit of 1.1 million citations in 36 orthopaedic and spine journals, 2024–2026",
+      "due": "2027-01-03T18:29:59.999Z",
+      "at": "2026-12-20T06:33:22.925Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
     }
   ],
   "issues": {}

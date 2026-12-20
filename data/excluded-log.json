@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-20T02:37:16.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-20T01:06:56.000Z",
       "reason": "unrelated",
       "subject": "Your research may still be a strong fit",
@@ -2091,13 +2098,6 @@
       "reason": "unrelated",
       "subject": "Quality of Elsevier's Author Support",
       "from": "Elsevier Author Feedback <surveys@surveys.elsevier.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-13T09:14:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 13th August 2026",
-      "from": "Nature <alerts@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
