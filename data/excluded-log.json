@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-20T01:06:56.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-19T18:42:13.000Z",
       "reason": "forwarded_between_us",
       "subject": "Re: Submission: Occupational low back pain (GBD 2023) to Global Spine Journal",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature alert for 13th August 2026",
       "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-14T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Aging Contents: Volume 6 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
