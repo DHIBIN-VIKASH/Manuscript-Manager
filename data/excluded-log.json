@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-20T07:48:46.000Z",
+      "reason": "unrelated",
+      "subject": "Please cross-check submissions and upload the submission PDFs",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-20T11:14:12.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Fracture burden convergence (GBD 2023) to SSM - Population Health",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-20T12:04:10.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-20T02:37:16.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
@@ -2077,27 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Looking to publish your research?",
       "from": "Journal of Ambient Intelligence and Smart Environments <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-13T06:36:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Microbiology Contents: Volume 24 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-13T06:40:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Structural & Molecular Biology Contents: Volume 33 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-13T07:39:36.000Z",
-      "reason": "unrelated",
-      "subject": "Quality of Elsevier's Author Support",
-      "from": "Elsevier Author Feedback <surveys@surveys.elsevier.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
