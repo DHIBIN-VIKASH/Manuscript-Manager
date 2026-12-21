@@ -1,6 +1,76 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-21T02:39:02.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T05:19:03.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "2026 Knee Surgery & Related Research_Journal Wrapped",
+      "from": "Jenny Chun <jenny.chun@springer.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T05:22:34.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Occupational low back pain (GBD 2023) to Environmental Health",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T08:11:31.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Post-laminoplasty lordosis review to Journal of Orthopaedic Surgery and Research",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:17:39.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Trials after the answer (ESPB cumulative meta-analysis) – Systematic Reviews",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:20:19.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Submission: Trials after the answer (ESPB cumulative meta-analysis) – Systematic Reviews",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:23:10.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: Cartilage - ScholarOne Manuscripts Password Request",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:26:57.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Submission: Trials after the answer (ESPB cumulative meta-analysis) – Systematic Reviews",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:53:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Revision submission: CART-26-0251 to Cartilage",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:53:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: JCOT plating letter to Journal of Clinical Orthopaedics and Trauma",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-21T01:07:47.000Z",
       "reason": "unrelated",
       "subject": "Your research may still be a strong fit",
@@ -2028,76 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature Reviews Physics Contents: Volume 8 Number 8",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-05T10:10:12.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Invitation to Submit Your Dermatology Research: CDOAJ",
-      "from": "Andrea Leslie <contact@clinicaldermatologypublishers.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-06T12:40:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 06th August 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-07T04:53:14.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "View community ratings for your paper at EUROPEAN SPINE JOURNAL, plus journal insights from your field",
-      "from": "Peeref <info@peerefmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-07T15:16:08.000Z",
-      "reason": "unrelated",
-      "subject": "Dr. Bibhuti Parida - Assistant Professor of Physics reacted to this post: Happy to join WPI, Hiroshima…",
-      "from": "LinkedIn <updates-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-08T05:08:54.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Follow-up on IEC Approval (Karur) – SurgWeek 2 Study",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-08T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Heredity Contents: Volume 135 Number 7",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-08T06:40:40.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Invitation to Submit Your Dermatology Research: CDOAJ",
-      "from": "Andrea Leslie <contact@clinicaldermatologypublishers.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-08T09:56:20.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Give Your Child an Academic Edge with AI | 2-Hour Demo Class | By The Economic Times",
-      "from": "The Economic Times <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-08T09:58:12.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Manuscript Consideration for Physiotherapy",
-      "from": "Nancy Miller <contact@physiotherapyoccupational.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-10T09:54:18.000Z",
-      "reason": "unrelated",
-      "subject": "Fwd:",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
