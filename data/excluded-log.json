@@ -1,6 +1,83 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-21T13:10:27.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Post-laminoplasty lordosis review to Journal of Orthopaedic Surgery and Research",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T13:10:29.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Occupational low back pain (GBD 2023) to Environmental Health",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T13:12:00.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Road users and cervical spinal cord injury (GBD 2023) to Transportation Research Interdisciplinary Perspectives",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T13:12:02.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Fracture burden convergence (GBD 2023) to SSM - Population Health",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T13:12:04.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Spine surgeon burnout review to BMC Medical Education",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T13:12:06.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Fall-related health loss across Indian states (GBD 2023) to Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T13:12:07.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: India health-inequality convergence (ten conditions) to Global Health Research and Policy",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T14:32:01.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: Trials after the answer (ESPB cumulative meta-analysis) – Systematic Reviews",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T15:05:44.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Falls fractures in older adults (GBD 2023) to European Journal of Ageing",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T15:05:59.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Cervical SCI across Indian states (GBD 2023) to BMC Global and Public Health",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T15:06:16.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Gait analysis in cervical myelopathy review to BioMedical Engineering OnLine",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-21T02:39:02.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
@@ -2021,83 +2098,6 @@
       "reason": "unrelated",
       "subject": "bmjment-2026-302923 – Help us improve our transfer suggestions",
       "from": "Megan Barling <mbarling@bmj.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-25T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Heredity Contents: Volume 135 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-25T14:31:55.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Auto Extraction: Turn Hours of Manual Work into Seconds",
-      "from": "Rayyan <newsletter@rayyan.ai>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-26T09:54:29.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "🏅NEET-PG 2026 Toppers | Learn from their preparation journey",
-      "from": "Team Marrow <noreply@marrowmed.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-26T16:55:08.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Enjoy your exclusive discount",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-29T12:22:14.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Starts Tomorrow | Marrow National INI-CET Mock (FREE)",
-      "from": "Team Marrow <noreply@marrowmed.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-01T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Photonics Contents: Volume 20 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-01T17:33:52.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Dear Kolarpatti Ponnusamy D.V.: Invitation to Submit a Paper: International Scholarly Conferences Will Be Held in December 2026",
-      "from": "am.wils@mgmtentr.com",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-03T12:38:02.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Manuscript Consideration for Physiotherapy",
-      "from": "Nancy Miller <contact@physiotherapyoccupational.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-03T15:49:55.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Which one are you?",
-      "from": "GenAI Works via LinkedIn <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-04T06:34:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Death & Differentiation Contents: Volume 33 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-05T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Physics Contents: Volume 8 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

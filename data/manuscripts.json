@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:13:53.493Z",
+  "generatedAt": "2026-12-21T18:22:58.597Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -927,7 +927,7 @@
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1186/s13037-026-00525-8",
-      "publicationLink": null,
+      "publicationLink": "https://proofeditor.public.springernature.app/eAJ/journals?cHJpZD0xMjExOTQ1&bGFzdHByPXRydWU=&dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndPaTh2WVdOa1l5NXBiaUlzSW5OMVlpSTZJbUppWXpWaVpHSTFNbUV3WmpRNE5qTmhOVFF6T1RjeFlXUXpNalZsTUdSaUlpd2lhblJwSWpvaU5XSTRNamMyTkdRdE5HWTVaQzAwWWpOa0xXRTRZelV0WVRjek1qVTVOekUzTkdJeElpd2laWGh3SWpveE9ESTVOREF6TXpjeExDSnRlSFFpT2lJeU5UVWlmUS5neXhEcmxHUWNwYTUtRm1HdmQxdWRCdzBxTWNjM0R5eGZBYm5Cd29qX1Qw",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -939,7 +939,7 @@
           "outcome": "active",
           "status": "accepted",
           "doi": "10.1186/s13037-026-00525-8",
-          "publicationLink": null,
+          "publicationLink": "https://proofeditor.public.springernature.app/eAJ/journals?cHJpZD0xMjExOTQ1&bGFzdHByPXRydWU=&dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndPaTh2WVdOa1l5NXBiaUlzSW5OMVlpSTZJbUppWXpWaVpHSTFNbUV3WmpRNE5qTmhOVFF6T1RjeFlXUXpNalZsTUdSaUlpd2lhblJwSWpvaU5XSTRNamMyTkdRdE5HWTVaQzAwWWpOa0xXRTRZelV0WVRjek1qVTVOekUzTkdJeElpd2laWGh3SWpveE9ESTVOREF6TXpjeExDSnRlSFFpT2lJeU5UVWlmUS5neXhEcmxHUWNwYTUtRm1HdmQxdWRCdzBxTWNjM0R5eGZBYm5Cd29qX1Qw",
           "statusHistory": [
             {
               "timestamp": "2026-12-03T11:52:04.000Z",
@@ -1071,6 +1071,19 @@
                 "threadId": "1a28408fddaa6da2",
                 "messageId": "1a28408fddaa6da2",
                 "subject": "Proofs for your article in Patient Safety in Surgery (10.1186/s13037-026-00525-8)",
+                "from": "proofeditor@springernature.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T15:36:11.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The publisher sent a first reminder for the author to review and return article proofs.",
+              "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "source": {
+                "threadId": "1a2993efe7f3f85d",
+                "messageId": "1a2993efe7f3f85d",
+                "subject": "Proofs for your article in Patient Safety in Surgery (10.1186/s13037-026-00525-8) [First Reminder]",
                 "from": "proofeditor@springernature.com"
               }
             }
@@ -1333,10 +1346,27 @@
             "from": "proofeditor@springernature.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T15:36:11.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The publisher sent a first reminder for the author to review and return article proofs.",
+          "source": {
+            "threadId": "1a2993efe7f3f85d",
+            "messageId": "1a2993efe7f3f85d",
+            "subject": "Proofs for your article in Patient Safety in Surgery (10.1186/s13037-026-00525-8) [First Reminder]",
+            "from": "proofeditor@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T13:54:52.000Z",
-      "updatedAt": "2026-12-17T12:45:10.000Z",
+      "updatedAt": "2026-12-21T15:36:11.000Z",
       "overrides": {
         "kind": "letter"
       },
@@ -1536,8 +1566,8 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Springer Nature (journal not named yet)",
-      "currentManuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
-      "currentStatus": "Rejected",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -1547,30 +1577,6 @@
       ],
       "kind": "paper",
       "submissions": [
-        {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-12-17T05:53:55.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-12-17T05:53:55.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature confirmed receipt of the submitted manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a28276e23d6b58c",
-                "messageId": "1a28290770748fd6",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        },
         {
           "journal": "BMC Global and Public Health",
           "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
@@ -1604,6 +1610,43 @@
                 "messageId": "1a288c799b4579b6",
                 "subject": "Decision on your submission to BMC Global and Public Health",
                 "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-17T05:53:55.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-17T05:53:55.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed receipt of the submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28276e23d6b58c",
+                "messageId": "1a28290770748fd6",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T12:15:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was acknowledged by the publisher.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a298875116c58a2",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -1660,10 +1703,27 @@
             "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T12:15:34.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A new manuscript submission was acknowledged by the publisher.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a298875116c58a2",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-13T17:05:55.000Z",
-      "updatedAt": "2026-12-18T10:51:51.000Z"
+      "updatedAt": "2026-12-21T12:15:34.000Z"
     },
     {
       "id": "aggressive-lesions-of-the-c2-vertebra-a-systematic-review-of-tumour-bi",
@@ -2877,9 +2937,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
-      "currentManuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
-      "currentStatus": "Rejected",
+      "currentJournal": "Global Health Research and Policy",
+      "currentManuscriptNumber": "GHRPJ-D-26-00536",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2975,8 +3035,8 @@
           ]
         },
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Global Health Research and Policy",
+          "manuscriptNumber": "GHRPJ-D-26-00536",
           "submittedDate": "2026-12-15T12:31:46.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -2994,6 +3054,19 @@
                 "messageId": "1a279b00150e7349",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T13:07:32.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal asks the recipient to confirm their co-authorship on a newly submitted manuscript.",
+              "manuscriptNumber": "GHRPJ-D-26-00536",
+              "source": {
+                "threadId": "1a298b6e3f5e5666",
+                "messageId": "1a298b6e3f5e5666",
+                "subject": "Confirm co-authorship of submission to Global Health Research and Policy",
+                "from": "Global Health Research and Policy <em@editorialmanager.com>"
               }
             }
           ]
@@ -3082,7 +3155,7 @@
         },
         {
           "timestamp": "2026-12-15T12:31:46.000Z",
-          "journal": "Springer Nature",
+          "journal": "Global Health Research and Policy",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -3113,10 +3186,27 @@
             "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T13:07:32.000Z",
+          "journal": "Global Health Research and Policy",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GHRPJ-D-26-00536",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal asks the recipient to confirm their co-authorship on a newly submitted manuscript.",
+          "source": {
+            "threadId": "1a298b6e3f5e5666",
+            "messageId": "1a298b6e3f5e5666",
+            "subject": "Confirm co-authorship of submission to Global Health Research and Policy",
+            "from": "Global Health Research and Policy <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:24:50.000Z",
-      "updatedAt": "2026-12-18T18:18:59.000Z",
+      "updatedAt": "2026-12-21T13:07:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-21T10:53:36.398Z",
@@ -3303,7 +3393,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "BJS Open",
-      "currentManuscriptNumber": "BJS5-2026-12-1124",
+      "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -3399,6 +3489,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T12:12:48.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T12:12:48.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was acknowledged by the publisher.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a29884ca5d66dc2",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -3486,10 +3600,27 @@
             "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T12:12:48.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A new manuscript submission was acknowledged by the publisher.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a29884ca5d66dc2",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-18T03:09:30.000Z",
-      "updatedAt": "2026-12-15T13:19:12.000Z",
+      "updatedAt": "2026-12-21T12:12:48.000Z",
       "titleAliases": [
         "Behind the operating room door: what do we know about burnout among spine..."
       ],
@@ -4944,8 +5075,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMJ Global Health",
-      "currentManuscriptNumber": "bmjgh-2026-027823",
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -4960,8 +5091,8 @@
           "journal": "BMJ Global Health",
           "manuscriptNumber": "bmjgh-2026-027823",
           "submittedDate": "2026-12-18T18:13:34.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -4976,6 +5107,43 @@
                 "messageId": "1a28a5c00cd05ddc",
                 "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027823",
                 "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T12:52:46.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "BMJ Global Health rejected the submitted manuscript.",
+              "manuscriptNumber": "bmjgh-2026-027823",
+              "source": {
+                "threadId": "1a298a95ed297654",
+                "messageId": "1a298a95ed297654",
+                "subject": "BMJ Global Health - Decision on Manuscript ID bmjgh-2026-027823",
+                "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T18:01:19.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T18:01:19.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and receipt was acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a299c3fd0659df8",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -4998,10 +5166,44 @@
             "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T12:52:46.000Z",
+          "journal": "BMJ Global Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "bmjgh-2026-027823",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMJ Global Health rejected the submitted manuscript.",
+          "source": {
+            "threadId": "1a298a95ed297654",
+            "messageId": "1a298a95ed297654",
+            "subject": "BMJ Global Health - Decision on Manuscript ID bmjgh-2026-027823",
+            "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T18:01:19.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and receipt was acknowledged.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a299c3fd0659df8",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-18T18:13:34.000Z",
-      "updatedAt": "2026-12-18T18:13:34.000Z",
+      "updatedAt": "2026-12-21T18:01:19.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-21T10:53:36.398Z",
@@ -8286,6 +8488,75 @@
       }
     },
     {
+      "id": "does-losing-lordosis-mean-worse-outcomes-after-cervical-laminoplasty-a",
+      "title": "Does losing lordosis mean worse outcomes after cervical laminoplasty? A systematic review and meta-analysis separating kyphotic conversion from threshold-defined loss of lordosis",
+      "titleNormalized": "does losing lordosis mean worse outcomes after cervical laminoplasty a systematic review and meta analysis separating kyphotic conversion from threshold defined loss of lordosis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T10:49:25.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T10:49:25.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was acknowledged by the publisher.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a29838745625ab2",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-21T10:49:25.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A new manuscript submission was acknowledged by the publisher.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a29838745625ab2",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-21T10:49:25.000Z",
+      "updatedAt": "2026-12-21T10:49:25.000Z"
+    },
+    {
       "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
       "title": "Does Obesity really worsen Outcomes after Cervical Spine Surgery, or is there an Obesity Paradox? A Systematic Review & Meta-analysis",
       "titleNormalized": "does obesity really worsen outcomes after cervical spine surgery or is there an obesity paradox a systematic review and meta analysis",
@@ -8804,14 +9075,14 @@
       "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Journal of Children's Orthopaedics",
-      "currentManuscriptNumber": "JCO-2026-0284",
-      "currentStatus": "Rejected",
-      "deadline": null,
-      "deadlineSource": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Current Medicine Research and Practice",
+      "currentManuscriptNumber": "cmrp_201_26",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-28T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -8820,10 +9091,10 @@
       "submissions": [
         {
           "journal": "Current Medicine Research and Practice",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "cmrp_201_26",
           "submittedDate": "2026-10-08T08:10:43.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -8877,6 +9148,19 @@
                 "messageId": "1a13ff5b27ab5f5d",
                 "subject": "Copyright agreement",
                 "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T11:09:04.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was sent back for technical modifications before review, with changes requested within 7 days.",
+              "manuscriptNumber": "cmrp_201_26",
+              "source": {
+                "threadId": "1a2984a9fc9e1db0",
+                "messageId": "1a2984a9fc9e1db0",
+                "subject": "Fwd: cmrp Article not as per instructions: cmrp_201_26",
+                "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
               }
             }
           ]
@@ -9073,10 +9357,31 @@
             "from": "Shlomo Wientroub <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T11:09:04.000Z",
+          "journal": "Current Medicine Research and Practice",
+          "eventType": "sent_back",
+          "manuscriptNumber": "cmrp_201_26",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-28T18:29:59.999Z",
+            "source": "stated",
+            "basis": "7 days from the email"
+          },
+          "note": "The manuscript was sent back for technical modifications before review, with changes requested within 7 days.",
+          "source": {
+            "threadId": "1a2984a9fc9e1db0",
+            "messageId": "1a2984a9fc9e1db0",
+            "subject": "Fwd: cmrp Article not as per instructions: cmrp_201_26",
+            "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-30T15:37:14.000Z",
-      "updatedAt": "2026-11-30T15:37:14.000Z",
+      "updatedAt": "2026-12-21T11:09:04.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
@@ -10612,7 +10917,7 @@
     },
     {
       "id": "falls-related-hip-vertebral-and-pelvic-fractures-among-adults-aged-60-",
-      "title": "Falls-related hip, vertebral and pelvic fractures among adults aged 60 years and older across the states of India, 1990–2023: a site-specific analysis of the Global Burden of Disease Study 2023",
+      "title": "Falls-related hip, vertebral, and pelvic fractures among adults aged 60 years and older across the states of India, 1990–2023: a site-specific analysis of the Global Burden of Disease Study 2023",
       "titleNormalized": "falls related hip vertebral and pelvic fractures among adults aged 60 years and older across the states of india 1990 2023 a site specific analysis of the global burden of disease study 2023",
       "bucket": "in_review",
       "needsReview": false,
@@ -10621,7 +10926,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "The Journal of Nutrition, Health and Aging",
-      "currentManuscriptNumber": "TJNHA-D-26-02463",
+      "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -10655,6 +10960,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T17:46:30.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T17:46:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and an acknowledgement notification was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a299b64dbc849ea",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -10674,10 +11003,27 @@
             "from": "\"The Journal of Nutrition, Health & Aging\" <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T17:46:30.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and an acknowledgement notification was sent.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a299b64dbc849ea",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-13T16:49:33.000Z",
-      "updatedAt": "2026-12-13T16:49:33.000Z"
+      "updatedAt": "2026-12-21T17:46:30.000Z"
     },
     {
       "id": "fibular-intramedullary-nailing-versus-plate-fixation-for-ankle-fractur",
@@ -14757,7 +15103,7 @@
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
-      "publicationLink": null,
+      "publicationLink": "https://notifications.springernature.com/notifications/ca4d82c0-c105-4d59-be6a-d48461467c04?channel=email",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -14815,9 +15161,33 @@
         {
           "journal": "Springer Nature",
           "manuscriptNumber": null,
-          "submittedDate": "2026-12-19T17:44:47.000Z",
+          "submittedDate": "2026-12-21T18:04:19.000Z",
           "outcome": "active",
           "status": "new_submission",
+          "doi": null,
+          "publicationLink": "https://notifications.springernature.com/notifications/ca4d82c0-c105-4d59-be6a-d48461467c04?channel=email",
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T18:04:19.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature acknowledged receipt of the newly submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a299c69fa02302a",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Journal of NeuroEngineering and Rehabilitation",
+          "manuscriptNumber": "da87476b-da59-41f0-bb61-d0c3827b8894",
+          "submittedDate": "2026-12-19T17:44:47.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -14832,6 +15202,19 @@
                 "messageId": "1a28f680329e87a6",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T14:11:08.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by the Journal of NeuroEngineering and Rehabilitation with a suggestion to consider a more general rehabilitation journal or alternative transfer options.",
+              "manuscriptNumber": "da87476b-da59-41f0-bb61-d0c3827b8894",
+              "source": {
+                "threadId": "1a298f189d3a4331",
+                "messageId": "1a298f189d3a4331",
+                "subject": "Decision on your submission to Journal of NeuroEngineering and Rehabilitation",
+                "from": "Journal of NeuroEngineering and Rehabilitation <shivaramakrishnan.dhandapani@springernature.com>"
               }
             }
           ]
@@ -14891,7 +15274,7 @@
         },
         {
           "timestamp": "2026-12-19T17:44:47.000Z",
-          "journal": "Springer Nature",
+          "journal": "Journal of NeuroEngineering and Rehabilitation",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -14905,10 +15288,44 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T14:11:08.000Z",
+          "journal": "Journal of NeuroEngineering and Rehabilitation",
+          "eventType": "rejected",
+          "manuscriptNumber": "da87476b-da59-41f0-bb61-d0c3827b8894",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by the Journal of NeuroEngineering and Rehabilitation with a suggestion to consider a more general rehabilitation journal or alternative transfer options.",
+          "source": {
+            "threadId": "1a298f189d3a4331",
+            "messageId": "1a298f189d3a4331",
+            "subject": "Decision on your submission to Journal of NeuroEngineering and Rehabilitation",
+            "from": "Journal of NeuroEngineering and Rehabilitation <shivaramakrishnan.dhandapani@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T18:04:19.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature acknowledged receipt of the newly submitted manuscript.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a299c69fa02302a",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:10:02.000Z",
-      "updatedAt": "2026-12-19T17:44:47.000Z",
+      "updatedAt": "2026-12-21T18:04:19.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
@@ -19692,7 +20109,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
-      "currentManuscriptNumber": "GSJ-26-2691",
+      "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -19763,6 +20180,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T11:40:30.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T11:40:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A new manuscript submission was acknowledged by the publisher.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a298673923b79a3",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -19816,10 +20257,27 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T11:40:30.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A new manuscript submission was acknowledged by the publisher.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a298673923b79a3",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-13T16:50:33.000Z",
-      "updatedAt": "2026-12-18T18:39:54.000Z",
+      "updatedAt": "2026-12-21T11:40:30.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-18T15:49:42.445Z",
@@ -23385,9 +23843,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
-      "currentManuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
-      "currentStatus": "Rejected",
+      "currentJournal": "Transportation Research Interdisciplinary Perspectives",
+      "currentManuscriptNumber": "TRIP-D-26-02418",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -23470,8 +23928,8 @@
           ]
         },
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
+          "journal": "Transportation Research Interdisciplinary Perspectives",
+          "manuscriptNumber": "TRIP-D-26-02418",
           "submittedDate": "2026-12-17T05:25:58.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -23489,6 +23947,19 @@
                 "messageId": "1a28276e23d6b58c",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T12:26:37.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requested co-authorship confirmation for a newly submitted manuscript.",
+              "manuscriptNumber": "TRIP-D-26-02418",
+              "source": {
+                "threadId": "1a29891716ccce41",
+                "messageId": "1a29891716ccce41",
+                "subject": "Confirm co-authorship of submission to Transportation Research Interdisciplinary Perspectives",
+                "from": "Transportation Research Interdisciplinary Perspectives <em@editorialmanager.com>"
               }
             }
           ]
@@ -23560,7 +24031,7 @@
         },
         {
           "timestamp": "2026-12-17T05:25:58.000Z",
-          "journal": "Springer Nature",
+          "journal": "Transportation Research Interdisciplinary Perspectives",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -23591,10 +24062,27 @@
             "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T12:26:37.000Z",
+          "journal": "Transportation Research Interdisciplinary Perspectives",
+          "eventType": "new_submission",
+          "manuscriptNumber": "TRIP-D-26-02418",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requested co-authorship confirmation for a newly submitted manuscript.",
+          "source": {
+            "threadId": "1a29891716ccce41",
+            "messageId": "1a29891716ccce41",
+            "subject": "Confirm co-authorship of submission to Transportation Research Interdisciplinary Perspectives",
+            "from": "Transportation Research Interdisciplinary Perspectives <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-12T14:19:07.000Z",
-      "updatedAt": "2026-12-18T10:47:49.000Z",
+      "updatedAt": "2026-12-21T12:26:37.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
         "checkedAt": "2026-12-21T10:53:36.398Z",
@@ -24137,9 +24625,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Asian Spine Journal",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentJournal": "European Spine Journal",
+      "currentManuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -24235,10 +24723,10 @@
         },
         {
           "journal": "European Spine Journal",
-          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67 v2.0",
+          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
           "submittedDate": "2026-07-24T18:13:34.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -24318,6 +24806,19 @@
                 "messageId": "19ff102a4f457e74",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T12:17:02.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The European Spine Journal rejected the submitted manuscript after review.",
+              "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
+              "source": {
+                "threadId": "1a29888bedc44b95",
+                "messageId": "1a29888bedc44b95",
+                "subject": "Decision on your submission to European Spine Journal",
+                "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
               }
             }
           ]
@@ -24505,10 +25006,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T12:17:02.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The European Spine Journal rejected the submitted manuscript after review.",
+          "source": {
+            "threadId": "1a29888bedc44b95",
+            "messageId": "1a29888bedc44b95",
+            "subject": "Decision on your submission to European Spine Journal",
+            "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-04-16T11:55:02.000Z",
-      "updatedAt": "2026-08-11T13:28:30.000Z",
+      "updatedAt": "2026-12-21T12:17:02.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
@@ -28232,6 +28750,75 @@
         "found": 0,
         "lastFoundAt": "2026-12-07T14:18:17.973Z"
       }
+    },
+    {
+      "id": "trials-after-the-answer-a-cumulative-meta-analysis-and-trial-sequentia",
+      "title": "Trials after the answer: a cumulative meta-analysis and trial sequential analysis of randomised trials of erector spinae plane block versus no block or sham in lumbar spine surgery",
+      "titleNormalized": "trials after the answer a cumulative meta analysis and trial sequential analysis of randomised trials of erector spinae plane block versus no block or sham in lumbar spine surgery",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": "https://notifications.springernature.com/notifications/c230196a-2047-4968-865b-aee055001155?channel=email",
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T13:27:35.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": "https://notifications.springernature.com/notifications/c230196a-2047-4968-865b-aee055001155?channel=email",
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T13:27:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed receipt of the new manuscript submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29838745625ab2",
+                "messageId": "1a298c9425a31925",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-21T13:27:35.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed receipt of the new manuscript submission.",
+          "source": {
+            "threadId": "1a29838745625ab2",
+            "messageId": "1a298c9425a31925",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-21T13:27:35.000Z",
+      "updatedAt": "2026-12-21T13:27:35.000Z"
     },
     {
       "id": "when-cervical-arthroplasty-ossifies-does-severe-heterotopic-ossificati",
