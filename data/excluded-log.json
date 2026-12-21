@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-21T01:07:47.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T01:08:35.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-20T17:20:50.000Z",
       "reason": "forwarded_between_us",
       "subject": "Fusion NMA: full-text status - 740 of 966 downloaded, 226 not obtainable on our access",
@@ -2084,20 +2098,6 @@
       "reason": "unrelated",
       "subject": "Fwd:",
       "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-11T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Cell Biology Contents: Volume 28 Number 8",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-08-11T21:07:47.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Seeing the Whole Picture: 3D X-ray Imaging of Engineering Materials, Micro to Macro",
-      "from": "Physics Today Webinars <physicstoday@aipcomm.org>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
