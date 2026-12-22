@@ -1,6 +1,62 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-22T02:46:15.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T04:19:55.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Global causes of cervical SCI (GBD 2023) to Communications Medicine",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T06:04:50.000Z",
+      "reason": "unrelated",
+      "subject": "Withdrawal request | How Do Incarcerated Adults Fare After Orthopaedic Surgery? (submission 834d6487-60eb-496c-8c2b-5579b8af28b8)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T06:05:19.000Z",
+      "reason": "unrelated",
+      "subject": "Incarcerated adults review: withdraw from JOSR and submit to International Journal for Equity in Health",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T06:10:00.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Withdrawal request | How Do Incarcerated Adults Fare After Orthopaedic Surgery? (submission 834d6487-60eb-496c-8c2b-5579b8af28b8)",
+      "from": "Vibhu Krishnan <drvibu007@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T08:44:23.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Fwd: cmrp Article not as per instructions: cmrp_201_26",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T08:46:49.000Z",
+      "reason": "unrelated",
+      "subject": "Submission (on hold until JOSR confirms): Post-laminoplasty lordosis review to Clinical Spine Surgery",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T09:01:28.000Z",
+      "reason": "unrelated",
+      "subject": "Submission: Proximal radius fracture paper to Clinics in Shoulder and Elbow",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-21T13:10:27.000Z",
       "reason": "forwarded_between_us",
       "subject": "Re: Submission: Post-laminoplasty lordosis review to Journal of Orthopaedic Surgery and Research",
@@ -2042,62 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Thank you for your trust. Enjoy 40% book discount",
       "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-20T20:47:31.000Z",
-      "reason": "unrelated",
-      "subject": "Editorial Manager Registration",
-      "from": "Journal of Clinical Neuroscience <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-21T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Energy Contents: Volume 11 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-22T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Human Behaviour Contents: Volume 10 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-22T10:46:35.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Resources to support your research",
-      "from": "Sage Author Support <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-22T15:16:07.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "UCL Medical Physics & Biomedical Engineering recently posted",
-      "from": "LinkedIn <updates-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-23T16:55:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Need help writing your book? We’ve got you covered",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-23T22:51:49.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "AIMI Updates: Upcoming Events, Recent Talks & More",
-      "from": "Stanford AIMI <aimicenter@stanford.edu>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-24T19:08:07.000Z",
-      "reason": "unrelated",
-      "subject": "bmjment-2026-302923 – Help us improve our transfer suggestions",
-      "from": "Megan Barling <mbarling@bmj.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
