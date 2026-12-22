@@ -347,6 +347,24 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi|2026-12-24T18:29:59.999Z|t-3",
+      "kind": "superseded",
+      "manuscriptId": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi",
+      "at": "2026-12-22T02:43:31.211Z"
+    },
+    {
+      "key": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi|2026-12-24T18:29:59.999Z|new",
+      "kind": "new",
+      "manuscriptId": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi",
+      "title": "Behind the operating room door: what do we know about burnout among spine surgeons? A systematic review and meta-analysis",
+      "due": "2026-12-24T18:29:59.999Z",
+      "at": "2026-12-22T02:43:31.211Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
     }
   ],
   "issues": {}
