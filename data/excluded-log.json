@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-23T21:11:52.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "GLP-1, Cancer Study Retracted: Is Its Revision Any Better?",
+      "from": "Medscape Family Medicine <Medscape_Family_Medicine@mail.medscape.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-23T17:50:10.000Z",
       "reason": "unrelated",
       "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
@@ -2091,13 +2098,6 @@
       "reason": "unrelated",
       "subject": "PROSPERO record confirmation",
       "from": "PROSPERO Administrator <irss590@york.ac.uk>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-16T14:56:55.000Z",
-      "reason": "unrelated",
-      "subject": "PROSPERO record confirmation",
-      "from": "PROSPERO Administrator <irss592@york.ac.uk>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
