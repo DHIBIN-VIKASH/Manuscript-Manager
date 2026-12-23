@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:00:25.663Z",
+  "generatedAt": "2026-12-23T16:05:57.902Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -3467,9 +3467,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMC Medical Education",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentManuscriptNumber": "7e2429c8-973b-4ba9-8c73-2eba01fe3b98",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -3567,10 +3567,10 @@
         },
         {
           "journal": "BMC Medical Education",
-          "manuscriptNumber": "7e2429c8-973b-4ba9-8c73-2eba01fe3b98 v1.0",
+          "manuscriptNumber": "7e2429c8-973b-4ba9-8c73-2eba01fe3b98",
           "submittedDate": "2026-12-21T12:12:48.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": "https://submission.springernature.com/submission/18046be3-083d-4a36-84c3-d2e04e76b9af",
           "statusHistory": [
@@ -3598,6 +3598,19 @@
                 "messageId": "1a29b72f6ee23e80",
                 "subject": "Fwd: BMC Medical Education-Amendment required | MSID : 7e2429c8-973b-4ba9-8c73-2eba01fe3b98",
                 "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-23T12:27:59.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by BMC Medical Education because it was determined not to be in scope for the journal.",
+              "manuscriptNumber": "7e2429c8-973b-4ba9-8c73-2eba01fe3b98",
+              "source": {
+                "threadId": "1a2a2df6a999b7c9",
+                "messageId": "1a2a2df6a999b7c9",
+                "subject": "Decision on your submission to BMC Medical Education",
+                "from": "BMC Medical Education <bmcmedicaleducation@biomedcentral.com>"
               }
             }
           ]
@@ -3767,10 +3780,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T12:27:59.000Z",
+          "journal": "BMC Medical Education",
+          "eventType": "rejected",
+          "manuscriptNumber": "7e2429c8-973b-4ba9-8c73-2eba01fe3b98",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by BMC Medical Education because it was determined not to be in scope for the journal.",
+          "source": {
+            "threadId": "1a2a2df6a999b7c9",
+            "messageId": "1a2a2df6a999b7c9",
+            "subject": "Decision on your submission to BMC Medical Education",
+            "from": "BMC Medical Education <bmcmedicaleducation@biomedcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-18T03:09:30.000Z",
-      "updatedAt": "2026-12-22T07:16:53.000Z",
+      "updatedAt": "2026-12-23T12:27:59.000Z",
       "titleAliases": [
         "Behind the operating room door: what do we know about burnout among spine..."
       ],
@@ -24378,7 +24408,7 @@
       "deadline": null,
       "deadlineSource": null,
       "doi": "10.1186/s13037-026-00525-8",
-      "publicationLink": null,
+      "publicationLink": "https://publishing-and-rights.springernature.com/workflow/9ed08c70-5d89-43c9-a095-11add5a81d6b",
       "authorAccounts": [
         "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
@@ -24390,8 +24420,8 @@
           "submittedDate": "2026-12-11T17:46:22.000Z",
           "outcome": "active",
           "status": "accepted",
-          "doi": null,
-          "publicationLink": null,
+          "doi": "10.1186/s13037-026-00525-8",
+          "publicationLink": "https://publishing-and-rights.springernature.com/workflow/9ed08c70-5d89-43c9-a095-11add5a81d6b",
           "statusHistory": [
             {
               "timestamp": "2026-12-11T17:46:22.000Z",
@@ -24428,6 +24458,19 @@
               "source": {
                 "threadId": "1a2937df5621fb33",
                 "messageId": "1a2937df5621fb33",
+                "subject": "Patient Safety in Surgery: Pending tasks to complete publication of your article (10.1186/s13037-026-00525-8)",
+                "from": "do-not-reply@springernature.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-23T12:47:40.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The publisher requires the author to complete pending publishing agreement tasks before the article is published.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a2f1709ce5475",
+                "messageId": "1a2a2f1709ce5475",
                 "subject": "Patient Safety in Surgery: Pending tasks to complete publication of your article (10.1186/s13037-026-00525-8)",
                 "from": "do-not-reply@springernature.com"
               }
@@ -24486,10 +24529,27 @@
             "from": "do-not-reply@springernature.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T12:47:40.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The publisher requires the author to complete pending publishing agreement tasks before the article is published.",
+          "source": {
+            "threadId": "1a2a2f1709ce5475",
+            "messageId": "1a2a2f1709ce5475",
+            "subject": "Patient Safety in Surgery: Pending tasks to complete publication of your article (10.1186/s13037-026-00525-8)",
+            "from": "do-not-reply@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-11T17:46:22.000Z",
-      "updatedAt": "2026-12-20T12:47:14.000Z"
+      "updatedAt": "2026-12-23T12:47:40.000Z"
     },
     {
       "id": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ",
