@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-24T02:36:31.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-23T21:11:52.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "GLP-1, Cancer Study Retracted: Is Its Revision Any Better?",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature Reviews Nephrology Contents: Volume 22 Number 10",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-16T14:02:40.000Z",
-      "reason": "unrelated",
-      "subject": "PROSPERO record confirmation",
-      "from": "PROSPERO Administrator <irss590@york.ac.uk>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
