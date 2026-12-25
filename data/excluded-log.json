@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-25T02:43:21.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-25T08:49:05.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Patient Safety in Surgery: Pending tasks to complete publication of your article (10.1186/s13037-026-00525-8)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-25T08:49:44.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Patient Safety in Surgery: Decision on your manuscript",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-24T02:36:31.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
@@ -2077,27 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Call for Papers: Journal of Orthopedics & Trauma Surgery",
       "from": "Thieme <thieme@sci.scientific-direct.net>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-15T15:50:42.000Z",
-      "reason": "unrelated",
-      "subject": "PROSPERO record confirmation",
-      "from": "PROSPERO Administrator <irss593@york.ac.uk>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-15T16:55:08.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Book author support: Free services, courses and AI tools",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-16T06:32:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Nephrology Contents: Volume 22 Number 10",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
