@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-26T02:35:40.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-25T02:43:21.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
@@ -2091,13 +2098,6 @@
       "reason": "unrelated",
       "subject": "PROSPERO record confirmation",
       "from": "PROSPERO Administrator <irss583@york.ac.uk>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-13T09:48:28.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Call for Papers: Journal of Orthopedics & Trauma Surgery",
-      "from": "Thieme <thieme@sci.scientific-direct.net>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
