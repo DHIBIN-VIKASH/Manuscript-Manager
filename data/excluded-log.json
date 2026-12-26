@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-26T13:09:19.000Z",
+      "reason": "unrelated",
+      "subject": "What a One-Year Decade Taught Me…",
+      "from": "Rian Doris <riandoris@flowstate.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-26T02:35:40.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
@@ -2091,13 +2098,6 @@
       "reason": "unrelated",
       "subject": "Copyright agreement",
       "from": "Journal of Craniovertebral Junction and Spine <editor@jcvjs.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-13T01:11:33.000Z",
-      "reason": "unrelated",
-      "subject": "PROSPERO record confirmation",
-      "from": "PROSPERO Administrator <irss583@york.ac.uk>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
