@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:54:38.994Z",
+  "generatedAt": "2026-12-27T07:21:34.137Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -897,7 +897,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -2346,7 +2346,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -2988,7 +2988,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -3284,7 +3284,7 @@
       "updatedAt": "2026-12-21T13:07:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-20T13:07:32.000Z",
         "found": 0,
@@ -4713,7 +4713,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -5502,7 +5502,7 @@
       "updatedAt": "2026-12-24T05:00:51.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-23T05:00:51.000Z",
         "found": 0,
@@ -5586,7 +5586,7 @@
       "updatedAt": "2026-12-12T17:27:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "title",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
@@ -5693,6 +5693,75 @@
         "found": 0,
         "lastFoundAt": null
       }
+    },
+    {
+      "id": "claims-of-safety-outpace-harms-data-in-randomised-trials-of-regional-a",
+      "title": "Claims of safety outpace harms data in randomised trials of regional analgesia for lumbar spine surgery: a meta-research study against",
+      "titleNormalized": "claims of safety outpace harms data in randomised trials of regional analgesia for lumbar spine surgery a meta research study against",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BJS Open",
+      "currentManuscriptNumber": "BJS5-2026-12-1175",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "BJS Open",
+          "manuscriptNumber": "BJS5-2026-12-1175",
+          "submittedDate": "2026-12-27T06:30:08.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-27T06:30:08.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged the successful submission of the manuscript.",
+              "manuscriptNumber": "BJS5-2026-12-1175",
+              "source": {
+                "threadId": "1a2b631387b4f935",
+                "messageId": "1a2b631387b4f935",
+                "subject": "BJS Open - Manuscript ID BJS5-2026-12-1175 [email ref: SE-6-a]",
+                "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-27T06:30:08.000Z",
+          "journal": "BJS Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": "BJS5-2026-12-1175",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged the successful submission of the manuscript.",
+          "source": {
+            "threadId": "1a2b631387b4f935",
+            "messageId": "1a2b631387b4f935",
+            "subject": "BJS Open - Manuscript ID BJS5-2026-12-1175 [email ref: SE-6-a]",
+            "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-27T06:30:08.000Z",
+      "updatedAt": "2026-12-27T06:30:08.000Z"
     },
     {
       "id": "clustering-exposure-and-adherence-three-reasons-for-caution-in-dose-re",
@@ -6956,7 +7025,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -7885,7 +7954,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -8377,7 +8446,7 @@
       "updatedAt": "2026-12-12T14:19:08.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
@@ -8948,7 +9017,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -9977,7 +10046,7 @@
       "updatedAt": "2026-12-22T14:30:07.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "title",
         "since": "2026-12-21T14:30:07.000Z",
         "found": 0,
@@ -11791,7 +11860,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -17790,7 +17859,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -19619,7 +19688,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
@@ -19889,7 +19958,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
@@ -20105,7 +20174,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -20722,7 +20791,7 @@
       "updatedAt": "2026-12-14T18:01:34.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
@@ -22721,7 +22790,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "title",
         "since": "2026-12-22T23:57:36.000Z",
         "found": 0,
@@ -23409,7 +23478,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -23868,8 +23937,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "eClinicalMedicine",
-      "currentManuscriptNumber": null,
+      "currentJournal": "Journal of Clinical Anesthesia",
+      "currentManuscriptNumber": "JCA-D-26-03966",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -23903,6 +23972,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Journal of Clinical Anesthesia",
+          "manuscriptNumber": "JCA-D-26-03966",
+          "submittedDate": "2026-12-27T06:37:48.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-27T06:37:48.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "A co-author verification request was sent for a newly submitted manuscript.",
+              "manuscriptNumber": "JCA-D-26-03966",
+              "source": {
+                "threadId": "1a2b6383f4b5b0ba",
+                "messageId": "1a2b6383f4b5b0ba",
+                "subject": "Confirm co-authorship of submission to Journal of Clinical Anesthesia",
+                "from": "Journal of Clinical Anesthesia <em@editorialmanager.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -23922,10 +24015,27 @@
             "from": "eClinicalMedicine Team <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-27T06:37:48.000Z",
+          "journal": "Journal of Clinical Anesthesia",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JCA-D-26-03966",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "A co-author verification request was sent for a newly submitted manuscript.",
+          "source": {
+            "threadId": "1a2b6383f4b5b0ba",
+            "messageId": "1a2b6383f4b5b0ba",
+            "subject": "Confirm co-authorship of submission to Journal of Clinical Anesthesia",
+            "from": "Journal of Clinical Anesthesia <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-18T17:41:34.000Z",
-      "updatedAt": "2026-12-18T17:41:34.000Z"
+      "updatedAt": "2026-12-27T06:37:48.000Z"
     },
     {
       "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid-2",
@@ -25191,7 +25301,7 @@
       "updatedAt": "2026-12-22T07:34:45.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-21T07:34:45.000Z",
         "found": 0,
@@ -26388,7 +26498,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-16T11:26:36.000Z",
         "found": 0,
@@ -26671,7 +26781,7 @@
       "updatedAt": "2026-12-25T06:23:39.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-24T06:23:39.000Z",
         "found": 0,
@@ -27218,7 +27328,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -27386,7 +27496,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "title",
         "since": "2026-12-17T14:06:51.000Z",
         "found": 0,
@@ -28285,7 +28395,7 @@
       "updatedAt": "2026-12-15T12:56:12.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-14T12:56:12.000Z",
         "found": 0,
@@ -31122,7 +31232,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -31320,7 +31430,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-27T00:54:39.918Z",
+        "checkedAt": "2026-12-27T07:21:35.313Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
