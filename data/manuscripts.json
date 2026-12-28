@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:18:10.040Z",
+  "generatedAt": "2026-12-28T09:56:05.163Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -897,7 +897,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -2346,7 +2346,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -2988,7 +2988,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -3284,7 +3284,7 @@
       "updatedAt": "2026-12-21T13:07:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-20T13:07:32.000Z",
         "found": 0,
@@ -4713,7 +4713,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -5502,7 +5502,7 @@
       "updatedAt": "2026-12-24T05:00:51.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-23T05:00:51.000Z",
         "found": 0,
@@ -5586,7 +5586,7 @@
       "updatedAt": "2026-12-12T17:27:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "title",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
@@ -7025,7 +7025,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -7196,7 +7196,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "JBJS Open Access",
-      "currentManuscriptNumber": "JBJSOA-D-26-00472",
+      "currentManuscriptNumber": "JBJSOA-D-26-00479",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -7383,32 +7383,8 @@
           ]
         },
         {
-          "journal": "Springer Nature",
-          "manuscriptNumber": null,
-          "submittedDate": "2026-11-24T11:52:23.000Z",
-          "outcome": "active",
-          "status": "new_submission",
-          "doi": null,
-          "publicationLink": null,
-          "statusHistory": [
-            {
-              "timestamp": "2026-11-24T11:52:23.000Z",
-              "eventType": "new_submission",
-              "revisionRound": null,
-              "note": "Springer Nature confirmed the successful submission of the manuscript.",
-              "manuscriptNumber": null,
-              "source": {
-                "threadId": "1a20d6662dd030ef",
-                "messageId": "1a20d6662dd030ef",
-                "subject": "Track the status of your manuscript",
-                "from": "Springer Nature <do-not-reply@springernature.com>"
-              }
-            }
-          ]
-        },
-        {
           "journal": "JBJS Open Access",
-          "manuscriptNumber": "JBJSOA-D-26-00472",
+          "manuscriptNumber": "JBJSOA-D-26-00479",
           "submittedDate": "2026-11-22T07:48:04.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -7452,6 +7428,43 @@
                 "messageId": "1a29e42026621a2b",
                 "subject": "Co-authorship confirmation request (JBJSOA-D-26-00472) - [EMID:24a32c721e631888]",
                 "from": "Sathish Muthu <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-28T09:33:31.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "JBJS Open Access requested co-authorship confirmation for a newly submitted manuscript.",
+              "manuscriptNumber": "JBJSOA-D-26-00479",
+              "source": {
+                "threadId": "1a2bbff7a5cbdea7",
+                "messageId": "1a2bbff7a5cbdea7",
+                "subject": "Co-authorship confirmation request (JBJSOA-D-26-00479) - [EMID:32a0c6620b6a8c8a]",
+                "from": "Sathish Muthu <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-11-24T11:52:23.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-11-24T11:52:23.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the successful submission of the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a20d6662dd030ef",
+                "messageId": "1a20d6662dd030ef",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -7720,10 +7733,27 @@
             "from": "Sathish Muthu <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-28T09:33:31.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JBJSOA-D-26-00479",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "JBJS Open Access requested co-authorship confirmation for a newly submitted manuscript.",
+          "source": {
+            "threadId": "1a2bbff7a5cbdea7",
+            "messageId": "1a2bbff7a5cbdea7",
+            "subject": "Co-authorship confirmation request (JBJSOA-D-26-00479) - [EMID:32a0c6620b6a8c8a]",
+            "from": "Sathish Muthu <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-22T11:12:37.000Z",
-      "updatedAt": "2026-12-22T14:57:35.000Z",
+      "updatedAt": "2026-12-28T09:33:31.000Z",
       "titleAliases": [
         "Cortical breach of S2 alar-iliac screws: a systematic review and meta-analysis of incidence, insertion technique and breach direction, with a proposed reporting framework",
         "Cortical breach of S2 alar-iliac screws: a systematic review and meta-analysis...",
@@ -7954,7 +7984,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -8446,7 +8476,7 @@
       "updatedAt": "2026-12-12T14:19:08.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
@@ -9017,7 +9047,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -10046,7 +10076,7 @@
       "updatedAt": "2026-12-22T14:30:07.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "title",
         "since": "2026-12-21T14:30:07.000Z",
         "found": 0,
@@ -11860,7 +11890,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -17859,7 +17889,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -19688,7 +19718,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
@@ -19958,7 +19988,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
@@ -20174,7 +20204,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -20791,7 +20821,7 @@
       "updatedAt": "2026-12-14T18:01:34.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
@@ -22790,7 +22820,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "title",
         "since": "2026-12-22T23:57:36.000Z",
         "found": 0,
@@ -23478,7 +23508,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -24220,6 +24250,75 @@
         "found": 0,
         "lastFoundAt": null
       }
+    },
+    {
+      "id": "reproducibility-of-transcriptomic-signatures-and-candidate-genes-in-hu",
+      "title": "Reproducibility of Transcriptomic Signatures and Candidate Genes in Human Chronic Limb-Threatening Ischemia: A Discovery–Validation Reanalysis of Public Datasets",
+      "titleNormalized": "reproducibility of transcriptomic signatures and candidate genes in human chronic limb threatening ischemia a discovery validation reanalysis of public datasets",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "International Journal of Molecular Sciences",
+      "currentManuscriptNumber": "ijms-4844194",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "International Journal of Molecular Sciences",
+          "manuscriptNumber": "ijms-4844194",
+          "submittedDate": "2026-12-28T06:30:43.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T06:30:43.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "MDPI acknowledged receipt of the manuscript submitted to the International Journal of Molecular Sciences.",
+              "manuscriptNumber": "ijms-4844194",
+              "source": {
+                "threadId": "1a2bb581eccfc04c",
+                "messageId": "1a2bb581eccfc04c",
+                "subject": "[IJMS] Manuscript ID: ijms-4844194 - Submission Received",
+                "from": "Editorial Office <ijms@mdpi.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T06:30:43.000Z",
+          "journal": "International Journal of Molecular Sciences",
+          "eventType": "new_submission",
+          "manuscriptNumber": "ijms-4844194",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "MDPI acknowledged receipt of the manuscript submitted to the International Journal of Molecular Sciences.",
+          "source": {
+            "threadId": "1a2bb581eccfc04c",
+            "messageId": "1a2bb581eccfc04c",
+            "subject": "[IJMS] Manuscript ID: ijms-4844194 - Submission Received",
+            "from": "Editorial Office <ijms@mdpi.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T06:30:43.000Z",
+      "updatedAt": "2026-12-28T06:30:43.000Z"
     },
     {
       "id": "response-to-the-letter-to-the-editor-on-role-of-prophylactic-negative-",
@@ -25301,7 +25400,7 @@
       "updatedAt": "2026-12-22T07:34:45.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-21T07:34:45.000Z",
         "found": 0,
@@ -26498,7 +26597,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-16T11:26:36.000Z",
         "found": 0,
@@ -26781,7 +26880,7 @@
       "updatedAt": "2026-12-25T06:23:39.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-24T06:23:39.000Z",
         "found": 0,
@@ -27328,7 +27427,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -27496,7 +27595,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "title",
         "since": "2026-12-17T14:06:51.000Z",
         "found": 0,
@@ -28395,7 +28494,7 @@
       "updatedAt": "2026-12-15T12:56:12.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-14T12:56:12.000Z",
         "found": 0,
@@ -31232,7 +31331,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -31430,7 +31529,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-28T01:18:10.894Z",
+        "checkedAt": "2026-12-28T09:56:06.322Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,

@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-28T02:35:30.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-27T16:31:07.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Transfusion Medicine, Apheresis, and Blood Components | Ready to publish?",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Is your research ready to be published?",
       "from": "Sage Author Support <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-10T10:30:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 10th September 2026",
-      "from": "Nature <alerts@nature.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "accounts": {
     "dhibinvikash1@gmail.com": {
-      "lastSyncedAt": "2026-12-28T01:18:10.040Z",
+      "lastSyncedAt": "2026-12-28T09:56:05.163Z",
       "seenIds": [
         "1a23fda5a4d5334c",
         "1a23fda4717fde00",
@@ -2088,7 +2088,10 @@
         "1a2b6383f4b5b0ba",
         "1a2b631387b4f935",
         "1a2b5627880fb411",
-        "1a2b857808807397"
+        "1a2b857808807397",
+        "1a2bbff7a5cbdea7",
+        "1a2bb581eccfc04c",
+        "1a2ba80ce855b062"
       ],
       "failedAttempts": {},
       "holding": false
