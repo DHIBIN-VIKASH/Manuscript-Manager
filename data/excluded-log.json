@@ -1,6 +1,55 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-28T10:29:25.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-28T10:35:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-28T11:16:10.000Z",
+      "reason": "unrelated",
+      "subject": "View GUNA PRATHEEP at Vadamalayan Hospitals Pvt Ltd’s post and your next steps",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-28T14:15:29.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-28T14:43:05.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-28T14:46:53.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-28T15:00:02.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-28T02:35:30.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
@@ -2049,55 +2098,6 @@
       "reason": "editorial_role_for_other_manuscript",
       "subject": "Fwd: Decision on your submission to Archives of Orthopaedic and Trauma Surgery",
       "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-07T16:55:13.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Want to publish a book but don’t have time? ",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-07T17:41:54.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Register your mini-teams: SurgWeek-2 Weekly update",
-      "from": "noreply@surgweek2.com",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-08T15:35:53.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Introducing ShipAI",
-      "from": "Towards Data Science <newsletter@towardsdatascience.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-09T09:22:39.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Follow-up on IEC Approval (Karur) – SurgWeek 2 Study",
-      "from": "GLOBSURG <globsurg@cmcvellore.ac.in>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-09T19:01:25.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Introducing the StanfordNext plan",
-      "from": "Stanford Report <noreply@stanford.edu>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-10T06:34:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Microbiology Contents: Volume 24 Number 10",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-10T10:28:23.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Is your research ready to be published?",
-      "from": "Sage Author Support <info@email.sagepub.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

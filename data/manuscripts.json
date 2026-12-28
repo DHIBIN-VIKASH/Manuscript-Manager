@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:27:30.366Z",
+  "generatedAt": "2026-12-28T19:28:08.250Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -5970,6 +5970,75 @@
       }
     },
     {
+      "id": "comment-on-confirmation-of-fusion-superiority-of-p-15-peptide-enhanced",
+      "title": "Comment on \"Confirmation of Fusion Superiority of P-15 Peptide Enhanced Bone Graft versus Autograft Control in Transforaminal Lumbar Interbody Fusion\"",
+      "titleNormalized": "comment on confirmation of fusion superiority of p 15 peptide enhanced bone graft versus autograft control in transforaminal lumbar interbody fusion",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-26-2748",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "letter",
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-2748",
+          "submittedDate": "2026-12-28T10:27:28.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T10:27:28.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged the successful submission of the manuscript.",
+              "manuscriptNumber": "GSJ-26-2748",
+              "source": {
+                "threadId": "1a2bc30ed827ed05",
+                "messageId": "1a2bc30ed827ed05",
+                "subject": "Global Spine Journal  GSJ-26-2748",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T10:27:28.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-2748",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged the successful submission of the manuscript.",
+          "source": {
+            "threadId": "1a2bc30ed827ed05",
+            "messageId": "1a2bc30ed827ed05",
+            "subject": "Global Spine Journal  GSJ-26-2748",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T10:27:28.000Z",
+      "updatedAt": "2026-12-28T10:27:28.000Z"
+    },
+    {
       "id": "comment-on-robotic-assisted-total-knee-arthroplasty-demonstrates-super",
       "title": "Comment on \"Robotic-assisted total knee arthroplasty demonstrates superior early functional outcomes compared with conventional total knee arthroplasty: a quasi-randomised controlled trial\"",
       "titleNormalized": "comment on robotic assisted total knee arthroplasty demonstrates superior early functional outcomes compared with conventional total knee arthroplasty a quasi randomised controlled trial",
@@ -7821,6 +7890,75 @@
       }
     },
     {
+      "id": "counting-one-trial-twice-in-a-network-meta-analysis-of-rotator-cuff-au",
+      "title": "Counting One Trial Twice in a Network Meta-analysis of Rotator Cuff Augmentation: Letter to the Editor",
+      "titleNormalized": "counting one trial twice in a network meta analysis of rotator cuff augmentation letter to the editor",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Orthopaedic Journal of Sports Medicine",
+      "currentManuscriptNumber": "OJS-26-1629",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "letter",
+      "submissions": [
+        {
+          "journal": "Orthopaedic Journal of Sports Medicine",
+          "manuscriptNumber": "OJS-26-1629",
+          "submittedDate": "2026-12-28T10:34:51.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T10:34:51.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged the successful submission of the manuscript.",
+              "manuscriptNumber": "OJS-26-1629",
+              "source": {
+                "threadId": "1a2bc379f126af52",
+                "messageId": "1a2bc379f126af52",
+                "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-1629",
+                "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T10:34:51.000Z",
+          "journal": "Orthopaedic Journal of Sports Medicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": "OJS-26-1629",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged the successful submission of the manuscript.",
+          "source": {
+            "threadId": "1a2bc379f126af52",
+            "messageId": "1a2bc379f126af52",
+            "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-1629",
+            "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T10:34:51.000Z",
+      "updatedAt": "2026-12-28T10:34:51.000Z"
+    },
+    {
       "id": "criterion-construct-and-known-groups-validation-with-multi-rater-relia",
       "title": "Criterion, Construct, and Known-Groups Validation with Multi-Rater Reliability of the Minimally Invasive Spine Surgery Invasiveness Classification \"MISS-INC (L)\": A Retrospective Study of 426 Lumbar Procedures",
       "titleNormalized": "criterion construct and known groups validation with multi rater reliability of the minimally invasive spine surgery invasiveness classification miss inc l a retrospective study of 426 lumbar procedures",
@@ -9641,6 +9779,75 @@
         "found": 0,
         "lastFoundAt": null
       }
+    },
+    {
+      "id": "early-rehabilitation-for-grade-i-ii-ankle-sprains-a-primary-outcome-se",
+      "title": "Early rehabilitation for grade I–II ankle sprains: a primary outcome set by the intervention and a comparator outside current guidance",
+      "titleNormalized": "early rehabilitation for grade i ii ankle sprains a primary outcome set by the intervention and a comparator outside current guidance",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Injury",
+      "currentManuscriptNumber": "JINJ-D-26-04328",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Injury",
+          "manuscriptNumber": "JINJ-D-26-04328",
+          "submittedDate": "2026-12-28T14:36:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T14:36:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed the successful submission of the manuscript.",
+              "manuscriptNumber": "JINJ-D-26-04328",
+              "source": {
+                "threadId": "1a2bd14eba0f5411",
+                "messageId": "1a2bd14eba0f5411",
+                "subject": "JINJ-D-26-04328 - Confirming your submission to Injury",
+                "from": "Injury <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T14:36:34.000Z",
+          "journal": "Injury",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JINJ-D-26-04328",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed the successful submission of the manuscript.",
+          "source": {
+            "threadId": "1a2bd14eba0f5411",
+            "messageId": "1a2bd14eba0f5411",
+            "subject": "JINJ-D-26-04328 - Confirming your submission to Injury",
+            "from": "Injury <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T14:36:34.000Z",
+      "updatedAt": "2026-12-28T14:36:34.000Z"
     },
     {
       "id": "editorial-proximity-and-speed-of-acceptance-in-orthopaedic-and-spine-j",
@@ -16572,6 +16779,75 @@
       }
     },
     {
+      "id": "irrigation-solutions-for-open-fractures-in-ethiopia-a-pilot-trial-cann",
+      "title": "Irrigation solutions for open fractures in Ethiopia: a pilot trial cannot show that the solutions are interchangeable",
+      "titleNormalized": "irrigation solutions for open fractures in ethiopia a pilot trial cannot show that the solutions are interchangeable",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The Journal of Orthopaedic Trauma",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "The Journal of Orthopaedic Trauma",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-28T14:27:39.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T14:27:39.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requested authorship and copyright verification for a new submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2bd0cc025a5644",
+                "messageId": "1a2bd0cc025a5644",
+                "subject": "Verify your authorship and copyright for a submission to JOT",
+                "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T14:27:39.000Z",
+          "journal": "The Journal of Orthopaedic Trauma",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requested authorship and copyright verification for a new submission.",
+          "source": {
+            "threadId": "1a2bd0cc025a5644",
+            "messageId": "1a2bd0cc025a5644",
+            "subject": "Verify your authorship and copyright for a submission to JOT",
+            "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T14:27:39.000Z",
+      "updatedAt": "2026-12-28T14:27:39.000Z"
+    },
+    {
       "id": "is-implant-removal-after-thoracolumbar-fracture-fixation-truly-necessa",
       "title": "Is Implant Removal after Thoracolumbar Fracture Fixation Truly Necessary? A Systematic Review and Meta-analysis of Radiological, Functional and Safety Outcomes",
       "titleNormalized": "is implant removal after thoracolumbar fracture fixation truly necessary a systematic review and meta analysis of radiological functional and safety outcomes",
@@ -20003,6 +20279,75 @@
       }
     },
     {
+      "id": "letter-to-the-editor-on-accuracy-of-published-projections-of-hip-and-k",
+      "title": "Letter to the Editor on \"Accuracy of Published Projections of Hip and Knee Arthroplasty Utilization: A Systematic Review and Forecast-Validation Meta",
+      "titleNormalized": "letter to the editor on accuracy of published projections of hip and knee arthroplasty utilization a systematic review and forecast validation meta",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "The Journal of Arthroplasty",
+      "currentManuscriptNumber": "JOA-D-26-04000",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "letter",
+      "submissions": [
+        {
+          "journal": "The Journal of Arthroplasty",
+          "manuscriptNumber": "JOA-D-26-04000",
+          "submittedDate": "2026-12-28T14:15:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T14:15:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requested co-authorship verification for a new submission.",
+              "manuscriptNumber": "JOA-D-26-04000",
+              "source": {
+                "threadId": "1a2bd01cb2d38a48",
+                "messageId": "1a2bd01cb2d38a48",
+                "subject": "Confirm co-authorship of submission to The Journal of Arthroplasty",
+                "from": "The Journal Of Arthroplasty <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T14:15:34.000Z",
+          "journal": "The Journal of Arthroplasty",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOA-D-26-04000",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requested co-authorship verification for a new submission.",
+          "source": {
+            "threadId": "1a2bd01cb2d38a48",
+            "messageId": "1a2bd01cb2d38a48",
+            "subject": "Confirm co-authorship of submission to The Journal of Arthroplasty",
+            "from": "The Journal Of Arthroplasty <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T14:15:34.000Z",
+      "updatedAt": "2026-12-28T14:15:34.000Z"
+    },
+    {
       "id": "letter-to-the-editor-regarding-a-single-intra-articular-injection-of-a",
       "title": "Letter to the Editor Regarding \"A Single Intra-articular Injection of Autologous Stromal Vascular Fraction for Moderate-to-Severe Knee Osteoarthritis: Results of a Multicenter Randomized Placebo-Controlled Trial With 12-Month Follow-up\"",
       "titleNormalized": "letter to the editor regarding a single intra articular injection of autologous stromal vascular fraction for moderate to severe knee osteoarthritis results of a multicenter randomized placebo controlled trial with 12 month follow up",
@@ -20217,6 +20562,75 @@
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
       }
+    },
+    {
+      "id": "letter-to-the-editor-regarding-bone-marrow-stimulation-improves-12-mon",
+      "title": "Letter to the Editor regarding \"Bone marrow stimulation improves 12-month clinical outcomes after isolated meniscal repair: A double-blind randomized controlled trial\"",
+      "titleNormalized": "letter to the editor regarding bone marrow stimulation improves 12 month clinical outcomes after isolated meniscal repair a double blind randomized controlled trial",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Knee Surgery, Sports Traumatology, Arthroscopy",
+      "currentManuscriptNumber": "ksa.202603406",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "letter",
+      "submissions": [
+        {
+          "journal": "Knee Surgery, Sports Traumatology, Arthroscopy",
+          "manuscriptNumber": "ksa.202603406",
+          "submittedDate": "2026-12-28T14:46:39.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T14:46:39.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged receipt of the newly submitted manuscript.",
+              "manuscriptNumber": "ksa.202603406",
+              "source": {
+                "threadId": "1a2bd1e27a08beae",
+                "messageId": "1a2bd1e27a08beae",
+                "subject": "Submission Confirmation for Letter to the Editor regarding \"Bone marrow stimulation improves 12-month clinical outcomes after isolated meniscal repair: A double-blind randomized controlled trial\" (ksa.202603406)",
+                "from": "KSSTA Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T14:46:39.000Z",
+          "journal": "Knee Surgery, Sports Traumatology, Arthroscopy",
+          "eventType": "new_submission",
+          "manuscriptNumber": "ksa.202603406",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt of the newly submitted manuscript.",
+          "source": {
+            "threadId": "1a2bd1e27a08beae",
+            "messageId": "1a2bd1e27a08beae",
+            "subject": "Submission Confirmation for Letter to the Editor regarding \"Bone marrow stimulation improves 12-month clinical outcomes after isolated meniscal repair: A double-blind randomized controlled trial\" (ksa.202603406)",
+            "from": "KSSTA Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T14:46:39.000Z",
+      "updatedAt": "2026-12-28T14:46:39.000Z"
     },
     {
       "id": "letter-to-the-editor-regarding-does-the-number-of-debridement-procedur",
@@ -22042,6 +22456,75 @@
       ],
       "createdAt": "2026-12-24T19:01:02.000Z",
       "updatedAt": "2026-12-24T19:01:02.000Z"
+    },
+    {
+      "id": "neurological-deficit-and-neuromonitoring-alerts-per-procedure-in-growt",
+      "title": "Neurological deficit and neuromonitoring alerts per procedure in growth-friendly surgery for early-onset scoliosis: a systematic review and meta-analysis",
+      "titleNormalized": "neurological deficit and neuromonitoring alerts per procedure in growth friendly surgery for early onset scoliosis a systematic review and meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Children's Orthopaedics",
+      "currentManuscriptNumber": "JCO-2026-0327",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Journal of Children's Orthopaedics",
+          "manuscriptNumber": "JCO-2026-0327",
+          "submittedDate": "2026-12-28T10:00:53.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-28T10:00:53.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed the successful submission of the manuscript.",
+              "manuscriptNumber": "JCO-2026-0327",
+              "source": {
+                "threadId": "1a2bc1894100983e",
+                "messageId": "1a2bc1894100983e",
+                "subject": "Journal of Children's Orthopaedics - Manuscript ID JCO-2026-0327 has been successfully submitted",
+                "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-28T10:00:53.000Z",
+          "journal": "Journal of Children's Orthopaedics",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JCO-2026-0327",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed the successful submission of the manuscript.",
+          "source": {
+            "threadId": "1a2bc1894100983e",
+            "messageId": "1a2bc1894100983e",
+            "subject": "Journal of Children's Orthopaedics - Manuscript ID JCO-2026-0327 has been successfully submitted",
+            "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-28T10:00:53.000Z",
+      "updatedAt": "2026-12-28T10:00:53.000Z"
     },
     {
       "id": "obesity-and-outcomes-after-minimally-invasive-lumbar-spine-surgery-a-s",
