@@ -407,6 +407,18 @@
         "Dhibin"
       ],
       "failed": []
+    },
+    {
+      "key": "single-tumours-a-unit-discrepancy-in-dose-scaling-and-a-threshold-that|2026-12-31T18:29:59.999Z|t-1",
+      "kind": "t-1",
+      "manuscriptId": "single-tumours-a-unit-discrepancy-in-dose-scaling-and-a-threshold-that",
+      "title": "Single tumours, a unit discrepancy in dose scaling and a threshold that the data cannot define: matters arising from Liu et al",
+      "due": "2026-12-31T18:29:59.999Z",
+      "at": "2026-12-29T20:50:28.570Z",
+      "to": [
+        "Dhibin"
+      ],
+      "failed": []
     }
   ],
   "issues": {}
