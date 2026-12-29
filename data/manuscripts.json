@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:45:25.894Z",
+  "generatedAt": "2026-12-29T12:45:50.778Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -897,7 +897,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": null,
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
@@ -1801,6 +1801,75 @@
       "updatedAt": "2026-12-22T08:57:04.000Z"
     },
     {
+      "id": "additive-component-versus-standard-network-meta-analysis-in-31-network",
+      "title": "Additive component versus standard network meta-analysis in 31 networks of surgical implants: precision, tests of additivity and out-of-sample prediction",
+      "titleNormalized": "additive component versus standard network meta analysis in 31 networks of surgical implants precision tests of additivity and out of sample prediction",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Research Synthesis Methods",
+      "currentManuscriptNumber": "RSM-2026-0592",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Research Synthesis Methods",
+          "manuscriptNumber": "RSM-2026-0592",
+          "submittedDate": "2026-12-29T12:29:16.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T12:29:16.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is under consideration at Research Synthesis Methods.",
+              "manuscriptNumber": "RSM-2026-0592",
+              "source": {
+                "threadId": "1a2c1c6bc1e44bd0",
+                "messageId": "1a2c1c6bc1e44bd0",
+                "subject": "Research Synthesis Methods - Manuscript ID RSM-2026-0592 [email ref: SE-6-a]",
+                "from": "Priscilla Goldby <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-29T12:29:16.000Z",
+          "journal": "Research Synthesis Methods",
+          "eventType": "new_submission",
+          "manuscriptNumber": "RSM-2026-0592",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is under consideration at Research Synthesis Methods.",
+          "source": {
+            "threadId": "1a2c1c6bc1e44bd0",
+            "messageId": "1a2c1c6bc1e44bd0",
+            "subject": "Research Synthesis Methods - Manuscript ID RSM-2026-0592 [email ref: SE-6-a]",
+            "from": "Priscilla Goldby <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-29T12:29:16.000Z",
+      "updatedAt": "2026-12-29T12:29:16.000Z"
+    },
+    {
       "id": "aggressive-lesions-of-the-c2-vertebra-a-systematic-review-of-tumour-bi",
       "title": "Aggressive Lesions of the C2 Vertebra: A Systematic Review of Tumour Biology, Clinical Presentation and Management Strategies",
       "titleNormalized": "aggressive lesions of the c2 vertebra a systematic review of tumour biology clinical presentation and management strategies",
@@ -2346,7 +2415,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
@@ -2370,8 +2439,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Drug and Alcohol Dependence Reports",
-      "currentManuscriptNumber": "DADR-D-26-00320",
+      "currentJournal": "Injury Prevention",
+      "currentManuscriptNumber": "ip-2026-046708",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -2468,6 +2537,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Injury Prevention",
+          "manuscriptNumber": "ip-2026-046708",
+          "submittedDate": "2026-12-29T11:33:35.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T11:33:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Submission confirmation was received for a manuscript submitted to Injury Prevention.",
+              "manuscriptNumber": "ip-2026-046708",
+              "source": {
+                "threadId": "1a2c193c0268b267",
+                "messageId": "1a2c193c0268b267",
+                "subject": "Injury Prevention - Manuscript ID ip-2026-046708",
+                "from": "Injury Prevention <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -2555,10 +2648,27 @@
             "from": "Drug and Alcohol Dependence Reports <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-29T11:33:35.000Z",
+          "journal": "Injury Prevention",
+          "eventType": "new_submission",
+          "manuscriptNumber": "ip-2026-046708",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Submission confirmation was received for a manuscript submitted to Injury Prevention.",
+          "source": {
+            "threadId": "1a2c193c0268b267",
+            "messageId": "1a2c193c0268b267",
+            "subject": "Injury Prevention - Manuscript ID ip-2026-046708",
+            "from": "Injury Prevention <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T15:26:09.000Z",
-      "updatedAt": "2026-12-18T19:15:30.000Z"
+      "updatedAt": "2026-12-29T11:33:35.000Z"
     },
     {
       "id": "antinuclear-antibody-positivity-in-rheumatoid-arthritis-is-associated-",
@@ -2988,7 +3098,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "title",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
@@ -3284,7 +3394,7 @@
       "updatedAt": "2026-12-21T13:07:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-20T13:07:32.000Z",
         "found": 0,
@@ -4713,7 +4823,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
@@ -5502,7 +5612,7 @@
       "updatedAt": "2026-12-24T05:00:51.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-23T05:00:51.000Z",
         "found": 0,
@@ -5586,7 +5696,7 @@
       "updatedAt": "2026-12-12T17:27:32.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "title",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
@@ -7094,7 +7204,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
@@ -7932,6 +8042,19 @@
                 "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-1629",
                 "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-29T11:44:55.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed successful submission of a Letter to the Editor.",
+              "manuscriptNumber": "OJS-26-1629",
+              "source": {
+                "threadId": "1a2c19e2006d9600",
+                "messageId": "1a2c19e2006d9600",
+                "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-1629",
+                "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
+              }
             }
           ]
         }
@@ -7953,10 +8076,27 @@
             "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-29T11:44:55.000Z",
+          "journal": "Orthopaedic Journal of Sports Medicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": "OJS-26-1629",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed successful submission of a Letter to the Editor.",
+          "source": {
+            "threadId": "1a2c19e2006d9600",
+            "messageId": "1a2c19e2006d9600",
+            "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-1629",
+            "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-28T10:34:51.000Z",
-      "updatedAt": "2026-12-28T10:34:51.000Z"
+      "updatedAt": "2026-12-29T11:44:55.000Z"
     },
     {
       "id": "criterion-construct-and-known-groups-validation-with-multi-rater-relia",
@@ -8122,7 +8262,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
@@ -8614,7 +8754,7 @@
       "updatedAt": "2026-12-12T14:19:08.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
@@ -9185,7 +9325,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
@@ -9209,7 +9349,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Springer Nature (journal not named yet)",
+      "currentJournal": "Clinical Spine Surgery",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -9222,7 +9362,7 @@
       "kind": "paper",
       "submissions": [
         {
-          "journal": "Springer Nature",
+          "journal": "Clinical Spine Surgery",
           "manuscriptNumber": null,
           "submittedDate": "2026-12-21T10:49:25.000Z",
           "outcome": "active",
@@ -9242,6 +9382,19 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-29T11:53:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requested contribution and copyright confirmation for a submitted paper.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2c1a60e1bed3fa",
+                "messageId": "1a2c1a60e1bed3fa",
+                "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:5c570f032ac7f558]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -9249,7 +9402,7 @@
       "timeline": [
         {
           "timestamp": "2026-12-21T10:49:25.000Z",
-          "journal": "Springer Nature",
+          "journal": "Clinical Spine Surgery",
           "eventType": "new_submission",
           "manuscriptNumber": null,
           "label": "Submitted",
@@ -9263,10 +9416,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-29T11:53:34.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requested contribution and copyright confirmation for a submitted paper.",
+          "source": {
+            "threadId": "1a2c1a60e1bed3fa",
+            "messageId": "1a2c1a60e1bed3fa",
+            "subject": "Verify your authorship and copyright for a submission to ClinSpineSurgery - [EMID:5c570f032ac7f558]",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-21T10:49:25.000Z",
-      "updatedAt": "2026-12-21T10:49:25.000Z"
+      "updatedAt": "2026-12-29T11:53:34.000Z"
     },
     {
       "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
@@ -10283,7 +10453,7 @@
       "updatedAt": "2026-12-22T14:30:07.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "title",
         "since": "2026-12-21T14:30:07.000Z",
         "found": 0,
@@ -10887,6 +11057,83 @@
       ],
       "createdAt": "2026-12-15T05:45:17.000Z",
       "updatedAt": "2026-12-23T17:14:39.000Z"
+    },
+    {
+      "id": "extent-of-tumor-removal-vertebral-level-and-denosumab-use-in-giant-cel",
+      "title": "Extent of Tumor Removal, Vertebral Level, and Denosumab Use in Giant Cell Tumor of the Cervical Spine: A Systematic Review with Individual Patient Data Synthesis",
+      "titleNormalized": "extent of tumor removal vertebral level and denosumab use in giant cell tumor of the cervical spine a systematic review with individual patient data synthesis",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Extent of tumour removal, vertebral level and denosumab use in giant cell tumour of the cervical spine: a systematic review with individual patient data synthesis\" (0.98). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Indian Journal of Neurosurgery",
+      "currentManuscriptNumber": "IJNS-2026-12-30",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Indian Journal of Neurosurgery",
+          "manuscriptNumber": "IJNS-2026-12-30",
+          "submittedDate": "2026-12-29T12:10:47.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T12:10:47.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient was asked to confirm co-authorship for a newly submitted review.",
+              "manuscriptNumber": "IJNS-2026-12-30",
+              "source": {
+                "threadId": "1a2c1b5d00307bc8",
+                "messageId": "1a2c1b5d00307bc8",
+                "subject": "IJNS-2026-12-30 Co-author manuscript submission confirmation",
+                "from": "Indian Journal of Neurosurgery <ijns@manuscriptmanager.net>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-29T12:10:47.000Z",
+          "journal": "Indian Journal of Neurosurgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": "IJNS-2026-12-30",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient was asked to confirm co-authorship for a newly submitted review.",
+          "source": {
+            "threadId": "1a2c1b5d00307bc8",
+            "messageId": "1a2c1b5d00307bc8",
+            "subject": "IJNS-2026-12-30 Co-author manuscript submission confirmation",
+            "from": "Indian Journal of Neurosurgery <ijns@manuscriptmanager.net>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-29T12:10:47.000Z",
+      "updatedAt": "2026-12-29T12:10:47.000Z",
+      "linkedCheck": {
+        "inbox": "Sathish Muthu",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
+        "matched": "similar title (0.98)",
+        "since": "2026-12-28T12:10:47.000Z",
+        "found": 0,
+        "lastFoundAt": null
+      }
     },
     {
       "id": "extent-of-tumour-removal-vertebral-level-and-denosumab-use-in-giant-ce",
@@ -12097,7 +12344,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
@@ -13279,6 +13526,75 @@
       ],
       "editedAt": "2026-12-06T03:32:41.691Z",
       "kind": "paper"
+    },
+    {
+      "id": "how-comparative-evidence-has-accumulated-for-interbody-cage-innovation",
+      "title": "How comparative evidence has accumulated for interbody cage innovations in spinal fusion: a registered timeline analysis against the IDEAL framework",
+      "titleNormalized": "how comparative evidence has accumulated for interbody cage innovations in spinal fusion a registered timeline analysis against the ideal framework",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Orthopaedic Translation",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedic Translation",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-29T12:35:33.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T12:35:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient was requested to confirm co-authorship for a newly submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2c1cc8b45b7d90",
+                "messageId": "1a2c1cc8b45b7d90",
+                "subject": "Confirm co-authorship of submission to Journal of Orthopaedic Translation",
+                "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-29T12:35:33.000Z",
+          "journal": "Journal of Orthopaedic Translation",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient was requested to confirm co-authorship for a newly submitted manuscript.",
+          "source": {
+            "threadId": "1a2c1cc8b45b7d90",
+            "messageId": "1a2c1cc8b45b7d90",
+            "subject": "Confirm co-authorship of submission to Journal of Orthopaedic Translation",
+            "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-29T12:35:33.000Z",
+      "updatedAt": "2026-12-29T12:35:33.000Z"
     },
     {
       "id": "how-do-incarcerated-adults-fare-after-orthopaedic-surgery-a-systematic",
@@ -18165,7 +18481,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
@@ -19994,7 +20310,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
@@ -20264,7 +20580,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
@@ -20549,7 +20865,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": null,
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
@@ -21235,7 +21551,7 @@
       "updatedAt": "2026-12-14T18:01:34.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
@@ -23127,6 +23443,75 @@
       }
     },
     {
+      "id": "occupational-noise-and-hearing-loss-in-india-and-its-states-1990-2023-",
+      "title": "Occupational noise and hearing loss in India and its states, 1990–2023: an analysis of the Global Burden of Disease Study 2023",
+      "titleNormalized": "occupational noise and hearing loss in india and its states 1990 2023 an analysis of the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Health Care Science",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Health Care Science",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-29T12:03:33.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T12:03:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The co-author was invited to view a newly submitted manuscript in Health Care Science.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2c1af322b0e991",
+                "messageId": "1a2c1af322b0e991",
+                "subject": "Action Recommended:  View  your submission to Health Care Science",
+                "from": "Health Care Science <no-reply@researchexchange.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-29T12:03:33.000Z",
+          "journal": "Health Care Science",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The co-author was invited to view a newly submitted manuscript in Health Care Science.",
+          "source": {
+            "threadId": "1a2c1af322b0e991",
+            "messageId": "1a2c1af322b0e991",
+            "subject": "Action Recommended:  View  your submission to Health Care Science",
+            "from": "Health Care Science <no-reply@researchexchange.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-29T12:03:33.000Z",
+      "updatedAt": "2026-12-29T12:03:33.000Z"
+    },
+    {
       "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su-2",
       "title": "Optimizing the intraoperative neuromonitoring alert burden in spine surgery: an umbrella review",
       "titleNormalized": "optimizing the intraoperative neuromonitoring alert burden in spine surgery an umbrella review",
@@ -23303,7 +23688,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "title",
         "since": "2026-12-22T23:57:36.000Z",
         "found": 0,
@@ -23316,6 +23701,75 @@
         "found": 0,
         "lastFoundAt": null
       }
+    },
+    {
+      "id": "prehabilitation-before-elective-spine-surgery-and-postoperative-compli",
+      "title": "Prehabilitation before elective spine surgery and postoperative complications and length of hospital stay: a systematic review and meta-analysis of randomised and non-randomised studies",
+      "titleNormalized": "prehabilitation before elective spine surgery and postoperative complications and length of hospital stay a systematic review and meta analysis of randomised and non randomised studies",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BJS Open",
+      "currentManuscriptNumber": "BJS5-2026-12-1182",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "BJS Open",
+          "manuscriptNumber": "BJS5-2026-12-1182",
+          "submittedDate": "2026-12-29T11:27:27.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T11:27:27.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is under consideration.",
+              "manuscriptNumber": "BJS5-2026-12-1182",
+              "source": {
+                "threadId": "1a2c18e25cb5cca5",
+                "messageId": "1a2c18e25cb5cca5",
+                "subject": "BJS Open - Manuscript ID BJS5-2026-12-1182 [email ref: SE-6-a]",
+                "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-29T11:27:27.000Z",
+          "journal": "BJS Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": "BJS5-2026-12-1182",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is under consideration.",
+          "source": {
+            "threadId": "1a2c18e25cb5cca5",
+            "messageId": "1a2c18e25cb5cca5",
+            "subject": "BJS Open - Manuscript ID BJS5-2026-12-1182 [email ref: SE-6-a]",
+            "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-29T11:27:27.000Z",
+      "updatedAt": "2026-12-29T11:27:27.000Z"
     },
     {
       "id": "prevalence-of-burnout-among-spine-surgeons-and-associated-factors-a-sy",
@@ -23991,7 +24445,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
@@ -25883,7 +26337,7 @@
       "updatedAt": "2026-12-22T07:34:45.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-21T07:34:45.000Z",
         "found": 0,
@@ -26090,6 +26544,75 @@
       ],
       "editedAt": "2026-12-06T03:32:41.691Z",
       "kind": "paper"
+    },
+    {
+      "id": "self-harm-deaths-among-young-people-aged-10-24-years-across-the-states",
+      "title": "Self-harm deaths among young people aged 10–24 years across the states of India, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "titleNormalized": "self harm deaths among young people aged 10 24 years across the states of india 1990 2023 a subnational analysis from the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Epidemiology and Psychiatric Sciences",
+      "currentManuscriptNumber": "EPS-2026-0807",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Epidemiology and Psychiatric Sciences",
+          "manuscriptNumber": "EPS-2026-0807",
+          "submittedDate": "2026-12-29T12:28:05.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T12:28:05.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript submission was confirmed by Epidemiology and Psychiatric Sciences.",
+              "manuscriptNumber": "EPS-2026-0807",
+              "source": {
+                "threadId": "1a2c1c5a9d1d9c49",
+                "messageId": "1a2c1c5a9d1d9c49",
+                "subject": "Epidemiology and Psychiatric Sciences - EPS-2026-0807 Submission Confirmation",
+                "from": "Epidemiology and Psychiatric Sciences <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-29T12:28:05.000Z",
+          "journal": "Epidemiology and Psychiatric Sciences",
+          "eventType": "new_submission",
+          "manuscriptNumber": "EPS-2026-0807",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript submission was confirmed by Epidemiology and Psychiatric Sciences.",
+          "source": {
+            "threadId": "1a2c1c5a9d1d9c49",
+            "messageId": "1a2c1c5a9d1d9c49",
+            "subject": "Epidemiology and Psychiatric Sciences - EPS-2026-0807 Submission Confirmation",
+            "from": "Epidemiology and Psychiatric Sciences <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-29T12:28:05.000Z",
+      "updatedAt": "2026-12-29T12:28:05.000Z"
     },
     {
       "id": "severe-heterotopic-ossification-abolishes-segmental-motion-after-cervi",
@@ -27080,7 +27603,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-16T11:26:36.000Z",
         "found": 0,
@@ -27363,7 +27886,7 @@
       "updatedAt": "2026-12-25T06:23:39.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-24T06:23:39.000Z",
         "found": 0,
@@ -27376,6 +27899,75 @@
         "found": 0,
         "lastFoundAt": "2026-12-24T07:54:47.585Z"
       }
+    },
+    {
+      "id": "subnational-health-priority-setting-under-uncertainty-a-framework-appl",
+      "title": "Subnational health priority setting under uncertainty: a framework applied to 31 Indian states",
+      "titleNormalized": "subnational health priority setting under uncertainty a framework applied to 31 indian states",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Health Affairs Scholar",
+      "currentManuscriptNumber": "HASCHOLAR-D-26-01024",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Health Affairs Scholar",
+          "manuscriptNumber": "HASCHOLAR-D-26-01024",
+          "submittedDate": "2026-12-29T12:15:35.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T12:15:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal requested co-authorship verification for a newly submitted paper.",
+              "manuscriptNumber": "HASCHOLAR-D-26-01024",
+              "source": {
+                "threadId": "1a2c1ba36c4f1244",
+                "messageId": "1a2c1ba36c4f1244",
+                "subject": "Please verify your contribution to an article submitted to Health Affairs Scholar by Dr Sathish Muthu - [EMID:e357e6e32111f742]",
+                "from": "Health Affairs Scholar <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-29T12:15:35.000Z",
+          "journal": "Health Affairs Scholar",
+          "eventType": "new_submission",
+          "manuscriptNumber": "HASCHOLAR-D-26-01024",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requested co-authorship verification for a newly submitted paper.",
+          "source": {
+            "threadId": "1a2c1ba36c4f1244",
+            "messageId": "1a2c1ba36c4f1244",
+            "subject": "Please verify your contribution to an article submitted to Health Affairs Scholar by Dr Sathish Muthu - [EMID:e357e6e32111f742]",
+            "from": "Health Affairs Scholar <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-29T12:15:35.000Z",
+      "updatedAt": "2026-12-29T12:15:35.000Z"
     },
     {
       "id": "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-",
@@ -27910,7 +28502,7 @@
       ],
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
@@ -28078,7 +28670,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "title",
         "since": "2026-12-17T14:06:51.000Z",
         "found": 0,
@@ -28977,7 +29569,7 @@
       "updatedAt": "2026-12-15T12:56:12.000Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-14T12:56:12.000Z",
         "found": 0,
@@ -30769,8 +31361,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Indian Spine Journal",
-      "currentManuscriptNumber": "isj_170_26",
+      "currentJournal": "Journal of Clinical Neuroscience",
+      "currentManuscriptNumber": "JOCN-D-26-05023",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -30828,6 +31420,30 @@
                 "messageId": "1a255ce0e39d71dc",
                 "subject": "Copyright agreement",
                 "from": "Indian Spine Journal <editor@isjonline.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Journal of Clinical Neuroscience",
+          "manuscriptNumber": "JOCN-D-26-05023",
+          "submittedDate": "2026-12-29T12:34:32.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-29T12:34:32.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient received a request to confirm co-authorship for a submission to Journal of Clinical Neuroscience.",
+              "manuscriptNumber": "JOCN-D-26-05023",
+              "source": {
+                "threadId": "1a2c1cb8da6224be",
+                "messageId": "1a2c1cb8da6224be",
+                "subject": "Confirm co-authorship of submission to Journal of Clinical Neuroscience",
+                "from": "Journal of Clinical Neuroscience <em@editorialmanager.com>"
               }
             }
           ]
@@ -30889,10 +31505,27 @@
             "from": "Indian Spine Journal <editor@isjonline.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-29T12:34:32.000Z",
+          "journal": "Journal of Clinical Neuroscience",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOCN-D-26-05023",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient received a request to confirm co-authorship for a submission to Journal of Clinical Neuroscience.",
+          "source": {
+            "threadId": "1a2c1cb8da6224be",
+            "messageId": "1a2c1cb8da6224be",
+            "subject": "Confirm co-authorship of submission to Journal of Clinical Neuroscience",
+            "from": "Journal of Clinical Neuroscience <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-21T15:12:04.000Z",
-      "updatedAt": "2026-12-08T13:18:16.000Z",
+      "updatedAt": "2026-12-29T12:34:32.000Z",
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
@@ -31814,7 +32447,7 @@
       "editedAt": "2026-12-06T04:41:38.933Z",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
@@ -32012,7 +32645,7 @@
       "kind": "paper",
       "linkedCheck": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-29T03:45:27.147Z",
+        "checkedAt": "2026-12-29T12:45:52.222Z",
         "matched": "manuscript number",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
