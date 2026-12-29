@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-28T20:57:41.000Z",
+      "reason": "unrelated",
+      "subject": "Update and FAQs on Springer Nature Cybersecurity Incident",
+      "from": "Springer Nature <springernature@comms.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-28T22:36:42.000Z",
+      "reason": "unrelated",
+      "subject": "Update and FAQs on Springer Nature Cybersecurity Incident",
+      "from": "Springer Nature <springernature@comms.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-28T10:29:25.000Z",
       "reason": "forwarded_between_us",
       "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
@@ -2084,20 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Cell Death & Differentiation Contents: Volume 33 Number 9",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-05T07:19:45.000Z",
-      "reason": "unrelated",
-      "subject": "Decision on your submission to Archives of Orthopaedic and Trauma Surgery",
-      "from": "Archives of Orthopaedic and Trauma Surgery <lekhashree.purushothaman@springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-05T07:34:11.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Fwd: Decision on your submission to Archives of Orthopaedic and Trauma Surgery",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
