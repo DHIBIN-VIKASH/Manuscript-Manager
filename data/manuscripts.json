@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:48:14.223Z",
+  "generatedAt": "2026-12-29T16:48:40.475Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -23466,7 +23466,7 @@
       "submissions": [
         {
           "journal": "Health Care Science",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "HCS-2026-0330",
           "submittedDate": "2026-12-29T12:03:33.000Z",
           "outcome": "active",
           "status": "new_submission",
