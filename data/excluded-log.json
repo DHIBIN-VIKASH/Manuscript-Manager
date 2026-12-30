@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-29T21:47:44.000Z",
+      "reason": "unrelated",
+      "subject": "The book I loved, hated, and think everybody should read",
+      "from": "Steven Kotler <sk@stevenkotler.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-29T23:37:34.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Springer Nature Platforms back online",
+      "from": "Springer Nature <springernature@comms.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-29T23:45:31.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Springer Nature Platforms back online",
+      "from": "Springer Nature <springernature@comms.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-29T09:01:52.000Z",
       "reason": "predatory_solicitation",
       "subject": "[IJMS, IF: 5.6] Invitation to Submit a Manuscript to the IJMS",
@@ -2077,27 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Nature Photonics Contents: Volume 20 Number 9",
       "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-02T14:45:36.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Co-authorship confirmation request (JBJSOA-D-26-00301) - [EMID:1c71d4ec3d8a6a2c]",
-      "from": "Sathish Muthu <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-03T06:32:04.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature Reviews Physics Contents: Volume 8 Number 9",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-09-03T10:28:22.000Z",
-      "reason": "unrelated",
-      "subject": "RE: Resources to support your research",
-      "from": "Sage Author Support <info@email.sagepub.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
