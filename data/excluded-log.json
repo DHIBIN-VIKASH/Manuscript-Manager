@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-30T17:34:41.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Your work deserves expert recognition",
+      "from": "\"American Journal of Men's Health\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-30T12:31:13.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Picked by the Board | Discover standout research from Therapeutic Advances in Endocrinology and Metabolism",
@@ -2091,13 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Stanford Research Park celebrates 75 years",
       "from": "Stanford Report <noreply@stanford.edu>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T09:26:15.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Read high-impact articles",
-      "from": "\"Journal of Cerebral Blood Flow & Metabolism\" <info@email.sagepub.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
