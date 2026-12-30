@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-30T12:31:13.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Picked by the Board | Discover standout research from Therapeutic Advances in Endocrinology and Metabolism",
+      "from": "\"Prof. Dr. med Christoph Schindler and Dr. Srinkanth Bellary, Editor for Therapeutic Advances in Endocrinology and Metabolism\" <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-30T14:25:46.000Z",
+      "reason": "unrelated",
+      "subject": "bmjgh-2026-027747 Manuscript decision Original research",
+      "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-30T07:46:54.000Z",
       "reason": "unrelated",
       "subject": "PROSPERO reminder of review end date",
@@ -2084,20 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "Read high-impact articles",
       "from": "\"Journal of Cerebral Blood Flow & Metabolism\" <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-29T11:10:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 29th October 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-30T02:51:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - OpenAI CEO Sam Altman sees AI-led software overhaul amid PHP security concerns",
-      "from": "ET AI <newsletter@economictimesnews.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

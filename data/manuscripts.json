@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:32:06.247Z",
+  "generatedAt": "2026-12-30T16:33:50.518Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an-2",
@@ -13180,6 +13180,75 @@
       }
     },
     {
+      "id": "how-cage-subsidence-and-fusion-are-defined-in-comparative-interbody-fu",
+      "title": "How cage subsidence and fusion are defined in comparative interbody fusion studies: a methodological review",
+      "titleNormalized": "how cage subsidence and fusion are defined in comparative interbody fusion studies a methodological review",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Insights into Imaging",
+      "currentManuscriptNumber": "INSI-D-26-03122",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "kind": "paper",
+      "submissions": [
+        {
+          "journal": "Insights into Imaging",
+          "manuscriptNumber": "INSI-D-26-03122",
+          "submittedDate": "2026-12-30T12:28:40.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-30T12:28:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Acknowledgement that a new manuscript has been submitted with the recipient listed as an author.",
+              "manuscriptNumber": "INSI-D-26-03122",
+              "source": {
+                "threadId": "1a2c6ec9b1318ebc",
+                "messageId": "1a2c6ec9b1318ebc",
+                "subject": "Notification to co-authors of submission to Insights into Imaging - INSI-D-26-03122 - [EMID:486497a075e8830a]",
+                "from": "Insights into Imaging <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-30T12:28:40.000Z",
+          "journal": "Insights into Imaging",
+          "eventType": "new_submission",
+          "manuscriptNumber": "INSI-D-26-03122",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Acknowledgement that a new manuscript has been submitted with the recipient listed as an author.",
+          "source": {
+            "threadId": "1a2c6ec9b1318ebc",
+            "messageId": "1a2c6ec9b1318ebc",
+            "subject": "Notification to co-authors of submission to Insights into Imaging - INSI-D-26-03122 - [EMID:486497a075e8830a]",
+            "from": "Insights into Imaging <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-30T12:28:40.000Z",
+      "updatedAt": "2026-12-30T12:28:40.000Z"
+    },
+    {
       "id": "how-common-is-dysphagia-after-anterior-cervical-spine-surgery-what-dri",
       "title": "How Common Is Dysphagia After Anterior Cervical Spine Surgery, What Drives It, and Can It Be Prevented? An Umbrella Review of Systematic Evidence",
       "titleNormalized": "how common is dysphagia after anterior cervical spine surgery what drives it and can it be prevented an umbrella review of systematic evidence",
@@ -23706,17 +23775,17 @@
       "id": "prehabilitation-before-elective-spine-surgery-and-postoperative-compli",
       "title": "Prehabilitation before elective spine surgery and postoperative complications and length of hospital stay: a systematic review and meta-analysis of randomised and non-randomised studies",
       "titleNormalized": "prehabilitation before elective spine surgery and postoperative complications and length of hospital stay a systematic review and meta analysis of randomised and non randomised studies",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "BJS Open",
       "currentManuscriptNumber": "BJS5-2026-12-1182",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentStatus": "Sent back for edits",
+      "deadline": "2027-01-13T18:29:59.999Z",
+      "deadlineSource": "assumed",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -23729,7 +23798,7 @@
           "manuscriptNumber": "BJS5-2026-12-1182",
           "submittedDate": "2026-12-29T11:27:27.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -23743,6 +23812,19 @@
                 "threadId": "1a2c18e25cb5cca5",
                 "messageId": "1a2c18e25cb5cca5",
                 "subject": "BJS Open - Manuscript ID BJS5-2026-12-1182 [email ref: SE-6-a]",
+                "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-30T09:36:09.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author to correct title page formatting before review.",
+              "manuscriptNumber": "BJS5-2026-12-1182",
+              "source": {
+                "threadId": "1a2c64e9b86f06ef",
+                "messageId": "1a2c64e9b86f06ef",
+                "subject": "BJS Open - BJS5-2026-12-1182 has been unsubmitted",
                 "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -23766,10 +23848,31 @@
             "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-30T09:36:09.000Z",
+          "journal": "BJS Open",
+          "eventType": "sent_back",
+          "manuscriptNumber": "BJS5-2026-12-1182",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2027-01-13T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "14 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned to the author to correct title page formatting before review.",
+          "source": {
+            "threadId": "1a2c64e9b86f06ef",
+            "messageId": "1a2c64e9b86f06ef",
+            "subject": "BJS Open - BJS5-2026-12-1182 has been unsubmitted",
+            "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-29T11:27:27.000Z",
-      "updatedAt": "2026-12-29T11:27:27.000Z"
+      "updatedAt": "2026-12-30T09:36:09.000Z"
     },
     {
       "id": "prevalence-of-burnout-among-spine-surgeons-and-associated-factors-a-sy",
