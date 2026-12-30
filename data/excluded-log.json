@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-30T22:50:53.000Z",
+      "reason": "unrelated",
+      "subject": "PROSPERO reminder of review end date",
+      "from": "PROSPERO Administrator <irss590@york.ac.uk>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-30T17:34:41.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Your work deserves expert recognition",
@@ -2091,13 +2098,6 @@
       "reason": "unrelated",
       "subject": "You have a new registration draft",
       "from": "openscienceframework-noreply@osf.io",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-28T13:02:59.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Stanford Research Park celebrates 75 years",
-      "from": "Stanford Report <noreply@stanford.edu>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
