@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-31T14:00:50.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Build Your 2027 AI Roadmap: Agents, Data, Teams",
+      "from": "Towards Data Science <newsletter@email.towardsdatascience.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
       "timestamp": "2026-12-30T22:50:53.000Z",
       "reason": "unrelated",
       "subject": "PROSPERO reminder of review end date",
@@ -2091,13 +2098,6 @@
       "reason": "editorial_role_for_other_manuscript",
       "subject": "Research Ethics - Account Created in ScholarOne Manuscripts",
       "from": "Research Ethics <onbehalfof@manuscriptcentral.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-10-27T20:17:28.000Z",
-      "reason": "unrelated",
-      "subject": "You have a new registration draft",
-      "from": "openscienceframework-noreply@osf.io",
       "account": "dhibinvikash1@gmail.com"
     }
   ]
